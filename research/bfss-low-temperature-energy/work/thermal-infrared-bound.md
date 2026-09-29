@@ -296,7 +296,9 @@ p_{N,m}(\beta)\leq\frac{\log A_N}{N^2}
 \tag{15}
 \]
 
-Thus a bound \(\sup_N N^{-2}\log A_N<\infty\) would halve the current logarithmic pressure coefficient, and the corresponding energy secant coefficient would become \((27/2)t\log(1/m)\). Neither the bosonic convergence theorem alone nor the preceding arguments establish this rank-uniform prefactor. Even if established, it would still leave a logarithmic thermal mass-removal gap. Equation (15) is an unconditional fixed-rank estimate and a conditional planar improvement; it must not replace the currently proved rank-uniform bound.
+Thus a bound \(\sup_N N^{-2}\log A_N<\infty\) would halve the logarithmic pressure coefficient obtained in [thermal scaling](thermal-scaling.md), and the corresponding half-temperature energy secant coefficient would become \((27/2)t\log(1/m)\). Neither the bosonic convergence theorem alone nor the preceding arguments establish this rank-uniform prefactor. Even if established, it would still leave a logarithmic thermal mass-removal gap. Equation (15) is an unconditional fixed-rank estimate and a conditional planar improvement; it alone does not prove a better rank-uniform bound.
+
+The subsequent [bosonic heat bound](bosonic-heat-bound.md) bypasses this unresolved integral prefactor: quantum linear confinement and a cyclic pair-integral estimate prove \(\operatorname{Tr}e^{-sH_b}\le e^{CN^2}s^{-\frac{27}{4}(N^2+N-2)}\). The extra exponent of order \(N\) vanishes in normalized rank limits. That theorem makes the improved planar logarithmic pressure coefficient unconditional, and a moving convex secant further improves the energy coefficient with an explicit logarithmic correction. It does not prove the bound on \(A_N\) itself or remove the remaining thermal mass divergence.
 
 ## Verification and remaining estimate
 

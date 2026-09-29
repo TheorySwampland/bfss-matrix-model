@@ -268,8 +268,48 @@ It proves a fixed-rank infrared divergence exponent at least \(N-1\), whose norm
 
 The audit also proves a conditional route to mass-uniform thermal energy: a relative spectral-count doubling bound \(\mathcal N(2u)\le e^{DN^2}\mathcal N(u)\), uniform in rank and mass, would imply \(E_{N,m}(t)\le g_N(m)+2Dt\). The physical ground energy is restored in this conclusion. The doubling premise is unproved. A further comparison retaining the bosonic quartic potential would halve the current logarithmic mass coefficient if a zero-dimensional bosonic integral had a bounded normalized logarithm uniformly in rank. The primary fixed-rank convergence theorem supplies no such uniform prefactor. This conditional improvement therefore does not replace the established thermal bound.
 
+The infrared audit batch was committed as `f2385a1`.
+
+### Bosonic quantum trace
+
+At the final team-status check, a late child result supplied an alternative to the unresolved pure quartic prefactor. The root reopened this branch, requested a full durable proof, and commissioned a separate complete review. [bosonic-heat-bound.md](bosonic-heat-bound.md) establishes
+
+\[
+\operatorname{Tr}e^{-sH_b}\le e^{CN^2}s^{-\kappa_N},
+\qquad
+\kappa_N=\frac{27}{4}(N^2+N-2),
+\qquad N\ge2,\ s>0,
+\]
+
+with a numerical constant independent of both parameters. The root independently derived the form comparison, pair normalization, cycle estimate, scaling, and thermal consequence. The complete independent audit is [bosonic-heat-review.md](bosonic-heat-review.md).
+
+For each distinguished matrix, its eight transverse oscillator Hamiltonians bound the sum of its eigenvalue gaps. Summing these inequalities and using tracelessness gives \(H_b\ge T/2+V/2+(N/4)\sum_I\operatorname{Tr}|X_I|\). In a two-matrix integral with this linear confinement, diagonalizing the first matrix and integrating the off-diagonal part of the second produces an inverse Vandermonde that cancels the Weyl measure exactly. The orthonormal trace-zero measures and factorial Weyl constant yield the needed \(N^{-(N^2-1)}\) prefactor. A nine-cycle and the Hilbert–Schmidt kernel inequality extend the pair bound to nine matrices. Golden–Thompson then cancels all remaining powers of rank.
+
+This proves an unconditional bosonic trace estimate without establishing \(\sup_NN^{-2}\log A_N<\infty\) for the pure quartic integral. Its finite-rank heat exponent is larger than the pure quartic scaling exponent by \(27(N-1)/4\), so the two assertions must not be identified.
+
+The usual singlet positivity interpolation transfers the result to BFSS. Writing \(\alpha_N=\kappa_N/N^2\), the pressure bound is
+
+\[
+p_{N,m}(\beta)\le C_0-\frac{\alpha_N}{2}\log\beta
++\alpha_N\log(1/m),
+\qquad 0<m\le\frac83\sqrt\beta.
+\]
+
+A moving backward secant with \(\theta=1/\ell\), \(\ell=\log(1/m)\), yields the stronger explicit thermal estimate
+
+\[
+E_{N,m}(t)\le\alpha_Nt
+\left[\ell+\frac12\log\ell\right]+O_t(1),
+\qquad
+\sup_{N\ge2}\alpha_N=\frac{243}{32},
+\qquad
+\lim_{N\to\infty}\alpha_N=\frac{27}{4}.
+\]
+
+The remainder and the sufficiently small mass interval are uniform in rank. The \(\log\ell\) term is not absorbed into a bounded remainder. This improves the previous \(27t\log(1/m)\) estimate but still does not establish finite thermal regulator removal. The proof uses eigenvalue comparison and convexity of pressure, with no operator-monotonicity or derivative-of-an-upper-bound inference.
+
 ### Continuation outcome
 
-This continuation made substantive progress: actual exponential low-energy singlet multiplicity, stronger multi-block entropy and pressure lower envelopes, and a rigorous separation of failed static upper bounds from actual infrared trace growth. All significant new constructions were independently reviewed; finite Fock and matrix-contraction checks passed. Local Markdown links, math delimiters, control characters, and whitespace were checked before committing each batch.
+This continuation made substantive progress: actual exponential low-energy singlet multiplicity, stronger multi-block entropy and pressure lower envelopes, a rigorous separation of failed static upper bounds from actual infrared trace growth, and an improved unconditional thermal upper bound. All significant new constructions were independently reviewed; finite Fock and matrix-contraction checks passed. Local Markdown links, math delimiters, control characters, and whitespace were checked before committing each batch.
 
 The research objective remains active. The next decisive estimates concern a full quantum upper comparison through eigenvalue collisions, relative counting or thermal response sufficient for finite regulator removal, and a global rank comparison establishing a unique planar limit. No required full-sequence thermal limit or exact \(14/5\) coefficient has yet been proved or refuted.

@@ -2,6 +2,8 @@
 
 This note derives finite-mass thermal identities and improves the unconditional small-mass energy bound for the precise Hamiltonian and full singlet trace in [the problem](../input/problem.md). It does not establish a mass-uniform energy bound. The useful new estimate is logarithmic in \(1/m\), replacing the inverse-square deterioration of the original [pressure estimate](pressure-limit.md). The dilation calculation also identifies exactly why weighted supersymmetric positivity does not close the remaining gap.
 
+The subsequent [bosonic heat bound](bosonic-heat-bound.md) improves the logarithmic coefficient by retaining quantum confinement and using a cyclic matrix integral. In particular, with \(\ell=\log(1/m)\), it proves \(E_{N,m}(t)\le\frac{27}{4}(1+N^{-1}-2N^{-2})t[\ell+\frac12\log\ell]+O_t(1)\), uniformly in rank at sufficiently small mass. The estimates in this note remain valid; neither route proves finite thermal mass removal.
+
 ## Notation
 
 Use the operators \(T,V,F\) of the [operator audit](operator-audit.md), and write

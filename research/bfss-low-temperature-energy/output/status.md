@@ -53,17 +53,20 @@ g_N(m)=N^{-2}\inf\sigma(H_{N,m}|_{\mathrm{singlet}}).
 
 证明构造了完整、正规化的 singlet 试探态，按 \(\sqrt{(\lambda_i-\lambda_j)^2+a^2}\) 调整横向振子频率，并匹配平滑的 fermion 协方差。完整能量精确化为两个 Gaussian 矩阵平均；导数能量、小本征值间距和全部四次相互作用均已计入。见 [试探态代数](../work/smooth-frequency-trial.md)、[间距估计](../work/inverse-gap-bound.md)、[趋零真空界](../work/smooth-frequency-bound.md)、[代数复核](../work/smooth-frequency-algebra-review.md)和[极限复核](../work/smooth-frequency-review.md)。该结果排除了去质量后遗留正真空能量密度的障碍，并为新的低能态数构造提供了基础；仍未证明固定正质量下基态完整秩序列收敛或正温热能量极限。
 
-对每个固定 \(t>0\)，在充分小的正质量下，**完整 singlet 热能量具有对 \(N\) 一致的上下界**
+对每个固定 \(t>0\)，在充分小的正质量下，**完整 singlet 热能量具有对 \(N\) 一致的上下界**。记 \(\ell=\log(1/m)\)，则
 
 \[
 c_*\left(1-\frac1{N^2}\right)m^2
 \leq E_{N,m}(t)
-\leq27t\log(1/m)+O_t(1),
+\leq\frac{27}{4}\left(1+\frac1N-\frac2{N^2}\right)
+t\left[\ell+\frac12\log\ell\right]+O_t(1),
 \qquad
 c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 \]
 
-下界对所有 \(N\geq2\)、\(0<m\leq1\)、\(t>0\) 成立，且同样约束调节后的基态能量密度；上界可取 \(m\leq\min\{1,8/(3\sqrt t)\}\)，其中余项常数与 \(N,m\) 无关。相比此前的 \(m^{-2}\) 上界，这是对数级改进，但仍不能证明去质量极限有限。推导与独立复核分别见 [热缩放分析](../work/thermal-scaling.md)、[热缩放复核](../work/thermal-review.md)、[真空能量下界](../work/vacuum-floor.md)和[下界复核](../work/vacuum-review.md)。
+下界对所有 \(N\geq2\)、\(0<m\leq1\)、\(t>0\) 成立，且同样约束调节后的基态能量密度，见 [真空能量下界](../work/vacuum-floor.md)和[下界复核](../work/vacuum-review.md)。上界的余项与 \(N,m\) 无关；可取 \(\ell\ge2\) 且 \(m\le8/(3\sqrt{t\ell})\)。其主对数系数对所有秩至多为 \(243/32\)，而先取秩极限上包络后为 \(27/4\)。这改善了此前 [热缩放分析](../work/thermal-scaling.md) 的 \(27t\log(1/m)+O_t(1)\) 界，仍不能证明去质量极限有限。
+
+新上界来自无标量调节的 bosonic Hamiltonian 的一致热迹估计：\(\operatorname{Tr}e^{-sH_b}\le e^{CN^2}s^{-\frac{27}{4}(N^2+N-2)}\)。横向振子的量子零点能给出线性束缚；两个矩阵的积分精确消去 Weyl 因子，再用九个矩阵的循环积分控制其余自由度。该证明绕过了纯四次零维积分前因子的一致性缺口，见 [bosonic 热迹界](../work/bosonic-heat-bound.md)和[独立复核](../work/bosonic-heat-review.md)。没有对压力上界作形式求导；上面的 \(\frac12\log\ell\) 项来自随质量调整的凸性割线。
 
 固定正质量下，归一化压力仍有局部一致收敛的子序列；在其极限压力的每个可微点，相应能量子序列收敛。完整推导见 [压力记录](../work/pressure-limit.md)与[压力复核](../work/pressure-review.md)。这些结果不证明完整序列的唯一极限。
 
@@ -98,7 +101,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 变分路线已建立任意小正能量密度下的指数态数下界。下一项关键任务是建立足以约束完整热迹的上界，并提高低能计数精度；当前下界的幂次和常数均不能识别目标方程。仅重新优化 Gaussian 分块比例不能改善这组已证估计之间的 \(u^{3/4}\) 指数关系，见多块定理中的 Hölder 界；这不是实际 BFSS 熵的上界。完整九矩阵指数相关态仍缺四次势能增量的 \(O(N^2\tau^2)\) 估计，是另一条候选路线。完整热态的混合响应与秩序列唯一性仍需独立推进。
 
-[热红外估计](../work/thermal-infrared-bound.md#relative-counting-criterion-for-energy)给出一个更具体的充分条件：相对于基态的累计态数若满足秩与质量一致的倍增界 \(\mathcal N(2u)\le e^{DN^2}\mathcal N(u)\)，则原热能量满足 \(E_{N,m}(t)\le g_N(m)+2Dt\)。这个倍增界尚未证明；它允许相消不影响能量的红外体积因子。冻结横向量子振子能消除静态负能井，但其零质量碰撞区域仍需完整相互作用控制。另一项保留 bosonic 四次势的比较只在固定秩无条件成立，缺少一致归一化积分前因子，故没有替换当前已证热上界。
+[热红外估计](../work/thermal-infrared-bound.md#relative-counting-criterion-for-energy)给出一个更具体的充分条件：相对于基态的累计态数若满足秩与质量一致的倍增界 \(\mathcal N(2u)\le e^{DN^2}\mathcal N(u)\)，则原热能量满足 \(E_{N,m}(t)\le g_N(m)+2Dt\)。这个倍增界尚未证明；它允许相消不影响能量的红外体积因子。冻结横向量子振子能消除静态负能井，但其零质量碰撞区域仍需完整相互作用控制。新的 bosonic 热迹证明已无条件改善热上界的对数系数；纯四次零维积分的一致前因子本身仍未证明，且系数改善没有消除剩余发散。
 
 调节真空下界还证明：若同时取 \(m/t^{7/5}\to\infty\)，目标归一化能量必发散；特别是固定 \(m/t>0\) 后降温不能替代规定的逐次极限。这个结论不否定题面，因为题面先在每个固定正温度去质量。任何分块、低温展开或 bootstrap 论证仍需说明对完整 singlet 热迹及所有相关块尺度的控制，不能预先假定黑洞态占优。
 
