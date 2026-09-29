@@ -12,3 +12,8 @@
 * `Human alignment`: 人类审核或对齐状态。
 
 ## Research Unit
+
+### bfss-low-temperature-energy
+
+* `Program`: Atlas Batch 3.1: BFSS Low-Temperature Energy Coefficient.
+* `Status`: 待启动；见[研究入口](research/bfss-low-temperature-energy/ENTRY.md)。
