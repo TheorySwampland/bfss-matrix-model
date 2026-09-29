@@ -116,15 +116,70 @@ def check_coefficient():
     return {"A": coefficient, "K": 5 * coefficient / 9, "entropy_coefficient": 14 * coefficient / 9}
 
 
+def check_regulator_bound():
+    floor = 16 * math.sqrt(30) - Fraction(173, 2)
+    optimum_a = (3 / 512) ** (1 / 3)
+    optimum_floor = (6561 / 4096) ** (1 / 3)
+    theta = 2 / 3
+    limit_value = 4.5 * math.sqrt(optimum_a * theta) - 4 * optimum_a**2 / (1 - theta)
+    assert abs(limit_value - optimum_floor) < 1e-13
+    for mass in (1.0, 0.5, 0.1, 0.001):
+        a = mass**2 / 6
+        # Rationalize to avoid cancellation near zero mass.
+        eta = a / (1 + math.sqrt(1 - a))
+        exact_coefficient = 1.5 - 48 * (eta / mass**2)**2
+        assert exact_coefficient >= floor - 1e-12
+    constant = 2.25 + 113 / 4 * math.log(2) - 4.5 * math.log(3)
+    for beta, mass in ((0.1, 0.01), (1.0, 0.1), (10.0, 0.5)):
+        delta = mass * math.sqrt(9 / (128 * beta))
+        assert 0 < delta <= 1
+        frequency = mass * math.sqrt(delta / 2)
+        before = 32 * beta * delta**2 / mass**2 + 8 * math.log(2) - 9 * math.log(beta * frequency)
+        after = constant - 27 / 4 * math.log(beta) + 27 / 2 * math.log(1 / mass)
+        assert abs(before - after) < 1e-12
+    return {"uniform_vacuum_floor": floor, "asymptotic_vacuum_floor": optimum_floor}
+
+
+def check_projected_wick():
+    worst_error = 0.0
+    for n in (2, 3, 5):
+        angles = [0.0, 0.41, 1.29, 3.2, 5.1][:n]
+        for q in (0.0, 0.2, 0.8, 0.99):
+            k = [[(1 - q*q) / (1 - 2*q*math.cos(a - b) + q*q) for b in angles] for a in angles]
+            k0 = (1 + q) / (1 - q)
+            rows = [sum(row) for row in k]
+
+            def covariance(i, j, ell, p):
+                return k[i][j] * (i == p and j == ell) - k0 / n * (i == j and ell == p)
+
+            xx_yy = sum(covariance(i, j, j, ell) * covariance(ell, p, p, i)
+                        for i in range(n) for j in range(n) for ell in range(n) for p in range(n))
+            xy_xy = sum(covariance(i, j, ell, p) * covariance(j, ell, p, i)
+                        for i in range(n) for j in range(n) for ell in range(n) for p in range(n))
+            expected_xx_yy = sum((row - k0/n)**2 for row in rows)
+            expected_xy_xy = n*k0*k0 - 2*k0/n*sum(rows) + k0*k0/n
+            error = max(abs(xx_yy - expected_xx_yy), abs(xy_xy - expected_xy_xy)) / max(1, abs(xx_yy), abs(xy_xy))
+            worst_error = max(worst_error, error)
+            assert error < 1e-9
+            assert sum(row**2 for row in rows) - n*k0*k0 >= 2*n*(n*n - 1)/3 - 1e-6
+    # SU(2) singlets in eight adjoint exterior algebras: constant-term Weyl integral.
+    fermion_singlets_su2 = 2**8 * (math.comb(16, 8) - math.comb(16, 7))
+    lower_log = 7/4 * 2 + 8 * math.log(2) - 2 * (1 - math.log(2)) - math.log(2)
+    assert math.log(fermion_singlets_su2) >= lower_log
+    return {"relative_wick_error": worst_error, "fermion_singlets_su2": fermion_singlets_su2}
+
+
 def main():
     # Gaussian quartic expectation per d is (N/4)*72*(2*N)/(4*N^2*omega^2).
     for n in range(2, 10):
         assert Fraction(n, 4) * 72 * (2 * n) / (4 * n * n) == 9
     report = {
-        "scope": "Finite Clifford/color identities and gravity coefficient algebra only; no limit verification",
+        "scope": "Finite algebra, bound constants, and projected Wick contractions; no BFSS limit verification",
         "clifford_trace_checks": check_clifford(),
         "color_check": [check_casimir(n) for n in (2, 3, 4)],
         "coefficient": check_coefficient(),
+        "regulator_bound": check_regulator_bound(),
+        "projected_wick": check_projected_wick(),
     }
     print(json.dumps(report, indent=2))
 
