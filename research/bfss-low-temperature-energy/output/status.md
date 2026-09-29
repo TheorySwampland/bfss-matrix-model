@@ -211,6 +211,26 @@ e^{(4\sqrt2\beta L+L^2/\beta)N^2}
 
 \(X_1\) 的幅度、全部谱隙和碰撞均不受限制。证明在原二次型核上去除余维三的碰撞集，使用精确单矩阵谱坐标，保留完整角动量平方后才丢弃其正项。纵向 fermion 下端点抵消八个横向矩阵的振子零点能；有界域 Mehler 积分对包括零频率在内的所有频率一致。固定 Dirichlet 纤维投影完成无限维热迹比较，见 [独立复核](../work/bridge-trace-control-review.md)。在 \(\max_{I>1}\|X_I\|_{\rm op}<1/8\) 的柱域内，谱桥压力下界再结合凸性给出实际 Dirichlet 能量的先秩后质量上包络 \(2+16\log2/\beta+1/(2\beta^2)\)。这是该柱域的全态上界，尚不是完整空间的能量界；在每个可选纵向方向之外都具有无界归一化横向半径的构型仍需控制。
 
+[全方向横向补集定理](../work/global-transverse-control.md)已证明该遗漏区域具有正的实际 singlet Dirichlet 压力。令 \(G_{IJ}(X)=N^{-1}\operatorname{Tr}(X_IX_J)\)，对任意固定 \(L,\beta>0\)，
+
+\[
+\liminf_{m\downarrow0}\liminf_{N\to\infty}
+N^{-2}\log Z^D_{\{\lambda_{\min}(G)>L^2\},N,m}(\beta)
+\ge\sup_{M\in\mathbb Z,\ M\ge2}
+\left[\frac{s_F}{M^9}-\frac{27\beta}{4M^{12}}\right]>0.
+\]
+
+九维网格上的有限个宏观块通过真实全局法向等距映射实现；整个指数内部 fermion singlet 标签空间均被保留。新的角动量算符压缩界对任意内部标签成立，补齐旧纯 Gaussian fermion 假设之外的几何能量。支撑条件包括全部量子涨落，极限依次为完整秩序列下极限、去质量下极限。见 [独立复核](../work/global-transverse-control-review.md)。这甚至排除了把允许自适应选取八个纵向空间方向后的整个补集当作零压力余项；尚未证明其完整 Gibbs 概率、匹配上界或全局热极限。
+
+[全局标量比较障碍](../work/global-scalar-comparison-obstruction.md)还确定了直接延伸柱域比较的失败机制。若舍去横向四次势与完整正角动量平方，并把横向 Yukawa 换成已知线性范数下界，所得明确标量比较算符 \(L_{N,m}\) 满足
+
+\[
+\frac{m^2}{N^2}\log\operatorname{Tr}e^{-\beta L_{N,m}}
+=16\beta(1-N^{-2})+O_\beta(m^2\log(1/m)),
+\]
+
+误差对全部 \(N\ge2\) 一致。保留完整 Yukawa、仍舍去这两项 bosonic 项的比较算符也有至少 \(32\beta/(3m^2)+O_\beta(1)\) 的秩压力下界。大幅度交换横向中心与被保留的正质量势产生了该人工负能井；精确计算比较迹或仅恢复 fermion 算符不能消除它。见 [复核](../work/global-scalar-comparison-review.md)。这些是**上比较算符自身**的发散，不推出原 BFSS 热迹发散，也不否定保留遗漏项的其他上界。
+
 现在已确定**固定秩 \(N=2\) 的完整红外热迹、谱计数和热能量极限**。对每个固定 \(\beta,u>0\)，
 
 \[
