@@ -14,6 +14,17 @@
 
 这里核心 Gibbs 态按零延拓嵌入完整 singlet 空间。证明先用矩阵热核范数控制得到实际位置的 Gaussian 尾界，再把 IMS 误差的支撑也限制到该尾部，利用熵定位得到指数小迹比。相对熵给出态距离；全系统能量方差与凸性割线单独给出能量比较，未对误差形式求导。见 [独立复核](../work/radial-core-review.md)。完整与核心的秩压力、能量上、下极限因此分别相同，但核心的秩唯一性尚未证明，且 \(K\) 未对去质量一致。该尾界还将固定质量下 \(r_*=o(N)\) 的正则小锥概率加强为快于任意 \(e^{-aN^2}\) 衰减；它不要求此前费米子行和条件。
 
+[实际 Gibbs 块不可约性](../work/gibbs-block-irreducibility.md)还排除了所有宏观近约化子空间。固定 \(m>0\)、紧正逆温度区间、\(0<\eta<1/2\) 及 \(\gamma>0\) 后，可选与秩无关的 \(K,\varepsilon>0\)，使实际位置概率满足
+
+\[
+\Pr\!\left\{R^2>KN\ \text{或}\quad
+\exists P:\eta N\le\operatorname{rank}P\le(1-\eta)N,\
+\sum_I\|[P,X_I]\|_{\rm HS}^2\le\varepsilon^2N\right\}
+\le2e^{-\gamma N^2}.
+\]
+
+这里允许所有色投影 \(P\)，包括依赖构型的投影，无需分块间距或法向管假设。Gaussian 热核控制与 Stiefel 算符范数网直接给出该界。谱投影 coarea 恒等式进一步证明：低轨道惯性生成元的主体本征值区间必须窄；在 \(\mathcal L_X=\sum_I[X_I,[X_I,\cdot]]\) 的伴随谱中，趋零本征值的实际 Gibbs 平均比例在先秩后阈值的上极限中趋零。见 [独立复核](../work/gibbs-block-irreducibility-review.md)。小秩尖峰仍可能存在，不同软生成元的例外子空间也未统一；该结果没有给出最小本征值下界、质量一致尺度或秩恢复定理。
+
 已把**原完整热态的固定质量秩极限问题严格化归到一个明确谷区**。令 \(d=N^2-1\)、\(R^2=\sum_I\operatorname{Tr}X_I^2\)，取质量与温度无关的区域
 
 \[
