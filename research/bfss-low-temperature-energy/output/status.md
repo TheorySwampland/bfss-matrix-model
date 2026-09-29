@@ -138,21 +138,21 @@ S(\rho_\tau)=\log M_N,
 
 [截断秩比较](../work/cutoff-rank-comparison.md)证明：精确 fermion singlet 维数 \(M_N\) 的完整熵极限 \(s_F=\lim_NN^{-2}\log M_N\) 存在，且 \(C_9\le s_F\le8\log2-1\)，其中显式下界 \(C_9=13149642707/3273098400=4.017490799\ldots\) 来自一个正的九次圆周密度。实际 BFSS 在 \(Q_N\le L_N=o(\sqrt N)\) 内的截断压力也有完整极限 \(s_F-\beta(45+9m^2)/4\)，但它低于完整压力的差值下极限至少为 \(\beta(9/2+9m^2/8)>0\)。因此这些小窗口不能完成上面的逼近路线。所有 \(L_N=o(N^2)\) 的参考态数熵均收敛，但压力差定理仅在较小范围成立。显式 Gram 矩阵和秩限制映射仍排除了把固定次数的近等距比较直接推广到 \(N^2\) 阶占据数，见 [复核](../work/cutoff-rank-review.md)。新的 [热态删除定理](../work/interacting-rank-control.md#complete-witness-deletion)则证明：在充分小的固定质量下，包含这些反例的整个单矩阵、固定 fermion 真空不变子空间具有趋零的实际 Gibbs 权重，删去它的压力密度代价也趋零。因此这些最坏方向本身不构成热态秩比较的障碍；所有坏方向的总热权重仍未受控。
 
-目前最强的低能谱下界通过保持全部正交标签的精确 singlet 分块嵌入，证明了 **\(u^{3/4}\) 阶的低能累计熵下界和 \(\beta^{-3}\) 阶的压力下界**。这里 \(\beta=1/t\)，且只使用题面次序下的下极限，未假定完整序列收敛：
+目前最强的低能谱下界通过保持全部正交标签的精确 singlet 相关块嵌入，证明了 **\(u^{3/4}\) 阶的低能累计熵下界和 \(\beta^{-3}\) 阶的压力下界**。记改进后的内部能量常数 \(c_{\rm corr}=337/50=27/4-1/100\)。这里 \(\beta=1/t\)，且只使用题面次序下的下极限，未假定完整序列收敛：
 
 \[
 \begin{aligned}
 s_-(u)&:=\liminf_{m\downarrow0}\liminf_{N\to\infty}
 \frac1{N^2}\log\operatorname{Tr}_{\rm singlet}
 \mathbf1_{[0,uN^2]}(H_{N,m})
-\ge\frac{s_F}{1+(27/(4u))^{3/4}},\\
+\ge\frac{s_F}{1+(c_{\rm corr}/u)^{3/4}},\\
 P_-(\beta)&:=\liminf_{m\downarrow0}\liminf_{N\to\infty}
 \frac1{N^2}\log Z_{N,m}(\beta)
-\ge\frac{s_F}{4[1+(9\beta/s_F)^3]}>0.
+\ge\frac{s_F}{4[1+(4c_{\rm corr}\beta/(3s_F))^3]}>0.
 \end{aligned}
 \]
 
-对每个固定有限分块比例 \(f_i>0\)、\(\sum_i f_i=1\)，构造保留 \(\exp[(s_F\sum_i f_i^2+o(1))N^2]\) 个状态，其能量密度可任意接近 \(\frac{27}{4}\sum_i f_i^{7/3}\)。证明计入了完整 gauge 轨道动能、所有跨块三块路径、相对中心、截断与标量调节势，并给出整个试探子空间上的一致能量界。等比例分块后优化即可得到上述下界；其中 \(s_F\) 可全部替换为已知的显式常数 \(C_9\)。见 [多块定理及新熵系数](../work/multi-block-entropy.md#exact-fermion-entropy-corollary)、[独立复核](../work/dilute-block-review.md)和[几何复核](../work/dilute-geometry-review.md)。这些下界仍与目标 \(u^{9/14}\) 熵及 \(\beta^{-9/5}\) 压力相容，没有匹配上界或完整序列收敛结论。
+对每个固定有限分块比例 \(f_i>0\)、\(\sum_i f_i=1\)，构造保留 \(\exp[(s_F\sum_i f_i^2+o(1))N^2]\) 个精确正交标签，其均匀混合态的平均能量密度可任意接近 \(c_{\rm corr}\sum_i f_i^{7/3}\)。[动量定位定理](../work/momentum-localization.md)用一阶传播方程证明矩阵算符范数的传播速度与秩无关，故固定幅度截断仅损失指数小的范数；IMS 正性和 Gram 归一化保留全部熵。新的 [相关块定理](../work/correlated-block-entropy.md)进一步控制内部 boson–fermion 相关态的完整 gauge 轨道动能、跨块相互作用和调节势，见 [独立复核](../work/correlated-block-review.md)。该改善是平均能量界，谱计数使用密度矩阵的秩界与 Markov 不等式，并未声称整个试探空间都有同一能量上界。此前 [Gaussian 多块定理](../work/multi-block-entropy.md#exact-fermion-entropy-corollary)在旧常数 \(27/4\) 下确有一致子空间界。等比例优化给出上述改进，\(s_F\) 可替换为显式 \(C_9\)；指数仍与目标 \(u^{9/14}\) 熵及 \(\beta^{-9/5}\) 压力相容，没有匹配上界或完整序列收敛结论。
 
 另一条独立构造给出了显式的质量范围：对 \(0<u\le e^{-2}\) 和 \(0<m<u/[512\log(1/u)]\)，
 

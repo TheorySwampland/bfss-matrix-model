@@ -925,3 +925,21 @@ The root reread the complete entry and problem at the beginning of this continua
 The source also proves the exact distance \(\rho(C)/\sqrt2\) to the commuting collision stratum, and hence a globally Lipschitz recovered gap. This yields a genuine gauge-invariant two-function IMS cutoff into the smaller regular cone, with an explicit \(O((N\rho_0^2)^{-1})\) error. The zero-extension and Dirichlet-domain claims are justified using the strict cone margin, normal orthogonality, and positive-value cutoff approximation.
 
 The root independently rederived the multiplier factorization, elementary constant bound, chord identity, nearest-point estimate, and cutoff domain argument, and wrote [normal-tube-injectivity-review.md](normal-tube-injectivity-review.md). The full regular heat and packing theorem now applies to the entire smaller cone with \(\rho>\rho_0\), without an extra injective-patch assumption. The complementary IMS region remains uncontrolled; this is not a cover of the complete valley or a proof of its heat bound.
+
+The global injectivity batch was committed as a7f23be.
+
+### Correlated block spectral lower bound
+
+[momentum-localization.md](momentum-localization.md) proves finite propagation of the matrix operator norm under the exact momentum Yukawa unitary, at speed at most \(8/\omega\) independent of rank. The symbol bound uses traceless rank-one projectors and remains valid at eigenvalue ties. Gaussian tails therefore survive beyond a fixed translated threshold, uniformly over the entire initial label sphere. A gauge-invariant cosine/sine IMS partition, physical Hamiltonian positivity, and exact Gram polar normalization preserve all singlet labels and their improved mean energy. The note also gives uniform radius moments, exponentially small derivative tails, and the inherited block dilation.
+
+[correlated-block-entropy.md](correlated-block-entropy.md) inserts these localized boson–fermion correlated states into the existing exact separated-block isometry. A three-term split of each cross gauge derivative replaces the old Gaussian internal angular calculation. Full color Casimir bounds, the retained internal radius and kinetic estimates, and the scalar cross covariance give \(O(N^2/R)\) orbital cost. The complete internal quartic and correlated Yukawa gain are retained; the cross Gaussian controls every interface term, including three-block paths. The image has exactly \(\prod_iM_{n_i}\) orthogonal labels.
+
+The certified internal coefficient is now \(c_{\rm corr}=337/50\). For fixed block fractions, the uniform trial mixture has mean energy density approaching \(c_{\rm corr}\sum_i f_i^{7/3}\) and entropy density approaching \(s_F\sum_i f_i^2\). Positivity and the density bound \(\rho\le1/M\) give spectral rank at least \(M(1-E/u)\) when the mean energy is \(EN^2<uN^2\). This avoids claiming a uniform energy bound on every correlated label. The canonical lower envelopes improve to
+
+\[
+s_-(u)\ge\frac{s_F}{1+(c_{\rm corr}/u)^{3/4}},
+\qquad
+P_-(\beta)\ge\frac{s_F}{4[1+(4c_{\rm corr}\beta/(3s_F))^3]}.
+\]
+
+The root read both complete sources and [correlated-block-review.md](correlated-block-review.md), checking the finite-propagation normalization, exact Gram argument, inherited mass, complete angular split, quartic coefficients, interface Yukawa cancellation, and mean-energy counting step. Two independent auditors checked the construction. The coefficient improvement is strict, but the entropy and pressure exponents remain \(3/4\) and \(-3\). No full thermal limit or matching bound is inferred.
