@@ -292,6 +292,19 @@ There has been no shift of the energy zero. The entropy hypothesis (10) demands 
 
 The route reduces the target to three concrete spectral tasks: prove the full-rank entropy limit at fixed mass, prove finite ordered regulator removal, and establish (10) with its exact coefficient, together with the all-temperature uniqueness or differentiability needed for energy convergence. High-energy tails at fixed mass are already controlled by (3). The original [singlet trial construction](gibbs-trial.md#exponential-singlet-count) establishes at least \(\exp[(7/4-o(1))N^2]\) eigenstates below \((N^2-1)(27/4+9m^2/8)\).
 
-The newer [fermion dressing construction](smooth-multiplicity.md#explicit-small-energy-bound) supplies exponentially many actual singlet eigenstates at every positive energy density for sufficiently small mass. Explicitly, for \(0<u\le e^{-2}\) and \(0<m<u/[512\log(1/u)]\), its full-rank lower entropy envelope is at least \((7/16384)u^{3/2}/\log(1/u)\). This removes the previous positive-threshold obstruction. It does not give the sharp \(u^{9/14}\) rate in (10), a matching upper bound, or full-sequence entropy convergence.
+The newer [fermion dressing construction](smooth-multiplicity.md#explicit-small-energy-bound) supplies exponentially many actual singlet eigenstates at every positive energy density for sufficiently small mass. Explicitly, for \(0<u\le e^{-2}\) and \(0<m<u/[512\log(1/u)]\), its full-rank lower entropy envelope is at least \((7/16384)u^{3/2}/\log(1/u)\). This removes the previous positive-threshold obstruction.
+
+The independently reviewed [multi-block construction](multi-block-entropy.md) strengthens the ordered lower envelopes to
+
+\[
+\begin{aligned}
+\liminf_{m\downarrow0}\liminf_{N\to\infty}S_{N,m}(u)
+&\ge\frac7{4[1+(27/(4u))^{3/4}]},\\
+\liminf_{m\downarrow0}\liminf_{N\to\infty}p_{N,m}(\beta)
+&\ge\frac7{16[1+(36\beta/7)^3]}.
+\end{aligned}
+\]
+
+It preserves the product of internal fermion-singlet dimensions through an exact isometry and bounds the entire trial-subspace compression uniformly. Each finite partition is fixed before taking rank to infinity; its optimization is performed only after establishing those bounds. These \(u^{3/4}\) and \(\beta^{-3}\) lower estimates remain weaker than the target rates. They supply neither the sharp \(u^{9/14}\) entropy in (10), a matching upper bound, nor full-sequence entropy convergence. They do show that a finite ordered BFSS pressure, if it exists, is strictly positive at every positive temperature; the vanishing pressure density of the auxiliary Cartan model cannot be the entire answer.
 
 This note is a direct mathematical deduction from the regulated operator estimates and elementary variational inequalities. The entropy-pressure equivalence was independently re-derived by a subagent, including the fact that monotonicity suffices for its converse. It uses no assertion that the matrix-model equation of state has already been proved.

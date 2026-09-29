@@ -200,4 +200,40 @@ uv run research/bfss-low-temperature-energy/work/check-fermion-dressing.py
 
 passes a direct spin-lift derivative calculation, exact CAR/Jacobi tests in \(SU(2)\) and \(SU(3)\), and actual small Fock-space singlet projectors. The largest displayed CAR residual is below \(1.1\times10^{-14}\), and the lift derivative discrepancy below \(3.3\times10^{-10}\). These finite checks corroborate the independently proved identities.
 
-The original objective remains active. This result proves positive exponential multiplicity at arbitrarily small energy density, but not the required sharp entropy law, full-sequence thermal convergence, or finite thermal regulator removal. A separated-block route and a thermal upper-bound audit are being completed independently in this continuation.
+The original objective remains active. This result proves positive exponential multiplicity at arbitrarily small energy density, but not the required sharp entropy law, full-sequence thermal convergence, or finite thermal regulator removal. This first batch was committed as `2095937`.
+
+### Separated block entropy
+
+The second route constructs exact global singlets from separated spectral blocks of one distinguished matrix. The map divides the reduced wavefunction by the positive cross Vandermonde and induces it over the associated gauge bundle. It preserves inner products exactly. The cross Vandermonde is harmonic for the complete block-diagonal matrix Laplacian, including its relative-center metric, so there is no residual scalar Jacobian potential. The remaining gauge-orbit kinetic form includes both fermion charges and the eight transverse bosonic orbital derivatives.
+
+[dilute-block.md](dilute-block.md) first places one Gaussian fermion-singlet block beside the smooth-frequency spectator. With active fraction \(f\), the limiting energy bound is \(27f^{7/3}/4\), and the entropy lower rate is \(7f^2/4\). This gives ordered lower envelopes of order \(u^{6/7}\) and \(\beta^{-6}\). The cutoff, geometry, uniform fermion estimate, and spectral transfer passed [dilute-block-review.md](dilute-block-review.md), [dilute-geometry-review.md](dilute-geometry-review.md), and [dilute-count-review.md](dilute-count-review.md).
+
+The stronger [multi-block-entropy.md](multi-block-entropy.md) uses finitely many Gaussian blocks, each carrying its complete internal fermion-singlet space. All cross frequencies are constant within the block chart; the exact oscillator–Yukawa cancellation leaves an error suppressed by the separation. A conservative full fermion Casimir bound controls every superposition of internal labels. The transverse quartic contraction includes three-block paths, and the relative-center covariance retains its traceless projection. The entire trial-subspace compression has energy density at most \(\frac{27}{4}\sum_i f_i^{7/3}+\varepsilon\), while its entropy rate is at least \(\frac74\sum_i f_i^2\). The auxiliary scales are fixed before the inner rank limit; positive scalar masses are then taken sufficiently small at those fixed scales.
+
+Equal fractions and integer-safe optimization prove
+
+\[
+s_-(u)\ge\frac7{4[1+(27/(4u))^{3/4}]},
+\qquad
+P_-(\beta)\ge\frac7{16[1+(36\beta/7)^3]}.
+\]
+
+Here both envelopes use \(\liminf_{m\downarrow0}\liminf_{N\to\infty}\) of the actual unshifted singlet spectral count or heat trace. In particular,
+
+\[
+\liminf_{u\downarrow0}\frac{s_-(u)}{u^{3/4}}
+\ge\frac74\left(\frac4{27}\right)^{3/4},
+\qquad
+\liminf_{\beta\to\infty}\beta^3P_-(\beta)
+\ge\frac{2401}{746496}.
+\]
+
+The same independent geometry and main review records verify the complete multi-block extension. The root also read the proof and ran
+
+```sh
+uv run research/bfss-low-temperature-energy/work/check-block-entropy.py
+```
+
+The check passed actual normalized Hermitian commutator contractions for block ranks \((2,2,2)\) and \((1,2,3)\), with unequal internal frequencies and cross gaps. It separates same-interface and three-block contributions, checks the relative-center covariance, and verifies the integer rounding algebra. The largest displayed eight-direction quartic discrepancy was below \(6\times10^{-14}\); the center-covariance discrepancy was below \(4.2\times10^{-17}\). The finite calculation verifies coefficients and supplements the independent analytic proof.
+
+These are lower bounds only. Hölder's inequality shows that changing the Gaussian block fractions alone cannot improve the exponent relating this certified entropy rate to this energy bound; it is not a BFSS entropy upper bound. The required full-sequence limits, finite thermal mass removal, target \(u^{9/14}\) entropy, and exact energy coefficient remain open.

@@ -4,6 +4,8 @@ This note tests a block-comparison route to the full-sequence large-\(N\) pressu
 
 The [entry](../ENTRY.md) and complete problem were read. The [pressure estimate](pressure-limit.md) already supplies fixed-mass compactness; the issue here is uniqueness of the subsequential limit.
 
+Subsequent work in [dilute-block.md](dilute-block.md) and [multi-block-entropy.md](multi-block-entropy.md) supplies a genuine singlet block embedding for specific low-energy trial subspaces, including the gauge-orbit kinetic term, harmonic Jacobian cancellation, every interface interaction, and a uniform compression estimate. It yields positive low-energy entropy and pressure lower envelopes after rank-first mass removal. The obstructions below concern the original linear product trial and an unsupported thermodynamic comparison; they do not rule out the newer construction. That construction still does not compare arbitrary block thermal states or prove uniqueness of the fixed-mass planar pressure.
+
 ## Block scaling
 
 Let \(N=n+k\), with \(n,k\geq2\), and let \(x=n/N\), \(y=k/N\). In the fixed linear decomposition
