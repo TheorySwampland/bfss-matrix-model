@@ -194,6 +194,19 @@ In particular, at each fixed \(N\),
 
 This proves infrared divergence of the actual full-singlet trace using normalized form-domain states. It does not identify its exact pole. It also does not obstruct a mass-uniform planar pressure bound: the coefficient \((N-1)/N^2\) in normalized pressure vanishes when \(N\) is taken first. A useful upper estimate may therefore include a factor such as \(m^{-cN}\); requiring a pressure bound uniform in both rank and mass would be unnecessarily strong.
 
+The subsequent [zero-threshold count](zero-threshold-count.md) strengthens this result at fixed rank. For every unshifted physical threshold \(u>0\),
+
+\[
+\liminf_{m\downarrow0}m^{N-1}
+\operatorname{Tr}_{\rm singlet}\mathbf1_{[0,u]}(H_{N,m})
+\ge\frac{u^{N-1}}{(N-1)!N!},
+\qquad
+\liminf_{m\downarrow0}m^{N-1}Z_{N,m}(\beta)
+\ge\frac1{N!\beta^{N-1}}.
+\]
+
+An exact scalar-envelope compression, interior Weyl-chamber boxes, and their elementary phase-volume count prove these bounds. The same infrared power therefore appears in every positive physical energy window, and the heat coefficient improves on (9). The result remains a lower bound at fixed \(N\); it neither identifies the full leading pole nor controls a relative count or the rank-first limit.
+
 ## Relative counting criterion for energy
 
 A mass-uniform energy bound needs less information than a finite zero-mass pressure. There is a concrete spectral formulation of that distinction.

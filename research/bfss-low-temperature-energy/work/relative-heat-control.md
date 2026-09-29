@@ -280,6 +280,8 @@ If internal tracelessness or paired signs are desired, replace \(F\) in (2) by \
 
 The construction is not the BFSS model: its component structure is not the BFSS Clifford representation, and it has no gauge constraint or BFSS supercharge algebra. It therefore rules out a proof based only on the stated homogeneous degrees, finite component dimension, scalar quartic potential, nonnegativity, and the weighted consequence (22). It does not rule out an estimate that uses the missing BFSS structure or a bound with a suitable dependence on inverse temperature.
 
+For the actual BFSS operator, the subsequent [zero-threshold count](zero-threshold-count.md) proves, with \(N\) fixed before \(m\downarrow0\), that \(\liminf_{m\downarrow0}m^{N-1}\operatorname{Tr}_{\rm singlet}\mathbf1_{[0,u]}(H_{N,m})\ge u^{N-1}/((N-1)!N!)\) for every physical threshold \(u>0\), and \(\liminf_{m\downarrow0}m^{N-1}Z_{N,m}(\beta)\ge1/(N!\beta^{N-1})\). Thus the bounded low-energy denominator in (17) cannot occur for BFSS. These are lower bounds, not an equality for the leading infrared pole; they neither control a relative count nor provide an upper heat ratio or a rank-first estimate.
+
 ## BFSS dilation obstruction
 
 This section returns to the exact Hamiltonian and full-singlet Hilbert space in [the problem](../input/problem.md). Fix \(N\ge2\), write \(d=N^2-1\), and retain \(T,V,F,M\) from [thermal scaling](thermal-scaling.md). The unitary dilation
@@ -418,7 +420,9 @@ The same states give an unregulated noncoercivity statement. Omitting the nonneg
 
 In particular \(T+V\le C H_N+C'\) fails for every finite pair of constants. This strengthens the algebraic moment witness in [thermal scaling](thermal-scaling.md#failure-of-closure) to genuine BFSS states, but does not assert anything about the Gibbs weights of those states.
 
-The failure is already present at fixed rank and concerns normalized, globally defined singlets. A scalar dilation changes the transverse oscillator width while leaving its bosonic and fermionic cancellation unmatched. The divergence in (29) is the exact energy cost of that mismatch. This does not exclude comparisons using an additional matrix-dependent transformation of the transverse state, or comparisons made directly at the level of spectral counts or traces.
+The failure is already present at fixed rank and concerns normalized, globally defined singlets. A scalar dilation changes the transverse oscillator width while leaving its bosonic and fermionic cancellation unmatched. The divergence in (29) is the exact energy cost of that mismatch.
+
+The subsequent [dressed comparison](dressed-heat-comparison.md) also tests the particular one-matrix conditional boson squeeze and fermion rotation that generates the smooth-frequency family. Conjugating a fixed nontrivial dilation of \(X_1\) by that full-space unitary still fails to give a form comparison uniform in small mass, already for \(SU(2)\), even when its smoothing frequency is an arbitrary \(a=a(m)>0\). The theorem covers the forward, reverse, and ground-shifted comparisons using this unitary. It does not exclude other dressings or comparisons made directly at the level of spectral counts or traces, and establishes no BFSS upper heat-ratio bound.
 
 ## Source check and validation
 

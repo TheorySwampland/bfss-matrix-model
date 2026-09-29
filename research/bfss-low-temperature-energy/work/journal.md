@@ -489,3 +489,34 @@ Consequently windows \(L_N=o(\sqrt N)\) have the actual pressure limit \(s_F-\be
 Two exact invariant-state calculations test rank comparisons at occupation of order \(N^2\). Radial trace states have exponentially large corrections to their fixed-degree planar Gram norm. A translation-invariant matching polynomial gives an exponentially costly minimum over every lift from rank \(n\) to rank \(N\), even in the physical Gaussian normalization; a radial direction at the same degree proves exponential conditioning of the surjective restriction map. A degree-dependent scalar normalization cannot remove that condition number. These are obstructions to uniform Hilbert-space comparisons, without a claim that the exceptional directions carry appreciable Gibbs weight.
 
 The root read the full source and [independent review](cutoff-rank-review.md), checked normalization and the reference endpoints, and restricted the concluding occupation requirement explicitly to the existing uniform Galerkin route. Separate independent audits covered the reference variational limit and Schur/restriction norms. No fixed-\(K\) interacting rank limit, pressure differentiability theorem, or thermal mass-removal estimate follows from these reference and small-window results.
+
+The reference and cutoff-rank batch was committed as `1c47933`.
+
+### Infrared threshold and dressed comparison
+
+[zero-threshold-count.md](zero-threshold-count.md) proves that, for each fixed rank and every physical threshold \(u>0\),
+
+\[
+\liminf_{m\downarrow0}m^{N-1}
+\operatorname{Tr}_{\rm singlet}\mathbf1_{[0,u]}(H_{N,m})
+\ge\frac{u^{N-1}}{(N-1)!N!},
+\qquad
+\liminf_{m\downarrow0}m^{N-1}Z_{N,m}(\beta)
+\ge\frac1{N!\beta^{N-1}}.
+\]
+
+The exact scalar-envelope compression reduces the construction to an invariant one-matrix problem. Multiplication by the harmonic Vandermonde gives the flat chamber kinetic form on interior support. After \(z=m\lambda\), the additional potential tends uniformly on compact regular chamber subsets to \(2a(N-1)\), with fixed positive trial frequency \(a\). Finite interior Dirichlet boxes give true BFSS trial subspaces before any limit. Their lattice counts, followed by compact exhaustion, produce the oscillator phase volume divided by \(N!\). Taking \(a\downarrow0\) only after the mass liminf yields the unshifted threshold theorem; Fatou's lemma gives the heat bound.
+
+The infrared multiplicity thus occurs below every positive physical energy, removing the fixed suppression from the earlier heat coefficient. It excludes the bounded low-energy denominator mechanism of the separate homogeneous counterexample. It does not exclude other channels with greater infrared multiplicity, identify the leading pole, prove a relative upper count, or provide rank-uniform constants. The root checked the full proof; independent analytic and geometric/domain audits passed.
+
+[dressed-heat-comparison.md](dressed-heat-comparison.md) tests a concrete repair of the failed scalar-dilation route. The global gauge-equivariant unitary \(W_a\), consisting of the conditional transverse squeeze and fermion rotation, generates the smooth-frequency trial family. Conjugating a dilation of \(X_1\) by \(W_a\) preserves that family's conditional structure. Nevertheless, for every fixed nontrivial dilation and arbitrary positive \(a=a(m)\), a mass-uniform upper form comparison still fails already at rank two.
+
+The witness is a compactly supported singlet tube along large \(X_2\), with \(X_1\) remaining in a fixed longitudinal annulus. Its incoming energy is bounded at \(m_R=R^{-2}\). The transformed fast Gaussian has one scale \(kq\) and seven scales \(q\), where \(k=e^s\), while the leading negative \(X_2\) Yukawa expectation is unchanged. The oscillator mismatch is uniformly at least \(k+k^{-1}-2>0\), so the transformed energy grows at least linearly in \(R\), uniformly over all smoothing frequencies. This excludes the forward, reverse, and ground-shifted comparisons for that specified conditional unitary.
+
+The exact coordinate calculation tracks the induced rotation of the long \(X_2\) direction, the tube Jacobian, and the physical fast derivative. Uniform weighted Sobolev convergence, including the fermion factor, controls the leading energy rather than relying on pointwise convergence. The root read the complete proof and reviewed its scope. Independent coordinate and analytic audits passed after correcting an initial auxiliary-oscillator energy identification; the final proof uses the correct auxiliary upper comparison. Other valley-dependent unitaries and direct relative heat or spectral estimates remain open.
+
+### Continuation outcome
+
+This continuation is **progress**. It closes the normalized full-tilt quartic-energy gap, proves an actual local Dirichlet trace bound and complementary amplitude estimates, establishes the reference entropy limit and an actual small-window pressure gap, and proves fixed-rank infrared counts at every positive threshold together with a specific dressed-comparison obstruction. Analytic claims underwent independent review; the finite-matrix cluster verification passed. The canonical status distinguishes each theorem from the still-uncontrolled thermal problem.
+
+The goal remains active. Neither full-sequence thermal energy convergence, finite ordered thermal mass removal, the required \(14/5\) coefficient, nor a rigorous disproof of the complete proposition has been obtained. The main remaining estimates concern the interacting extensive cutoff's rank comparison, the large-internal-amplitude complement or a direct relative-count bound, and sufficiently precise low-energy entropy.
