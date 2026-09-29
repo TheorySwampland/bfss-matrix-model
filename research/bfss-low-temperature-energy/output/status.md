@@ -4,7 +4,18 @@
 
 ## 已得结果
 
-最新结果补齐了**完整九矩阵 Yukawa 相关态的归一化四次势估计**。对任意初始 fermion singlet 密度矩阵，令 \(\rho_\tau\) 为以频率 \(\omega\) 的 Gaussian 波函数和 \(e^{-\tau F/2}\) 构造的正规化相关态。现在已证明
+新的 [动量空间酉变换试探态](../work/unitary-momentum-trial.md)在保留完整 fermion singlet 熵的同时，给出了严格的混合态能量改善。令 \(M_N\) 为完整 fermion singlet 维数；在频率二的 Gaussian 动量波函数上施加 \(U_\tau(P)=e^{i\tau F(P)/(2N)}\)，取固定 \(\tau=10^{-3}\)，则对每个 \(N\ge2\)、\(0<m\le1\)，
+
+\[
+S(\rho_\tau)=\log M_N,
+\qquad
+\langle H_{N,m}\rangle_{\rho_\tau}
+\le(N^2-1)\left(\frac{27}{4}+\frac{9m^2}{8}-\frac1{100}\right).
+\]
+
+该变换保持正交性、熵和动能不变；精确 singlet 二阶矩给出线性 Yukawa 增益，酉 Duhamel 展开控制质量势及四次势的高阶误差。它改善了实际压力和谱计数下界，但平均能量界并不等于整个试探空间的一致能量界，且阈值仍为正。见 [四次势证明](../work/unitary-quartic-control.md)和[独立复核](../work/unitary-momentum-review.md)。
+
+此前已补齐**完整九矩阵 Yukawa 指数相关态的归一化四次势估计**。对任意初始 fermion singlet 密度矩阵，令 \(\rho_\tau\) 为以频率 \(\omega\) 的 Gaussian 波函数和 \(e^{-\tau F/2}\) 构造的正规化相关态。现在已证明
 
 \[
 \left|\langle V_B\rangle_{\rho_\tau}-\frac{9(N^2-1)}{\omega^2}\right|

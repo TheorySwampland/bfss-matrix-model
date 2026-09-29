@@ -6,6 +6,8 @@ The [entry](../ENTRY.md), [complete problem](../input/problem.md), and [planar c
 
 The subsequent [reference entropy theorem](cutoff-rank-comparison.md#reference-entropy) proves a full-sequence variational limit for the positive character integral at every fixed \(0\le q<1\) with all fermion fugacities equal to one. In particular, \(s_F=\lim_NN^{-2}\log M_N\) exists and satisfies \(C_9\le s_F\le8\log2-1\), where \(C_9=13149642707/3273098400=4.017490799\ldots\) and \(M_N\) is the exact fermion-singlet multiplicity used below. The explicit lower coefficient comes from a positive degree-nine circle density. This sharpens the entropy information without proving an interacting thermal pressure limit.
 
+The independent [unitary momentum family](unitary-momentum-trial.md) now preserves the entropy \(\log M_N\) exactly while lowering the frequency-two Gaussian mixed-state energy by at least \((N^2-1)/100\), uniformly in rank and \(0<m\le1\). It uses a different, unitary correlation than the exponential family below and retains the full physical Hamiltonian. Its energy threshold remains positive.
+
 ## Exact projection
 
 Fix an isotropic bosonic oscillator frequency \(\omega>0\). Its number operator is \(n_B\), so

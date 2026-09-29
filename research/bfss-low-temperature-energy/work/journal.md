@@ -543,3 +543,34 @@ This continuation is **progress**. It closes the normalized full-tilt quartic-en
 Final validation covered all 64 Markdown files, 484 local file links, 82 heading links, paired math delimiters, control characters, and whitespace. It found one outdated anchor in the quartic cross-reference, which was corrected to the final section title. The explicit \(C_9\) coefficient was also checked again exactly, and its consequences were propagated to the multi-block and mixed-state entropy summaries.
 
 The goal remains active. Neither full-sequence thermal energy convergence, finite ordered thermal mass removal, the required \(14/5\) coefficient, nor a rigorous disproof of the complete proposition has been obtained. The main remaining estimates concern the interacting extensive cutoff's rank comparison, the large-internal-amplitude complement or a direct relative-count bound, and sufficiently precise low-energy entropy.
+
+## Continuation 6
+
+The continuation started from clean commit `fd111d1`. The root read the entry, complete supplied problem, repository guide, and current completion audit in full. The preceding turn is classified as **progress**: five committed batches established the normalized quartic estimate, local trace theorem, reference entropy and cutoff results, fixed-rank threshold counts, and the improved explicit entropy coefficient. The ordered full thermal-limit objective remains unchanged.
+
+Parallel work targets a complete trace localization, an interacting rank comparison for actual Gibbs states, a complete fixed-rank infrared calculation, and finite mixed-state Yukawa gain. The root developed a complementary momentum-unitary family while retaining the existing exponential family as a separate route.
+
+### Entropy-preserving energy improvement
+
+[unitary-momentum-trial.md](unitary-momentum-trial.md) applies \(U_\tau(P)=e^{i\tau F(P)/(N\omega)}\) to the oscillator Gaussian and the complete fermion-singlet mixture. The gauge-equivariant map is an exact isometry, so the mixed-state spectrum remains \(1/M_N\) and its entropy remains \(\log M_N\). Momentum multiplication also leaves the kinetic energy unchanged. All vectors are Schwartz and belong to the prescribed singlet form domain.
+
+The exact single-real-flavor color Casimir is \(Nd/4\). Flavor \(SO(16)\) invariance of the full singlet projector and the vanishing total gauge charge then give the cross-flavor contraction \(-Nd/60\), and hence \(\sum_{I,a}\operatorname{Tr}(\rho_*B_{Ia}^2)=192Nd/5\). For the unitary family the physical Yukawa expectation has an exact negative anticommutator formula. On quadratic Clifford operators, commutation by \(F(P)\) has amplified norm at most \(2\|h(P)\|\), proved by polarizing the real skew Majorana generator. Gaussian symmetry removes the quadratic-in-parameter Yukawa correction, yielding
+
+\[
+\left|\langle F\rangle+\frac{192d\tau}{5\omega}\right|
+\le\frac{14878080d|\tau|^3}{\omega^2}.
+\]
+
+The regulator increment is nonnegative and at most \(120m^2d\tau^2/\omega^2\). The separate [unitary quartic proof](unitary-quartic-control.md) expands each color commutator into Gaussian, first-derivative, and second-derivative terms. The first cross term has exactly zero real part because \(U^*\partial U\) is anti-Hermitian. Fundamental and bilinear color estimates control the unitary Duhamel words and prove
+
+\[
+|\Delta V_B|
+\le(28800+3600\sqrt2)\frac{d\tau^2}{\omega^3}
++1440000\frac{d\tau^4}{\omega^4}
+\]
+
+for every real parameter and every initial fermion density. No normalization denominator or extensive exponential factor occurs.
+
+At the fixed values \(\omega=2\), \(\tau=10^{-3}\), and \(0\le m\le1\), the total energy is at most \(d(27/4+9m^2/8-1/100)\). The conservative rational correction, using \(\sqrt2<3/2\), is \(-1117539d/10^8<-d/100\). Gibbs variation gives a strict improvement of the Gaussian pressure lower bound with unchanged entropy; positivity and the exact density operator norm give the actual count \(\operatorname{rank}\mathbf1_{[0,du]}(H)\ge(1-b_m/u)M_N\) for \(u>b_m=27/4+9m^2/8-1/100\).
+
+The root checked the complete quartic derivation, signs, domains, and constants. [unitary-momentum-review.md](unitary-momentum-review.md) independently rederives both complete sources, including the Clifford coefficient, commutator norm, anticommutator integration, all rank factors, and rational energy improvement. Two display typos were corrected. This is an average-energy result with a positive threshold; it does not establish a vanishing-energy entropy scale or any full thermal limit.
