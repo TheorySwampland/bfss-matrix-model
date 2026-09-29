@@ -79,6 +79,16 @@ e^{987\beta(N^2-1)/\rho_0^2}
 
 [全局法向管单射定理](../work/normal-tube-injectivity.md)现消除了一个明确小锥内的额外单射假设：若 \(a(Y)<2^{-17}\rho(C)\)，则 \(C\) 是 \(C+Y\) 在全部交换矩阵组中的唯一全局最近点，包括与碰撞组比较。恢复映射为全局 \(2\)-Lipschitz，法向加法映射是到其开像的微分同胚。证明以对秩一致的 Schur 乘子界控制任意交换弦，未从局部曲率推断全局唯一性。另有 \(\operatorname{dist}(C,\mathcal K_N^{\rm sing})=\rho(C)/\sqrt2\) 的精确公式，给出 gauge 不变的两项 IMS 分解，误差为显式 \(O((N\rho_0^2)^{-1})\)。上述完整热迹与填充界因此适用于整个较小锥，无需再作单射片求和；其补集仍未受控。见 [独立复核](../work/normal-tube-injectivity-review.md)。
 
+[加权管 Gibbs 定位](../work/weighted-tube-gibbs-localization.md)进一步给出原完整 singlet Gibbs 态中的实际位置概率。记上述全局小锥为 \(\Omega_*\)、\(C=\pi(X)\)，并取 \(L_N=o(N)\)。仅用质量正性与 Cauchy–Schwarz 即得
+
+\[
+\mathbb P_{\beta,N,m}\{X\in\Omega_*:r_*(C)\le L_N\}
+\le\frac{4N E_{N,m}(1/\beta)L_N}{m^2(N-1)^2}
+=O_{\beta,m}(L_N/N)\longrightarrow0.
+\]
+
+该较大区域结论对每个固定正质量成立，无需费米子行和条件。在更小的 \(a(Y)/\rho\le2^{-18}\)、\(r_*\le L_N\)、\(\kappa\le2^{-19}\) 区域，显式 IMS 截断结合加权实际热迹和正压力下界，把充分小固定质量下的概率进一步压至 \(O_\beta(L_N/N^3)\)；常数可与小质量无关，但起效的秩依赖质量。关键熵不等式为 \(p(\log Z-\log Z_\Omega)\le h(p)+\beta\delta_{\rm IMS}\)，其中 \(\delta_{\rm IMS}=O(L_N/N)\)。见 [独立复核](../work/weighted-tube-gibbs-localization-review.md)。这一步严格连接了局部 Dirichlet 迹与全局 Gibbs 概率；它没有证明 Gibbs 态接近交换组，也没有识别其补集中的主导区域或完整热极限。
+
 针对非交换内部块，[真实块法向二次比较](../work/block-normal-quadratic.md)证明：令 \(D_I Z=B_I^pZ-ZB_I^s\)、\(S=\sum_I D_I^2\ge r^2\)，若曲率矩阵满足 \(\|2([D_I,D_J])_{IJ}\|\le r^2/2\)，则在真实法向空间 \(\ker D^*\) 上，完整 boson／fermion 真空缺陷至少为 \(-(1+2\sqrt2)\sum_{I<J}\|[D_I,D_J]\|_{\rm HS}^2/r^3\)。该界无需最大频率或频率比限制。二块情形的法向三次项严格消失，剩余四次项非负，因此全态非线性比较保留 \(N_b/2+F_{\rm exc}\)，另付 \(480d/r^2\)，无需法向幅度截断。[块法向几何](../work/block-normal-geometry.md)再将其提升到选定单射分支的实际局部二次型：保留完整水平动能，几何误差至多增加 \(11d/r^2\)。内部矩阵此时属于水平坐标；尚未把实际水平动能控制为保持超对称系数的完整内部 BFSS Hamiltonian，故还不是碰撞区热迹定理。见 [独立复核](../work/block-normal-review.md)。
 
 [多块非线性完成](../work/block-normal-completion.md)将真实背景法向估计扩展到任意块数，保留全部三次、四次和 Yukawa 项。若交织算符平方至少为 \(g^2\)、曲率满足所述小量条件，记 \(\rho_f=g/\sqrt2\)，则在 \(a_Y<\rho_f/64\) 上，冻结快变量至少保留 \(5N_b/16+F_{\rm exc}\)，付出 \(1032d/\rho_f^2\) 和 \(2(1+2\sqrt2)V_{\rm int}/g^3\)。证明单独控制任意 Gaussian 协方差的非零交换子均值，并保留非线性完成后的有符号余项，见 [复核](../work/block-normal-completion-review.md)。[内部稳定性定理](../work/coherent-block-stability.md)再对明确定义的**标准内部动能联合模型**证明：在内部幅度 \(a_A<g/32\) 和足够大间距下，保留 \(\theta H_{{\rm int},m}\)、\(\theta=1-2(1+2\sqrt2)/g^3\)，总误差至多 \(2082d/g^2\)；二块情形可取 \(498d/g^2\) 且不限制快幅度。有限 Hermite 截断和热迹 Golden–Thompson 给出完整内部普通热迹乘积与全部快激发的上界，见 [独立复核](../work/coherent-block-stability-review.md)。该联合模型使用指定平凡化中的标准内部导数；尚未与实际水平联络、度量及 Jacobian 作所需比较，不能据此声称原碰撞管热迹已受控。
