@@ -136,3 +136,5 @@ Equation (4) is a physical all-state form estimate on the stated injective regio
 The real horizontal drift \(-\tfrac12\mathcal H_\mu\log J\) in (3) need not vanish and is not a skew-Hermitian connection. Positivity of (3) supplies no comparison with a standard base Laplacian or a unitary-connection heat trace. Dropping it leaves the continuous base without kinetic control. A full heat-trace upper bound, the mass-removed thermal limits, and the \(14/5\) law are not established here.
 
 The subsequent [horizontal Jacobian theorem](horizontal-jacobian-bound.md) controls this real drift quantitatively. It retains at least one quarter of the standard unitary-connection horizontal kinetic form, with the total scalar cost rounded to \(987d/\rho_0^2\). That stronger local form comparison still uses the injectivity and regular-gap hypotheses stated here.
+
+The further [regular-tube heat theorem](regular-tube-heat.md) derives the actual complete singlet Dirichlet trace bound under these hypotheses, using the quotient measure and finite-Hermite bundle estimates. It does not supply a controlled global cover or collision estimate.

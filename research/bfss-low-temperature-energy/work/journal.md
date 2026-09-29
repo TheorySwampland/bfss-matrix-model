@@ -871,3 +871,33 @@ The result is
 Young's inequality now retains horizontal kinetic coefficient \(64/(441N)\), at least one quarter of the original \(1/(2N)\), with scalar cost at most \(d/(30\rho^2)\). The complete local physical form consequently retains one quarter of the ordinary unitary-connection horizontal form, one quarter of the complete fast reference Hamiltonian, and the original mass potential, with total scalar cost \(987d/\rho_0^2\).
 
 The root independently derived the shape contraction, orbital equivariance estimate, and a parallel Cartan-block proof, then read the complete final source and [durable audit](horizontal-jacobian-review.md). Two independent collaborators checked the improved \((2\sqrt2+1)\) block derivative constant, moving-frame terms, weighted drift, and closed-form consequence. No upper root-frequency bound enters. The result removes the local real-drift obstruction; injectivity, collision coverage, and the complete heat trace still require their own arguments.
+
+The horizontal Jacobian batch was committed as 70ffca5.
+
+### Actual regular-tube heat trace
+
+[regular-tube-heat.md](regular-tube-heat.md) completes the local trace argument on the injective regular normal-bundle domain. For all positive \(m,\beta,\rho_0\), its original complete singlet Dirichlet trace satisfies
+
+\[
+Z^D_{\Omega,N,m}(\beta)\le
+e^{987\beta d/\rho_0^2}256^{N-1}
+\coth(\beta\rho_0/8)^{8N(N-1)}
+[2\sinh(\beta m/4)]^{-9(N-1)}.
+\]
+
+The root proposed the quotient and finite-bundle route after the horizontal drift closed. The proof works on the full labeled Cartan cover, absorbing the finite Weyl multiplicity into the constant norm isometry. Dropping nonnegative orbit kinetic terms and then residual torus/Weyl constraints gives a favorable Hilbert-space enlargement without a factorial prefactor. The base measure is \(J_0(D)=\prod_{a<b}\omega_{ab}^2\). Since \(\Delta_D\log J_0=28\sum_{a<b}\omega_{ab}^{-2}>0\), flattening that measure adds a nonnegative scalar potential. No root-cross term is omitted from its nonnegative gradient square.
+
+Fixed isotropic Hermite projections are parallel under the normal connection and retain the complete fermion factor. Their compressed fast traces are bounded by the full fiber trace using min–max. In the finite-rank bundle, Feynman–Kac parallel transports are unitary; Schatten Hölder bounds the time-ordered matrix trace by the uniform full-fiber heat factor, even when the instantaneous Hamiltonians do not commute. The remaining scalar slow oscillator has frequency \(m/2\) and \(9(N-1)\) coordinates. The infinite-fiber passage uses the defining Dirichlet core, compact-base two-sided oscillator form bounds, and parallel Hermite truncation. Strong semigroup convergence and lower semicontinuity of positive traces prove trace class and the displayed estimate without assuming an infinite-rank bundle Feynman–Kac theorem.
+
+The root read the full source and [independent heat audit](regular-tube-heat-review.md), reopened Güneysu's primary Theorem 2.11 to check incomplete bases and nonnegative matrix potentials, and checked every quotient normalization and oscillator factor. Root and independent review strengthened the explicit Dirichlet-core passage to avoid an unsupported Schwartz-core assertion. Separate reviewers passed the quotient, matrix trace, and Galerkin steps.
+
+There is a sharper mass-dependent consequence. Disjoint nine-dimensional balls of radius \(\rho_0/2\) about the joint eigenvalues have a union whose second moment is at least that of a centered ball with the same volume. This gives
+
+\[
+\sum_a|D_a|^2\ge
+\frac{9\rho_0^2}{44}N(N^{2/9}-1).
+\]
+
+Retaining half of the slow mass potential adds the scalar trace factor \(\exp[-9\beta m^2\rho_0^2N^2(N^{2/9}-1)/176]\), with the remaining slow oscillator frequency \(m/(2\sqrt2)\). Thus the normalized local log trace tends to \(-\infty\) at each fixed positive mass and gap. The root independently derived the packing constant and mass floor, and requested their inclusion because they clarify the rank-first scope.
+
+This theorem controls genuine local Dirichlet heat traces, including all fast excitations. It does not upper-bound the original Gibbs position probability of a region. Combining it with the complete valley localization still requires a controlled normal cover and collision or shrinking-gap cluster estimates. The fixed-gap packing suppression makes that missing scale control explicit; it is not a disproof of the full BFSS proposition.

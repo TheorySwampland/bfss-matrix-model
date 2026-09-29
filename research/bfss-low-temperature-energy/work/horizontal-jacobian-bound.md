@@ -262,3 +262,5 @@ q_{N,m}^{\rm tube}[J^{-1/2}u]\ge{}&
 Here \(64/441=1/[4(1+5/16)^2]\), and all integrals have the same flattened measure as the source. Equation (16) holds first on the compact core of an injective normal patch contained in the cone. On a base region with \(\rho\ge\rho_0>0\), the scalar majorant is uniformly bounded and the comparison extends by the same Friedrichs closure argument as in the source.
 
 The unitary connection still acts on normal fibers and fermions; no separation of the slow and fast trace is asserted. Equation (16) supplies a local kinetic comparison, while global injectivity, collision strata, localization overhead, and the actual singlet trace remain additional requirements.
+
+The subsequent [regular-tube heat theorem](regular-tube-heat.md) completes the local singlet trace step by quotienting the orbit measure and using parallel finite-Hermite projections with a finite-bundle Feynman–Kac trace estimate. The injective regular domain and the global coverage limitations remain explicit.
