@@ -12,3 +12,8 @@
 * `Human alignment`: 人类审核或对齐状态。
 
 ## Research Unit
+
+### low-temperature-energy
+
+* `Program`: BFSS matrix-model thermodynamics.
+* `Status`: 启动材料已准备，待启动；Atlas Batch 3.1。见[研究入口](research/low-temperature-energy/ENTRY.md)。
