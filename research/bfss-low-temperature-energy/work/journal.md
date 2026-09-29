@@ -967,3 +967,20 @@ On \(a_Y<\rho_f/64\), with \(\rho_f=g/\sqrt2\), ordinary excitation recovery and
 The model's full ordinary heat trace is bounded by its retained internal traces times a complete fast excitation factor and \(256^{K-1}\) relative-fermion multiplicity. The proof first enlarges the moving Dirichlet fiber to the full fixed normal space, then uses fixed isotropic Hermite compressions. Finite-fiber Golden–Thompson and a partial trace over fast modes retain the complete internal matrix heat operator. Uniform oscillator form equivalence and strong semigroup convergence justify the infinite-fiber limit. The root opened Golden's primary publication record and read the full [coherent-block audit](coherent-block-stability-review.md), checking the bounded-perturbation argument and form exhaustion directly.
 
 This is an all-state nonlinear and internal-stability theorem, including charged internal sectors. Its chosen normal trivialization has canonical derivatives by definition. The actual tube has a horizontal connection, a variable shape metric, and a Jacobian; a comparison preserving the required internal coefficients remains unproved. A coarse fixed kinetic loss would introduce an uncompensated internal fermion cost. The sources and canonical status preserve this distinction rather than infer a physical collision heat theorem from the canonical model.
+
+The quadratic and geometric batch was committed as b03985a, and the nonlinear completion and canonical internal-stability batch as 8e13cdc.
+
+### Fermion excitation and weighted root gaps
+
+[fermion-weighted-gap.md](fermion-weighted-gap.md) proves an all-state residual Yukawa bound for every fixed regular commuting background. For \(S_2=\sum_{a<b}\omega_{ab}^{-2}\) and \(\kappa=\max_{p<q}\omega_{pq}^{-1}\sum_{c\ne p,q}(\omega_{pc}^{-2}+\omega_{qc}^{-2})\),
+
+\[
+-F_1\le\delta N_b+rac{4096\kappa}{\delta}F_{\rm exc}
++\frac{4096}{\delta}S_2.
+\]
+
+Each root coefficient splits into a bounded local color factor, including Cartan modes, and a triangle factor supported on roots through a third color. Rootwise positive-energy polarization preserves that support. The triangle coefficient has no normal-order scalar because it is off diagonal between distinct root planes, even when root-vector directions differ. Finite-CAR estimates control its square by \(O(N)(1+n_{\rm triangle})\). Ordinary oscillator completion then reindexes those occupations into the displayed weighted row. The edge's own inverse gap is absent from its occupation coefficient, which is essential for isolated close pairs.
+
+If \(\kappa\le\delta^2/4096\), the cost is absorbed by \(\delta(N_b+F_{\rm exc})\) plus the weighted scalar. Ordered collinear clusters of size one or two have summable inverse-square external rows; fixed sufficiently large intercluster spacing therefore gives a rank-independent condition and \(S_2=O(N)\). The root read the extended complete source and [independent audit](fermion-weighted-gap-review.md), checking the Majorana normalization, covariance scalar, triangle support, all-state CAR estimate, weighted reindexing, domain extension, and example constants. The author and separate fermion/combinatorial auditors also checked the general-background extension.
+
+The scalar improvement is for Yukawa alone. The present bosonic nonlinear comparison still pays its global minimum-gap cost, so no improved complete fast-fiber heat theorem follows yet. The result keeps every fermion state and does not infer physical Gibbs weight, collision coverage, or a thermal limit from its separated-pair example.
