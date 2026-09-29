@@ -10,6 +10,8 @@ The independent [finite-compression route](planar-variational-route.md) now prov
 
 The subsequent [cutoff rank comparison](cutoff-rank-comparison.md) supplies a full-sequence limit for the exact positive oscillator reference trace and the fermion-singlet entropy. Actual BFSS windows \(Q_N\le L_N=o(\sqrt N)\) also have a pressure limit, but a strict pressure gap proves that they miss the full trace. At occupation of order \(N^2\), explicit invariant states show exponentially large Gram corrections and exponential conditioning of the natural rank-restriction map, even with the physical Gaussian normalization. Those exceptional directions obstruct a uniform near-isometry shortcut; they do not determine their thermal weight or disprove the planar limit. The interacting extensive-window comparison remains open.
 
+The later [interacting rank theorem](interacting-rank-control.md) proves actual Gibbs energy and boundary-entropy costs \(O(kN)\) upon deleting \(k\) colors. Its precise charged multiplicity comparison retains the representation-dimension denominator imposed by singlet entanglement. It also proves that the entire one-matrix, fixed-fermion-vacuum sector containing the Gram witnesses has vanishing thermal weight and pressure-density deletion cost at sufficiently small fixed mass. Charged-sector neutralization within BFSS and a rank relation forcing uniqueness remain unresolved; the theorem's auxiliary rotor construction changes the Hilbert space and supplies neither missing conclusion.
+
 ## Block scaling
 
 Let \(N=n+k\), with \(n,k\geq2\), and let \(x=n/N\), \(y=k/N\). In the fixed linear decomposition

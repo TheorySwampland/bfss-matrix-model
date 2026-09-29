@@ -651,3 +651,35 @@ C_{\rm int}\le2Q_{\rm ref}^2+(N-2)Q_{\rm ref}
 on total residual singlets. A highest-weight degree bound strengthens the charge penalty and admits exact factorization into charged internal block traces. The longitudinal regulator absorbs the oscillator replacement error under the already required gap scale, while part of the reference number is retained to make the complete fast trace finite. The internal blocks still carry charged representations; their multiplicity traces have no proved rank-uniform singlet comparison.
 
 The root read all five sources and reviews, checked the global constants and same-mass argument, the signed energy integral, the geometric counterexamples, the per-eigenpair oscillator residual, the Casimir normalization, and the charged trace's tensor factors. Independent audits passed the closed-form domains, scalar Jensen, heat comparison, and nonlocal charge form under zero extension. The canonical remaining task is now control of the valley itself, rather than absence of any complete configuration-space cover.
+
+The global valley batch was committed as `1c432ef`.
+
+### Interacting rank comparison
+
+[interacting-rank-control.md](interacting-rank-control.md) proves a rank comparison directly for the complete interacting singlet Gibbs state. At fixed positive mass and inverse temperature in a compact interval, its bounds are
+
+\[
+\langle r^4\rangle=O(N^2),\qquad
+\langle Q_N^2\rangle=O(N^4),\qquad
+\operatorname{Tr}\rho_A H_{N-k,m}
+\le\langle H_{N,m}\rangle+O(kN),\qquad
+S(\rho_B)=O(kN).
+\]
+
+The radial estimate uses bounded weighted Schrödinger identities, followed by monotone convergence; it does not square a form inequality. A graph-norm argument with radial cutoffs controls the second kinetic and oscillator moments. Haar averaging the exterior square of the adjoint representation gives an exact corner-quartic identity, with its additional term bounded by \(kr^4/(2N)\). Gauge covariance fixes the other energy terms, including the alternating Yukawa coefficient. Boundary occupation and its entropy are controlled without an occupation cutoff.
+
+The global singlet decomposes into invariant carrier pairs coupled to two multiplicity spaces. This entanglement yields the sharper entropy inequality with a negative \(\log\dim V_\lambda\) term, and hence
+
+\[
+\log Z^s_{N,m}\le
+\sum_\lambda p_\lambda\log\frac{Z^{\rm mult}_{N-k,m,\lambda}}{\dim V_\lambda}
++C_{m,I}kN.
+\]
+
+An explicit cubic invariant state shows that the corner has genuinely nonzero charged support. Its relative entropy to any state supported on corner singlets is therefore infinite. The exact integrated heat character supplies a sufficient defect \(\Delta_{n,m}=\log(\int|\Theta_{n,m,\beta}|/Z^s_{n,m})\), which gives the unconditional rank inequality with additive \(\Delta_{n,m}\). No subextensive bound on this defect is proved; nonreal individual Euclidean weights do not decide positivity of the integrated character.
+
+The same exterior-square Haar tensor gives average corner Casimir \(O(kN^2)\). Consequently an auxiliary \(L^2(SU(n))\) rotor with energy \(C_2/n\) neutralizes the corner charge at cost \(O(kN)\) for \(n\ge N/2\), exactly preserving the corner entropy by retaining the rotor's right carrier index. This is an explicit enlarged-space construction. Its realization within the prescribed BFSS Hilbert space remains open, as does a rank relation strong enough to force uniqueness even after charge control.
+
+The note also settles the thermal significance of the previously exhibited one-matrix Gram witnesses. A general finite-rank deletion lemma follows from positivity and eigenvalue interlacing. At fixed occupation cutoff the entire one-matrix, fixed-fermion-vacuum invariant sector has dimension \(e^{O_K(N)}\), whereas the actual small-mass pressure has a positive \(N^2\) lower rate. Its thermal weight and deletion cost are exponentially small there. The uniform Galerkin theorem and mean occupation bound extend the conclusion to the whole infinite-rank sector: its actual Gibbs weight and pressure-density deletion cost tend to zero. No rate is asserted for that infinite sector, and no bound on all poorly conditioned directions is inferred.
+
+The root read the complete proof and checked the weighted radial constant, Haar coefficients, Yukawa contraction, charge entropy signs, graph-domain passage, Casimir factors, rotor entropy, finite-codimension domain density, and infinite-sector cutoff argument. Independent audits passed the moment, corner, entropy, Casimir, and deletion calculations. Existing worst-case Gram obstructions are retained with the new thermal-negligibility qualification.

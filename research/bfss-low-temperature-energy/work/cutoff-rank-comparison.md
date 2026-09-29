@@ -515,6 +515,8 @@ Multiplying the whole degree-\(k\) map by any scalar leaves this condition numbe
 
 Equation (32) does not turn automatically into a pressure error: these are exceptional directions, and no claim is made that they have appreciable Gibbs weight. A comparison controlling the Gram matrix only on thermally relevant states could still succeed. The result rules out the proposed uniform near-isometry or uniformly subexponential-cost lifting shortcut, not the planar limit.
 
+The subsequent [interacting deletion theorem](interacting-rank-control.md#complete-witness-deletion) resolves the thermal weight of this specific witness sector. At each fixed \(\beta>0\) and sufficiently small fixed positive mass, the entire invariant one-matrix sector with a fixed fermion vacuum has Gibbs weight tending to zero and can be deleted with vanishing pressure-density cost. Within \(Q_N\le KN^2\), its dimension is only \(e^{O_K(N)}\); positivity and the actual positive pressure lower bound give exponentially small weight there. The uniform Galerkin theorem and the Gibbs occupation bound extend the conclusion to the full infinite-rank sector. This does not bound the dimension or thermal weight of all poorly conditioned directions.
+
 ## Remaining rank task
 
 The positive reference ensemble (4), the subquadratic singlet entropy (13), and the small-window BFSS pressure (2) now have full-sequence limits. They do not establish the fixed-\(K\) rank envelopes required by the uniform Galerkin theorem. Equation (3) prevents replacing that task by a degree cutoff \(L_N=o(\sqrt N)\), and (22) prevents importing a fixed-degree planar Gram limit uniformly without a new estimate. No pressure-gap theorem for every subquadratic cutoff is claimed.
