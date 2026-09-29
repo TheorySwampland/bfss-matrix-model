@@ -9,8 +9,22 @@
       "path": "upstream/problem.md",
       "repository_path": "research/problems/21-bfss-low-temperature-energy.md",
       "git_blob": "5122c894b90362103e298b3571f7c5fde3ec7aa3",
-      "sha256": "677e23f225fb11527ed00eba8f7023be1f9de064b550f675156602c9d8205c7f",
-      "bytes": 7910
+      "sha256": "b0bafaec89a0a34768a41df1d20d93416647bd9c8853095916e1b4867252238c",
+      "bytes": 8148,
+      "original": {
+        "archive": "upstream/original.tar.gz",
+        "member": "research/problems/21-bfss-low-temperature-energy.md",
+        "sha256": "677e23f225fb11527ed00eba8f7023be1f9de064b550f675156602c9d8205c7f",
+        "bytes": 7910
+      },
+      "transformation": "Markdown link destinations only; mathematical and explanatory text is unchanged."
     }
-  ]
+  ],
+  "original_archive": {
+    "path": "upstream/original.tar.gz",
+    "sha256": "1d33e1d53e4fc16ada992f86cc2f096222573f16c49edfb8163fcaef29f43952",
+    "bytes": 3641,
+    "scope": "Byte-for-byte upstream Markdown originals for the link-adjusted reading copies listed with an original field."
+  },
+  "file_checksum_note": "The sha256 and bytes fields describe the local reading copy. git_blob always identifies the pinned upstream source. For link-adjusted copies, original records the archived upstream bytes and their checksum; only link destinations were changed."
 }
