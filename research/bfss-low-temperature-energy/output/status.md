@@ -257,7 +257,23 @@ S(\rho_\tau)=\log M_N,
 
 后续 [屏蔽估计](../work/screening-control.md)还证明，当 \(N-k\ge N/2\) 时，实际边界占据数满足 \(\langle Q_B^2\rangle=O(k^2N^2)\)，角块电荷的张量长度满足 \(\mathbb E\ell=O(kN)\)、\(\mathbb E\ell^2=O(k^2N^2)\)。证明保留量子压缩误差并控制 Haar 平均中的纠缠投影。一个指定复向量屏蔽通道的精确计算同时表明：即使上述电荷和半径矩尺度都成立，形成 singlet 后的方向相关性仍可使该通道的动能与混合四次势代价至少为 \(cN^{3/2}\)，其中 \(c>0\)，而辅助转子只需 \(O(N)\)。该计算限于指定轨道角通道，没有声称它具有实际 Gibbs 权重或排除其他 BFSS 中和构造。
 
-[自适应部分屏蔽](../work/radial-screen-control.md)现利用秩 \(n+q\) 中真实的跨块 boson 与 fermion 模式，中和角块 \(SU(n)\) 与相对 \(U(1)\) 电荷。对最高权 Casimir \(C_\lambda\le R\)，只需 \(q\ge\lceil\sqrt{R/(32n)}\rceil\)、\(9q\le n\)；不相交空间种类与混合 Schur 无迹载体同时消去两类配对湮灭项。频率矩阵 \(W(A)=(\omega_0^2+c\sum_I A_I^2)^{1/2}\) 在实际径向核心中给出跨块振子能量 \(O(qn+\sqrt{nC_\lambda})\)、自身四次势 \(O(qn+C_\lambda/n)\)，以及对秩一致的内部导数界。屏蔽前的角块边缘态精确保留，熵损失仅为 \(\mathbb E\log\dim V_\lambda\)；受控伸缩保留熵和角块乘法能量，动能损失另行估计。实际 Gibbs 角块可先作径向 IMS 与 Casimir 条件化；若删去比例 \(k/n=\epsilon\to0\)，取 \(R=n^3\sqrt\epsilon\) 得 \(q/n=O(\epsilon^{1/4}+n^{-1})\)，上述已控制代价均为 \(o(n^2)\)。残余 \(SU(q)\) Casimir 还至多为 \(144C_\lambda\)，见 [独立复核](../work/radial-screen-review.md)。这只是部分屏蔽：新增颜色的 \(SU(q)\)、完整 \(SU(n+q)\) Gauss 投影以及完整跨块 Yukawa 和新增块能量仍未控制，尚不能用作原物理热迹的变分恢复态。
+[自适应部分屏蔽](../work/radial-screen-control.md)利用秩 \(n+q\) 中真实的跨块 boson 与 fermion 模式，中和角块 \(SU(n)\) 与相对 \(U(1)\) 电荷。对最高权 Casimir \(C_\lambda\le R\)，只需 \(q\ge\lceil\sqrt{R/(32n)}\rceil\)、\(9q\le n\)；不相交空间种类与混合 Schur 无迹载体同时消去两类配对湮灭项。频率矩阵 \(W(A)=(\omega_0^2+c\sum_I A_I^2)^{1/2}\) 在实际径向核心中给出跨块振子能量 \(O(qn+\sqrt{nC_\lambda})\)、自身四次势 \(O(qn+C_\lambda/n)\)，以及对秩一致的内部导数界。屏蔽前的角块边缘态精确保留，熵损失仅为 \(\mathbb E\log\dim V_\lambda\)；受控伸缩保留熵和角块乘法能量，动能损失另行估计。实际 Gibbs 角块可先作径向 IMS 与 Casimir 条件化；若删去比例 \(k/n=\epsilon\to0\)，取 \(R=n^3\sqrt\epsilon\) 得 \(q/n=O(\epsilon^{1/4}+n^{-1})\)。残余 \(SU(q)\) Casimir 至多为 \(144C_\lambda\)，见 [独立复核](../work/radial-screen-review.md)。
+
+新的 [物理 spectator 转子](../work/spectator-rotor.md)已在原九个 \(q\times q\) bosonic 矩阵内实现 \(L^2(PU(q))\)，保留全部左、右表示重数。围绕有界扩展子轨道的全局单射法向管、精确 Jacobian 与 Gaussian 截断给出实际等距嵌入；幅度为 \(L\ge1\)、环境秩为 \(M=n+q\) 时，动能代价至多 \(C[C_2/(ML^2)+q^2+q^3/(ML^2)]\)。保留右重数的 singlet 配对精确保留旧边缘态和熵。见 [转子复核](../work/spectator-rotor-review.md)。
+
+由此得到 [完整分块子群恢复](../work/block-charge-recovery.md)：对上述角块输入，构造实际秩 \(M\) 态 \(\widehat\rho\)，其支撑满足 \(S(U(n)\times U(q))\) 的全部 Gauss 约束，并且
+
+\[
+S(\widehat\rho)\ge S(\rho_A)-\mathbb E\log\dim V_\lambda,\qquad
+\operatorname{Tr}\widehat\rho H_{M,m}
+\le\operatorname{Tr}\rho_AH_{n,m}
++C_{m,K,E_0}\!\left[
+\eta n^2+\frac{1+\eta^{-1}}{L^2}
+\left(qn+\frac{\bar C}{n}\right)
++L\sqrt{n\bar C}+MqL^4\right].
+\]
+
+这里 \(\bar C=\mathbb E C_\lambda\)，输入满足径向、能量和电荷截断条件。估计保留完整跨块 Yukawa、所有四次势、相对中心与新增块能量；不要求跨块和新增块解纠缠。固定中心平移也已计入。实际删去 \(k=o(n)\) 个颜色的 Gibbs 角块给出 \(o(n^2)\) 的总变分损失；若 \(\zeta=q/n\)、\(\bar C/n^3=O(\zeta^4)\)，取 \(L=\zeta^{-1/6}\) 可得 \(O(\zeta^{1/3}n^2)\) 能量代价。见 [完整复核](../work/block-charge-recovery-review.md)。**完整 \(SU(M)\) singlet 约束仍未恢复**，所以该子群态尚不能代入完整物理热迹的 Gibbs 变分原理。
 
 [条件秩恢复](../work/conditional-rank-recovery.md)现给出保留**完整秩 \(N\) Gauss 约束**的比较：令 \(n=N-k\ge N/2\)，将 \(H_{n,m}\otimes1+sQ_B\) 以闭二次型压缩到秩 \(N\) singlet 空间，所得 \(K_s\) 满足 \(|\log Z(K_s)-\log Z_{N,m}|=O(kN)\)，实际 Gibbs 态到其热态的相对熵也为 \(O(kN)\)。精确 Haar 系数和已有实际四阶半径矩证明该结论。以标准振子态替换边界后，还能用完整 \(H_{N,m}\) 的能量退相干及状态相关滤波，以 \(e^{-O(kN)}\) 成功概率恢复一个 Gibbs 变分值损失至多 \(\log2\) 的状态。后者依赖完整秩 \(N\) Hamiltonian，并非局部边界操作或低秩 singlet 映射。完整投影压缩与子群投影之间仍有未受控的正热迹差；角块条件热化相对熵以正号出现，不能由熵记账消除。见 [独立复核](../work/conditional-rank-review.md)。完整秩极限仍未由这些比较推出。
 
