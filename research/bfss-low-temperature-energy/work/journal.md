@@ -592,3 +592,28 @@ The two gamma-eigenspace fermion sectors decompose into paired color representat
 At \(\omega=2,\tau=1/64,0\le m\le1\), the full physical energy of this single-matrix-tilted state is at most \(d(27/4+9m^2/8-1/256)\), with entropy at least \(\log M_N-5d/6144\). Its Gram norm yields an actual spectral-count lower bound above that positive threshold. The original full nine-matrix exponential tilt still lacks a fixed-parameter lower gain; no compression-Jensen monotonicity is assumed.
 
 The root read the full source and [review](mixed-yukawa-review.md), independently checked the Gaussian and finite-parameter arithmetic, and opened the primary orbital-character source to verify equation (4.1) and its orbit mass. The direct Weyl/HCIZ determinant check and the rank-two character formula confirm the convention without a residual \(2\pi\) factor. The separate audit also compared 85 rank-two character values with the bound. A compact nonphysical Clifford example records why initial susceptibility and quadratic fermion structure alone are insufficient; its growing one-particle norm and lack of BFSS color/singlet structure are explicit.
+
+The single-matrix mixed-gain batch was committed as `ad74725`.
+
+### Complete rank-two infrared limit
+
+The matching [global heat upper bound](su2-global-heat-upper.md) and [full-valley count lower bound](su2-infrared-count.md) determine the leading infrared behavior of the original complete \(SU(2)\) singlet trace. Their [spectral synthesis](relative-spectral-bound.md) proves, for every fixed positive \(\beta,u\),
+
+\[
+m^9Z_{2,m}(\beta)\longrightarrow128\beta^{-9},
+\qquad
+m^9\operatorname{Tr}_{\rm singlet}\mathbf1_{[0,u]}(H_{2,m})
+\longrightarrow\frac{128u^9}{9!},
+\qquad
+E_{2,m}(t)\longrightarrow\frac94t.
+\]
+
+All limits take mass to zero at fixed rank two. The relative heat and count limits are respectively \(a^{-9}\) and \(a^9\). The physical energy has no subtraction. None of these statements exchanges the prescribed limits or contradicts the rank-first target.
+
+The upper bound selects the principal color direction of the entire configuration. The exact quotient metric keeps the fast kinetic coefficient unchanged; its Jacobian correction is \(O(r^{-2})\). An annihilation-square estimate absorbs the complete residual Yukawa operator while retaining all fast states and the exact cancellation of the leading transverse zero-point energy. The mechanical gauge connection remains in the slow kinetic form. Finite Hermite projections yield finite-rank Hermitian bundles; a Feynman–Kac and Schatten comparison controls their traces uniformly before passage to the full fast fiber. The Weyl-even projection halves the divergent identity trace, while its antipodal trace stays bounded. A three-part singlet Dirichlet IMS cover controls the entire complement by a mass-independent quartic heat bound.
+
+The lower bound gives an exact singlet isometry for all 256 Cartan fermion labels over a nine-dimensional slow halfspace. A compact fast cutoff, the exact Jacobian, the full gauge kinetic term, and bounded angular fermion derivatives yield a uniform quadratic-form comparison on every trial subspace. Rescaling \(z\) to \(mz\), counting finite Dirichlet cubes before any limit, and exhausting the halfspace give the matching phase volume. This avoids treating the Cartan oscillator as a physical invariant subspace.
+
+Heat convergence then implies convergence of a positive exponentially weighted spectral measure: after \(x=e^{-E}\), all moments including the zeroth converge on \([0,1]\). Polynomial approximation fixes the measure and the count at every positive threshold. Convex secants for \(\log(m^9 Z_m(\beta))\) give the energy limit without differentiating an uncontrolled remainder.
+
+The root read all four complete notes and independently checked the metric Schur complement, Jacobian at zero fast coordinate, oscillator and Clifford factors, Weyl projection, domain passage, global cover, trial-isometry normalization, phase volume, measure argument, and convexity step. The primary finite-bundle Feynman–Kac theorem was opened and checked for noncomplete manifolds and locally integrable nonnegative potentials. The separate [full review](su2-global-heat-review.md) passed both the heat comparison and lower construction, including the fermion multiplicity and boundary conditions. The earlier general-rank lower bound and the failed form-comparison routes remain valid with their original scopes.

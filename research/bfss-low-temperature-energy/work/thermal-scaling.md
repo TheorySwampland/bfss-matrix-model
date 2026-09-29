@@ -153,6 +153,8 @@ The [homogeneous counterexample](relative-heat-control.md#homogeneous-counterexa
 
 The actual [zero-threshold count](zero-threshold-count.md) supplies a complementary distinction: for fixed \(N\) before mass removal, \(\liminf_{m\downarrow0}m^{N-1}\operatorname{Tr}_{\rm singlet}\mathbf1_{[0,E]}(H_{N,m})\ge E^{N-1}/((N-1)!N!)\) for every unshifted physical threshold \(E>0\). Its heat-trace consequence is \(\liminf_{m\downarrow0}m^{N-1}Z_{N,m}(\beta)\ge1/(N!\beta^{N-1})\). These lower bounds neither identify the leading infrared pole nor supply a relative upper bound, a Gibbs-energy bound, or an estimate uniform in the prescribed rank-first limit.
 
+The later [complete rank-two calculation](relative-spectral-bound.md) does supply those fixed-rank thermal conclusions at \(N=2\): \(m^9Z_{2,m}(\beta)\to128\beta^{-9}\), the physical count has limit \(128u^9/9!\) after multiplication by \(m^9\), and convexity gives \(E_{2,m}(t)\to9t/4\). This is a direct trace argument on the complete singlet space, compatible with both form-comparison obstructions. Its estimates are not uniform in rank and do not improve the ordered thermal upper bound in this note.
+
 ## Logarithmic bound
 
 Positivity of \(H_N\) gives a useful interpolation. For \(0<\delta\le1\),

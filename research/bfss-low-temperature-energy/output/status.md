@@ -4,6 +4,18 @@
 
 ## 已得结果
 
+现在已确定**固定秩 \(N=2\) 的完整红外热迹、谱计数和热能量极限**。对每个固定 \(\beta,u>0\)，
+
+\[
+\lim_{m\downarrow0}m^9Z_{2,m}(\beta)=128\beta^{-9},
+\qquad
+\lim_{m\downarrow0}m^9\operatorname{Tr}_{\rm singlet}\mathbf1_{[0,u]}(H_{2,m})=\frac{128u^9}{9!},
+\qquad
+\lim_{m\downarrow0}E_{2,m}(t)=\frac94t.
+\]
+
+这些结论针对原完整 singlet Hamiltonian，未作能量减除。下界保留九维慢变量和全部 \(256\) 个 Cartan fermion 态；上界用自适应主色轴、完整快变量热迹及全空间 IMS 覆盖，并保留 Weyl 投影的 \(1/2\) 因子。热迹收敛通过正谱测度和凸性分别推出谱计数与能量收敛；相对热迹和相对谱计数也有精确极限。见 [谱与热极限定理](../work/relative-spectral-bound.md)、[全局上界](../work/su2-global-heat-upper.md)、[匹配下界](../work/su2-infrared-count.md)和[独立复核](../work/su2-global-heat-review.md)。**这里先固定 \(N=2\) 再去质量，尚不控制题面要求的先取大 \(N\) 极限，也不构成对题面的否定。**
+
 新的 [动量空间酉变换试探态](../work/unitary-momentum-trial.md)在保留完整 fermion singlet 熵的同时，给出了严格的混合态能量改善。令 \(M_N\) 为完整 fermion singlet 维数；在频率二的 Gaussian 动量波函数上施加 \(U_\tau(P)=e^{i\tau F(P)/(2N)}\)，取固定 \(\tau=10^{-3}\)，则对每个 \(N\ge2\)、\(0<m\le1\)，
 
 \[
@@ -108,7 +120,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 * [算符核查](../work/operator-audit.md)直接验证 \(H_N=\frac1{16}\sum_\alpha Q_\alpha^2\geq0\)，并核对了 gauge action、定义域与调节后的热迹有限性。[独立复核](../work/operator-review.md)检查了代数和形式定义域。
 * [Euclidean 符号核查](../work/euclidean-sign.md)给出原完整 singlet 热迹的精确 holonomy/Brownian 表示，并构造 \(N=5\) 的非实 fermion 权重。两种独立整数证书均给出 \(\mathcal O_{10}=-2000\)，连同严格余项界证明这一现象属于连续模型。它排除了直接假定通常路径积分逐点为正，未证明相位损失具有 \(N^2\) 量级，也未排除其他正表示。
 * [红外分析](../work/infrared-limit.md)精确计算了带 Weyl 投影的辅助 Cartan 振子热迹，证明该辅助模型在固定正质量时的压力和能量密度均趋零。该模型不是 BFSS 的不变子空间，不能据此给 BFSS 热迹作上下界。
-* [热红外估计](../work/thermal-infrared-bound.md)通过真正的 singlet 等距嵌入证明原热迹在固定秩下红外发散。新的 [任意正阈值计数](../work/zero-threshold-count.md)进一步证明：对每个固定 \(N\) 和物理能量 \(u>0\)，\(\liminf_{m\downarrow0}m^{N-1}\operatorname{Tr}_{\rm singlet}\mathbf1_{[0,u]}(H_{N,m})\ge u^{N-1}/((N-1)!N!)\)，从而 \(\liminf_{m\downarrow0}m^{N-1}Z_{N,m}(\beta)\ge1/(N!\beta^{N-1})\)。这些是固定秩下的下界，没有确定完整热迹的领先极点、相对态数上界或题面规定的先取秩极限。原记录还证明：完整静态 Golden–Thompson 积分上界在先取秩极限后仍随去质量发散，保留四次势不能修复这条特定上界路线。见 [热红外复核](../work/thermal-infrared-review.md)。
+* [热红外估计](../work/thermal-infrared-bound.md)通过真正的 singlet 等距嵌入证明原热迹在固定秩下红外发散。[任意正阈值计数](../work/zero-threshold-count.md)进一步证明：对每个固定 \(N\) 和物理能量 \(u>0\)，\(\liminf_{m\downarrow0}m^{N-1}\operatorname{Tr}_{\rm singlet}\mathbf1_{[0,u]}(H_{N,m})\ge u^{N-1}/((N-1)!N!)\)，从而 \(\liminf_{m\downarrow0}m^{N-1}Z_{N,m}(\beta)\ge1/(N!\beta^{N-1})\)。这些一般秩下界未确定完整领先极点；上述 \(N=2\) 定理已独立给出该秩的精确领先项及相对极限，仍不控制先取秩极限。原记录还证明：完整静态 Golden–Thompson 积分上界在先取秩极限后仍随去质量发散，保留四次势不能修复这条特定上界路线。见 [热红外复核](../work/thermal-infrared-review.md)。
 * [分块热迹上界路线](../work/cluster-trace-upper.md)证明了精确 singlet IMS 定位和任意态上的跨块 Yukawa 控制。新的 [局部热迹定理](../work/cluster-local-trace.md)进一步控制实际 Dirichlet singlet 热迹：当所有九个方向的内部无迹块矩阵范数小于固定 \(M\)、跨块谱间距 \(r\ge16/(\varepsilon m^2)\) 时，\(K\) 块区域的热迹至多为 \(e^{C_{\beta,M,r,\varepsilon}N^2}[2\sinh(\beta m/(2\sqrt2))]^{-9(K-1)}\)。相对中心及全部跨块激发均保留；常数对秩和分块一致，取上述质量相关间距后仍对小质量有界，中心因子在先取秩极限后没有压力密度贡献。[热迹复核](../work/cluster-compact-trace-review.md)验证了无限维快变量和体积归一化。[幅度复核](../work/cluster-amplitude-review.md)还证明内部幅度 IMS 误差可吸收到快变量中，并在 \(28M^2<\sigma r^2\) 下以 \(O(N^2M^4/r^3)\) 误差恢复完整内部四次势。**大内部幅度补集的热迹仍未受控**，因而尚未由该路线得到足以控制去质量极限的全空间上界；内部 gauge 表示与快变量的耦合也不允许直接使用独立内部 singlet 热迹的乘积。
 * [相对热迹分析](../work/relative-heat-control.md)证明：在实际 BFSS 的每个固定秩上，存在能量趋零而 \(\langle T+V\rangle\to\infty\) 的正规化 singlet 态，任意固定非平凡标量伸缩都会使其能量发散。新的 [条件酉变换比较](../work/dressed-heat-comparison.md)证明，由单矩阵条件 boson 压缩和 fermion 旋转修饰该矩阵的伸缩后，相应算符比较仍不能对小质量一致成立；反例已在 \(SU(2)\) 的另一个矩阵方向上实现，允许任意随质量变化的平滑频率。它只排除这个指定变换，不决定 Gibbs 权重，也不排除其他变换或直接热迹比较。另一个明确区分于 BFSS 的齐次模型反例表明，仅靠正性与齐次次数不能推出质量一致的谱倍增界。
 * 压力有限去质量极限若成立，凸性就能推出调节势能的密度在规定次序下消失。另有直接控制半径与能量混合响应的充分条件，可在已知固定质量能量极限时证明去质量极限。

@@ -2,6 +2,8 @@
 
 This note establishes two obstructions to general approaches to the relative heat estimate isolated in [thermal infrared bound](thermal-infrared-bound.md#relative-counting-criterion-for-energy). First, a three-dimensional, finite-component Hamiltonian with homogeneous nonnegative scalar quartic potential, homogeneous linear matrix potential, nonnegative massless operator, and positive isotropic quadratic regulator need not satisfy a mass- and temperature-uniform ground-shifted heat ratio or a mass-uniform spectral doubling estimate. Second, for the actual BFSS singlet Hamiltonian, any fixed nontrivial scalar dilation fails to be bounded above by the original Hamiltonian with coefficients and additive constant uniform as the regulator vanishes. Neither statement disproves a BFSS relative heat bound obtained by a different method.
 
+The subsequent [rank-two relative spectral theorem](relative-spectral-bound.md) proves such a complementary conclusion for the actual full \(SU(2)\) singlet trace: \(Z_m(a\beta)/Z_m(\beta)\to a^{-9}\), \(\mathscr N_m(au)/\mathscr N_m(u)\to a^9\), and \(E_{2,m}(t)\to9t/4\), at fixed positive \(a,\beta,u,t\) as \(m\downarrow0\). Its adaptive-coordinate heat comparison does not require any of the form inequalities excluded here. No statement uniform in rank follows.
+
 ## Homogeneous counterexample
 
 All operators in this section act on ordinary Euclidean space, with no gauge constraint. Set
