@@ -1,6 +1,6 @@
 # Pressure limit
 
-Status: direct estimates and conditional reduction for the exact Hamiltonian in [the problem](../input/problem.md). These statements do not establish a planar limit or the black-D0 equation of state. The fermion norm and Gaussian expectation were independently checked in the operator route; a separate review of this note is recorded in [pressure-review.md](pressure-review.md).
+Status: direct estimates and conditional reduction for the exact Hamiltonian in [the problem](../input/problem.md). These statements do not establish a planar limit or the black-D0 equation of state. The fermion norm and Gaussian expectation were independently checked in the operator route; a separate review of this note is recorded in [pressure-review.md](pressure-review.md). The subsequent [thermal scaling analysis](thermal-scaling.md#logarithmic-bound) improves the small-mass upper bound to logarithmic growth, while [the vacuum floor](vacuum-floor.md) supplies a rank-uniform positive lower bound at nonzero mass.
 
 ## Definition
 
