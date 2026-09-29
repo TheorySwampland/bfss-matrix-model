@@ -440,3 +440,25 @@ for every initial fermion-singlet density. The singlet Ward identity replaces a 
 The exact Gaussian Poisson solution \(Q=V_B/4+(N/\omega)r^2\), with \(-\mathcal LQ=V_B-9d/\omega^2\), reduces the quartic increment to the expectation of \(\nabla Q\cdot\nabla\log w\). The normalized spectral tails control that expectation with the required rank scaling. A separate determinant Hessian calculation gives the sharper constant \(2\cdot10^8\) for the specified pure Gaussian vacuum. Combined with its previously proved linear Yukawa gain, this establishes a strict total-energy improvement at a fixed positive tilt, uniformly in rank. The mixed family now has complete energy and entropy estimates, but a mixed-state finite-tilt gain is not inferred from the quartic bound alone.
 
 The root independently derived and checked the relative Clifford comparison, extension orientation, stationary coupling, tail constants, Ward signs, color row, completely bounded quadratic conjugation, Gaussian Poisson identity, and explicit moment bound. [quartic-transport-review.md](quartic-transport-review.md) records separate independent audits of the transport, pure increment, and general singlet increment. No complex zero-free disk, global Hessian bound, phase replacement, or unnormalized numerator division is used. The earlier analytic counterexamples remain valid, and the affected route notes were updated to distinguish those failed shortcuts from the completed real-parameter estimate.
+
+The normalized quartic batch was committed as `20b7462`.
+
+### Actual local cluster trace
+
+[cluster-local-trace.md](cluster-local-trace.md) proves a heat-trace upper bound for the actual Dirichlet restriction of the full singlet Hamiltonian. Every internal traceless block matrix in all nine directions has operator norm below a fixed \(M\), and every ordered cross gap of the first matrix exceeds \(r\ge16/(\varepsilon m^2)\). The \(9(K-1)\) relative-center coordinates and every cross-boson and cross-fermion excitation remain unrestricted. The bound is
+
+\[
+Z^D_{\Omega}(\beta)
+\le e^{B_{\beta,M,r,\varepsilon}N^2}
+\left[2\sinh\left(\frac{\beta m}{2\sqrt2}\right)\right]^{-9(K-1)},
+\]
+
+with an explicit partition-independent constant. At fixed \(M,\beta,\varepsilon\), this constant stays bounded when \(r=16/(\varepsilon m^2)\) and \(m\downarrow0\). Since \(K\le N\), the relative-center factor contributes no pressure density in the first, rank limit. The theorem does not control a complete cover of configuration space.
+
+The partial-Vandermonde isometry and the arbitrary-state Yukawa estimate preserve positive fast oscillators. Bounded internal amplitudes control the internal Yukawa potential. An infinite-fiber trace inequality, proved through finite fast Galerkin approximations and heat-kernel products, bounds the variable fast trace by its pointwise supremum. Dirichlet ball volumes cancel the apparent \(N^2\log N\) factor from the slow kinetic mass. The root read and checked the complete argument and [compact trace review](cluster-compact-trace-review.md), including the infinite-dimensional passage and all mass-dependent separation requirements. In the far-separated local regions, partitions with \(\max_i n_i/N\to0\) have pressure density tending to minus infinity at fixed mass, because the relative-center regulator dominates their entropy. This does not classify fragmentation in the full Gibbs ensemble.
+
+The [amplitude review](cluster-amplitude-review.md) proves two further operator estimates. Differentiating the spectral projectors gives \(|\nabla a|^2\le1+4\sum_{I>1}\|Z_I\|_{\rm HS}^2/r^2\) for the maximum internal amplitude \(a\). Its IMS cost is absorbable into a reserved fast fraction, with scalar remainder \(O((NM^2)^{-1}+M^{-2}r^{-3})\). On bounded internal amplitude, the signed cross curvature has zero first oscillator trace and square trace at most \(448N^2M^4\). Concavity of the matrix square root then restores the original internal quartic coefficient with error \(O(N^2M^4/r^3)\), provided \(28M^2<\sigma r^2\).
+
+The root executed `uv run research/bfss-low-temperature-energy/work/check-cluster-amplitude.py`. All three tested partitions passed the exact curvature-trace comparison, with maximum relative residual below \(5.3\cdot10^{-16}\). The noncommuting frequency/curvature square-root bounds passed at masses zero and \(0.7\). All 315 projector derivatives agreed with centered differences within \(1.2\cdot10^{-10}\), including large relative centers; the amplitude-gradient bound also passed. These checks supplement the analytic proofs and independent reviews.
+
+The unresolved local branch has large internal amplitude. The spectral-gap partition alone does not remove it, and restoring internal coefficients does not turn the residual gauge representations into independent block singlets. The new estimates therefore provide an actual local trace theorem, not a global thermal mass-removal theorem.

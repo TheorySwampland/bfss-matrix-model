@@ -2,7 +2,7 @@
 
 This note proves two ingredients for an upper estimate on the actual full-singlet BFSS trace: a spectral-gap IMS decomposition with subplanar overhead, and arbitrary-state estimates for every Yukawa term that connects separated blocks. The latter preserve the exact fast oscillator zero-point cancellation. They do not assume that the thermal state is in a fast vacuum.
 
-The remaining obstacle is the transverse quartic potential. It is nonnegative on the complete matrix space, but it does not dominate the sum of the internal block quartics. An explicit example below shows why the proved estimates do not yet factor the thermal trace into independent block traces. In particular, this note does not prove a finite thermal mass-removal limit or either required full-sequence limit in [the problem](../input/problem.md).
+The transverse quartic potential is nonnegative on the complete matrix space, but it does not dominate the sum of the internal block quartics. An explicit example below rules out that direct factorization. The subsequent [local trace theorem](cluster-local-trace.md) controls the full Dirichlet trace when internal matrix amplitudes are bounded; its result and the remaining high-amplitude coverage gap are recorded at the end of this note. No finite thermal mass-removal limit or required full-sequence limit in [the problem](../input/problem.md) is proved.
 
 The complete [entry](../ENTRY.md) and problem were read. The exact spectral-block geometry is from [multi-block entropy](multi-block-entropy.md#block-coordinate), and the fermionic Casimir estimate is from [Gram entropy](gram-entropy.md#color-casimir-bound). The IMS geometry and both Yukawa estimates were independently checked by separate collaborators. The geometric proof is recorded in [the IMS review](cluster-ims-review.md), and equations (6)–(24), including their scopes and remaining gap, passed the [Yukawa and quartic audit](cluster-yukawa-review.md).
 
@@ -419,4 +419,21 @@ Taking \(\gamma=1-\varepsilon\) and \(\sigma=\gamma/2\) applies this directly to
 
 This improvement has a precise limitation. The recovered potential is linear in the global commutator norm once \(C>q/2\), and thus only quadratic in the overall matrix amplitude at large amplitude. For fixed \(q\), it does not retain the original \(N C^2/2\) scale when the aggregate commutator norm grows with rank. It does not reproduce the internal BFSS Hamiltonians or their own valley cancellations, and the connecting fast variables still depend on \(D\). Neither regulator-uniform stability of the resulting comparison operator nor a product bound for independent block traces has been proved.
 
-A successful continuation must control the coupled or capped potential with the internal Yukawa term, or add localization using more than the spectral gaps of one matrix and prove an adequate trace bound on the complementary regions. The present result isolates concrete operator and trace estimates for that continuation; it does not replace the requested full thermal problem by a fast-vacuum calculation.
+## Bounded internal trace
+
+The subsequent [local cluster theorem](cluster-local-trace.md#region-and-bound) proves an actual full-singlet Dirichlet trace upper bound. For an ordered partition into \(K\) blocks, let \(\Omega_{M,r}\) require every internal traceless block matrix, in all nine directions, to have operator norm below \(M\), and every cross gap of \(X_1\) to exceed \(r\). Relative scalar centers and all cross excitations remain unrestricted. If \(0<\varepsilon<1\) and \(r\ge16/(\varepsilon m^2)\), then
+
+\[
+\boxed{
+\operatorname{Tr}_{\rm singlet}e^{-\beta H^D_{\Omega_{M,r}}}
+\le e^{C_{\beta,M,r,\varepsilon}N^2}
+\left[2\sinh\!\left(\frac{\beta m}{2\sqrt2}\right)\right]^{-9(K-1)}.
+}
+\tag{25}
+\]
+
+The explicit constant is uniform in rank and partition and stays bounded as \(m\downarrow0\) with \(r=16/(\varepsilon m^2)\), at fixed \(\beta,M,\varepsilon\). Since \(K\le N\), the center factor has vanishing normalized logarithm in the first, rank limit. The proof uses (17), bounded internal Yukawa, an infinite-fiber heat-trace inequality, and a block-volume estimate that cancels apparent \(N^2\log N\) growth. Its [independent review](cluster-compact-trace-review.md) keeps the Dirichlet domain, gauge reduction, and mass-dependent separation explicit.
+
+Two additional operator estimates support this region. A gauge-invariant cutoff of the internal amplitude, with relative centers left unrestricted, has an IMS error absorbable into a small fast fraction with scalar cost \(O((NM^2)^{-1}+M^{-2}r^{-3})\). On bounded internal amplitude, signed oscillator curvature also restores the complete internal quartic with error \(O(N^2M^4/r^3)\), retaining its original coefficient and a positive fast fraction. The latter requires \(28M^2<\sigma r^2\), where \(\sigma\) is the reserved fast fraction. Both estimates and their finite-matrix checks are in the [amplitude review](cluster-amplitude-review.md).
+
+The unresolved step is a trace upper bound on the high-internal-amplitude complement, or a controlled complete cover that treats it. The one-matrix gap partition alone does not impose the amplitude hypothesis in (25), and the separation \(r\ge16/(\varepsilon m^2)\) does not cover generic infrared configurations. Moreover, residual gauge equivariance allows non-singlet internal block representations to couple to fast excitations. Recovering the internal Hamiltonian coefficients therefore does not justify a product of internal singlet traces. The local theorem uses an explicit enlargement and bounded internal potential instead; it supplies no full configuration-space thermal upper bound or limit.
