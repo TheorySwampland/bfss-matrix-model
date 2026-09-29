@@ -901,3 +901,15 @@ There is a sharper mass-dependent consequence. Disjoint nine-dimensional balls o
 Retaining half of the slow mass potential adds the scalar trace factor \(\exp[-9\beta m^2\rho_0^2N^2(N^{2/9}-1)/176]\), with the remaining slow oscillator frequency \(m/(2\sqrt2)\). Thus the normalized local log trace tends to \(-\infty\) at each fixed positive mass and gap. The root independently derived the packing constant and mass floor, and requested their inclusion because they clarify the rank-first scope.
 
 This theorem controls genuine local Dirichlet heat traces, including all fast excitations. It does not upper-bound the original Gibbs position probability of a region. Combining it with the complete valley localization still requires a controlled normal cover and collision or shrinking-gap cluster estimates. The fixed-gap packing suppression makes that missing scale control explicit; it is not a disproof of the full BFSS proposition.
+
+The regular-tube heat and packing batch was committed as d733535.
+
+### Continuation outcome
+
+This continuation is **progress**. Seven natural research commits establish complete smooth valley localization, an actual singlet obstruction to a specified center-frozen comparison, rank-uniform nonlinear fast-fiber control, the frozen noncommuting-block vacuum bound, full-Gauss corner compression, an actual normal-tube form comparison, horizontal drift control, and the complete regular-tube singlet heat theorem. The final packing consequence clarifies why a rank-independent all-pair gap does not by itself address the remaining thermal region.
+
+Independent reviews and root examination passed each source. Primary references were opened to verify Gaussian transport constants, normal-coordinate geometry, and finite-bundle Feynman–Kac hypotheses. The final document validation passed all 101 Markdown files, 781 local links, 113 heading links, paired mathematical delimiters, unique equation tags within each file, control-character checks, and whitespace checks. The root repaired one review's inline-math escaping and one cross-reference sentence's delimiter before the successful final validation.
+
+The completion table remains negative for every required full thermal-limit step. The goal is active: neither the prescribed rank-first energy limit, its finite mass removal, nor the exact low-temperature coefficient is proved, and no rigorous negation of the complete proposition is obtained.
+
+The next substantive task for the thermal upper route is a controlled decomposition into regular normal regions and collision or noncommuting clusters, with a comparison valid when relevant root scales shrink with rank. The actual local trace theorem is available for the regular part; it must enter a justified localization rather than be identified with a Gibbs position weight. On the rank route, positive compression/projection and conditional thermalization defects remain unbounded, and even their control would require a rank relation forcing uniqueness. The exact low-energy entropy exponent and coefficient remain independent open requirements.
