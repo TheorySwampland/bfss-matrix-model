@@ -380,6 +380,8 @@ C^{\rm mix}_{m,\omega}
 
 In deriving the energy bound, the exact regulator increment is \(m^2\tau L_N'(\tau)/(4\omega)\), bounded by \(60m^2d\tau^2/\omega^2\) using \(0\le L_N'(\tau)\le240\tau d/\omega\). The negative kinetic derivative term is retained. Equation (M1) controls the normalized full mixed family at a fixed tilt independent of rank. An extensive finite-tilt lower bound on \(L_N'\) has not been established here, so a strict energy improvement is not inferred for this mixture.
 
+Two subsequent constructions establish strict mixed-state energy improvements for different families. The [single-matrix orbital argument](mixed-yukawa-gain.md) proves its own finite-tilt Yukawa lower bound, and the [momentum-unitary construction](unitary-momentum-trial.md) preserves the entropy \(\log M_N\) exactly while lowering the Gaussian energy. Neither result is a lower bound on the original full nine-matrix exponential normalization \(L_N'\) in (M1).
+
 There is nevertheless an actual spectral-count consequence that does not require every tilted vector to have small energy. Put \(B=c_m(\omega)+C^{\rm mix}_{m,\omega}\tau^2\). The Gram estimate gives \(\|\rho_\tau\|_{\rm op}\le e^{60\tau^2d/\omega}/M_N\). The established [positivity of \(H_{N,m}\)](operator-audit.md#positivity), together with (M1), implies for every \(u>B\),
 
 \[

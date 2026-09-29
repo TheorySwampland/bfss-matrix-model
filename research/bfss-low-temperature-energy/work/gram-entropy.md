@@ -354,7 +354,7 @@ Equations (17) and (19) are a complete rank-uniform energy and entropy estimate 
 \tag{20}
 \]
 
-The entropy density in this example is at least \(7/4-(10/3)\tau^2\). In (20), the coefficient of \(L_{1,N}'\) is nonpositive whenever \(\tau m^2\le8\), including at zero mass. A quantitative lower bound on \(L_{1,N}'\) could produce an improvement over the uncorrelated energy. The estimates here alone do not establish such an improvement, nor do they bring the energy threshold down to zero.
+The entropy density in this example is at least \(s_F-(10/3)\tau^2\), using the subsequent exact reference entropy limit. In (20), the coefficient of \(L_{1,N}'\) is nonpositive whenever \(\tau m^2\le8\), including at zero mass. The subsequent [mixed Yukawa theorem](mixed-yukawa-gain.md) now proves \(L_{1,N}'(\tau)\ge d\tau/\omega\) for \(0<\tau\le\sqrt\omega/2\). At \(\omega=2\), \(\tau=1/64\), and \(0\le m\le1\), this gives \(\langle H\rangle\le d(27/4+9m^2/8-1/256)\) while \(S\ge\log M_N-5d/6144\). Its [independent review](mixed-yukawa-review.md) verifies the orbital character formula, normalization, and finite-parameter constants. The threshold remains positive. This completes a strict improvement for the single-matrix mixture, without inferring the corresponding full nine-matrix exponential-tilt gain.
 
 ## Direct insertion limitation
 

@@ -574,3 +574,21 @@ for every real parameter and every initial fermion density. No normalization den
 At the fixed values \(\omega=2\), \(\tau=10^{-3}\), and \(0\le m\le1\), the total energy is at most \(d(27/4+9m^2/8-1/100)\). The conservative rational correction, using \(\sqrt2<3/2\), is \(-1117539d/10^8<-d/100\). Gibbs variation gives a strict improvement of the Gaussian pressure lower bound with unchanged entropy; positivity and the exact density operator norm give the actual count \(\operatorname{rank}\mathbf1_{[0,du]}(H)\ge(1-b_m/u)M_N\) for \(u>b_m=27/4+9m^2/8-1/100\).
 
 The root checked the complete quartic derivation, signs, domains, and constants. [unitary-momentum-review.md](unitary-momentum-review.md) independently rederives both complete sources, including the Clifford coefficient, commutator norm, anticommutator integration, all rank factors, and rational energy improvement. Two display typos were corrected. This is an average-energy result with a positive threshold; it does not establish a vanishing-energy entropy scale or any full thermal limit.
+
+The momentum-unitary batch was committed as `a18a4e9`.
+
+### Single-matrix mixed gain
+
+[mixed-yukawa-gain.md](mixed-yukawa-gain.md) independently establishes the exact full-mixture susceptibility \(L_N''(0)=96d/(5\omega)\), and proves a finite-parameter lower bound for the single-matrix specialization:
+
+\[
+L_{1,N}(\tau)\ge d\tau^2/\omega,
+\qquad L_{1,N}'(\tau)\ge d\tau/\omega,
+\qquad 0<\tau\le\sqrt\omega/2.
+\]
+
+The two gamma-eigenspace fermion sectors decompose into paired color representations. Their invariant-pair overlap is the normalized character \(\chi_\lambda(e^{-2\tau X})/\dim V_\lambda\), and the exact mean Casimir is \(16Nd/15\). The orbital character formula and \(\sinh z/z\le e^{z^2/6}\) reduce the Gaussian character average to an explicit positive lower bound. Jensen over the actual representation probabilities and a convex secant, rather than differentiation of an inequality, give the displayed gain.
+
+At \(\omega=2,\tau=1/64,0\le m\le1\), the full physical energy of this single-matrix-tilted state is at most \(d(27/4+9m^2/8-1/256)\), with entropy at least \(\log M_N-5d/6144\). Its Gram norm yields an actual spectral-count lower bound above that positive threshold. The original full nine-matrix exponential tilt still lacks a fixed-parameter lower gain; no compression-Jensen monotonicity is assumed.
+
+The root read the full source and [review](mixed-yukawa-review.md), independently checked the Gaussian and finite-parameter arithmetic, and opened the primary orbital-character source to verify equation (4.1) and its orbit mass. The direct Weyl/HCIZ determinant check and the rank-two character formula confirm the convention without a residual \(2\pi\) factor. The separate audit also compared 85 rank-two character values with the bound. A compact nonphysical Clifford example records why initial susceptibility and quadratic fermion structure alone are insufficient; its growing one-particle norm and lack of BFSS color/singlet structure are explicit.
