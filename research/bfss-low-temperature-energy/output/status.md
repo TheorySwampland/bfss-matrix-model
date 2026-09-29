@@ -225,6 +225,14 @@ P_-(\beta)&:=\liminf_{m\downarrow0}\liminf_{N\to\infty}
 
 [混合根簇定理](../work/mixed-cluster-entropy.md)在一个互补的实际 singlet 类中计入了完整 boson 混合熵：各簇密度矩阵可任意非 Gaussian、簇内相关且支撑于 torus 固定子空间，但须与慢坐标和 fermion 独立；慢变量–fermion 密度仍可任意纠缠。在同一 \(W_N\le w_N=o(N^3)\) 预算下，先秩后质量的总熵密度至多为 \([16(2+\sqrt2)/189^{1/4}]u^{3/4}\)。证明通过加权路径删去至多 \(N+\sqrt{NW_N}=o(N^2)\) 条例外根，再用保留的正质量势和总矩界控制其 boson 熵，因此无需更强的对数预算。见 [独立复核](../work/mixed-cluster-review.md)。支撑于固定子空间强于密度矩阵仅与 torus 对易；任意自适应混合场、boson–fermion 相关态和完整谱仍不在定理范围内。
 
+[实际 Gibbs 相关定理](../work/gibbs-correlation-bound.md)另给出对所有有限能量 singlet 密度矩阵成立的 boson–fermion 互信息下界。令 \(u=\langle H\rangle/N^2\)、\(R=\langle\sum_I\operatorname{Tr}X_I^2\rangle/N\)、\(y=|\langle F\rangle|/N^2\)，则
+
+\[
+\frac{I(B:F)}{N^2}\ge\frac{\log17}{259200}\frac{y^2}{R}.
+\]
+
+证明结合完整色 Ward 恒等式、费米子 Casimir 和 \(\log\dim V_\lambda\ge(\log17)C_2(\lambda)/(144N)\)；熵论证保留不同色表示之间的相干。Bosonic 热迹定理还给出绝对常数 \(b>0\) 使 \(H_b\ge bN^2\)。因此 \(u<b\) 时，互信息密度至少为 \((\log17)m^2(b-u)^2/(518400u)\)。对充分小的每个固定正质量，已有真空上界与压力割线保证充分低温的**原 Gibbs 态**满足 \(I(B:F)\ge(\log17)m^2bN^2/1036800\)，对所有秩成立，见 [独立复核](../work/gibbs-correlation-review.md)。这里使用环境 boson–fermion 张量分解中的普通互信息；常数与温度门槛依赖质量，故尚不控制题面的固定温度去质量次序，也没有改进低能谱熵幂次。
+
 另一条独立构造给出了显式的质量范围：对 \(0<u\le e^{-2}\) 和 \(0<m<u/[512\log(1/u)]\)，
 
 \[
