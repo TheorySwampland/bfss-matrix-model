@@ -719,3 +719,27 @@ At slow scale \(R\), the fast support radius is \(R^{-1/4}\), larger than the Ga
 The same note records a short upper corollary already supported by the rank-two analysis. For any finite external gauge representation \(\mathcal R\), the combined-invariant SU(2) Dirichlet-ball trace obeys \(Z^{\mathcal R,D}_{2,m}(\beta;L)\le C_\beta\dim(\mathcal R_+)(1+L)^9\), uniformly in \(m\ge0\), radius, and representation. The external generators only change a retained unitary connection; the final heat bound does not depend on their Casimir. This controls an isolated charged two-particle cluster, not its cross interaction with other clusters.
 
 The root read the entire construction, charged corollary, and [written review](fixed-rank-cartesian-review.md). The tube geometry, componentwise derivative bounds, residual torus action, physical form domain, spectral coefficient, and external-representation heat argument all passed. A root request made the factor of two between raw complex entries and orthonormal real root coordinates explicit. Independent audits corrected three display omissions and then passed. These are fixed-rank lower bounds; only at \(N=2\) is a matching global upper bound available, and none of the new estimates is uniform in the prescribed rank-first limit.
+
+The general fixed-rank Cartan batch was committed as `6502a06`.
+
+### Boundary charge and physical screening
+
+[screening-control.md](screening-control.md) strengthens the actual Gibbs boundary estimate. For \(n=N-k\ge N/2\), its exact operator inequality is
+
+\[
+\int U(g)^*Q_B^2U(g)\,dg
+\le\frac{4k(k+1)}{N^2}Q_N^2+\frac{4k}{N}Q_N.
+\]
+
+The proof majorizes the boundary color projection by the compressed sum of a fundamental and an antifundamental rank-\(k\) projection. Squaring this compression retains a positive quantum remainder. The mixed Haar contractions require the explicit operator estimate \(\sum_jP_s^{L_i,R_j}\le1+(q-1)/N\) for maximally entangled pair projectors, proved through the norm of their block Gram operator. The resulting Gibbs second moment is \(O(k^2N^2)\). Boundary one-particle weights and the finite fermion occupation then imply \(\mathbb E\ell=O(kN)\) and \(\mathbb E\ell^2=O(k^2N^2)\) for the corner highest-weight tensor length. Abstract conjugate representations can be placed in that many distinguishable adjoint tensor factors; the fixed BFSS species and their interacting energy remain separate requirements.
+
+The note also analyzes one precise physical screening channel. On the corner orbit \(A(u)=\sqrt n(uu^*-1/n)\), couple a projective harmonic of highest weight \(h(\omega_1+\omega_{n-1})\) to its singlet partner in an off-diagonal complex vector \(z=rv\). The actual BFSS mixed quartic and angular kinetic terms are computed exactly. The Jacobi recurrence gives
+
+\[
+\langle|u^*v|^2\rangle
+=\frac12\left[1-\frac{(n-2)^2}{(2h+n-2)(2h+n)}\right].
+\]
+
+For \(h/n\to c>0\), this has a positive limit even though each separate angular marginal is uniform. Optimizing the sum of angular kinetic and mixed quartic energies over radius still leaves a lower cost of order \(n^{3/2}\); the auxiliary rotor cost for the same Casimir is only order \(n\). The calculation concerns the specified orbit angular channel and its pulled-back physical terms. It does not treat the orbit as a normalizable full BFSS state, establish Gibbs weight, or exclude other screening maps and correlated fermions.
+
+The root read the complete note and independently checked the compressed one-particle eigenvalues, all Haar pair counts, entangled-projector bound, charge-length tensor realization, cross-coordinate metric, Casimir and Jacobi factors, and radius optimization. The primary DLMF recurrence was opened and verified. Independent audits passed, including exact Beta-integral verification of five displayed angular means. This preserves a stronger quantitative input for recovery while identifying the correlation estimate that the natural vector screen lacks.
