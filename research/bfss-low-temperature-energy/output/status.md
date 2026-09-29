@@ -107,6 +107,19 @@ e^{987\beta(N^2-1)/\rho_0^2}
 
 [两块协变动能比较](../work/two-block-covariant-kinetic.md)另在真实局部 singlet 管上保留了内部动能的原系数。两块形算符只有混合块，且轨道法向联络为零；矩阵不等式 \((1-S_Y)^{-2}\ge\operatorname{diag}(1,-1/2)\) 结合完整 fermion Casimir，使轨道代价仅为 \(6d/r^2\)。水平 Jacobian 的 Laplacian 下界通过分部积分消去实漂移，实际二次型由 \(H_{\rm int}^{\nabla}+N_b/2+F_{\rm exc}\)、中心动能与质量势控制，损失 \(2(1+2\sqrt2)V_{\rm int}/r^3+500d/r^2\)。若快频率满足明确的对内可比条件，内部超对称曲率另给出 \(H_{\rm int}^{\nabla}\ge-36\sqrt2\,N_b/r^3-288d/r^2\)。见 [独立复核](../work/two-block-covariant-review.md)。这里保留的是协变内部 Hamiltonian，仍不能推导标准内部热迹乘积；证明的闭包范围是相对紧的基底子片。
 
+[两块标准内部比较](../work/two-block-canonical-connection.md)现进一步补齐该局部协变与标准内部 Hamiltonian 的差异。沿内部幅度的径向 Kato 标架，联络角动量通过快振子的湮灭算符完成平方；完整内部超荷整体比较保留 \(H_{{\rm int},m}^{\rm can}/4\)，另付快激发小份额和 \(O(d/r^2)\) 标量误差。中心距至少 \(R\)、内部幅度小于 \(M\le R/64\)、\(r=R-6M\ge8\)、法向幅度小于 \(r/32\) 时，[实际两块热迹定理](../work/two-block-canonical-heat.md)给出
+
+\[
+Z^D_{\Omega,N,m}(\beta)\le
+e^{802\beta d/r^2}\,
+\frac{256}{[2\sinh(\beta m/2)]^9}
+\left(\frac{1+e^{-\beta r/\sqrt2}}
+{1-e^{-\beta r/(4\sqrt2)}}\right)^{16n_1n_2}
+\prod_{s=1}^2 Z_{n_s,m}^{(N),{\rm all}}(\beta/4).
+\]
+
+右侧内部普通热迹保留全部带电态和环境耦合 \(1/N\)。两次 Golden–Thompson 比较使用互补变量的正热核对角及快变量偏迹，未假定 fermion 路径权重逐点为正。有限 Hermite 截断和基底穷尽完成无界中心域闭包，见 [联络复核](../work/two-block-canonical-connection-review.md)与[热迹复核](../work/two-block-canonical-heat-review.md)。所需间距与质量无关，也不再支付此前的 \(O(N^2M)\) 内部损失。该结果仍要求选定单射两块分支；普通内部迹与 singlet 迹的比较、三块以上的相容估计和全局覆盖仍未完成。
+
 [一般块水平代数](../work/block-horizontal-fermion.md)还给出任意块数的精确 Schur 度量与 Yukawa 修正：若正 coframe 为 \(R=(1+BB^*)^{-1/2}\)，则 \(\|F_R-F\|\le72Na_A|Y|^2/r^2\)，可用快振子吸收而不依赖最大快频率。该记录同时保留变量 coframe 与法向曲率的完整余项；三块以上的轨道法向导数含 bosonic 角动量，尚不能只以费米子电荷替代。其作用及限制已在同一复核中逐项核查。
 
 [碎片化块 Gibbs 定理](../work/fragmented-block-gibbs.md)现把有界内部热迹用于一族真实局部区域的排除。固定内部幅度 \(M\) 后，可选与质量、秩无关的足够大间距 \(r\) 和一个固定正块比例 \(\eta\)，使所有块秩均不超过 \(\eta N\) 的管具有严格压力缺口。对任何满足上述分支、单射及幅度条件的有限族，若标签数的对数为 \(O(N\log N)\)，则其固定普通 Hilbert–Schmidt 内领圈并集在实际 Gibbs 态中的概率为 \(O(\log^2N/N)\)，适用于充分小的每个固定正质量。距离截断允许管重叠，保留局部标签间相干，IMS 代价仅为 \(o(N^2)\)。删去这个闭并集后，实际 Dirichlet 补集与完整系统具有相同的秩压力上、下包络，见 [独立复核](../work/fragmented-block-gibbs-review.md)。该结论没有预先假定管族覆盖完整热态，也没有把补集等同于一个大块相；能量比较和全局覆盖仍需另证。
