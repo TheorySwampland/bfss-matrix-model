@@ -8,6 +8,8 @@ Subsequent work in [dilute-block.md](dilute-block.md) and [multi-block-entropy.m
 
 The independent [finite-compression route](planar-variational-route.md) now proves that the exact singlet pressure can be approximated by total-occupation cutoffs \(Q_N\le KN^2\), with error \(O_{m,I}((1+\log K)/K)\) uniformly in rank. It reduces continuum pressure existence to a rank comparison for these finite interacting singlet spaces. The cutoff rank limit is still open. The [Euclidean sign certificate](euclidean-sign.md) also rules out assuming pointwise positivity of the conventional holonomy integrand: an explicit \(N=5\) configuration has a nonreal ordinary fermion weight. This finite-rank fact proves no extensive phase penalty and does not exclude a different positive representation.
 
+The subsequent [cutoff rank comparison](cutoff-rank-comparison.md) supplies a full-sequence limit for the exact positive oscillator reference trace and the fermion-singlet entropy. Actual BFSS windows \(Q_N\le L_N=o(\sqrt N)\) also have a pressure limit, but a strict pressure gap proves that they miss the full trace. At occupation of order \(N^2\), explicit invariant states show exponentially large Gram corrections and exponential conditioning of the natural rank-restriction map, even with the physical Gaussian normalization. Those exceptional directions obstruct a uniform near-isometry shortcut; they do not determine their thermal weight or disprove the planar limit. The interacting extensive-window comparison remains open.
+
 ## Block scaling
 
 Let \(N=n+k\), with \(n,k\geq2\), and let \(x=n/N\), \(y=k/N\). In the fixed linear decomposition

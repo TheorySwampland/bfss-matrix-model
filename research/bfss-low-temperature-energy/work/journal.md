@@ -462,3 +462,30 @@ The [amplitude review](cluster-amplitude-review.md) proves two further operator 
 The root executed `uv run research/bfss-low-temperature-energy/work/check-cluster-amplitude.py`. All three tested partitions passed the exact curvature-trace comparison, with maximum relative residual below \(5.3\cdot10^{-16}\). The noncommuting frequency/curvature square-root bounds passed at masses zero and \(0.7\). All 315 projector derivatives agreed with centered differences within \(1.2\cdot10^{-10}\), including large relative centers; the amplitude-gradient bound also passed. These checks supplement the analytic proofs and independent reviews.
 
 The unresolved local branch has large internal amplitude. The spectral-gap partition alone does not remove it, and restoring internal coefficients does not turn the residual gauge representations into independent block singlets. The new estimates therefore provide an actual local trace theorem, not a global thermal mass-removal theorem.
+
+The local cluster batch was committed as `a794772`.
+
+### Reference entropy and rank comparison
+
+[cutoff-rank-comparison.md](cutoff-rank-comparison.md) proves full-sequence limits for the exact positive oscillator reference trace at every fixed fugacity \(0\le q<1\). Its circle-energy variational formula retains both negative logarithmic singularities, at equal and antipodal eigenangles. Continuous truncations give the upper bound; Jensen's inequality and Poisson smoothing give the lower bound and justify passage to arbitrary finite-energy measures. At \(q=0\), the exact fermion-singlet entropy has the limit
+
+\[
+s_F=\lim_NN^{-2}\log M_N,
+\qquad \frac74\le s_F\le8\log2-1.
+\]
+
+The upper bound improves the unrestricted entropy by one unit: the normalized fermion character is at most \(e^{-2(N^2-|\operatorname{Tr}U|^2)}\), and Haar trace moments imply a singlet projection factor at most \(eN^2e^{-N^2}\). Every reference occupation window \(L_N=o(N^2)\) has the same limiting entropy \(s_F\).
+
+For the actual Hamiltonian, exact normal ordering and a dimension-independent Fock tensor estimate prove
+
+\[
+\|P_LH_{N,m}P_L-dc_mP_L\|
+\le C_mN(L+4)^2,
+\qquad c_m=(45+9m^2)/4.
+\]
+
+Consequently windows \(L_N=o(\sqrt N)\) have the actual pressure limit \(s_F-\beta c_m\), locally uniformly in positive inverse temperature. A frequency-two Gaussian subspace with all \(M_N\) fermion singlets gives a strict gap below the full pressure of at least \(\beta(9/2+9m^2/8)\). This gap is not claimed for every subquadratic window. In particular, the reference entropy limit does not solve the extensive interacting cutoff problem.
+
+Two exact invariant-state calculations test rank comparisons at occupation of order \(N^2\). Radial trace states have exponentially large corrections to their fixed-degree planar Gram norm. A translation-invariant matching polynomial gives an exponentially costly minimum over every lift from rank \(n\) to rank \(N\), even in the physical Gaussian normalization; a radial direction at the same degree proves exponential conditioning of the surjective restriction map. A degree-dependent scalar normalization cannot remove that condition number. These are obstructions to uniform Hilbert-space comparisons, without a claim that the exceptional directions carry appreciable Gibbs weight.
+
+The root read the full source and [independent review](cutoff-rank-review.md), checked normalization and the reference endpoints, and restricted the concluding occupation requirement explicitly to the existing uniform Galerkin route. Separate independent audits covered the reference variational limit and Schur/restriction norms. No fixed-\(K\) interacting rank limit, pressure differentiability theorem, or thermal mass-removal estimate follows from these reference and small-window results.

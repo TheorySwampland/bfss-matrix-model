@@ -240,4 +240,6 @@ Conversely, if the pressure identification holds and \(e(1/\beta)\sim A\beta^{-1
 
 The estimates above establish boundedness and compactness, not uniqueness. Three concrete missing statements remain: a unique full-sequence pressure (or a direct energy argument), sufficient control of the scalar radius after the planar limit, and the \(\beta^{-9/5}\) pressure coefficient for the full singlet ensemble. None follows from finite-N confinement, perturbative planar counting, or the black-hole prediction alone.
 
+The subsequent [cutoff rank analysis](cutoff-rank-comparison.md) proves the full-sequence fermion-singlet entropy limit \(s_F=\lim_NN^{-2}\log M_N\), with \(7/4\le s_F\le8\log2-1\). For the actual BFSS compression to \(Q_N\le L_N=o(\sqrt N)\), its pressure tends locally uniformly to \(s_F-\beta(45+9m^2)/4\). Its gap below the full pressure has liminf at least \(\beta(9/2+9m^2/8)>0\). Thus these small windows have a unique limit but do not approximate the required pressure. Reference entropy also converges for every \(L_N=o(N^2)\); the displayed pressure-gap result is proved only in the smaller range. The extensive interacting cutoff in the uniform Galerkin route remains unresolved.
+
 The calculations in this note are direct deductions from the supplied Hamiltonian. They do not rely on an external assertion of a BFSS thermodynamic-limit theorem.
