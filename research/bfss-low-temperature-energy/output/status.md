@@ -198,6 +198,8 @@ P_-(\beta)&:=\liminf_{m\downarrow0}\liminf_{N\to\infty}
 
 [根簇熵定理](../work/root-cluster-entropy.md)进一步取消 Gaussian 假设，允许每个独立根簇内任意实、torus 不变纯态及根间纠缠。全部密度矩阵仍共用这个条件 boson 场，fermion 不依赖横向 boson。令 \(d_{\mathcal C}(a)\) 为色指标 \(a\) 在根簇 \(\mathcal C\) 中的度，\(W_N=\sum_{\mathcal C,a}d_{\mathcal C}(a)(d_{\mathcal C}(a)-1)\)。若预先规定 \(W_N\le w_N=o(N^3)\)，完整实际试探态的熵上界仍为 \(C_Su^{3/4}\)，其中 \(C_S=64/(3^{3/4}7^{1/4}\sqrt e)\)。不确定性控制每根协方差，torus 权重使跨簇四次路径与其余路径正交，无需 Wick 公式。更一般地，\(\limsup w_N/N^3\le w\) 时上界为 \(C_Su^{3/4}+8\log2\sqrt w\)，见 [独立复核](../work/root-cluster-review.md)。这些结论约束指定试探机制，仍不是完整 BFSS 谱熵上界。
 
+[混合根簇定理](../work/mixed-cluster-entropy.md)在一个互补的实际 singlet 类中计入了完整 boson 混合熵：各簇密度矩阵可任意非 Gaussian、簇内相关且支撑于 torus 固定子空间，但须与慢坐标和 fermion 独立；慢变量–fermion 密度仍可任意纠缠。在同一 \(W_N\le w_N=o(N^3)\) 预算下，先秩后质量的总熵密度至多为 \([16(2+\sqrt2)/189^{1/4}]u^{3/4}\)。证明通过加权路径删去至多 \(N+\sqrt{NW_N}=o(N^2)\) 条例外根，再用保留的正质量势和总矩界控制其 boson 熵，因此无需更强的对数预算。见 [独立复核](../work/mixed-cluster-review.md)。支撑于固定子空间强于密度矩阵仅与 torus 对易；任意自适应混合场、boson–fermion 相关态和完整谱仍不在定理范围内。
+
 另一条独立构造给出了显式的质量范围：对 \(0<u\le e^{-2}\) 和 \(0<m<u/[512\log(1/u)]\)，
 
 \[
