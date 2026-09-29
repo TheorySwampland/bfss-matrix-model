@@ -476,7 +476,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 完整序列的唯一性仍需独立解决。[径向核心定理](../work/radial-core-reduction.md)允许在每个固定质量下，直接比较一个实际空间球中的不同秩 singlet Gibbs 变分值，完整系统的压力、态和能量误差均已指数控制。另一条 [有限截断定理](../work/planar-variational-route.md#planar-consequence)则把任务放在 \(Q_N\le KN^2\) 的有限空间内，要求秩上、下包络差随 \(K\) 趋零。两种截断本身都不保证秩极限。[分块路线](../work/planar-existence.md)检查直接次可加论证的障碍；精确嵌入克服了所选低能试探态的 singlet 构造与界面控制问题，但尚不比较任意块的完整热迹。[谱计数路线](../work/spectral-route.md)将目标改写为累计态数估计，并明确其充分条件。
 
-物理恢复的下一步已有更明确界面：[分块子群态](../work/block-charge-recovery.md)控制了完整 Hamiltonian 与熵，但未满足完整 Gauss 约束；[固定 spectator 坐标](../work/fixed-spectator-tube.md)保证全局唯一性与正确 singlet 测度，新的 [管宽改进](../work/fixed-spectator-reach.md)已消除此前的直接尺度冲突。仍需构造与实际八方向法向核束相容的带电载体，控制基体积行列式、Jacobian 与联络导数，并估计完整相互作用。不能直接把各个独立结论相乘当作已完成的恢复。
+物理恢复的下一步已有更明确界面：[分块子群态](../work/block-charge-recovery.md)控制了完整 Hamiltonian 与熵，但未满足完整 Gauss 约束；[固定 spectator 坐标](../work/fixed-spectator-tube.md)保证全局唯一性与正确 singlet 测度，新的 [管宽改进](../work/fixed-spectator-reach.md)已消除此前的直接尺度冲突。[体积代价估计](../work/spectator-volume-control.md)进一步证明，基体积行列式的半密度代价至多为 \(5\operatorname{Tr}G^{-1}\)，法向 Jacobian 的垂直半密度代价至多为 \(72\mathcal R(D)\)，其中 \(\mathcal R(D)=2\operatorname{Tr}_{\mathbb C}G^{-1}+\operatorname{Tr}_{\mathfrak{su}(q)}\Gamma_B^{-1}\)。两项均为 \(O(n^2/\Lambda^2)\)，与 spectator 四次势兼容；见 [独立复核](../work/spectator-volume-control-review.md)。仍需构造与实际八方向法向核束相容的带电载体，控制水平 Jacobian、联络导数与完整相互作用。不能直接把各个独立结论相乘当作已完成的恢复。
 
 变分路线已建立任意小正能量密度下的指数态数下界，相关块构造已严格改善其系数。当前下界的幂次和常数均不能识别目标方程。新的试探族熵上界已包括完整慢变量熵、非 Gaussian 根分布和满足所述路径预算的簇内相关，但仍不是完整 BFSS 谱熵上界。[酉快模修正](../work/unitary-fast-correction.md)提供了超出独立 Gaussian 的冻结构造；下一步需在真实坐标拉回的超荷中保留内部慢变量、轨道与法向联络，核对共同分级展开，再估计对秩一致的完整余项。仅有负冻结二阶系数不说明实际低能计数有所改善。完整热态的混合响应与秩序列唯一性仍需独立推进。
 
