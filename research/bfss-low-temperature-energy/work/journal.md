@@ -165,3 +165,39 @@ It passed direct Clifford comparisons of the two vector constructions, covarianc
 The new pure state lowers the energy threshold to zero but supplies only one vector. The prior mixed states retain positive entropy density but still have a positive energy threshold. Constructing exponentially many controlled low-energy singlets, or bounding the full thermal ensemble by another route, remains necessary. Fixed-mass planar thermal uniqueness and every-temperature derivative control are also separate unresolved tasks.
 
 The objective remains active. This continuation established a new rank-uniform vacuum mass-removal theorem and is substantive progress. Full-sequence planar thermal uniqueness, finite thermal regulator removal, and the exact low-temperature coefficient are still neither proved nor refuted.
+
+## Continuation 3
+
+Date: 2026-09-29. The starting worktree was clean at `8cf53db`. The entry was read in full again and the canonical status checked against the current files. The preceding turn established and committed the rank-uniform vanishing vacuum bound and is classified as progress.
+
+### Fermion multiplicity
+
+The first completed route extends the smooth-frequency state by a globally smooth gauge-equivariant Bogoliubov unitary on a low-occupation fermion-singlet subspace. A rank-restriction argument for invariant alternating tensors shows that this subspace has exponential dimension at every positive occupation density: \(\liminf_N N^{-2}\log\dim\mathcal F_{s,F\le\delta N^2}\ge7\delta/16\) for \(0<\delta\le4\).
+
+The derivative estimate is substantive. Reality of the cutoff projector, the real decomposition \(\Lambda^2\operatorname{ad}=\operatorname{ad}\oplus W\), the single-species CAR/Jacobi identity, and the retained Pauli-depletion term yield
+
+\[
+\operatorname{Tr}\rho(\partial U_a)^*(\partial U_a)
+\le\left(1+\frac{2\langle F\rangle}{N^2-4}\right)g_F.
+\]
+
+No Gaussian four-point factorization of the projected density is assumed. The isometry preserves all orthogonal labels; positivity then converts its mean-energy bound into an actual spectral count. The resulting explicit theorem is
+
+\[
+\liminf_{N\to\infty}N^{-2}\log
+\operatorname{Tr}_{\rm singlet}\mathbf1_{[0,uN^2]}(H_{N,m})
+\ge\frac7{16384}\frac{u^{3/2}}{\log(1/u)},
+\quad0<u\le e^{-2},\quad0<m<\frac{u}{512\log(1/u)}.
+\]
+
+[smooth-multiplicity.md](smooth-multiplicity.md) contains the proof, and [fermion-dressing-review.md](fermion-dressing-review.md) independently verifies its representation, CAR, unitary derivative, and counting steps. The same note proves that varying only the invariant scalar envelope has at most \(\exp[O_{m,u}(N)]\) states below \(uN^2\), explaining why the fermion extension was necessary.
+
+The validation command
+
+```sh
+uv run research/bfss-low-temperature-energy/work/check-fermion-dressing.py
+```
+
+passes a direct spin-lift derivative calculation, exact CAR/Jacobi tests in \(SU(2)\) and \(SU(3)\), and actual small Fock-space singlet projectors. The largest displayed CAR residual is below \(1.1\times10^{-14}\), and the lift derivative discrepancy below \(3.3\times10^{-10}\). These finite checks corroborate the independently proved identities.
+
+The original objective remains active. This result proves positive exponential multiplicity at arbitrarily small energy density, but not the required sharp entropy law, full-sequence thermal convergence, or finite thermal regulator removal. A separated-block route and a thermal upper-bound audit are being completed independently in this continuation.
