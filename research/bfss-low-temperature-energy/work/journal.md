@@ -119,8 +119,49 @@ uv run research/bfss-low-temperature-energy/work/check-correlated.py
 
 Both pass. The new color fourth-moment error is below \(1.5\times10^{-14}\), covariance error below \(1.1\times10^{-15}\), and metric finite-difference discrepancy about \(2.1\times10^{-12}\). These checks concern finite algebra, not any BFSS thermodynamic limit.
 
-### Next construction
+### Vanishing vacuum bound
 
-A separate smooth-frequency trial is being investigated after the correlated-state batch: let transverse boson frequencies depend on \(\sqrt{\operatorname{ad}_{X_1}^2+a^2}\), with a matching smooth pure fermion covariance and a broad Gaussian envelope for \(X_1\). A fixed positive smoothing parameter removes eigenvalue-collision singularities. The proposed reduction is to inverse-gap row sums of a Gaussian matrix; its full energy identity and constants require independent review before any vanishing-mass conclusion is recorded.
+The correlated-state batch was committed as `618bb6c`. A subsequent construction in this same continuation resolves the previously missing vanishing vacuum upper bound. The new normalized singlet state uses transverse frequency \(\Omega_X=(D_X^2+a^2)^{1/2}\), where \(D_X\) is the Hermitian adjoint generator, and matching pure fermion covariance \(iJ\otimes a\Omega_X^{-1}-\Gamma^1\otimes D_X\Omega_X^{-1}\). Its distinguished matrix has an unchanged broad Gaussian marginal. The complete energy, including eigenvector derivatives and every quartic term, is exactly
 
-The objective remains active. Full-sequence planar thermal uniqueness, finite thermal regulator removal, and the exact low-temperature coefficient are still unresolved.
+\[
+\frac{N^2-1}{4}(L^{-2}+m^2L^2)
++2(a^2+m^2)\mathbb E_L\operatorname{Tr}_{\rm ad}\Omega_X^{-1}
++\frac8N\mathbb E_L\left[\sum_i\left(\sum_j
+\frac1{\sqrt{(\lambda_i-\lambda_j)^2+a^2}}\right)^2-\frac N{a^2}\right].
+\]
+
+[smooth-frequency-trial.md](smooth-frequency-trial.md) gives the exact state and algebra. [inverse-gap-bound.md](inverse-gap-bound.md) controls its Gaussian averages both at finite rank and by full-sequence semicircle limits. The finite-rank proof uses the Hermite Mehler formula, the positive GUE correlation determinant, and separate repeated-index contributions; it assumes no minimum eigenvalue spacing. The dangerous all-equal triple term cancels the exact subtraction in the energy.
+
+The resulting theorem in [smooth-frequency-bound.md](smooth-frequency-bound.md) is
+
+\[
+0\le\sup_{N\ge2}\frac{\inf\sigma(H_{N,m}|_{\rm singlet})}{N^2}
+\le96m^{2/5}\log(1/m)\longrightarrow0,
+\qquad 0<m\le e^{-1}.
+\]
+
+There is also the sharper ordered estimate
+
+\[
+\limsup_{m\downarrow0}
+\frac{\limsup_{N\to\infty}N^{-2}\inf\sigma(H_{N,m}|_{\rm singlet})}
+{m\log(1/m)}\le\frac6\pi.
+\]
+
+The coefficient is a variational upper bound, not an actual asymptotic equality. The theorem proves no fixed-positive-mass ground-energy sequence limit. For the pressure it supplies only the lower estimate \(\liminf_{m\downarrow0}\inf_{N\ge2}p_{N,m}(\beta)\ge0\) at each fixed \(\beta>0\).
+
+Two independent review records separate the exact algebra from the limits: [smooth-frequency-algebra-review.md](smooth-frequency-algebra-review.md) constructs a second global BCS representative and verifies its gauge covariance, form domain, metric, and Wick contractions; [smooth-frequency-review.md](smooth-frequency-review.md) checks the Gaussian normalization, finite-rank cancellation, parameter order, mass rates, and thermal scope. A parallel subreview checks the random-matrix estimate again.
+
+The additional reproducible check is
+
+```sh
+uv run research/bfss-low-temperature-energy/work/check-smooth-frequency.py
+```
+
+It passed direct Clifford comparisons of the two vector constructions, covariance and Yukawa checks, a combined boson–fermion metric check, and complete color/Wick contractions for \(N=2,3,4\). The covariance discrepancy was below \(3.2\times10^{-15}\); the combined metric finite-difference discrepancy was below \(2.3\times10^{-11}\). The limiting theorem rests on the reviewed inequalities, not this finite computation.
+
+### Remaining objective
+
+The new pure state lowers the energy threshold to zero but supplies only one vector. The prior mixed states retain positive entropy density but still have a positive energy threshold. Constructing exponentially many controlled low-energy singlets, or bounding the full thermal ensemble by another route, remains necessary. Fixed-mass planar thermal uniqueness and every-temperature derivative control are also separate unresolved tasks.
+
+The objective remains active. This continuation established a new rank-uniform vacuum mass-removal theorem and is substantive progress. Full-sequence planar thermal uniqueness, finite thermal regulator removal, and the exact low-temperature coefficient are still neither proved nor refuted.

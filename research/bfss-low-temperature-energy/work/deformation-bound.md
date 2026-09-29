@@ -2,6 +2,8 @@
 
 Status: an exact trial-state reduction, together with a concrete obstruction to obtaining a rank-uniform vanishing bound from the BMN energy and virial identities alone. No rank-uniform upper bound \(E_0(N,m)/N^2\leq C m^a\), \(a>0\), is established here. This is not a counterexample to the [target claim](../input/problem.md).
 
+Subsequently, the independent [smooth-frequency trial](smooth-frequency-bound.md) proves a vanishing scalar-regulated vacuum bound without resolving the BMN radius condition below. The present note records the remaining limitation of this particular deformation route.
+
 The notation \(H_N=T+V+F\geq0\), \(Q_\alpha\), and \(\sum_\alpha Q_\alpha^2=16H_N\) is fixed by the [operator audit](operator-audit.md). Put \(d=N^2-1\), \(r_3^2=\sum_{i=1}^3\operatorname{Tr}X_i^2\), \(r_6^2=\sum_{a=4}^9\operatorname{Tr}X_a^2\), and \(r^2=r_3^2+r_6^2\). The scalar regulator is \(m^2W\), where \(W=Nr^2/2\).
 
 ## Exact trial identity

@@ -1,6 +1,6 @@
 # Regulated vacuum floor
 
-Status: a direct lower bound for the exact scalar-regulated Hamiltonian, uniform in the matrix rank. It strengthens the strictly positive finite-rank ground-energy statement in [the operator audit](operator-audit.md). It does not establish the vanishing upper bound on the planar vacuum energy that would be useful for the main problem. The [independent review](vacuum-review.md) verifies this result and the separate BMN variational reduction.
+Status: a direct lower bound for the exact scalar-regulated Hamiltonian, uniform in the matrix rank. It strengthens the strictly positive finite-rank ground-energy statement in [the operator audit](operator-audit.md). The [independent review](vacuum-review.md) verifies this result and the separate BMN variational reduction. A subsequent [smooth-frequency construction](smooth-frequency-bound.md) supplies a vanishing upper bound, uniformly in rank; the present note remains the complementary positive-mass lower bound.
 
 ## Weighted supercharge
 
@@ -77,7 +77,7 @@ c_*\left(1-\frac1{N^2}\right)m^2.
 
 In particular, the regulator produces an extensive positive vacuum floor at each fixed positive mass, rather than merely a finite-rank positive eigenvalue that might vanish per \(N^2\). Any existing planar thermal or ground-energy limit inherits this floor. The proof does not assume the existence of either limit.
 
-The upper bound currently available from the Gaussian trial state is still only
+The original Gaussian trial-state upper bound was
 
 \[
 \frac{E_0(N,m)}{N^2}
@@ -85,7 +85,7 @@ The upper bound currently available from the Gaussian trial state is still only
 \left(\frac{27}{4}+\frac{9m^2}{8}\right).
 \]
 
-It does not tend to zero with \(m\). The interval between this upper bound and (6) leaves the planar mass-removal issue unresolved.
+It does not tend to zero with \(m\). This limitation is now overcome for the ground energy by [smooth-frequency-bound.md](smooth-frequency-bound.md), which proves \(\sup_N E_0(N,m)/N^2\to0\) and a sharper planar upper envelope \((6/\pi+o(1))m\log(1/m)\). The thermal mass-removal problem remains unresolved.
 
 ## Small-mass optimization
 
