@@ -161,7 +161,28 @@ Z_{\Omega,N,m}^{D,{\rm singlet}}(\beta)
 w_{\lambda^*}(\beta r/16).
 \]
 
-\(Z_\lambda\) 是标准内部 Hamiltonian 在表示 \(\lambda\) 的 multiplicity 空间中的 Dirichlet 热迹，不含 \(\dim V_\lambda\)；\(w_\mu(s)=\sum_jm_{\mu,j}e^{-sj}\) 是参考快激发的表示重数生成函数。零次项恰为两个内部 singlet 迹的乘积，但二次项已包含 \(256(1\oplus{\rm adj}_{n_1})\otimes(1\oplus{\rm adj}_{n_2})\)。最高权与 Casimir 给出显式激发惩罚及额外维数分母。热核证明只使用残余投影后正算符的内部对角核；非局域投影不被替换为逐点纤维投影。随中心移动的 Hermite 截断保留完整 Galerkin 二次型及正的法向导数平方，再取闭包。见 [完整复核](../work/two-block-gauss-heat-review.md)及各输入的独立复核。局部残余 Gauss 问题由此闭合，但带电 multiplicity 迹尚未以 singlet 迹对秩一致地控制，故未得到闭合的 singlet 递推。
+\(Z_\lambda\) 是标准内部 Hamiltonian 在表示 \(\lambda\) 的 multiplicity 空间中的 Dirichlet 热迹，不含 \(\dim V_\lambda\)；\(w_\mu(s)=\sum_jm_{\mu,j}e^{-sj}\) 是参考快激发的表示重数生成函数。零次项恰为两个内部 singlet 迹的乘积，但二次项已包含 \(256(1\oplus{\rm adj}_{n_1})\otimes(1\oplus{\rm adj}_{n_2})\)。最高权与 Casimir 给出显式激发惩罚及额外维数分母。热核证明只使用残余投影后正算符的内部对角核；非局域投影不被替换为逐点纤维投影。随中心移动的 Hermite 截断保留完整 Galerkin 二次型及正的法向导数平方，再取闭包。见 [完整复核](../work/two-block-gauss-heat-review.md)及各输入的独立复核。
+
+新的 [有界带电迹比较](../work/bounded-charge-singlet.md)已在 gauge 与反演不变的内部 Dirichlet 区域 \(\max_I\|A_I\|_{\rm op}<M\) 上证明
+
+\[
+\frac{Z_\lambda(u)}{\dim V_\lambda}
+\le e^{72uM(n^2-1)}Z_{\rm singlet}(u).
+\]
+
+证明使用去 Yukawa 参考算符的非负完整 fermion 特征标、标量核正性及反演对称；不假定相互作用 fermion 路径权重为正。因此上述两块区域的实际 singlet 热迹可由两个内部 singlet 迹乘积控制，新增因子为 \(e^{9\beta M d_{\rm int}}\)，并保留完整快迹 \(\coth(\beta r/32)^{16n_1n_2}\)。见 [复核](../work/bounded-charge-singlet-review.md)。这闭合了有界局部的内部 singlet 比较，但重新付出 \(O(MN^2)\) 标量代价，尚无适用于无界内部幅度的质量一致递推。
+
+[伴随 CAR 比较](../work/adjoint-car-comparison.md)还给出实际 multiplicity 热迹的反向界 \(Z_{\rm adj}(u)\ge e^{-18uM}Z_{\rm singlet}(u)/16\)。十六个 Majorana 交织映射组成精确等距嵌入，压缩 Hamiltonian 恰为 \(H_{\rm singlet}-F/[4(n^2-1)]\)。相反方向的全部常数 fermion 收缩有共同非零核，不能用此法获得带电上界；见 [复核](../work/adjoint-car-comparison-review.md)。
+
+[平衡快模特征标](../work/balanced-fast-character.md)进一步精确计算参考 Fock 空间的稳定 singlet 因子。令 \(q=e^{-s}\)，则
+
+\[
+\frac{w_\lambda(q)}{\dim V_\lambda}\le w_0(q)
+\le G(q):=\prod_{\substack{j\ge1\\j\ {\rm odd}}}(1-256q^{2j})^{-1},
+\qquad q<1/16.
+\]
+
+两个块秩的上确界恰为 \(G(q)\)；当 \(1/16\le q<1\) 时该上确界无穷大。相对中心中性、块根格表示上的 \(\sum_\lambda w_\lambda(e^{-s})/\dim V_\lambda\) 也有严格阈值 \(s>\log16\) 的秩一致有限上界。证明使用有限阶对称群角色正交与完整平衡角色的模平方，见 [复核](../work/balanced-fast-character-review.md)。这些维数归一化估计不能直接替换实际 \(\sum_\lambda Z_\lambda w_{\lambda^*}\) 中的内部迹；仅用前述有界比较仍产生完整未投影快因子。
 
 [一般块水平代数](../work/block-horizontal-fermion.md)还给出任意块数的精确 Schur 度量与 Yukawa 修正：若正 coframe 为 \(R=(1+BB^*)^{-1/2}\)，则 \(\|F_R-F\|\le72Na_A|Y|^2/r^2\)，可用快振子吸收而不依赖最大快频率。该记录同时保留变量 coframe 与法向曲率的完整余项；三块以上的轨道法向导数含 bosonic 角动量，尚不能只以费米子电荷替代。其作用及限制已在同一复核中逐项核查。
 
