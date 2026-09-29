@@ -405,7 +405,7 @@ This has the required planar scaling after the four Gaussian integrations by par
 \]
 
 The full derivation and [independent review](quartic-transport-review.md) establish all normalizations and constants. Writing
-\(C_{m,\omega}=30(1+e)+18m^2/\omega^2+2\cdot10^8/\omega^3\), the [total-energy consequence](normalized-quartic-control.md#strict-energy-improvement) is
+\(C_{m,\omega}=30(1+e)+18m^2/\omega^2+2\cdot10^8/\omega^3\), the [total-energy consequence](normalized-quartic-control.md#strict-pure-state-improvement) is
 
 \[
 \langle H_{N,m}\rangle_\tau

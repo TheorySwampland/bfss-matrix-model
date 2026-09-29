@@ -458,3 +458,74 @@ There is a useful limit on optimizing this particular certified tradeoff. Hölde
 \]
 
 with equality for equal nonzero fractions. Thus merely choosing unequal Gaussian blocks cannot improve the exponent relating the proved entropy rate \((7/4)\sum_i f_i^2\) to the controlling energy bound \((27/4)\sum_i f_i^{7/3}\). Equation (35) is an upper bound only on this pair of variational estimates; it is not an upper bound on the actual spectral entropy or on the actual block-singlet multiplicity.
+
+## Exact fermion entropy corollary
+
+The [reference entropy limit](cutoff-rank-comparison.md#reference-entropy) now proves that \(s_F=\lim_{n\to\infty}n^{-2}\log M_n\) exists finitely. For every fixed finite partition used above, each \(n_i\to\infty\), so the exact preserved multiplicity (13) satisfies
+
+\[
+\lim_{N\to\infty}\frac{\log\mathscr M_N}{N^2}
+=\lim_{N\to\infty}\sum_i\left(\frac{n_i}{N}\right)^2
+\frac{\log M_{n_i}}{n_i^2}
+=s_F\sum_i f_i^2.
+\tag{36}
+\]
+
+The uniform energy estimate (30) holds for every retained fermion label. The same min-max and heat-trace argument therefore strengthens (2)–(3) to
+
+\[
+\boxed{\begin{aligned}
+s_-(u)&\ge s_F\sum_i f_i^2
+&&\text{if }u>\frac{27}{4}\sum_i f_i^{7/3},\\
+P_-(\beta)&\ge
+\sup_{K,\,f_i>0,\,\sum_i f_i=1}
+\left[s_F\sum_i f_i^2-\frac{27\beta}{4}\sum_i f_i^{7/3}\right].
+\end{aligned}}
+\tag{37}
+\]
+
+For equal fractions, the entropy and energy bounds are \(s_F/K\) and \(27/(4K^{4/3})\). Taking \(K=\lfloor(27/(4u))^{3/4}\rfloor+1\) retains the strict energy inequality. For pressure, take \(K=\max\{1,\lceil(9\beta/s_F)^3\rceil\}\); then \((27\beta/4)K^{-1/3}\le3s_F/4\), so the pressure trial is at least \(s_F/(4K)\). Since each chosen integer is at most one plus the corresponding real quantity,
+
+\[
+\boxed{\quad
+s_-(u)\ge\frac{s_F}{1+(27/(4u))^{3/4}},
+\qquad
+P_-(\beta)\ge\frac{s_F}{4[1+(9\beta/s_F)^3]},
+\quad u,\beta>0.
+\quad}
+\tag{38}
+\]
+
+In particular,
+
+\[
+\liminf_{u\downarrow0}\frac{s_-(u)}{u^{3/4}}
+\ge s_F\left(\frac4{27}\right)^{3/4},
+\qquad
+\liminf_{\beta\to\infty}\beta^3P_-(\beta)
+\ge\frac{s_F^4}{2916}.
+\tag{39}
+\]
+
+A stronger explicit coefficient than \(7/4\) is available without identifying the reference maximizer. With probability circle measure, the normalized density
+
+\[
+\rho_9(\theta)=\frac{|1+e^{i\theta}|^{18}}{\binom{18}{9}}
+\]
+
+has Fourier coefficients \(a_k=\binom{18}{9-k}/\binom{18}{9}\) for \(1\le k\le9\), and zero coefficients at higher positive degrees. The zero-fugacity reference kernel has cosine coefficients \(7/k\) for odd \(k\) and \(-9/k\) for even \(k\). Its finite energy therefore gives
+
+\[
+\boxed{\quad
+s_F\ge C_9:=\sum_{k=1}^9
+\frac{7\mathbf1_{k\,\mathrm{odd}}-9\mathbf1_{k\,\mathrm{even}}}{k}
+\left(\frac{\binom{18}{9-k}}{\binom{18}{9}}\right)^2
+=\frac{13149642707}{3273098400}
+=4.017490799237811\ldots.
+\quad}
+\tag{40}
+\]
+
+The Fourier coefficients follow from the binomial convolution identity, and the displayed rational sum was independently checked with exact arithmetic. This is one chosen density, not a claim that it maximizes the reference functional. The same partition argument proves (37)–(39) with \(s_F\) replaced by \(C_9\), giving fully explicit strengthened lower bounds; all earlier bounds remain valid.
+
+In this corollary \(K\) and all fractions remain fixed during \(N\to\infty\), followed by \(m\downarrow0\). Choosing \(K\) for each fixed \(u\) or \(\beta\) does not interchange these limits or require a count uniform in a growing number of blocks. The improvement changes the certified entropy coefficient, while the energy construction and exponents remain the same. It supplies no full-sequence thermal limit, sharp equation of state, or upper bound on the actual spectral entropy.

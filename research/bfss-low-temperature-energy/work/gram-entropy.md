@@ -153,6 +153,8 @@ Combining this with the established singlet count gives
 
 This is strictly positive whenever \(\tau^2<7\omega/240\), with \(\tau\) fixed independently of \(N\). The scalar regulator does not appear in this entropy bound.
 
+The subsequent [exact reference entropy](cutoff-rank-comparison.md#explicit-entropy-witness) strengthens the coefficient in (7). Since \(N^{-2}\log M_N\to s_F\), equation (6) gives \(\liminf_N S(\rho_\tau)/N^2\ge s_F-60\tau^2/\omega\), and \(s_F\ge C_9=13149642707/3273098400\). Thus the sufficient entropy range improves to \(\tau^2<C_9\omega/60\). This change alone gives no additional control of the energy or its small-energy scale; those estimates retain their separate parameter restrictions.
+
 There is also a simpler bound independent of (1) and (3). The global estimate \(\|F(x)\|\le\sqrt{32Nd}\,|x|\), together with Gaussian concentration for the radius, gives
 
 \[

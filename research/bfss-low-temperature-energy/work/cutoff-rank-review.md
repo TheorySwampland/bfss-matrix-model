@@ -26,10 +26,12 @@ gives an integrable common bound on the negative parts as $a\uparrow1$. Finite e
 At $q=0$, the density $1+\cos\theta$ gives $7/4$. For the upper bound, the normalized fermion character is bounded by $e^{-2(N^2-X)}$, where $X=|\operatorname{Tr}U|^2$. The Schur--Weyl inequality $\mathbb E X^j\le j!$ holds for every integer $j$, not merely stable degrees. With $a=1-N^{-2}$ this gives exactly $eN^2e^{-N^2}$. Thus the finite limit and bounds
 
 \[
-\frac74\le s_F\le8\log2-1
+C_9\le s_F\le8\log2-1
 \]
 
 are established. Pointwise positivity of the fermion character also validates (12). Its bosonic binomial factor has logarithm $o(N^2)$ for every $L_N=o(N^2)$, proving the reference occupation-count limit (13). This remains an entropy statement, not an interacting pressure limit at all such cutoffs.
+
+The subsequent explicit witness (8a)–(8b) strengthens the original $7/4$ lower bound to $C_9=13149642707/3273098400$. Its Fourier coefficients follow directly from the binomial identity, and the kernel coefficients are $7/k$ for odd $k$ and $-9/k$ for even $k$. An independent exact-rational calculation reproduced the nine-mode sum. Nonnegativity, normalization, finite energy, and applicability of the existing Poisson approximation all check. This verifies a chosen witness and makes no maximizer claim. The exact-label multi-block corollary was also independently checked, including the integer optimization and order of limits.
 
 ## Actual small-window Hamiltonian
 

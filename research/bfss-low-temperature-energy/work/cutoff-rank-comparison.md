@@ -19,7 +19,10 @@ The following finite limit exists:
 \[
 s_F:=\lim_{N\to\infty}\frac{\log M_N}{N^2},
 \qquad
-\frac74\le s_F\le8\log2-1.
+C_9\le s_F\le8\log2-1,
+\qquad
+C_9:=\frac{13149642707}{3273098400}
+=4.0174907992378\ldots.
 \tag{1}
 \]
 
@@ -150,6 +153,30 @@ The identity
 controls the negative parts uniformly for \(a\) bounded away from zero. Finite \(\mathcal E_q(\mu)\) forces both singular negative parts to be separately integrable, because all other contributions are bounded above. Dominated convergence therefore applies as \(r\uparrow1\); the \(q\)-dependent term converges by continuity. Equations (7) and (8) prove (6). Uniform circle measure has energy zero, while the kernel is bounded above, so the maximum is finite.
 
 At \(q=0\), (6) proves existence of \(s_F\). The lower bound \(s_F\ge7/4\) follows by inserting the density \(1+\cos\theta\), as in the previous finite-rank singlet-count estimate.
+
+### Explicit entropy witness
+
+A higher-degree positive density improves that lower bound. For every integer \(p\ge1\), set
+
+\[
+\rho_p(\theta)=\frac{|1+e^{i\theta}|^{2p}}{\binom{2p}{p}},
+\qquad
+\widehat\rho_p(k)=\frac{\binom{2p}{p-k}}{\binom{2p}{p}}
+\quad(0\le k\le p),
+\qquad \widehat\rho_p(k)=0\quad(k>p).
+\tag{8a}
+\]
+
+The binomial identity for \((1+z)^p(1+z^{-1})^p\) proves these coefficients and \(\int\rho_p\,d\lambda=1\). The density is smooth and nonnegative and has finite logarithmic energy. Its zero at the antipodal point is allowed in (6), or can be handled by the Poisson approximation above. The Fourier coefficients of \(K_0\) are \(7/k\) for odd cosine modes and \(-9/k\) for even cosine modes. Abel smoothing of the logarithmic kernels, followed by their finite pairing with (8a), therefore gives
+
+\[
+s_F\ge\mathcal E_0(\rho_p\lambda)
+=\sum_{k=1}^p\frac{8(-1)^{k+1}-1}{k}
+\left[\frac{\binom{2p}{p-k}}{\binom{2p}{p}}\right]^2.
+\tag{8b}
+\]
+
+At \(p=2\), this is \(215/72\). The choice \(p=9\) yields exactly \(C_9\) in (1). This is a specific explicit witness, not a claim that it maximizes the circle variational problem. Its rational value was checked independently with exact arithmetic. Since the [multi-block isometry](multi-block-entropy.md#exact-fermion-entropy-corollary) retains every fermion-singlet label, \(s_F\), and hence the explicit \(C_9\), can replace \(7/4\) in the corresponding block entropy bounds.
 
 ### Projection cost
 

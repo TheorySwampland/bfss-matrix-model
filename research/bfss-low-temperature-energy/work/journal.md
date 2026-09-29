@@ -515,8 +515,31 @@ The witness is a compactly supported singlet tube along large \(X_2\), with \(X_
 
 The exact coordinate calculation tracks the induced rotation of the long \(X_2\) direction, the tube Jacobian, and the physical fast derivative. Uniform weighted Sobolev convergence, including the fermion factor, controls the leading energy rather than relying on pointwise convergence. The root read the complete proof and reviewed its scope. Independent coordinate and analytic audits passed after correcting an initial auxiliary-oscillator energy identification; the final proof uses the correct auxiliary upper comparison. Other valley-dependent unitaries and direct relative heat or spectral estimates remain open.
 
+The infrared and dressed-comparison batch was committed as `14f4d74`. The integration audit also corrected two stale descriptions of the local cluster gap: mass-dependent global bounds already exist, and the remaining cluster task is the large-amplitude complement and full coverage, not the now-proved bounded-amplitude local trace.
+
+### Explicit entropy improvement
+
+Combining the newly proved reference entropy limit with the exact-label multi-block isometry gives a further improvement. The product of internal multiplicities has exact entropy rate \(s_F\sum_i f_i^2\), so the former coefficient \(7/4\) can be replaced by \(s_F\) without any change to the uniform energy estimate or limit order. The [new corollary](multi-block-entropy.md#exact-fermion-entropy-corollary) proves
+
+\[
+s_-(u)\ge\frac{s_F}{1+(27/(4u))^{3/4}},
+\qquad
+P_-(\beta)\ge\frac{s_F}{4[1+(9\beta/s_F)^3]}.
+\]
+
+The root then tested the explicit positive circle densities \(\rho_p=|1+e^{i\theta}|^{2p}/\binom{2p}{p}\). Their Fourier coefficients are finite binomial ratios. The zero-fugacity kernel has cosine coefficients \(7/k\) for odd modes and \(-9/k\) for even modes, so each density has an exact rational variational energy. The degree-two witness already gives \(215/72\). A short `uv run python` exact-`Fraction` calculation over integer degrees one through forty selected degree nine as a useful witness; no optimization theorem is inferred from that finite search. Its independently recomputed value is
+
+\[
+s_F\ge C_9=\frac{13149642707}{3273098400}
+=4.017490799237811\ldots,
+\]
+
+which strictly improves \(7/4\). The binomial identity and finite Fourier pairing give the analytic proof in [cutoff-rank-comparison.md](cutoff-rank-comparison.md#explicit-entropy-witness). An independent check verified normalization, finite energy despite the density's zero, the exact rational sum, and both integer optimizations in the multi-block consequence. Replacing \(s_F\) by \(C_9\) makes the improved lower bounds completely explicit. The entropy and pressure exponents remain \(3/4\) and \(-3\); no target asymptotic is established.
+
 ### Continuation outcome
 
 This continuation is **progress**. It closes the normalized full-tilt quartic-energy gap, proves an actual local Dirichlet trace bound and complementary amplitude estimates, establishes the reference entropy limit and an actual small-window pressure gap, and proves fixed-rank infrared counts at every positive threshold together with a specific dressed-comparison obstruction. Analytic claims underwent independent review; the finite-matrix cluster verification passed. The canonical status distinguishes each theorem from the still-uncontrolled thermal problem.
+
+Final validation covered all 64 Markdown files, 484 local file links, 82 heading links, paired math delimiters, control characters, and whitespace. It found one outdated anchor in the quartic cross-reference, which was corrected to the final section title. The explicit \(C_9\) coefficient was also checked again exactly, and its consequences were propagated to the multi-block and mixed-state entropy summaries.
 
 The goal remains active. Neither full-sequence thermal energy convergence, finite ordered thermal mass removal, the required \(14/5\) coefficient, nor a rigorous disproof of the complete proposition has been obtained. The main remaining estimates concern the interacting extensive cutoff's rank comparison, the large-internal-amplitude complement or a direct relative-count bound, and sufficiently precise low-energy entropy.

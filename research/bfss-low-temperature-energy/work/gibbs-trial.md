@@ -4,7 +4,7 @@ This note constructs an exact singlet oscillator Gibbs family with all fermions 
 
 The [entry](../ENTRY.md), [complete problem](../input/problem.md), and [planar comparison](planar-existence.md) were read. No change of ensemble, vacuum-energy subtraction, or reversal of limits is made. Write \(d=N^2-1\), and use \(V_F\) for the Yukawa term with precisely the normalization in the problem.
 
-The subsequent [reference entropy theorem](cutoff-rank-comparison.md#reference-entropy) proves a full-sequence variational limit for the positive character integral at every fixed \(0\le q<1\) with all fermion fugacities equal to one. In particular, \(s_F=\lim_NN^{-2}\log M_N\) exists and lies in \([7/4,8\log2-1]\), where \(M_N\) is the exact fermion-singlet multiplicity used below. This sharpens the entropy information without proving an interacting thermal pressure limit.
+The subsequent [reference entropy theorem](cutoff-rank-comparison.md#reference-entropy) proves a full-sequence variational limit for the positive character integral at every fixed \(0\le q<1\) with all fermion fugacities equal to one. In particular, \(s_F=\lim_NN^{-2}\log M_N\) exists and satisfies \(C_9\le s_F\le8\log2-1\), where \(C_9=13149642707/3273098400=4.017490799\ldots\) and \(M_N\) is the exact fermion-singlet multiplicity used below. The explicit lower coefficient comes from a positive degree-nine circle density. This sharpens the entropy information without proving an interacting thermal pressure limit.
 
 ## Exact projection
 
