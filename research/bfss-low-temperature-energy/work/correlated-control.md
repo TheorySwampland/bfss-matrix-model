@@ -375,3 +375,24 @@ In view of (12), (19), and (26), the sole remaining estimate sufficient for a to
 \]
 
 on a common interval. It does not follow from (6) or (10). The elementary commutator bound controls \(V_B\) by a constant times \(Nr^4\), and (10) then gives only order \(N^3\), losing a power of \(N\). The counterexample (22) prevents a global spatial-convexity shortcut. An estimate resolving the integrated angular dependence of the quartic potential remains necessary for the full trial family.
+
+The [quartic insertion theorem](quartic-tilt-bound.md), which passed an [independent review](quartic-tilt-review.md), gives a sharper reduction. Wick ordering and (11) yield
+
+\[
+\begin{aligned}
+:V_B:&=V_B-\frac{4N}{\omega}r^2+\frac{9d}{\omega^2},\\
+\mathbb E_{\nu_\tau}V_B
+&=\frac{9d}{\omega^2}
++\frac{2\tau}{\omega^2}L'(\tau)
++\mathbb E_{\nu_\tau}:V_B:.
+\end{aligned}
+\]
+
+The middle correction is already \(O(d\tau^2)\). For every bounded fermion operator \(M\), the theorem bounds \(C_c(M)=\sum_{a,b}f^{abc}B_{Ia}MB_{Jb}\) by
+
+\[
+\left\|\sum_c C_c(M)^*C_c(M)\right\|
+\le4N[10(N-1)]^4\|M\|^2.
+\]
+
+This has the required planar scaling after the four Gaussian integrations by parts in the Wick remainder. It still leaves the normalization issue: the Duhamel factors interleaved between the insertions are exponentials of \(F(x)\), and their operator norms are not controlled relative to \(Z_\tau\). The initial vacuum projection, like the full fermion-singlet projection in the mixed state, need not commute with those factors. Thus the reviewed insertion bound does not establish (27), and no normalized full-tilt quartic-energy bound is claimed.

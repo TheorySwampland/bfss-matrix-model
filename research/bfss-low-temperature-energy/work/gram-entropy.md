@@ -357,3 +357,12 @@ The entropy density in this example is at least \(7/4-(10/3)\tau^2\). In (20), t
 ## Remaining energy issue
 
 For the full nine-matrix tilt, the quartic potential requires more than the radius estimate (10): its direct pointwise bound by a constant times \(Nr^4\) has the wrong large-\(N\) scaling. Using an exponential numerator bound from (4), then dividing only by \(Z_\tau\ge M_N\), leaves an unwanted factor \(\exp(c\tau^2N^2)\). Thus the entropy, Yukawa term, regulator, and kinetic term have planar bounds at a fixed full tilt, but the quartic term still prevents a complete energy estimate for that state. The single-matrix specialization avoids this quartic issue through (18), while retaining the negative Yukawa term explicitly in (19).
+
+The subsequent [quartic insertion theorem](quartic-tilt-bound.md#bilinear-insertion), confirmed by an [independent review](quartic-tilt-review.md), resolves a color-scaling issue before normalization. For every bounded fermion operator \(M\), define \(C_c(M)=\sum_{a,b}f^{abc}B_{Ia}MB_{Jb}\). Then
+
+\[
+\left\|\sum_c C_c(M)^*C_c(M)\right\|
+\le4N[10(N-1)]^4\|M\|^2.
+\]
+
+Its \(O(N^5)\) scaling matches the \(O(\tau^4/N^3)\) prefactor obtained by Gaussian integration by parts on the Wick-ordered quartic remainder. However, the resulting Duhamel terms contain exponential interleaving operators. Their operator norms have no established bound relative to the projected normalization \(Z_\tau\); \(P_s\) need not commute with them or with \(F(x)\). The insertion theorem therefore does not prove the normalized full-tilt quartic expectation bound.

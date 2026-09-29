@@ -378,3 +378,41 @@ L^{-1}(\langle T\rangle,\langle V\rangle,\langle F\rangle)
 \]
 
 The fixed-rank inverse-gap estimates follow by canceling a squared Vandermonde factor; their constants are not used as rank-uniform thermal bounds. A scalar dilation has energy divided by \(L\) tending to \(2c_N(e^s-e^{-2s})^2>0\) for every \(s\ne0\). Hence a mass-uniform dilation comparison fails even after a ground shift, and \(T+V\) is unbounded on normalized unregulated singlets of arbitrarily small positive energy. These are actual form-domain states, with no conclusion about their thermal weights. The root and independent reviewers checked all component constants, domains, inverse-gap integrability, and comparison implications. The cited commutator framework was also checked: its heat-ratio conclusion has the opposite direction from the desired upper bound.
+
+The cluster and relative-heat batch was committed as `5460ef3`.
+
+### Quartic insertion
+
+[quartic-tilt-bound.md](quartic-tilt-bound.md), with [independent review](quartic-tilt-review.md), proves a bounded-interleaving insertion estimate for the full fermion space. Fundamental and antifundamental tensor-product Casimirs give
+
+\[
+\left\|\sum_at^a\otimes B_{Ia}\right\|,
+\quad\left\|\sum_a(t^a)^{\mathsf T}\otimes B_{Ia}\right\|
+\le10(N-1).
+\]
+
+The second estimate uses the actual antifundamental representation, not a general partial-transpose norm assertion. Keeping the color contraction before applying norms, and using an exact partial-trace identity for operator-valued matrix entries, yields
+
+\[
+\left\|\sum_c C_c(M)^*C_c(M)\right\|
+\le4N[10(N-1)]^4\|M\|^2,
+\qquad C_c(M)=\sum_{a,b}f^{abc}B_{Ia}MB_{Jb}.
+\]
+
+The root's Wick calculation gives \(\Delta V_B=16N^2r^2\), \(\Delta^2V_B=288N^2d\), and
+
+\[
+\langle V_B\rangle_{\rho_\tau}
+=\frac{9d}{\omega^2}+\frac{2\tau}{\omega^2}L_N'(\tau)
++\langle:V_B:\rangle_{\rho_\tau}.
+\]
+
+The displayed correction outside the Wick remainder is already \(O(d\tau^2)\). Four Gaussian integrations by parts leave an \(O(\tau^4/N^3)\) prefactor; the new \(O(N^5)\) insertion has the compatible planar scale. It does not control the interleaved Duhamel exponentials relative to the singlet-projected denominator. Replacing those exponentials by operator norms still loses an extensive exponential factor. Thus no full normalized quartic-energy estimate is claimed.
+
+Two independent analytic obstructions were checked. A positive quartic source diverges for every positive source value because the projected tilt weight is pointwise at least its unperturbed singlet dimension. Also, Gaussian operator bounds with vanishing initial compression permit the scalar normalization \((1+e^{dz^2/2})/2\), whose nearest complex zero is at distance \(\sqrt{2\pi/d}\); a four-complex-mode pure Gaussian fermion vacuum realizes the same example. This scalar normalization statement is not a failure of invertibility of the compressed Gram matrix. Neither example is a BFSS quartic counterexample; additional color/Clifford structure is needed for the proposed relative estimate.
+
+### Continuation outcome
+
+This continuation is **progress**. It proves rank-uniform pressure approximation by exact finite singlet compressions, arbitrary-state cluster Yukawa estimates, actual BFSS noncoercivity and dilation obstructions, an exact finite-rank Euclidean sign certificate, and a color insertion bound with the required pre-normalization rank scaling. Independent reviews passed, the exact integer certificate ran successfully, and local links, paired math delimiters, control characters, and whitespace were checked.
+
+The objective remains active. The principal missing comparisons are now stated more concretely: rank uniqueness inside finite occupation windows; full interacting local trace control or a BFSS relative-counting estimate; and normalized projected Duhamel control for the quartic tilt. No requested full-sequence energy limit, finite ordered thermal mass removal, target \(14/5\) asymptotic, or rigorous disproof of the complete proposition has been obtained.
