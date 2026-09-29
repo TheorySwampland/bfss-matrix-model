@@ -1239,3 +1239,34 @@ The [complete normal-cloud energy](normal-cloud-energy.md) retains every interna
 Nine-dimensional shell counting gives \(\mathsf A\le a_9M^{-6}\), \(\mathsf B\le b_9M^{-12}\), and center moment \(3M^{10}(M^2-1)/4\). Thus \(g_+(m)\le C_0M^{-12}+C_1m^2M^{12}\), with the explicit constants in the source. Choosing \(M=\lceil m^{-1/12}\rceil\) after the rank upper limit proves the new \(O(m)\) bound. The previous \(c_*m^2\) lower bound remains valid. No finite-rank uniform \(O(m)\) claim, thermal limit, or stronger entropy exponent follows.
 
 The root read every source and both the [energy audit](normal-cloud-energy-review.md) and [complete audit](macrocloud-review.md), independently rederived the global tube inequality, weighted curvature and angular constants, all energy coefficients, grid powers, rank rounding and limit order. The root also read and ran [the finite geometry check](check-normal-cloud-geometry.py); all eight noncollinear and unequal-rank cases passed, with numerical residual below \(2.2\times10^{-14}\). The numerical checks confirm the finite normalization identities; the all-rank result is analytic.
+
+### Residual Gauss heat comparison
+
+[two-block-gauss-heat.md](two-block-gauss-heat.md) closes the local residual-projection gap in the canonical two-block theorem. On a selected injective branch with center distance at least \(R\), internal amplitude \(M\le R/64\), \(r=R-6M\ge16\), and physical normal amplitude \(a_Y<r/4096\), an exact equivariant dressing gives
+
+\[
+\widehat H_{\rm tube}\ge T_C^{\rm dressed}+M_m(C)
++\frac18H_{{\rm int},m}^{\rm can}
++\frac r{16}Q_{\rm ref}-\frac{56000d}{r^2}.
+\]
+
+The complete reference vacuum is trivial under \(H=S(U(n_1)\times U(n_2))\), including its relative central action. All fast excitation sectors and canonical internal charged states remain in the comparison.
+
+The [fermion dressing](block-fermion-dressing.md) uses the principal rotation of the two sign matrices. Two common-conjugation Fourier filters transfer the bare color–Clifford contraction to the derivative of the many-body rotation, giving a scalar allowance \(110000d/r_0^2\) on every fast state. The normal-ordering determinant character cancels the filled eight-band determinant, and the excitation Casimir satisfies \(C_{H,\rm f}\le17N\mathsf n_{\rm ex}\). The proof does not assume that the many-body unitary is close to the identity.
+
+The [actual Hessian derivative](two-block-squeeze-derivative.md) retains the noncommuting curvature term, both orientations of the logarithmic derivative, and the physical row-column operator norm. It proves bounds \(9N/r_0^2\), \(7\sqrt N/r_0\), and \(720a_Y/r_0\). The [bosonic squeeze](two-block-bosonic-squeeze.md) then identifies the anisotropic vacuum with the scalar reference Gaussian while retaining actual excitation frequencies. Its nonskew dilation half-density and Clifford commutator are controlled on the complete fast space. The combined complete-supercharge comparison pays half the sum of the two dressing allowances. The remaining boson coefficient exceeds \(1/16\), and the scalar sum is \(55945<56000\).
+
+The heat argument keeps the residual projector even though it acts nonlocally on internal coordinates. A positive Golden–Thompson sandwich yields the product of the dressed center diagonal kernel and the diagonal of the positive projected internal/fast operator. The former is dominated by the scalar center kernel; no gauge-twisted kernel positivity or internal fermion path-sign assumption is used. At fixed center the internal Hamiltonian and reference number act on separate factors, so Schur orthogonality gives exactly \(\mathcal Z_M^H(u,s)=\sum_\lambda Z_\lambda(u)w_{\lambda^*}(s)\), with internal multiplicity traces and no representation-dimension factor. Hence
+
+\[
+Z_{\Omega,N,m}^{D,\rm singlet}(\beta)
+\le e^{56000\beta d/r^2}\,
+\frac{256}{[2\sinh(\beta m/2)]^9}
+\mathcal Z_M^H(\beta/8,\beta r/16).
+\]
+
+The zero-degree term is exactly the product of canonical internal singlet traces. The first positive neutral degree is two and carries \(256(1\oplus{\rm adj}_{n_1})\otimes(1\oplus{\rm adj}_{n_2})\), so actual adjoint internal multiplicity traces already occur in the first correction. Casimir and highest-weight degree estimates give explicit excitation penalties, with a further inverse representation dimension in the multiplicity sum. These estimates do not yet bound every charged trace by its singlet counterpart uniformly in rank.
+
+The dressed center connection may change reference occupation. The proof uses exact Hermite Galerkin forms, including the positive complementary derivative square. Only the finite-bundle upper estimate drops that square; the full form is used for convergence. Smooth compact base sections with Schwartz fast dependence converge under the quadratic creation/annihilation graph norms, supplying the invariant Friedrichs closure.
+
+The root read every equation of the three new ingredient sources, all three [fermion](block-fermion-dressing-review.md), [derivative](two-block-squeeze-derivative-review.md), and [squeeze](two-block-bosonic-squeeze-review.md) audits, and the complete combined heat source. Independent rederivation passed the Fourier constants, CAR normalization, residual determinant character, nonnormal squeeze bounds, combined energy margin, nonlocal projected kernel, charge multiplicities and moving-cutoff passage. The combined source also has a separate [full audit](two-block-gauss-heat-review.md). This is an actual local heat theorem, not a global collision cover, rank-uniform singlet recurrence or completion of the prescribed limits.
