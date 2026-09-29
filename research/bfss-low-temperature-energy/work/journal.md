@@ -617,3 +617,37 @@ The lower bound gives an exact singlet isometry for all 256 Cartan fermion label
 Heat convergence then implies convergence of a positive exponentially weighted spectral measure: after \(x=e^{-E}\), all moments including the zeroth converge on \([0,1]\). Polynomial approximation fixes the measure and the count at every positive threshold. Convex secants for \(\log(m^9 Z_m(\beta))\) give the energy limit without differentiating an uncontrolled remainder.
 
 The root read all four complete notes and independently checked the metric Schur complement, Jacobian at zero fast coordinate, oscillator and Clifford factors, Weyl projection, domain passage, global cover, trial-isometry normalization, phase volume, measure argument, and convexity step. The primary finite-bundle Feynman–Kac theorem was opened and checked for noncomplete manifolds and locally integrable nonnegative potentials. The separate [full review](su2-global-heat-review.md) passed both the heat comparison and lower construction, including the fermion multiplicity and boundary conditions. The earlier general-rank lower bound and the failed form-comparison routes remain valid with their original scopes.
+
+The complete rank-two infrared batch was committed as `86652b2`.
+
+### Global valley reduction
+
+[cluster-global-control.md](cluster-global-control.md) supplies a complete gauge-invariant two-region localization. With \(a_N=\sqrt{32N(N^2-1)}\), \(R^2=\sum_I\operatorname{Tr}X_I^2\), and \(u_N=V/(a_N\sqrt{R^2+N})\), the valley is \(\{u_N<16\}\), and the other open region is \(\{u_N>2\}\). The latter satisfies \(V+F\ge V/2\), so the bosonic heat theorem bounds its entire fermionic trace by
+
+\[
+B_N(\beta)=2^{8(N^2-1)}e^{C_bN^2}
+(\beta2^{-1/3})^{-27(N^2+N-2)/4}.
+\]
+
+Its normalized logarithm tends to \(b(\beta)=C_b+(41/4)\log2-(27/4)\log\beta\), which is negative for sufficiently low temperature. The quartic gradient bound \(|\nabla V|^2\le16NR^2V\) makes the smooth IMS error affordable using a small part of the mass potential. A half-mass version first transfers pressure envelopes. Assigning the rank-dependent fraction \(N^{-3}\) of the mass potential instead gives a scalar error \(O_m(N^{-1})\); a convex secant bounds the resulting temperature shift. For \(b(\beta)<0\) and \(2\beta\overline g(\sqrt2m)<-b(\beta)/4\), this proves the same-mass estimate
+
+\[
+0\le\log(Z_{N,m}/Z^{{\rm v},D}_{N,m})=O_{\beta,m}(N^{-1}).
+\]
+
+Nonnegative Dirichlet counting differences and a high-energy heat tail then prove normalized energy difference \(O_{\beta,m}(N^{-1})\) directly, including temperatures where an eventual limiting pressure might not be differentiable. Scalar spectral Jensen on zero-extended Dirichlet eigenvectors gives actual Gibbs probability outside the valley \(O_{\beta,m}(N^{-1})\). The [independent review](cluster-global-review.md) additionally proves relative entropy exactly equal to the log trace ratio and trace-norm distance \(O_{\beta,m}(N^{-1/2})\) between the full Gibbs state and the zero-extended valley Gibbs state. The reduced valley sequence still has no established rank limit. Constants in these comparisons are not uniform in mass.
+
+The complementary [directional-cover analysis](cluster-direction-cover.md) rigorously limits an attempted further decomposition. A sparse commuting ramp has diverging internal operator norm and vanishing regulator density, yet no adjacent gap large enough in any matrix-index direction. Its optimal deterministic norm cost is \(\operatorname{Tr}D^2\ge\|D\|_{\rm op}^3/(3r)\). Dense commuting grids show that, at the present mass-dependent gap scale, a spectral-buffer repair can require asymptotically all colors even while the regulator density vanishes in the prescribed order. These are geometric statements, not thermal-weight lower bounds.
+
+[cluster-charge-control.md](cluster-charge-control.md) gives a separate local refinement. A scalar-frequency reference oscillator on each block pair has an invariant vacuum and satisfies
+
+\[
+H_{\rm fast}\ge\frac r2Q_{\rm ref}
+-\frac6r\sum_i(N-n_i)\operatorname{Tr}A_i^2,
+\qquad
+C_{\rm int}\le2Q_{\rm ref}^2+(N-2)Q_{\rm ref}
+\]
+
+on total residual singlets. A highest-weight degree bound strengthens the charge penalty and admits exact factorization into charged internal block traces. The longitudinal regulator absorbs the oscillator replacement error under the already required gap scale, while part of the reference number is retained to make the complete fast trace finite. The internal blocks still carry charged representations; their multiplicity traces have no proved rank-uniform singlet comparison.
+
+The root read all five sources and reviews, checked the global constants and same-mass argument, the signed energy integral, the geometric counterexamples, the per-eigenpair oscillator residual, the Casimir normalization, and the charged trace's tensor factors. Independent audits passed the closed-form domains, scalar Jensen, heat comparison, and nonlocal charge form under zero extension. The canonical remaining task is now control of the valley itself, rather than absence of any complete configuration-space cover.
