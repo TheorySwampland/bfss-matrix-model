@@ -291,7 +291,7 @@ g_N(m)=N^{-2}\inf\sigma(H_{N,m}|_{\mathrm{singlet}}).
 \longrightarrow0.
 \]
 
-在先取秩极限上包络时，还有更强的界
+此前平滑频率构造在先取秩极限上包络时还给出
 
 \[
 \limsup_{N\to\infty}g_N(m)
@@ -299,6 +299,15 @@ g_N(m)=N^{-2}\inf\sigma(H_{N,m}|_{\mathrm{singlet}}).
 \]
 
 证明构造了完整、正规化的 singlet 试探态，按 \(\sqrt{(\lambda_i-\lambda_j)^2+a^2}\) 调整横向振子频率，并匹配平滑的 fermion 协方差。完整能量精确化为两个 Gaussian 矩阵平均；导数能量、小本征值间距和全部四次相互作用均已计入。见 [试探态代数](../work/smooth-frequency-trial.md)、[间距估计](../work/inverse-gap-bound.md)、[趋零真空界](../work/smooth-frequency-bound.md)、[代数复核](../work/smooth-frequency-algebra-review.md)和[极限复核](../work/smooth-frequency-review.md)。该结果排除了去质量后遗留正真空能量密度的障碍，并为新的低能态数构造提供了基础；仍未证明固定正质量下基态完整秩序列收敛或正温热能量极限。
+
+新的 [九维宏观块云](../work/macrocloud-vacuum.md)已把秩上包络改善为
+
+\[
+c_*m^2\le\liminf_{N\to\infty}g_N(m)
+\le g_+(m):=\limsup_{N\to\infty}g_N(m)\le Cm
+\]
+
+（充分小的 \(m>0\)）。取 \(K=M^9\) 个近等秩块，中心位于间距 \(M^5\) 的九维网格，内部 Gaussian 精度为 \(2M^{-3}\)。[固定轨道法向管](../work/fixed-orbit-tube.md)证明全局单射和精确 singlet 等距嵌入；[完整纤维能量](../work/normal-cloud-energy.md)计入所有块间三角路径与正质量势；[加权几何](../work/normal-cloud-geometry.md)保留非零平均曲率、Jacobian 的水平导数和完整轨道动能。逆距离行和分别为 \(O(M^{-6})\)、\(O(M^{-12})\)，从而对每个固定整数 \(M\ge7\) 有 \(g_+(m)\le C_0M^{-12}+C_1m^2M^{12}\)。先取完整秩序列上极限，再选 \(M=\lceil m^{-1/12}\rceil\)，即得线性质量界。见 [能量复核](../work/normal-cloud-energy-review.md)和[完整复核](../work/macrocloud-review.md)。这是一条实际 singlet 变分上界，不要求秩为块数的倍数；它没有把对所有有限秩一致的旧界改善为 \(O(m)\)，也没有证明基态秩极限或正温熵幂次。
 
 对每个固定 \(t>0\)，在充分小的正质量下，**完整 singlet 热能量具有对 \(N\) 一致的上下界**。记 \(\ell=\log(1/m)\)，则
 
