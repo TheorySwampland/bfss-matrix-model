@@ -1037,3 +1037,21 @@ The quotient density has a favorable sign beyond commuting backgrounds. For a bl
 Parallel finite-Hermite bundles, the full oscillator/Clifford trace, Feynman–Kac and Schatten Hölder give the actual bundle trace comparison. Only afterward is the scalar base domain enlarged. Its internal ball volumes cost at most \(e^{9N^2/(2e)}(4\sqrt{e/3}M/\sqrt\beta)^{9\sum_p(n_p^2-1)}\), with no \(N^2\log N\) loss even for unequal ranks. All remaining internal and center fermions are retained. The sole mass factor is \([2\sinh(\beta m/4)]^{-9(k-1)}\), so it vanishes in the normalized logarithm when rank is taken first at fixed mass.
 
 The root read the complete source and [independent audit](block-normal-heat-review.md), rederived the parallel-frame estimate, quotient determinant positivity, all mode counts, scalar volume, and coefficient 2076. The proof controls the physical horizontal metric and real drift; it is not an identification with the earlier canonical internal model. Its local domain still assumes a chosen embedded branch and normal-map injectivity. Large internal amplitudes, a complete collision cover, and global localization remain unresolved.
+
+### Weighted complete normal heat
+
+[weighted-normal-quartic.md](weighted-normal-quartic.md) replaces the old minimum-gap scalar in the all-state Gaussian transport estimate by the exact weighted moment \(\mathcal B=2\mathbb E_\mu V_4\). Its path formula gives \(\mathcal B\le57(4N)^{-1}\sum_a(\sum_{b\ne a}\omega_{ab}^{-1})^2\le(57/2)S_2\). On the same small cone, nonlinear completion and the weighted Yukawa bound retain \(N_b/4+7F_{\rm exc}/8\) with scalar cost \(\mathcal B+32768S_2\). The proof controls every state on the Dirichlet fiber; no Gaussian expectation is used as an operator inequality by itself.
+
+[weighted-normal-geometry.md](weighted-normal-geometry.md) lifts the improvement to the actual physical tube. If \(\Lambda\) is the norm of the inverse-square weighted graph Laplacian, the exact color Casimir contraction gives \(\|S_Z\|_{\rm HS}^2\le4\Lambda\|Z\|^2\). The full mixed and orbit curvature costs are bounded by \(4(N+16)S_2\). Parallel Cartan frames and orbital equivariance bound the weighted horizontal drift by \(N\Lambda^2\rho^2/5\). Since \(\Lambda\le2r_*\), \(\Lambda\rho^2\le N\), and \(S_2\le Nr_*/2\), the geometric scalar is below \(10Nr_*\), while the complete fiber-plus-geometry cost is at most \(16409Nr_*\).
+
+The actual singlet Dirichlet heat theorem follows through parallel finite-Hermite bundles and the full connection trace comparison. On an injective cone with \(r_*\le R_2\) and weighted fermion row \(\kappa\le2^{-18}\),
+
+\[
+Z^D_{\Omega,N,m}(\beta)
+\le e^{16409\beta NR_2+512NR_2/\beta^2}
+256^{N-1}[2\sinh(\beta m/4)]^{-9(N-1)}.
+\]
+
+The oscillator logarithm is bounded by \(1024S_2/\beta^2\), and the remaining mass factor has only \(9(N-1)\) scalar dimensions. Full-dimensional separated-pair regions satisfy these conditions uniformly in rank; exact collinearity is not imposed. The smaller global cone supplies injectivity automatically. For \(R_2=o(N)\), the normalized local heat upper bound is zero at each fixed positive mass and temperature, without asserting a matching limit or a Gibbs-probability conclusion from the local trace alone.
+
+The root read both complete proofs and the [quartic audit](weighted-normal-quartic-review.md), independently rederived the weighted Casimir, mixed curvature, moving-frame derivative, and all constants, and wrote the [geometric audit](weighted-normal-geometry-review.md). The weighted improvement closes the previously separate bosonic and geometric costs on this stated regular region. The cone width, fermion-row condition, collision cover, and complete global upper bound remain explicit limitations.

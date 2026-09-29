@@ -40,7 +40,17 @@ H_{\rm normal}(D)\ge\frac14H_{\rm fast}^{(0)}(D)-\frac{978(N^2-1)}{\rho^2},
 
 这里 \(H_{\rm fast}^{(0)}\) 是零点能已被完整背景费米子抵消的参考激发算符；原 Hamiltonian 未作额外能量减除。证明用散度严格为零的二次法向向量场完成非线性平方，再以 Gaussian 运输和谱截断控制真实交换子四次项，最后吸收全部剩余 Yukawa 项。标量误差为 \(O(N^2/\rho^2)\)，不要求根频率比有界，也不限制费米子态。见 [Gaussian 估计](../work/gaussian-fast-quartic.md)、[非线性完成与热迹](../work/normal-fiber-completion.md)及各自的[复核](../work/gaussian-fast-quartic-review.md)、[复核](../work/normal-fiber-completion-review.md)。该热迹是冻结纤维热迹，不能直接代替完整系统的热迹。
 
-[按根间距加权的费米子比较](../work/fermion-weighted-gap.md)进一步单独改进 Yukawa 误差。对任意正则交换背景，令 \(S_2=\sum_{a<b}\omega_{ab}^{-2}\)、\(\kappa=\max_{p<q}\omega_{pq}^{-1}\sum_{c\ne p,q}(\omega_{pc}^{-2}+\omega_{qc}^{-2})\)，则全态二次型满足 \(-F_1\le\delta N_b+(4096\kappa/\delta)F_{\rm exc}+(4096/\delta)S_2\)。当 \(\kappa\le\delta^2/4096\) 时，可吸收到 \(\delta(N_b+F_{\rm exc})\)。证明保留三角根路径的真空涨落与全部 Cartan 态，并允许根向量方向不同。对沿直线有序、相邻簇充分分离的单点或双点簇，所需条件可与秩无关，且标量代价仅为 \(O(N)\)。见 [独立复核](../work/fermion-weighted-gap-review.md)。现有 bosonic 四次项误差仍依赖全局最小间距，因此尚不能把这一局部改善解释为完整纤维或实际热迹上界的改善。
+[按根间距加权的费米子比较](../work/fermion-weighted-gap.md)进一步单独改进 Yukawa 误差。对任意正则交换背景，令 \(S_2=\sum_{a<b}\omega_{ab}^{-2}\)、\(\kappa=\max_{p<q}\omega_{pq}^{-1}\sum_{c\ne p,q}(\omega_{pc}^{-2}+\omega_{qc}^{-2})\)，则全态二次型满足 \(-F_1\le\delta N_b+(4096\kappa/\delta)F_{\rm exc}+(4096/\delta)S_2\)。当 \(\kappa\le\delta^2/4096\) 时，可吸收到 \(\delta(N_b+F_{\rm exc})\)。证明保留三角根路径的真空涨落与全部 Cartan 态，并允许根向量方向不同。对沿直线有序、相邻簇充分分离的单点或双点簇，所需条件可与秩无关，且标量代价仅为 \(O(N)\)。见 [独立复核](../work/fermion-weighted-gap-review.md)。
+
+新的 [加权四次势比较](../work/weighted-normal-quartic.md)与[加权真实几何](../work/weighted-normal-geometry.md)已补齐相应的 bosonic、Jacobian 和水平联络估计。令 \(r_*=\max_a\sum_{b\ne a}\omega_{ab}^{-2}\)，在单射法向锥 \(a(Y)<\rho/32\)、\(r_*\le R_2\)、\(\kappa\le2^{-18}\) 上，实际完整 singlet Dirichlet 热迹满足
+
+\[
+Z^D_{\Omega,N,m}(\beta)
+\le e^{16409\beta NR_2+512NR_2/\beta^2}
+256^{N-1}[2\sinh(\beta m/4)]^{-9(N-1)}.
+\]
+
+四次势的全态运输比较保留精确加权 Gaussian 矩；形算符与水平漂移由加权图 Laplacian 控制。所有快 boson、fermion 激发均在迹内，见 [四次势复核](../work/weighted-normal-quartic-review.md)与[几何复核](../work/weighted-normal-geometry-review.md)。取较小的全局单射锥后无需额外单射假设。存在满足条件的全维开区域：沿固定方向排序的单点或双点簇保持固定内部间距，簇间距足够大，其余八个方向不受限制。固定 \(R_2\) 时局部热迹对数上界仅为 \(O(N)\)；更一般地，\(R_2=o(N)\) 时归一化上界趋于零。这仍是指定区域的 Dirichlet 热迹上界；完整覆盖、碰撞块与全局热极限需另行控制。
 
 后续 [真实法向管比较](../work/normal-tube-lift.md)已将上述估计提升到原 Hamiltonian 的实际局部二次型。在明确假设法向加法坐标单射、\(\rho(C)\ge\rho_0>0\) 及相同算符范数管宽的 gauge 不变区域内，精确度量保留全部法向动能。正则交换流形的曲率满足 \(\|\mathrm{II}\|^2\le2N(N-1)(N+18)/\rho^2\)，故纤维 Jacobian 只再产生至多 \(8(N^2-1)/\rho^2\) 的负误差，得到
 
