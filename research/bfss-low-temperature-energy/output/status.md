@@ -439,7 +439,16 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 四次势、酉导数动能与 fermion 修正的领先系数为 \(7+8-24=-9\)。证明在二次 Clifford 算符族上使用仅依赖单粒子范数的交换子界，避免指数大的 Fock 范数误差，见 [复核](../work/unitary-fast-correction-review.md)。此前 [加性一阶修正的精确压缩](../work/fast-first-correction.md)则证明：即使优化整个真空与一阶修正的双副本空间，固定间距的能量收益也仅为 \(O(N)\)，不能改变 Gaussian 的平面四次势系数；见 [复核](../work/fast-first-correction-review.md)。
 
-[共同超荷修正判据](../work/supercharge-corrector.md)另给出十六个超荷同时消去非真空一阶余项的精确条件及不相容时的正缺陷。当完整物理分级超对称恒等式成立时，二阶 Schur 形式恰为 \((Pr_\alpha P)^2\)，保留实际慢超荷能量；单独投影 Cartesian 导数到冻结法向纤维时，会缺失明确的 Clifford 乘法项。见 [复核](../work/supercharge-corrector-review.md)。因此上面的负冻结系数不能作为原非负 BFSS Hamiltonian 的负能量或真空改善；慢坐标、完整 gauge 轨道及法向联络在同阶的贡献仍需计算。当前尚未改善实际 \(O(m)\) 真空包络或 \(u^{3/4}\) 熵指数。
+[共同超荷修正判据](../work/supercharge-corrector.md)另给出十六个超荷同时消去非真空一阶余项的精确条件及不相容时的正缺陷。当完整物理分级超对称恒等式成立时，二阶 Schur 形式恰为 \((Pr_\alpha P)^2\)，保留实际慢超荷能量；单独投影 Cartesian 导数到冻结法向纤维时，会缺失明确的 Clifford 乘法项。见 [复核](../work/supercharge-corrector-review.md)。因此上面的负冻结系数不能作为原非负 BFSS Hamiltonian 的负能量或真空改善。
+
+新的 [物理两块修正](../work/physical-block-dressing.md)已在实际谱块坐标中计算完整界面贡献。对任意 \(N=n_1+n_2\)、固定慢 Gaussian 频率 \(w>0\) 和充分大的固定间距 \(R\)，存在保留全部 \(K=S(U(n_1)\times U(n_2))\) 不变慢 fermion 标签的完整 singlet 等距映射，满足
+
+\[
+\|\mathcal I^*H_N\mathcal I-E_{\rm G}(N,w)1\|
+\le C(1+w^2+w^{-4})N^2/R^3+o_{R,w}(N^2).
+\]
+
+这里 \(E_{\rm G}\) 是保留九个内部与相对慢 boson 的 Gaussian 能量。条件快 Gaussian 与两次 fermion 酉旋转消去半径除以 \(R\) 的项；四次势、条件 Gaussian 导数、两次旋转导数、fermion 修正和两个轨道项的静态系数为 \(7+1+8+8-24-4+4=0\)。完整角动量与谐和 Jacobian 均已计入，余项对块分割和标签一致；质量另增加至多 \(CN^2m^2(R^2+w^{-1}+R^{-1})+o(N^2)\)。见 [完整复核](../work/physical-block-dressing-review.md)。独立的 [实际 \(SU(2)\) 修正](../work/physical-two-block-correction.md)还对任意紧支撑、伸缩到间距 \(L\) 的慢包络保留自由慢动能，并给出 \(O_K(L^{-5})\|f\|_{H^1}^2\) 余项；见 [复核](../work/physical-two-block-correction-review.md)。前一结论仅适用于指定慢 Gaussian 族，后一结论仅在固定秩二成立；尚无任意相关内部态或增长块数下的拼接定理，因此当前实际 \(O(m)\) 真空包络和 \(u^{3/4}\) 熵指数仍未改善。
 
 其他可复用结果如下。
 
@@ -481,7 +490,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 物理恢复的下一步已有更明确界面：[分块子群态](../work/block-charge-recovery.md)控制了完整 Hamiltonian 与熵，但未满足完整 Gauss 约束；[固定 spectator 坐标](../work/fixed-spectator-tube.md)保证全局唯一性与正确 singlet 测度，新的 [管宽改进](../work/fixed-spectator-reach.md)已消除此前的直接尺度冲突。[体积代价估计](../work/spectator-volume-control.md)进一步证明，基体积行列式的半密度代价至多为 \(5\operatorname{Tr}G^{-1}\)，法向 Jacobian 的垂直半密度代价至多为 \(72\mathcal R(D)\)，其中 \(\mathcal R(D)=2\operatorname{Tr}_{\mathbb C}G^{-1}+\operatorname{Tr}_{\mathfrak{su}(q)}\Gamma_B^{-1}\)。两项均为 \(O(n^2/\Lambda^2)\)，与 spectator 四次势兼容；见 [独立复核](../work/spectator-volume-control-review.md)。仍需构造与实际八方向法向核束相容的带电载体，控制水平 Jacobian、联络导数与完整相互作用。不能直接把各个独立结论相乘当作已完成的恢复。
 
-变分路线已建立任意小正能量密度下的指数态数下界，相关块构造已严格改善其系数。当前下界的幂次和常数均不能识别目标方程。新的试探族熵上界已包括完整慢变量熵、非 Gaussian 根分布和满足所述路径预算的簇内相关，但仍不是完整 BFSS 谱熵上界。[酉快模修正](../work/unitary-fast-correction.md)提供了超出独立 Gaussian 的冻结构造；下一步需在真实坐标拉回的超荷中保留内部慢变量、轨道与法向联络，核对共同分级展开，再估计对秩一致的完整余项。仅有负冻结二阶系数不说明实际低能计数有所改善。完整热态的混合响应与秩序列唯一性仍需独立推进。
+变分路线已建立任意小正能量密度下的指数态数下界，相关块构造已严格改善其系数。当前下界的幂次和常数均不能识别目标方程。新的试探族熵上界已包括完整慢变量熵、非 Gaussian 根分布和满足所述路径预算的簇内相关，但仍不是完整 BFSS 谱熵上界。[物理两块修正](../work/physical-block-dressing.md)已保留全部慢坐标和轨道项，给出指定 Gaussian 族的对秩一致界面余项；下一步需将其扩展到受控的多块结构或相关内部态，并核对总几何与导数代价。仅有两块界面抵消不说明实际低能计数有所改善。完整热态的混合响应与秩序列唯一性仍需独立推进。
 
 [热红外估计](../work/thermal-infrared-bound.md#relative-counting-criterion-for-energy)给出一个更具体的充分条件：相对于基态的累计态数若满足秩与质量一致的倍增界 \(\mathcal N(2u)\le e^{DN^2}\mathcal N(u)\)，则原热能量满足 \(E_{N,m}(t)\le g_N(m)+2Dt\)。这个倍增界尚未证明；它允许相消不影响能量的红外体积因子。冻结横向量子振子能消除静态负能井，但其零质量碰撞区域仍需完整相互作用控制。新的 bosonic 热迹证明已无条件改善热上界的对数系数；纯四次零维积分的一致前因子本身仍未证明，且系数改善没有消除剩余发散。
 
