@@ -250,6 +250,10 @@ Adding the physical ground energy proves (12). ∎
 
 The proved [uniformly vanishing vacuum bound](smooth-frequency-bound.md) would then imply a mass-uniform thermal energy envelope and \(\limsup_{m\downarrow0}\sup_N E_{N,m}(t)\leq2Dt\). This would establish boundedness, not either required full-sequence limit or the sharper low-temperature law. Condition (11) is not proved here. It is a relative counting condition: any multiplicative infrared volume factor in \(\mathcal N\) cancels, even if that factor prevents a finite limiting pressure. Absolute count estimates from the existing oscillator comparison do not imply (11).
 
+The subsequent [relative heat audit](relative-heat-control.md#homogeneous-counterexample) shows that positivity, homogeneous quartic and linear potentials, and even the complete weighted positivity family do not suffice to prove (11). Its explicit finite-component example has a compact zero-energy sector and a flat channel with a positive threshold; the ground-shifted counting ratio diverges as the regulator vanishes at a fixed threshold. This example is not BFSS and does not disprove BFSS spectral doubling, a suitably temperature-dependent heat-ratio bound, or finite mass-removed Gibbs energy.
+
+The same audit supplies a distinct obstruction for the [actual BFSS singlet operator](relative-heat-control.md#bfss-dilation-obstruction): at fixed rank, smooth valley states have energy tending to zero while \(T+V\) diverges, and every fixed nontrivial scalar dilation gives them an energy growing linearly with the valley scale. Thus a dilation comparison with coefficients uniform in small mass cannot prove (11). These are form statements about genuine trial states; they do not determine their Gibbs weights or the required ordered thermal limits.
+
 ## Retained quartic comparison
 
 A separate comparison gives a finite-rank improvement whose missing rank dependence can be stated precisely. Put \(H_b=T+V\), acting on scalar functions of all nine matrices, and define
@@ -300,8 +304,24 @@ Thus a bound \(\sup_N N^{-2}\log A_N<\infty\) would halve the logarithmic pressu
 
 The subsequent [bosonic heat bound](bosonic-heat-bound.md) bypasses this unresolved integral prefactor: quantum linear confinement and a cyclic pair-integral estimate prove \(\operatorname{Tr}e^{-sH_b}\le e^{CN^2}s^{-\frac{27}{4}(N^2+N-2)}\). The extra exponent of order \(N\) vanishes in normalized rank limits. That theorem makes the improved planar logarithmic pressure coefficient unconditional, and a moving convex secant further improves the energy coefficient with an explicit logarithmic correction. It does not prove the bound on \(A_N\) itself or remove the remaining thermal mass divergence.
 
+## Cluster comparison
+
+The [cluster upper route](cluster-trace-upper.md) now proves an exact singlet IMS reduction to \(2^{N-1}\) spectral-block channels with total localization energy error \(O(R^{-2})\). Both the error and the logarithm of the channel count have vanishing normalized pressure cost when rank is taken first. On a channel with interblock gaps at least \(r>0\), the complete connecting Yukawa term obeys the arbitrary-state form bound
+
+\[
+H_{\rm fast}+F_Z+F_{A,c}
+\ge(1-\varepsilon)H_{\rm fast}
+-\frac{320d}{3\varepsilon r^2}
+-\frac{4N}{\varepsilon r}\|A_\perp\|_{\rm HS}^2,
+\qquad0<\varepsilon<1.
+\]
+
+Here \(H_{\rm fast}\) retains the exact cross-oscillator and cross-fermion zero-point cancellation, \(F_Z\) contains transverse cross-coordinate Yukawa terms, and \(F_{A,c}\) is the transverse block-diagonal Yukawa acting on cross fermions. The estimate holds for all states. If \(r\ge16/(\varepsilon m^2)\), half of the block-diagonal transverse regulator absorbs its last term. The [independent audit](cluster-yukawa-review.md) checks the oscillator completion, fermionic pairing estimate, full local Hamiltonian comparison, and frozen full-trace consequence.
+
+This resolves part of the cancellation problem but not the local trace bound. The full transverse quartic remains coupled and does not dominate the sum of internal block quartics; a commuting \(3\times3\) example has noncommuting block compressions. A weaker capped internal commutator bound is proved, but its rank scaling and valley behavior do not supply independent BFSS block traces or regulator-uniform stability. Thus neither the separated-root trace nor the IMS reduction can yet be integrated into a finite planar thermal mass-removal estimate.
+
 ## Verification and remaining estimate
 
 An independent collaborator rederived the fermion minimum, Gaussian-net probability, quartic coefficient, regulator and Yukawa errors, volume cancellation, and the ordered-limit conclusion in (2)–(3), and checked (8)–(12). The scalar-envelope compression used in (9) is owned by the separate multiplicity calculation; (9) follows from its pointwise upper potential bound and the invariant oscillator spectrum. The review clarified that the collision singularity is a zero-mass statement about the unprojected auxiliary trace. A second independent collaborator derived (13)–(15) and distinguished the fixed-rank convergence theorem from the missing normalized prefactor bound.
 
-The upper-bound investigation therefore identifies a definite failed route and a sharper target. Static potential integration creates an extensive artificial negative well, whereas quantum transverse cancellation removes that well but introduces a collision problem that cannot be handled by the separated-root expression alone. A valid upper comparison must control those collision regions and their block structure, or prove a relative counting estimate such as (11). No such BFSS estimate, fixed-mass rank uniqueness, or finite ordered thermal mass-removal limit is established in this note.
+The upper-bound investigation therefore identifies a definite failed route and a sharper target. Static potential integration creates an extensive artificial negative well. Quantum transverse cancellation and the arbitrary-state cluster estimates control connecting Yukawa terms, but a thermal upper estimate still needs the interacting local quartic and collision regions, or a relative counting estimate such as (11). The homogeneous counterexample and BFSS dilation obstruction exclude particular general arguments, not these remaining BFSS conclusions. No complete local trace bound, fixed-mass rank uniqueness, or finite ordered thermal mass-removal limit is established in this note.

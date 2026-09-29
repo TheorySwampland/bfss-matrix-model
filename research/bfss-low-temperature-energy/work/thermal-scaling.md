@@ -145,6 +145,10 @@ g''(y)=\frac{6\tau}{y^4}+12vy^2+2\mu>0.
 
 The stationary condition \(g'(1)=0\) is exactly (2), and strict convexity then proves every inequality in (9). Hence the whole dilation variational family adds no independent restriction beyond the virial identity. This is an explicit obstruction to closing the proposed argument by taking a more extreme dilation.
 
+There is also an operator-level obstruction using [actual BFSS singlet states](relative-heat-control.md#bfss-dilation-obstruction). At each fixed rank, the smooth valley family with \(m_L=L^{-2}\) has \(\langle H_{N,m_L}\rangle\to0\) and \(\langle T+V\rangle\sim4c_NL\), where \(c_N>0\). Every fixed nontrivial scalar dilation gives these states energy asymptotic to a positive multiple of \(L\). Consequently neither \(T+V\le C H_N+C'\) nor a scalar-dilation form comparison with coefficients uniform in small mass is available, even after a ground shift. These are trial-state form statements, not assertions about BFSS Gibbs weights, Gibbs energy, or the planar limit.
+
+The [homogeneous counterexample](relative-heat-control.md#homogeneous-counterexample) in the same audit further shows that positivity and the full weighted family alone do not imply a regulator-uniform spectral doubling estimate or a ground-shifted heat-ratio bound uniform in temperature. That finite-component example lacks the BFSS gauge and Clifford structure. It does not disprove a BFSS relative heat estimate obtained from that structure.
+
 ## Logarithmic bound
 
 Positivity of \(H_N\) gives a useful interpolation. For \(0<\delta\le1\),
@@ -297,5 +301,7 @@ Neither weighted positivity nor (4) can simply be differentiated to give a sign 
 ## Remaining gap
 
 The thermal virial identity, the nonpositive Yukawa expectation, and all dilation variational inequalities leave an unconstrained scale in the individual moments. The improved trace comparison limits the possible normalized energy growth to \(O_t(\log(1/m))\), but it does not prove that the divergent term cancels in the true partition-function ratio. Such cancellation needs additional information about the interacting thermal measure or the mixed covariance in (17). No uniform small-mass bound, complete-sequence planar limit, or low-temperature coefficient follows from the estimates proved here.
+
+The [cluster comparison](cluster-trace-upper.md#actual-localized-hamiltonian-comparison) makes progress on that additional structure: it controls every interblock Yukawa term on arbitrary states while preserving fast zero-point cancellation, with a mass-absorbable quadratic error and a planar error \(O(r^{-2})\). Its exact singlet IMS localization has subplanar overhead. The unresolved step is the interacting local quartic and trace comparison; neither a fast-vacuum trial construction nor the available capped internal commutator bound supplies that step. The fixed-rank noncoercivity and dilation obstructions above therefore guide the required operator estimates without deciding the Gibbs limit.
 
 All displayed results in this note are direct deductions from the stated Hamiltonian and the operator identities already verified in the unit. No external thermodynamic-limit theorem is used. The [independent review](thermal-review.md) checks the constants and supplies the direct variational and form-domain justifications incorporated above.

@@ -344,3 +344,37 @@ uv run research/bfss-low-temperature-energy/work/check-euclidean-sign.py
 ```
 
 The first run exposed a missing NumPy script dependency declaration; after adding the PEP 723 metadata, the command passed and reported remainder/leading term below \(3.36\times10^{-7}\). No floating-point phase evaluation is used. The durable script and source note preserve both independent certificates.
+
+The finite-pressure and Euclidean-certificate batch was committed as `f0ee743`.
+
+### Cluster upper comparison
+
+[cluster-trace-upper.md](cluster-trace-upper.md) and its independent [IMS](cluster-ims-review.md) and [Yukawa](cluster-yukawa-review.md) reviews establish arbitrary-state ingredients for a full thermal upper estimate. The gap partition has \(2^{N-1}\) labels, exact squared-gradient sum \(2R^{-2}\sum_j\theta'(g_j/R)^2\), and total kinetic error at most \(C_\theta^2/R^2\). A direct isometry into the sum of local Dirichlet domains proves the trace upper reduction. Repeated eigenvalues, form domains, and min–max orientation were checked; no operator monotonicity of the exponential is used. Both localization and label entropy cost vanish in normalized rank-first pressure.
+
+For cross gaps at least \(r\), completing annihilation squares controls the cross-coordinate Yukawa term. The transverse block-diagonal Yukawa on cross fermions is pure pairing relative to the balanced vacuum; its Takagi singular values are controlled by the adjoint Casimir. These two estimates spend separate bosonic and fermionic excitation energies and give
+
+\[
+H_{\rm fast}+F_Z+F_{A,c}
+\ge(1-\varepsilon)H_{\rm fast}
+-\frac{320(N^2-1)}{3\varepsilon r^2}
+-\frac{4N}{\varepsilon r}\|A_\perp\|^2.
+\]
+
+For \(r\ge16/(\varepsilon m^2)\), half the transverse block-diagonal mass absorbs the quadratic error. The actual localized Hamiltonian comparison retains the full transverse quartic and a nonnegative fast operator. A frozen ordinary trace bound follows, but an operator-valued partial-trace comparison is not asserted.
+
+A commuting \(3\times3\) projector pair has noncommuting \(2\times2\) block compressions, with squared commutator \(1/18\). Scaling this example rules out recovering the internal quartic by spending a fixed fraction of the fast quadratic confinement. Reserving a tunable amount does prove the weaker internal potential \(Nh_q(C)/2\), where \(h_q(C)=C^2\) for \(C\le q/2\) and \(qC-q^2/4\) otherwise, at energy-density cost at most \(4q/r\). The global commutator norm and weakened rank scaling still prevent a BFSS block trace comparison. The root checked the constants, pure-pairing algebra, quartic witness, and scalar minimization; the complete independent audit passed.
+
+### Relative heat obstruction
+
+[relative-heat-control.md](relative-heat-control.md) separates two rigorous limitations. A homogeneous scalar quartic plus a linear two-component potential can be nonnegative with a discrete zero-energy sector and a distinct positive-threshold flat channel. Its exact Gaussian channel compression is \(-\partial_x^2+7/(8x^2)\). After positive quadratic regularization, the ground-shifted counting ratio diverges as mass vanishes; no heat-ratio constant can be uniform in both mass and inverse temperature. The example satisfies the complete weighted positivity family and can be made pointwise traceless with paired signs. It lacks BFSS's gauge and Clifford structure, and proves neither failure of BFSS doubling nor fixed-temperature energy divergence.
+
+For actual BFSS, the smooth-frequency singlets with \(a=L^{-1/2}\), \(m=L^{-2}\) instead prove at every fixed rank
+
+\[
+\langle H_{N,m}\rangle=O_N(L^{-1/2})\to0,
+\qquad
+L^{-1}(\langle T\rangle,\langle V\rangle,\langle F\rangle)
+\to(2c_N,2c_N,-4c_N),\quad c_N>0.
+\]
+
+The fixed-rank inverse-gap estimates follow by canceling a squared Vandermonde factor; their constants are not used as rank-uniform thermal bounds. A scalar dilation has energy divided by \(L\) tending to \(2c_N(e^s-e^{-2s})^2>0\) for every \(s\ne0\). Hence a mass-uniform dilation comparison fails even after a ground shift, and \(T+V\) is unbounded on normalized unregulated singlets of arbitrarily small positive energy. These are actual form-domain states, with no conclusion about their thermal weights. The root and independent reviewers checked all component constants, domains, inverse-gap integrability, and comparison implications. The cited commutator framework was also checked: its heat-ratio conclusion has the opposite direction from the desired upper bound.
