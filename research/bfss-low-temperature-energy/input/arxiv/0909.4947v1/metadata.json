@@ -1,0 +1,158 @@
+{
+  "arxiv_id_version": "0909.4947v1",
+  "source_url": "https://arxiv.org/src/0909.4947v1",
+  "abstract_url": "https://arxiv.org/abs/0909.4947v1",
+  "retrieved_at": "2026-09-29T07:29:07.481262+00:00",
+  "archive": "source.tar.gz",
+  "archive_bytes": 1251759,
+  "archive_sha256": "e098309f2af5cbbf71e33b3d0ff04e37d6a0371074e03c8dbfcefa0dc8373f8b",
+  "abstract_sha256": "738ab8fa4c922a2109bb522298ae080b5c6ed0a0cc7bb71747f13a0797899e77",
+  "citation_metadata": {
+    "citation_title": [
+      "Extracting black hole physics from the lattice"
+    ],
+    "citation_author": [
+      "Catterall, Simon",
+      "Wiseman, Toby"
+    ],
+    "citation_doi": [
+      "10.1007/JHEP04(2010)077"
+    ],
+    "citation_date": [
+      "2009/09/27"
+    ],
+    "citation_online_date": [
+      "2009/09/27"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/0909.4947"
+    ],
+    "citation_arxiv_id": [
+      "0909.4947"
+    ],
+    "citation_abstract": [
+      " We perform lattice simulations of N D0-branes at finite temperature in the decoupling limit, namely 16 supercharge SU(N) Yang-Mills quantum mechanics in the 't Hooft limit. At low temperature this theory is conjectured to be dual to certain supergravity black holes. We emphasize that the existence of a non-compact moduli space renders the partition function of the quantum mechanics theory divergent, and we perform one loop calculations that demonstrate this explicitly. In consequence we use a scalar mass term to regulate this divergence and argue that the dual black hole thermodynamics may be recovered in the appropriate large N limit as the regulator is removed. We report on simulations for N up to 5 including the Pfaffian phase, and N up to 12 in the phase quenched approximation. Interestingly, in the former case, where we may calculate this potentially difficult phase, we find that it appears to play little role dynamically over the temperature range tested, which is certainly encouraging for future simulations of this theory."
+    ]
+  },
+  "file": [
+    {
+      "path": "source/figs/Erg_N5Mvarq.pdf",
+      "bytes": 65664,
+      "sha256": "6abb2cdad834a1ea2486502459514059e245d313ee1d6592b44de32dd3c24e23"
+    },
+    {
+      "path": "source/figs/Erg_NvarM5q.pdf",
+      "bytes": 67460,
+      "sha256": "54eac65d20b8dc5aad6a98a87beb4ba1be7089cb8944e2b1abc6c7bed83605f6"
+    },
+    {
+      "path": "source/figs/EvalN5M5lam07a.pdf",
+      "bytes": 102970,
+      "sha256": "8faabdf61f984bab280a13016e6ad36cc62ccbf175f5f41900aeb103e11dfa17"
+    },
+    {
+      "path": "source/figs/EvalN5M5lam12a.pdf",
+      "bytes": 46399,
+      "sha256": "75bc4660cc1b872fa48f143bbcf01a483d858fc5bf9d8fbc17095d71cb524d98"
+    },
+    {
+      "path": "source/figs/Pf_asym_Nvar_Mass_005.pdf",
+      "bytes": 63605,
+      "sha256": "55e75cc0a8a74eae33263c3fc9629b9c93c00e1e64338c1d68d0a90fb01e7e98"
+    },
+    {
+      "path": "source/figs/Pf_asym_Nvar_Mass_01.pdf",
+      "bytes": 63806,
+      "sha256": "2f7556ce80699047ae5ccc340435b2050520af14027f8ceacac90051c17a6c0e"
+    },
+    {
+      "path": "source/figs/Pf_asym_Nvar_Mass_02.pdf",
+      "bytes": 64166,
+      "sha256": "88ae0fc6ed89559e0f99116a1fe6ecf38adae833bbb9c20154c0d88799e0ac50"
+    },
+    {
+      "path": "source/figs/erg_asym_Nvar_M10_nomass.pdf",
+      "bytes": 64556,
+      "sha256": "970f26a9be047f5599f18415f2865fb4a203b4b557da1e704ec7e585681ce1bb"
+    },
+    {
+      "path": "source/figs/erg_asym_Nvar_M5_nomass.pdf",
+      "bytes": 69146,
+      "sha256": "8503a2949bf618fe1fb34276ad9feb40e80967a27bdab9f6e6e118422aa0b11e"
+    },
+    {
+      "path": "source/figs/erg_asym_Nvar_Mass_005.pdf",
+      "bytes": 63529,
+      "sha256": "261b7ede0e7fe7893b7db4e215dd8d568bcf5727be8a11f34c0878b2c49cb2bb"
+    },
+    {
+      "path": "source/figs/erg_asym_Nvar_Mass_01.pdf",
+      "bytes": 63484,
+      "sha256": "cb82b543ed809ca9b7736551a3d04c30d5316fac24dd928014c0d7b9095a5049"
+    },
+    {
+      "path": "source/figs/erg_asym_Nvar_Mass_02.pdf",
+      "bytes": 63553,
+      "sha256": "b811db631fdf85f45333256d7263d7bb7e68215d7e937deb4da21fa74b41f50a"
+    },
+    {
+      "path": "source/figs/evals_asym_lam_120a_005.jpg",
+      "bytes": 23619,
+      "sha256": "42742f1c888ca880a5d9c8df8e52fb4f242c7bc12995bfaa012a1c1dcd261a7b"
+    },
+    {
+      "path": "source/figs/evals_asym_lam_120a_01.jpg",
+      "bytes": 26167,
+      "sha256": "e8c1b9ce58a636aa8f05662be6c323878316162985e2c2c87a86d0814289b585"
+    },
+    {
+      "path": "source/figs/evals_asym_lam_120a_02.jpg",
+      "bytes": 24732,
+      "sha256": "a09311df3e823988d672df9735a0fccf96f3da785521037ea540ade7725bb9ba"
+    },
+    {
+      "path": "source/figs/scal_asym_Nvar_Mass_005.pdf",
+      "bytes": 62214,
+      "sha256": "86c15a2c70abb54cff3caf4dc7495ac24fdc185ee7362b172dc24a9c5310b922"
+    },
+    {
+      "path": "source/figs/scal_asym_Nvar_Mass_01.pdf",
+      "bytes": 62408,
+      "sha256": "baee164250923b4b01fb0582cc2d6a9fdd8b3520a1dbb85fb3a79d742a1e617f"
+    },
+    {
+      "path": "source/figs/scal_asym_Nvar_Mass_02.pdf",
+      "bytes": 62585,
+      "sha256": "060055e3670c08a783e5543aba37969e4bdd537d0ef7dfa610d939e47e5a5a1d"
+    },
+    {
+      "path": "source/figs/trU_asym_Nvar_Mass_005.pdf",
+      "bytes": 62071,
+      "sha256": "513f324f1bb6bf042a056fc00ad20d732650ecca6b7b0f6a3666312c06e69333"
+    },
+    {
+      "path": "source/figs/trU_asym_Nvar_Mass_01.pdf",
+      "bytes": 62033,
+      "sha256": "cf71cc30886fc74f1ad1bd8495bd542cab826863777e1191e098776c4665c848"
+    },
+    {
+      "path": "source/figs/trU_asym_Nvar_Mass_02.pdf",
+      "bytes": 62023,
+      "sha256": "0dd09fe24ac64a514fbd6b5b2e6691bb4846045b2792f4c1ef0c08cf3c5ea1e0"
+    },
+    {
+      "path": "source/paperV1.bbl",
+      "bytes": 10193,
+      "sha256": "ac103257fbb7a03f1ea3bca0d5086274a43294041103731b7bce263216d2fd2c"
+    },
+    {
+      "path": "source/paperV1.tex",
+      "bytes": 92933,
+      "sha256": "48d2fe0eb63116be99ea95b75d746fc0d4b15bea529e888f2e286e2ca6816fde"
+    }
+  ],
+  "version_date": "2009-09-27",
+  "version_date_basis": "arXiv submission history; checked 2026-09-29",
+  "latest_checked_on": "2026-09-29",
+  "latest_version_observed": "0909.4947v1"
+}

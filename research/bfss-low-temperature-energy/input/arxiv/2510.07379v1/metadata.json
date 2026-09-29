@@ -1,0 +1,150 @@
+{
+  "arxiv_id_version": "2510.07379v1",
+  "source_url": "https://arxiv.org/src/2510.07379v1",
+  "abstract_url": "https://arxiv.org/abs/2510.07379v1",
+  "retrieved_at": "2026-09-29T07:29:11.208327+00:00",
+  "archive": "source.tar.gz",
+  "archive_bytes": 2753817,
+  "archive_sha256": "820de8e81569b242c30461350edd42ac5d2dcfd03216f089f39dfc2b531db143",
+  "abstract_sha256": "4f1b90993e7b8f67171cb9ac819e3c3514271351323bf6a3fbea743bff0ff2b5",
+  "citation_metadata": {
+    "citation_title": [
+      "Localized states of BFSS super quantum mechanics"
+    ],
+    "citation_author": [
+      "Dias, Oscar J. C.",
+      "Santos, Jorge E."
+    ],
+    "citation_date": [
+      "2025/10/08"
+    ],
+    "citation_online_date": [
+      "2025/10/08"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2510.07379"
+    ],
+    "citation_arxiv_id": [
+      "2510.07379"
+    ],
+    "citation_abstract": [
+      "We analyze the recently discovered localized and non-uniform phases of the Banks-Fischler-Shenker-Susskind (BFSS) matrix quantum mechanics. Building on [1], we provide first-principles derivations of their properties and extend the results with new analytic and numerical insights. We show that strongly coupled BFSS dynamics emerge from a specific Carrollian transformation of 11-dimensional supergravity, which we justify in detail. In this framework, the uniform BFSS phase corresponds to a black string in a $pp$-wave background. We demonstrate that this background is unstable to a Gregory-Laflamme instability and, for the first time, compute the associated growth rate. The instability gives rise to non-uniform and localized phases that dominate the microcanonical ensemble in certain low-energy regimes, with the localized phase also prevailing in the canonical ensemble at low temperatures. We identify the corresponding first- and second-order phase transitions and derive analytic formulas for the thermodynamics of the localized phase, accurate to better than $0.3\\%$ against numerical results."
+    ]
+  },
+  "file": [
+    {
+      "path": "source/00README.json",
+      "bytes": 393,
+      "sha256": "78e94d5ac5213f64d5163d7eecd6ea31b62357d73fd4c2c6f98e5715fb611b71"
+    },
+    {
+      "path": "source/JHEP.bst",
+      "bytes": 19414,
+      "sha256": "b4120b7dd9e5c72c8c9f862caa650df306acb945593b6e79d383ddc681fe9a20"
+    },
+    {
+      "path": "source/LocalizedBFSS.bbl",
+      "bytes": 36839,
+      "sha256": "827929fb161fe18efe4ff0406581da391903e4071009b0f94736b6dbdf333137"
+    },
+    {
+      "path": "source/LocalizedBFSS.tex",
+      "bytes": 177714,
+      "sha256": "739e9e73869776cdc6581f074e8013f0469400047542ca59468874677f388d66"
+    },
+    {
+      "path": "source/bfss_spheat.pdf",
+      "bytes": 16734,
+      "sha256": "e33714814f5589189fe3d2133b904154da5eb1b968e2fc35cd7a23f233f0566a"
+    },
+    {
+      "path": "source/canonical.pdf",
+      "bytes": 41155,
+      "sha256": "8fbe7e021cd3a33fbc9a34ebdb0c37f7decac518675def3291988eb6915f041c"
+    },
+    {
+      "path": "source/coord.pdf",
+      "bytes": 50188,
+      "sha256": "7b1c4d051abddf910366b447f78e01cd3f8cbc80370711882058cb3d11ea35bd"
+    },
+    {
+      "path": "source/diagram.pdf",
+      "bytes": 174723,
+      "sha256": "9ebeb7a831afb1b65b20ca764981279db29bf6b72a79ec89c16c5e037e70abf0"
+    },
+    {
+      "path": "source/einstein_canonical.pdf",
+      "bytes": 41754,
+      "sha256": "a43a86350b91934cdab689b2a0add58189eebe87621ea9ba607cac99be8aacb3"
+    },
+    {
+      "path": "source/einstein_microcan.pdf",
+      "bytes": 28755,
+      "sha256": "bd6421fadad8046fc184efe50a28a28dfd8dbdf9080c4f515744d10a7346ad92"
+    },
+    {
+      "path": "source/einstein_spheat.pdf",
+      "bytes": 18696,
+      "sha256": "73633100316ff8ec8813c841eea4d8c83593f2f819a1cf81005de83a85ef1423"
+    },
+    {
+      "path": "source/example_non_uniform.pdf",
+      "bytes": 352692,
+      "sha256": "a69a66e33207dcaf0691ea33423ece5c2343d963bd56a7eceb945da6829be34e"
+    },
+    {
+      "path": "source/gtt_rz_large-t.pdf",
+      "bytes": 359894,
+      "sha256": "ba6d48eb28c23c44e449ba631ceea3f535eaee42e16cf0ff5baa645587a4227b"
+    },
+    {
+      "path": "source/gtt_rz_small-t.pdf",
+      "bytes": 411382,
+      "sha256": "5c5967971ea52f079191938642ee1d3cecdc69fa5d3d2690c9e2fb11dd2496ea"
+    },
+    {
+      "path": "source/jheppub.sty",
+      "bytes": 12149,
+      "sha256": "df85874a778a349982636a9afa7832be1d6a08be6553d160d387d7fd280f9871"
+    },
+    {
+      "path": "source/micro_canonical.pdf",
+      "bytes": 26898,
+      "sha256": "d69817d1409588395fc01c06f6a97222ab51a78a3a120cdd526498edacfebbbb"
+    },
+    {
+      "path": "source/patchesfar.pdf",
+      "bytes": 368216,
+      "sha256": "d5532e965a2987af51cafadb27897b21462f6c4a770e2a49ef94c810c39199a3"
+    },
+    {
+      "path": "source/patchesnear.pdf",
+      "bytes": 367886,
+      "sha256": "fbf9b13b89ec8aa20df51e952ebd0cbff31ab1ee3962ffb86a37b8143139c3a9"
+    },
+    {
+      "path": "source/points.pdf",
+      "bytes": 194408,
+      "sha256": "877bd9396801ff9ea74f12daf28a152a298fa3294d290a7a43d7607ecc8525e7"
+    },
+    {
+      "path": "source/qnm_bfss.pdf",
+      "bytes": 55606,
+      "sha256": "eaff83890b1e3146cf9f3054cd1e7542bb00ddd24fe9bc544f720d13420922a3"
+    },
+    {
+      "path": "source/refsLocalizedBFSS.bib",
+      "bytes": 76951,
+      "sha256": "f733fc44d6659d821370466a1e451d61747f03d6c189622794e0595f49c310f1"
+    },
+    {
+      "path": "source/sugra_regime.pdf",
+      "bytes": 396314,
+      "sha256": "ef6929f48f0c64b8ef56457ffb415bda408ab3587e606dfdad02baf2bc6a518b"
+    }
+  ],
+  "version_date": "2025-10-08",
+  "version_date_basis": "arXiv submission history; checked 2026-09-29",
+  "latest_checked_on": "2026-09-29",
+  "latest_version_observed": "2510.07379v1"
+}

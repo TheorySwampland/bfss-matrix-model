@@ -1,0 +1,85 @@
+{
+  "arxiv_id_version": "1503.08499v1",
+  "source_url": "https://arxiv.org/src/1503.08499v1",
+  "abstract_url": "https://arxiv.org/abs/1503.08499v1",
+  "retrieved_at": "2026-09-29T07:29:08.412546+00:00",
+  "archive": "source.tar.gz",
+  "archive_bytes": 46506,
+  "archive_sha256": "f81fe7c4956886cd3e8a45d7eccb5820e109319616c2cade1dddf953d17d24d1",
+  "abstract_sha256": "41f9a5954e8ca2ed479a897121889aa39323d9107f12160e90308fd7bcbfa137",
+  "citation_metadata": {
+    "citation_title": [
+      "Gauge/gravity duality and lattice simulations of one dimensional SYM with sixteen supercharges"
+    ],
+    "citation_author": [
+      "Kadoh, Daisuke",
+      "Kamata, Syo"
+    ],
+    "citation_date": [
+      "2015/03/29"
+    ],
+    "citation_online_date": [
+      "2015/03/29"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/1503.08499"
+    ],
+    "citation_arxiv_id": [
+      "1503.08499"
+    ],
+    "citation_abstract": [
+      "We study the gauge/gravity duality for supersymmetric SU(N) Yang-Mills theory in 1+0 dimension with sixteen supercharges using lattice simulations. The conjectured duality states that the gravity side is described by N D0-branes in type IIA superstring at large N, and the thermal gauge theory reproduces the black hole thermodynamics at low temperature. In this paper, we explain the Sugino lattice action used in the simulations in detail, and examine the supersymmetric Ward-Takahashi identity to confirm the restoration of supersymmetry in the continuum limit. We also estimate the internal energy of the black hole from the lattice results for N=14,32, and find that it smoothly approaches the prediction of the gravity side as the temperature decreases."
+    ]
+  },
+  "file": [
+    {
+      "path": "source/1dsym16Q.tex",
+      "bytes": 122062,
+      "sha256": "3838bf528db04cdb33847896c7396dbc597721d0477398fbfe47cb67de9b1a5a"
+    },
+    {
+      "path": "source/figs/energy.eps",
+      "bytes": 23041,
+      "sha256": "3096de0884af1c042687d035bccd09fc79425b33fdd10b84b03553c8402a09d1"
+    },
+    {
+      "path": "source/figs/energy_lowT.eps",
+      "bytes": 23533,
+      "sha256": "7caddf4f63c43d5daa14e2129bbb96354e3a0800f93f539c518f22e07c12ccfb"
+    },
+    {
+      "path": "source/figs/su2data_10M.eps",
+      "bytes": 22707,
+      "sha256": "a8ff07608e40a07cdd4abbcaf2652a5bb2a70847b54569e0d105b69d97f8e6dc"
+    },
+    {
+      "path": "source/figs/su2susywti_001.eps",
+      "bytes": 27925,
+      "sha256": "f16eb1959bb74403d209c44b8d1ba9d5a0df652cdb9cb4efa6ff410fe8016b2b"
+    },
+    {
+      "path": "source/jheppub.sty",
+      "bytes": 11647,
+      "sha256": "4c4b0fedae876f8edb97d45001240aa1db65aed4111b9f60ef67627adb90bc11"
+    },
+    {
+      "path": "source/tables/N2L16T1M1.tex",
+      "bytes": 954,
+      "sha256": "b4b3ca5e61793b13166a68d1e198ba7ae753dbfaa44d5776656d2ace2cc9ac4e"
+    },
+    {
+      "path": "source/tables/su2data_10M_table.tex",
+      "bytes": 1408,
+      "sha256": "2c04ed7d2bac6f4692721dd1f812fb3bfc7188274f06e3f111768509db0aa954"
+    },
+    {
+      "path": "source/tables/traj.tex",
+      "bytes": 913,
+      "sha256": "cba44fc90f0ea33e643521d0d62d71bcdaf43ed930065c162ee995f53884ace4"
+    }
+  ],
+  "version_date": "2015-03-29",
+  "version_date_basis": "arXiv submission history; checked 2026-09-29",
+  "latest_checked_on": "2026-09-29",
+  "latest_version_observed": "1503.08499v1"
+}

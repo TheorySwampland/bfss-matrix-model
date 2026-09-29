@@ -1,0 +1,26 @@
+\contentsline {section}{\numberline {1}Introduction}{2}{section.1}%
+\contentsline {section}{\numberline {2}D0-brane matrix models at low temperature}{3}{section.2}%
+\contentsline {section}{\numberline {3}Theoretical analysis}{5}{section.3}%
+\contentsline {subsection}{\numberline {3.1}The matrix model}{5}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Gravity dual and thermodynamic analysis}{7}{subsection.3.2}%
+\contentsline {subsubsection}{\numberline {3.2.1}Dual gravity analysis for the BFSS matrix model}{7}{subsubsection.3.2.1}%
+\contentsline {subsubsection}{\numberline {3.2.2}Flat directions}{9}{subsubsection.3.2.2}%
+\contentsline {subsubsection}{\numberline {3.2.3}Dual gravity analysis for the BMN matrix model}{10}{subsubsection.3.2.3}%
+\contentsline {subsection}{\numberline {3.3}Estimation of further corrections}{10}{subsection.3.3}%
+\contentsline {section}{\numberline {4}Lattice setup}{12}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Gauge fixing}{13}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Lattice action}{13}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Observables}{14}{subsection.4.3}%
+\contentsline {section}{\numberline {5}Simulation results}{15}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Appropriate choices of $N$, $L$, $\mu $, and $T$}{16}{subsection.5.1}%
+\contentsline {subsubsection}{\numberline {5.1.1}$N$ and flat direction}{16}{subsubsection.5.1.1}%
+\contentsline {subsubsection}{\numberline {5.1.2}$L$ and continuum limit}{16}{subsubsection.5.1.2}%
+\contentsline {subsubsection}{\numberline {5.1.3}$\mu ,T$ and BFSS limit}{16}{subsubsection.5.1.3}%
+\contentsline {subsection}{\numberline {5.2}Precision measurement at $T=0.3$}{20}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Higher temperatures ($T > 0.3$)}{23}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Lower temperatures ($T <0.3$)}{24}{subsection.5.4}%
+\contentsline {subsubsection}{\numberline {5.4.1}Unconstrained simulation}{24}{subsubsection.5.4.1}%
+\contentsline {subsubsection}{\numberline {5.4.2}Constrained simulation}{25}{subsubsection.5.4.2}%
+\contentsline {subsection}{\numberline {5.5}Comparison with simulations at $\mu =0$}{26}{subsection.5.5}%
+\contentsline {subsection}{\numberline {5.6}$E$ vs $T$}{27}{subsection.5.6}%
+\contentsline {section}{\numberline {6}Conclusion and discussion}{31}{section.6}%

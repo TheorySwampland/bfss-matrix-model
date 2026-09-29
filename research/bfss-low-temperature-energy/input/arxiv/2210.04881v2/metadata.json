@@ -1,0 +1,289 @@
+{
+  "arxiv_id_version": "2210.04881v2",
+  "source_url": "https://arxiv.org/src/2210.04881v2",
+  "abstract_url": "https://arxiv.org/abs/2210.04881v2",
+  "retrieved_at": "2026-09-29T07:29:09.903123+00:00",
+  "archive": "source.tar.gz",
+  "archive_bytes": 1272276,
+  "archive_sha256": "41d02847f8cb76e47236569ae61dafa2fdec1541c16c3607485408dd645a288a",
+  "abstract_sha256": "a6940bd50f39dae61a5d42ba79dfa876b44ea23233583727f61de7e5bbbeb64c",
+  "citation_metadata": {
+    "citation_title": [
+      "Precision test of gauge/gravity duality in D0-brane matrix model at low temperature"
+    ],
+    "citation_author": [
+      "Pateloudis, Stratos",
+      "Bergner, Georg",
+      "Hanada, Masanori",
+      "Rinaldi, Enrico",
+      "Schäfer, Andreas",
+      "Vranas, Pavlos",
+      "Watanabe, Hiromasa",
+      "Bodendorfer, Norbert"
+    ],
+    "citation_doi": [
+      "10.1007/JHEP03(2023)071"
+    ],
+    "citation_date": [
+      "2022/10/10"
+    ],
+    "citation_online_date": [
+      "2023/03/13"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2210.04881"
+    ],
+    "citation_arxiv_id": [
+      "2210.04881"
+    ],
+    "citation_abstract": [
+      "We test the gauge/gravity duality between the matrix model and type IIA string theory at low temperatures with unprecedented accuracy. To this end, we perform lattice Monte Carlo simulations of the Berenstein-Maldacena-Nastase (BMN) matrix model, which is the one-parameter deformation of the Banks-Fischler-Shenker-Susskind (BFSS) matrix model, taking both the large $N$ and continuum limits. We leverage the fact that sufficiently small flux parameters in the BMN matrix model have a negligible impact on the energy of the system while stabilizing the flat directions so that simulations at smaller $N$ than in the BFSS matrix model are possible. Hence, we can perform a precision measurement of the large $N$ continuum energy at the lowest temperatures to date. The energy is in perfect agreement with supergravity predictions including estimations of $\\alpha'$-corrections from previous simulations. At the lowest temperature where we can simulate efficiently ($T=0.25\\lambda^{1/3}$, where $\\lambda$ is the 't Hooft coupling), the difference in energy to the pure supergravity prediction is less than $10\\%$. Furthermore, we can extract the coefficient of the $1/N^4$ corrections at a fixed temperature with good accuracy, which was previously unknown."
+    ]
+  },
+  "file": [
+    {
+      "path": "source/2D_resultsT035M05D9_F1_.pdf",
+      "bytes": 6670,
+      "sha256": "62c124b42e8ad138955339ef2bae55835edb42b80bbe16e8af37669f7c31730e"
+    },
+    {
+      "path": "source/2D_resultsT04M05D9_F1_.pdf",
+      "bytes": 6565,
+      "sha256": "3a191c8b8cbff2e2e0cad80d7751842f3b9c1dfa7a85730e97588cc97f1fd4a3"
+    },
+    {
+      "path": "source/BFSS_vs_BMN_full.pdf",
+      "bytes": 7181,
+      "sha256": "34296fe2e71f14e33152fe5b26fdbd740a5c3bf4abe863314a2093aa76be738e"
+    },
+    {
+      "path": "source/BFSS_vs_BMN_full_precision.pdf",
+      "bytes": 7042,
+      "sha256": "4a9f87f1176647d1b5d75c3f9e8b56162023cd69d8dc8492876df9e4e5854a4b"
+    },
+    {
+      "path": "source/BFSS_vs_BMN_small_T_con.pdf",
+      "bytes": 8094,
+      "sha256": "4cafef1e4cdf3a279fed650e6e8815f5a569628447ba1712cd5fb84fa2f278e0"
+    },
+    {
+      "path": "source/BFSS_vs_BMN_small_T_precision.pdf",
+      "bytes": 7636,
+      "sha256": "eabe3c11ba1eee0069ad808bbb31c822b9e1f6e360027eb218b7149cf1400ee9"
+    },
+    {
+      "path": "source/E-T_BFSS_BMN_full.pdf",
+      "bytes": 15943,
+      "sha256": "d7db3ef4dc0adeda1739438d1fc9c94f9540ce34f832a1d4933ef573da73865a"
+    },
+    {
+      "path": "source/E-T_BFSS_BMN_zoomed.pdf",
+      "bytes": 21229,
+      "sha256": "ff40b018848b4e27d28ffabf2aff35441e675d029b91639a8ecdf2a084001558"
+    },
+    {
+      "path": "source/E_vs_T_small.pdf",
+      "bytes": 7659,
+      "sha256": "0fec9b781201a84514f2f85a9fc6dce6fa168d4b2f504bb36cd0a7c28aa0d55c"
+    },
+    {
+      "path": "source/JHEP.bst",
+      "bytes": 20428,
+      "sha256": "7d94537265ba1185f58d85b052d92bac855a0740ddddbcdbe338621cc4649f4a"
+    },
+    {
+      "path": "source/alphaprime_size.pdf",
+      "bytes": 5561,
+      "sha256": "d1b5b58571bee37bf13c56d7b2d74292aa2d82d0ec4c2b5f94349f5d07b18602"
+    },
+    {
+      "path": "source/bfss_to_bmn_sugra.bbl",
+      "bytes": 9595,
+      "sha256": "4c9a7bc3556c783a9303e8e97f1fe141d7244e4fa2dfda342393d1a8d1edccc6"
+    },
+    {
+      "path": "source/bfss_to_bmn_sugra.out",
+      "bytes": 1915,
+      "sha256": "065f232cce00ded53391c5314e9db6c08402127418e74dacb450d72503e85e6a"
+    },
+    {
+      "path": "source/bfss_to_bmn_sugra.synctex",
+      "bytes": 1099039,
+      "sha256": "40899df6e405d0c24ba00599caba8910f296adc65526107f1d959bd6c5d9d3a6"
+    },
+    {
+      "path": "source/bfss_to_bmn_sugra.tex",
+      "bytes": 77880,
+      "sha256": "69a96daa5dbeaf5553bd1ec0eda8f0c2881baf507e3646762bc5415705ca3f86"
+    },
+    {
+      "path": "source/bfss_to_bmn_sugra.toc",
+      "bytes": 2420,
+      "sha256": "e45eb32321b37ac2af5d1705871b39daf73c7f5edd948b13b3e06e9963422b2f"
+    },
+    {
+      "path": "source/finiteN_size.pdf",
+      "bytes": 6714,
+      "sha256": "b990263d9d97ea5966043cbff7977f4273d416dd240de84ae7269bb230bea83b"
+    },
+    {
+      "path": "source/jheppub.sty",
+      "bytes": 11812,
+      "sha256": "478c47bf3d831b723766104b4c506de19f04bf5ede537cc25aeda9f3f5ade2a0"
+    },
+    {
+      "path": "source/large_S_GN16T03M05D9_F11_.pdf",
+      "bytes": 18062,
+      "sha256": "d1f43f3426d5388c544f789d80759bcc122817ca4015dc9e8b1b23eaa13f3f03"
+    },
+    {
+      "path": "source/matrix-model.bib",
+      "bytes": 101012,
+      "sha256": "50c35c44d9d41917ac7833a87e38c7f31ebb57dabab98e97a7bd22b6eaade885"
+    },
+    {
+      "path": "source/mean_energyGN16S24T04.pdf",
+      "bytes": 5373,
+      "sha256": "63c1d707420b9408a3dd333b7c327dd78eff7bfdf78d7cbdf45d2315c4145c37"
+    },
+    {
+      "path": "source/minef.pdf",
+      "bytes": 27341,
+      "sha256": "e2ac10e0e8df649a21dc6a3e276c1d5e4238b8d91c94ef1e0cabd657ee34f61c"
+    },
+    {
+      "path": "source/observable_error_large_S_GNooT03M05D9_F.pdf",
+      "bytes": 5720,
+      "sha256": "80d1149d746c03c1866246d391c92944b64a7a7f6c1a3ce732f7adf7fefc2c6e"
+    },
+    {
+      "path": "source/observable_large_NS_GT035M05D9_F1_.pdf",
+      "bytes": 6611,
+      "sha256": "a6b3c787ec49b8c0b0c05a8f4144684f8050c18deddc307ea67b140e8db7df7d"
+    },
+    {
+      "path": "source/observable_large_NS_GT03M05D9_F.pdf",
+      "bytes": 6646,
+      "sha256": "22d3bd86e6a23efe9ac5dbbfc106c5319a23d0442669dd18c89743052b26a47b"
+    },
+    {
+      "path": "source/observable_large_NS_GT03M05D9_F_quadratic.pdf",
+      "bytes": 6654,
+      "sha256": "abdfa8bfac31cfe400a69c1d10a6a38c686e8e1db55337e0ddadac2299b4d1f2"
+    },
+    {
+      "path": "source/observable_large_NS_GT03M05D9_F_simple.pdf",
+      "bytes": 6588,
+      "sha256": "aced2375dfffe020924b99d87e4e8a68f767579ff87290ea48230909a1a101df"
+    },
+    {
+      "path": "source/observable_large_NS_GT04M05D9_F1_.pdf",
+      "bytes": 6545,
+      "sha256": "9e5929c6c7731b2cce776b452188319f64d46d02b245931f1d4c661c9b51ddb6"
+    },
+    {
+      "path": "source/observable_large_NS_GT06M05D9_F1_.pdf",
+      "bytes": 6500,
+      "sha256": "24a026496590a7d26693a236da2ec2864d937d756dd972bcad54a3b24e1284bd"
+    },
+    {
+      "path": "source/observable_large_NS_GT08M05D9_F1_.pdf",
+      "bytes": 6532,
+      "sha256": "c0e2b35da587b51b8119efb47ae060f73015c7a8541c1fd55f6e4b82152e6efd"
+    },
+    {
+      "path": "source/observable_large_NS_GT1.0M0.5D9_F1_.pdf",
+      "bytes": 6493,
+      "sha256": "1fb878112e08b2a669e4a11b5c98767ffcfc0ebd03961179388e4d8803c3f829"
+    },
+    {
+      "path": "source/observable_large_NS_KS_test_GT0.8M0.5D9_F1_.pdf",
+      "bytes": 10652,
+      "sha256": "11ea6efd7d8b4dd9b05d49a4189ba883892b043f699bddd8d317c772987139f9"
+    },
+    {
+      "path": "source/observable_large_NS_KS_test_GT03M05D9_F_quadratic.pdf",
+      "bytes": 10431,
+      "sha256": "ef9c2ec5c6a633def7201218e876b083d67a8fe609ce6a7994ab9ade2ef94356"
+    },
+    {
+      "path": "source/observable_large_N_GS30T03M05D9_F.pdf",
+      "bytes": 9527,
+      "sha256": "68346382aec0da3d7b3a0114d0bde7952d97627e93f2e3730812d97298f4f19e"
+    },
+    {
+      "path": "source/observable_large_N_GS30T03M05D9_F_errors.pdf",
+      "bytes": 5935,
+      "sha256": "a8f20615f70f985f6b25e1513a8b1c573382c5312f5cd86a474770c0c30eea11"
+    },
+    {
+      "path": "source/observable_large_S_GN16T025M05D9_F.pdf",
+      "bytes": 9688,
+      "sha256": "e88c59fce8f7b7262baa6faebdf1f28bb1cc61ce61827472d970ef8b15a7b6d0"
+    },
+    {
+      "path": "source/observable_large_S_GN16T025M05D9_F_errors.pdf",
+      "bytes": 5562,
+      "sha256": "64f4c53c03a1da50a0dbd8af8a0f2142ff91e2f62b54f282282034fcf78faec9"
+    },
+    {
+      "path": "source/observable_large_S_GN16T03M05D9_F.pdf",
+      "bytes": 10559,
+      "sha256": "8abc61e7998c788eadc1c645919c95c8122a14b270c6fbf536959c33b081458d"
+    },
+    {
+      "path": "source/observable_large_S_GN16T03M05D9_F_errors.pdf",
+      "bytes": 5481,
+      "sha256": "fff19562100d753b6bdf6778097725636ca99ac54a1d92bb367bd66e132ec888"
+    },
+    {
+      "path": "source/observable_large_S_GNooT035M05D9_F1_.pdf",
+      "bytes": 7801,
+      "sha256": "6f8c9f04de9e3735491ea97e0411a34d83740e70e43ab9497cf181d0ff9b2fae"
+    },
+    {
+      "path": "source/observable_large_S_GNooT04M05D9_F1_.pdf",
+      "bytes": 7659,
+      "sha256": "5b5493467f7ca23dd80ab1eb24f8e340f7529cbbe7e6394b5c0b20fabd954227"
+    },
+    {
+      "path": "source/observable_small_mu_GN16S24T03D9_F11_.pdf",
+      "bytes": 8093,
+      "sha256": "7ab019cc0eb89626296838810281bd7f9932abea5d341c77f1c4d4fe892a16c4"
+    },
+    {
+      "path": "source/observable_small_mu_GN16S24T04D9_F.pdf",
+      "bytes": 6685,
+      "sha256": "243edfa5a3019739b6c9ee487ffb4ff5fb29493253bd3de369b95be7f3d28729"
+    },
+    {
+      "path": "source/plot_prod_broad_output_GN10S30T03M05D9_F11__Polyak.pdf",
+      "bytes": 203565,
+      "sha256": "062b79c8a5818e4ece02184d28746b348a47eeca8ba8a8c51f135783d381c07f"
+    },
+    {
+      "path": "source/plot_prod_broad_output_GN12S30T03M05D9_F11__Polyak.pdf",
+      "bytes": 205582,
+      "sha256": "aac5a893132675a417b60891f6cfffd4263e51139879df6bcc5b706e73ae3cd2"
+    },
+    {
+      "path": "source/plot_prod_broad_output_GN16S30T03M05D9_F11__Polyak.pdf",
+      "bytes": 207969,
+      "sha256": "5b03c8aa67064bd3d5a5b4f3b40d6ac72a78e938bf51058ca052cd302ff77b70"
+    },
+    {
+      "path": "source/plot_prod_broad_output_GN8S30T03M05D9_F11__Polyak.pdf",
+      "bytes": 212524,
+      "sha256": "31f5289de3e3c08e7500fbfa3bca66c66c2748d25c71e4502cdd7a2a71898516"
+    },
+    {
+      "path": "source/texput.log",
+      "bytes": 703,
+      "sha256": "c73ff7dfb7d20fe7052369ff57d302326696b0ffef81b4b448de4817cbe7fb1e"
+    }
+  ],
+  "version_date": "2023-03-13",
+  "version_date_basis": "arXiv submission history; checked 2026-09-29",
+  "latest_checked_on": "2026-09-29",
+  "latest_version_observed": "2210.04881v2"
+}
