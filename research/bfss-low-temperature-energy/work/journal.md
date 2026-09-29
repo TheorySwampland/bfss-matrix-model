@@ -943,3 +943,15 @@ P_-(\beta)\ge\frac{s_F}{4[1+(4c_{\rm corr}\beta/(3s_F))^3]}.
 \]
 
 The root read both complete sources and [correlated-block-review.md](correlated-block-review.md), checking the finite-propagation normalization, exact Gram argument, inherited mass, complete angular split, quartic coefficients, interface Yukawa cancellation, and mean-energy counting step. Two independent auditors checked the construction. The coefficient improvement is strict, but the entropy and pressure exponents remain \(3/4\) and \(-3\). No full thermal limit or matching bound is inferred.
+
+The correlated block batch was committed as b92ae49.
+
+### True block-normal quadratic and geometric comparison
+
+[block-normal-quadratic.md](block-normal-quadratic.md) improves the frozen noncommuting comparison by using the actual Euclidean normal complement \(\ker D^*\). Write \(S=D^*D\ge r^2\), \(U=DS^{-1/2}\), and \(\mathscr H=1_9S+2([D_I,D_J])\). The full normal Hessian is \(P\mathscr HP\), including the internal-curvature pairing. Trace-square-root compression, a vanishing first variation, and the identity \(D^*\mathscr HD=S^2+F_{\rm curv}-K\) give the vacuum defect \(-(1+2\sqrt2)J^2/r^3\) when the curvature matrix has norm at most \(r^2/2\). The favorable sign \(\operatorname{Tr}S^{-3/2}K\ge0\) removes any largest-frequency dependence. The Clifford trace bounds the full fermionic ground energy in the same comparison.
+
+For exactly two blocks, the linear normal commutator is cross block and the quadratic normal commutator is block diagonal. Their cubic pairing vanishes identically. Dropping only the positive quartic and absorbing the full linear Yukawa term retains \(N_b/2+F_{\rm exc}\), with additional scalar cost \(480d/r^2\), on every normal state and without a normal-amplitude cutoff. The defect satisfies \(J^2\le2V_{m int}\).
+
+[block-normal-geometry.md](block-normal-geometry.md) distinguishes the block-scalar stratum, whose internal kinetic is vertical, from a selected partially noncommuting branch, whose internal matrices are horizontal. Both are minimal. On the latter, the shape bound is \(10a_Y/r\) and the curvature bound is \(20Nq/r^2\), where \(q=N^2-\sum_sn_s^2\). Vertical Jacobian flattening costs at most \(11q/r^2\) on \(a_Y<r/32\), independently of internal amplitudes. Combining this with the two-block theorem gives a genuine physical compact-core inequality with the complete horizontal square and total scalar cost \(491d/r^2\), besides the internal-commutator defect. Closed-form extension is stated only over relatively compact base patches until signed internal terms are controlled coherently.
+
+The root rederived the quadratic proof, two-block nonlinear estimate, Casimir curvature count, and Jacobian constant, then read both complete sources. The independent [block-normal review](block-normal-review.md) records the algebra and geometric audit. A selected local decomposition branch and injective normal coordinates remain explicit hypotheses; the reducible locus can have intersecting branches. This result does not substitute flat internal kinetic energy for the actual horizontal form, and it does not give a collision heat trace.
