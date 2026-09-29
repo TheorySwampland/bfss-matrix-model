@@ -241,6 +241,10 @@ N^{-2}\log Z^D_{\{\lambda_{\min}(G)>L^2\},N,m}(\beta)
 
 误差对全部 \(N\ge2\) 一致。保留完整 Yukawa、仍舍去这两项 bosonic 项的比较算符也有至少 \(32\beta/(3m^2)+O_\beta(1)\) 的秩压力下界。大幅度交换横向中心与被保留的正质量势产生了该人工负能井；精确计算比较迹或仅恢复 fermion 算符不能消除它。见 [复核](../work/global-scalar-comparison-review.md)。这些是**上比较算符自身**的发散，不推出原 BFSS 热迹发散，也不否定保留遗漏项的其他上界。
 
+另有两项针对全局比较路线的精确限制。[方向超荷恒等式](../work/directional-supercharge-comparison.md)在原完整算符上给出 \(T_\perp+V+F_1+\frac78F_\perp\ge0\)。但对所定义的常系数加权超荷正组合，即使混合空间旋转，若动能与四次势的系数不超过原预算，同时完整保留 Yukawa 系数，迹不等式的等号条件迫使回到原超荷平方和，不能留下额外动能预算；见 [复核](../work/directional-supercharge-review.md)。该限制仅针对这类正组合，并非一般热迹比较的不可能性定理。
+
+[全幅度冻结纤维反例](../work/normal-fiber-cone-obstruction.md)则给出显式 \(SU(3)\) 背景，所有原根频率均为 \(2R\)，但固定仿射法向纤维含有第二个交换构型。完整四次势与 fermion 项保留后，该纤维上仍有紧支撑试探态满足能量 \(\le-38R+201\)。新构型的 fermion 能量为 \(-144R\)，而原固定纤维限制的 boson Hessian 零点能仅为 \(106R\)。见 [独立复核](../work/normal-fiber-cone-review.md)与[精确矩阵证书](../work/check-normal-fiber-cone.py)。这排除局部法向纤维定理向全部幅度的直接推广；它没有包含完整物理慢动能和轨道几何，不是原非负 BFSS 的反例，也不决定该区域的 Gibbs 权重。
+
 现在已确定**固定秩 \(N=2\) 的完整红外热迹、谱计数和热能量极限**。对每个固定 \(\beta,u>0\)，
 
 \[
