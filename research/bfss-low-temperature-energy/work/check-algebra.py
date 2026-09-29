@@ -169,6 +169,55 @@ def check_projected_wick():
     return {"relative_wick_error": worst_error, "fermion_singlets_su2": fermion_singlets_su2}
 
 
+def check_correlated_bound():
+    """Check fourth moments independently by Wick contractions in color bases."""
+    worst_error = 0.0
+    for n in (2, 3, 4):
+        basis = su_basis(n)
+        d = n*n - 1
+        squares = [matrix_product(a, a) for a in basis]
+        actual = 0j
+        for i, a in enumerate(basis):
+            for j, b in enumerate(basis):
+                ab = matrix_product(a, b)
+                actual += 2*trace_pair(squares[i], squares[j]) + trace_pair(ab, ab)
+        expected = 2*n**3 - 5*n + 3/n
+        error = abs(actual - expected)
+        assert error < 1e-10
+        worst_error = max(worst_error, error)
+        root_fourth = (n*Fraction(2*n**3 - 5*n) + 3 + 3*d*(d+2)) / (4*n*n)
+        assert root_fourth == Fraction(5*d, 4)
+
+    # The divided-difference metric inequality includes degeneracy and both signs.
+    for tau in (0.0, 0.1, 0.9, 2.0):
+        for a in (-3.0, -0.4, 0.0, 0.7, 4.0):
+            for b in (-3.0, -0.4, 0.0, 0.7, 4.0):
+                if a == b:
+                    sech = 1/math.cosh(tau*a)
+                    df = -tau*sech*math.tanh(tau*a)
+                    dh = tau*sech**2
+                else:
+                    df = (1/math.cosh(tau*a) - 1/math.cosh(tau*b))/(a-b)
+                    dh = (math.tanh(tau*a) - math.tanh(tau*b))/(a-b)
+                assert df*df + dh*dh <= tau*dh + 1e-14
+                assert tau*dh <= tau*tau + 1e-14
+
+    tau = Fraction(2, 3)
+    yukawa_lower = tau - Fraction(5, 24)*tau**3
+    assert yukawa_lower == Fraction(49, 81)
+    correlated_constant = Fraction(27, 4) - (1-tau/2)*yukawa_lower
+    mass_coefficient = Fraction(9, 8) + tau*yukawa_lower/8
+    assert correlated_constant == Fraction(6169, 972)
+    assert mass_coefficient == Fraction(2285, 1944)
+    improvement_at_mass_one = Fraction(27, 4) + Fraction(9, 8) - correlated_constant - mass_coefficient
+    assert improvement_at_mass_one == Fraction(343, 972)
+    return {
+        "fourth_moment_error": worst_error,
+        "correlated_ground_upper_constant": float(correlated_constant),
+        "minimum_improvement_for_mass_at_most_one": float(improvement_at_mass_one),
+    }
+
+
 def main():
     # Gaussian quartic expectation per d is (N/4)*72*(2*N)/(4*N^2*omega^2).
     for n in range(2, 10):
@@ -180,6 +229,7 @@ def main():
         "coefficient": check_coefficient(),
         "regulator_bound": check_regulator_bound(),
         "projected_wick": check_projected_wick(),
+        "correlated_bound": check_correlated_bound(),
     }
     print(json.dumps(report, indent=2))
 

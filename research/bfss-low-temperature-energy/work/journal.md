@@ -84,3 +84,43 @@ The most concrete new continuation is the correlated state in [Gibbs trial, equa
 Retaining the positive quartic term in the new oscillator comparison also suggests a bosonic zero-dimensional matrix-integral bound. [Austing–Wheater](https://arxiv.org/abs/hep-th/0101071v2) establish convergence of the nine-matrix bosonic integral at every fixed rank. A suitable quantitative bound on its rank dependence has not been derived here, so fixed-rank convergence was not used to claim a better planar estimate.
 
 The completion audit remains negative: full-sequence planar uniqueness, finite regulator removal, and the exact low-temperature law are not proved or refuted. This continuation produced stronger unconditional inequalities and spectral information and is progress, not a repeated blocker.
+
+## Continuation 2
+
+Date: 2026-09-29. The starting worktree was clean at `a2b1764`. The entry and canonical status were reread. The preceding continuation produced new inequalities, state counts, independent reviews, and commits, so it was substantive progress rather than a blocked turn.
+
+### Correlated state
+
+The finite-parameter uniformity gap has been closed for a single-matrix specialization. Its exact fermion norm is a product of eighth powers of root-gap coshes. The normalized fermion derivative metric is bounded by one quarter of the norm-logarithm Hessian; this cancels its kinetic cost against the scalar amplitude term. Combining the exact radius identity with a Gaussian fourth-moment estimate yields
+
+\[
+\frac{\inf\sigma(H_{N,m}|_{\mathrm{singlet}})}{N^2}
+\leq\left(1-\frac1{N^2}\right)
+\left(\frac{6169}{972}+\frac{2285}{1944}m^2\right),
+\qquad 0\leq m\leq\sqrt8.
+\]
+
+For \(m\leq1\), this improves the previous frequency-two Gaussian bound by at least \((343/972)(1-N^{-2})\). The statements and proof are in [single-matrix-algebra.md](single-matrix-algebra.md) and [single-matrix-bound.md](single-matrix-bound.md). This is a ground-energy bound with a still-positive threshold, not a thermal-energy bound.
+
+[gram-entropy.md](gram-entropy.md) proves the operator comparison \(I\preceq G_\tau\preceq e^{60\tau^2d/\omega}I\) for the full Yukawa-tilted singlet mixture, retaining entropy density at least \(7/4-60\tau^2/\omega\). A Gaussian Fock-space path argument proves the operator-valued moment estimate directly. A color Casimir bound controls its coefficient. The same argument with weighted Hermite degree bounds normalized kinetic derivatives by \(30(1+e)\tau^2d\). Single-matrix mixed states consequently have complete finite-parameter energy and entropy estimates; an extensive lower bound on their Yukawa gain remains open.
+
+[correlated-control.md](correlated-control.md) treats the full nine-matrix pure tilt. It establishes normalization, every radial moment, and an explicit finite-parameter Yukawa gain. The newly available chaos estimate also supplies its kinetic bound. An exact \(SU(2)\) example disproves a global spatial-Hessian bound and global log concavity of its position density. Only the quartic increment remains uncontrolled for this family's uniform total-energy improvement. The fixed-rank energy Taylor coefficient through second order is recorded separately from the unresolved uniform remainder.
+
+### Review and verification
+
+[correlated-review.md](correlated-review.md) independently checks the single-matrix Berry connection, derivative metric, kinetic cancellation, Gaussian moments, combined variational constants, Gaussian operator lemma, color Casimir, chaos kinetic bound, and mixed-state energy decomposition. A separate subreview checks the full-tilt determinant normalization, third-cumulant bound, explicit constants, and Hessian counterexample.
+
+The original finite-algebra script now additionally checks the traceless fourth moment by direct Wick contraction in \(SU(2),SU(3),SU(4)\) bases, the scalar divided-difference metric inequality, and exact rational constants. A new direct fermion Fock computation independently checks the norm, covariance, metric, Berry connection, and Yukawa factors:
+
+```sh
+uv run --no-project python research/bfss-low-temperature-energy/work/check-algebra.py
+uv run research/bfss-low-temperature-energy/work/check-correlated.py
+```
+
+Both pass. The new color fourth-moment error is below \(1.5\times10^{-14}\), covariance error below \(1.1\times10^{-15}\), and metric finite-difference discrepancy about \(2.1\times10^{-12}\). These checks concern finite algebra, not any BFSS thermodynamic limit.
+
+### Next construction
+
+A separate smooth-frequency trial is being investigated after the correlated-state batch: let transverse boson frequencies depend on \(\sqrt{\operatorname{ad}_{X_1}^2+a^2}\), with a matching smooth pure fermion covariance and a broad Gaussian envelope for \(X_1\). A fixed positive smoothing parameter removes eigenvalue-collision singularities. The proposed reduction is to inverse-gap row sums of a Gaussian matrix; its full energy identity and constants require independent review before any vanishing-mass conclusion is recorded.
+
+The objective remains active. Full-sequence planar thermal uniqueness, finite thermal regulator removal, and the exact low-temperature coefficient are still unresolved.
