@@ -116,6 +116,20 @@ Arzelà–Ascoli and a diagonal extraction give a subsequence of \(N\) along whi
 
 This is genuine fixed-mass subsequential control for the Hamiltonian in the question. It does not identify a unique pressure, a unique energy limit, or any mass-removal limit. In particular, compactness must not be relabeled as full-sequence convergence.
 
+## Uniform finite compression
+
+The subsequent [Galerkin theorem](planar-variational-route.md), with [independent review](galerkin-review.md), proves a stronger approximation statement for this same pressure. Let \(Q_N=T+Nr^2/2-9d/2\) be the frequency-one bosonic occupation operator, and compress the exact Hamiltonian to its full-singlet subspace with \(Q_N\le KN^2\), retaining every compatible fermion state. If \(p_{N,m}^{(K)}\) is the resulting normalized pressure, then for fixed \(m>0\) and compact \(I\subset(0,\infty)\),
+
+\[
+0\le p_{N,m}(\beta)-p_{N,m}^{(K)}(\beta)
+\le C_{m,I}\frac{1+\log K}{K},
+\qquad N\ge2,\quad\beta\in I,
+\]
+
+for all sufficiently large \(K\), with constants independent of rank. The proof localizes in occupation space, using the Hamiltonian's bandwidth four and the Gibbs state's first oscillator moment, then controls the discarded branch's entropy. It uses neither a time discretization nor a fermion phase replacement.
+
+Consequently the rank limsup and liminf of \(p_{N,m}\) are the respective \(K\to\infty\) limits of those of \(p_{N,m}^{(K)}\). A unique rank limit at every fixed cutoff, or a vanishing gap between those two cutoff envelopes as \(K\to\infty\), would prove full pressure convergence. That rank comparison remains unproved; constants need not remain bounded as \(m\downarrow0\), and pressure approximation does not establish differentiability at every temperature.
+
 ## Derivative criterion
 
 Here is an elementary useful replacement for an unjustified exchange of a thermodynamic limit and a derivative.

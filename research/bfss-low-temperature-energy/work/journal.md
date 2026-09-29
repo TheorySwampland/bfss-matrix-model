@@ -313,3 +313,34 @@ The remainder and the sufficiently small mass interval are uniform in rank. The 
 This continuation made substantive progress: actual exponential low-energy singlet multiplicity, stronger multi-block entropy and pressure lower envelopes, a rigorous separation of failed static upper bounds from actual infrared trace growth, and an improved unconditional thermal upper bound. All significant new constructions were independently reviewed; finite Fock and matrix-contraction checks passed. Local Markdown links, math delimiters, control characters, and whitespace were checked before committing each batch.
 
 The research objective remains active. The next decisive estimates concern a full quantum upper comparison through eigenvalue collisions, relative counting or thermal response sufficient for finite regulator removal, and a global rank comparison establishing a unique planar limit. No required full-sequence thermal limit or exact \(14/5\) coefficient has yet been proved or refuted.
+
+## Continuation 4
+
+The continuation started from clean commit `7d40c37`. The root reread the complete entry and retained the original full-sequence thermal objective. The preceding continuation is classified as **progress**: its new spectral multiplicity and bosonic trace estimates are proved results, while the requested limit and coefficient remain unresolved. Parallel work addressed a finite quantum approximation of planar pressure, a cluster upper comparison, relative heat control, and the remaining quartic expectation of the full Yukawa tilt.
+
+### Finite pressure approximation
+
+[planar-variational-route.md](planar-variational-route.md) proves
+
+\[
+0\le p_{N,m}(\beta)-p_{N,m}^{(K)}(\beta)
+\le C_{m,I}\frac{1+\log K}{K}
+\]
+
+at fixed positive mass, uniformly in rank and compact positive inverse-temperature intervals. The compression is onto the actual singlet space with total bosonic oscillator occupation at most \(KN^2\), keeping all compatible fermions. The Gibbs state's first occupation moment is \(O(N^2)\). The Hamiltonian has occupation bandwidth four, and its compressed quartic norm is \(O((L+N^2)^2/N)\). Smooth localization at \(L=KN^2\) therefore has a bounded error supported on the cutoff shell. A two-branch entropy estimate controls the discarded tail by \(O(N^2\log K/K)\).
+
+The proof retains the factor multiplying the compressed pressure because pressure can be negative, and uses a Gaussian singlet to bound that possible loss. The root checked all rank factors, the shell expectation, branch normalization, entropy comparison, and min–max orientation. Independent audits, including a separate entropy audit, passed; [galerkin-review.md](galerkin-review.md) records the full review.
+
+The rank limsup and liminf of the full pressure are exactly the limits of the corresponding cutoff envelopes. A unique rank limit at each cutoff, or a vanishing envelope gap as the cutoff increases, is sufficient for full pressure convergence. Neither rank condition is proved. Constants are not uniform in mass, and every-temperature energy convergence still requires differentiability or a separate argument. Direct checks of primary matrix-model and free-probability theorems found missing convexity, coupling, sign, or uniqueness hypotheses rather than an applicable BFSS planar-limit theorem.
+
+### Euclidean character certificate
+
+[euclidean-sign.md](euclidean-sign.md) gives the exact holonomy/Brownian representation and an explicit \(N=5\) nonreal fermion factor. The rotating-frame sign is derived from the prescribed Yukawa Hamiltonian and exterior gauge action; the Clifford character branch is fixed at the identity. Independent adjoint and fundamental integer calculations both give \(\mathcal O_{10}=-2000\), hence imaginary logarithmic coefficient \(-775/2268\) at order ten. An explicit Cauchy remainder proves a nonreal weight at \(\varepsilon=10^{-12}\). This is a finite-rank failure of pointwise positivity, with no inference about a planar phase penalty or impossibility of another positive representation.
+
+The root reproduced both exact integer certificates and the rational remainder comparison with:
+
+```sh
+uv run research/bfss-low-temperature-energy/work/check-euclidean-sign.py
+```
+
+The first run exposed a missing NumPy script dependency declaration; after adding the PEP 723 metadata, the command passed and reported remainder/leading term below \(3.36\times10^{-7}\). No floating-point phase evaluation is used. The durable script and source note preserve both independent certificates.
