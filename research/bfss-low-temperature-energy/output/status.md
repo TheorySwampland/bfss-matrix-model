@@ -428,6 +428,18 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 固定正质量下，归一化压力仍有局部一致收敛的子序列；在其极限压力的每个可微点，相应能量子序列收敛。完整推导见 [压力记录](../work/pressure-limit.md)与[压力复核](../work/pressure-review.md)。这些结果不证明完整序列的唯一极限。
 
+新的 [酉快模修正](../work/unitary-fast-correction.md)已在**冻结的两块平坦法向纤维**中给出对秩一致的完整指数余项。令 \(h=n_1n_2\)、\(r\) 为两块间距，\(F_0,F_1\) 分别为中心和线性扰动 Yukawa 项；逐点旋转 \(e^S\)、\(S=-[F_0,F_1]/(2r^2)\) 保持 Gaussian 标量密度与全部慢 fermion 标签的等距性，并满足
+
+\[
+\left\|\mathcal J^*H_{\rm fr}\mathcal J
++\frac{9h}{r^2}\,1\right\|
+\le\frac{2\cdot10^9(N^2-1)}{r^5}.
+\]
+
+四次势、酉导数动能与 fermion 修正的领先系数为 \(7+8-24=-9\)。证明在二次 Clifford 算符族上使用仅依赖单粒子范数的交换子界，避免指数大的 Fock 范数误差，见 [复核](../work/unitary-fast-correction-review.md)。此前 [加性一阶修正的精确压缩](../work/fast-first-correction.md)则证明：即使优化整个真空与一阶修正的双副本空间，固定间距的能量收益也仅为 \(O(N)\)，不能改变 Gaussian 的平面四次势系数；见 [复核](../work/fast-first-correction-review.md)。
+
+[共同超荷修正判据](../work/supercharge-corrector.md)另给出十六个超荷同时消去非真空一阶余项的精确条件及不相容时的正缺陷。当完整物理分级超对称恒等式成立时，二阶 Schur 形式恰为 \((Pr_\alpha P)^2\)，保留实际慢超荷能量；单独投影 Cartesian 导数到冻结法向纤维时，会缺失明确的 Clifford 乘法项。见 [复核](../work/supercharge-corrector-review.md)。因此上面的负冻结系数不能作为原非负 BFSS Hamiltonian 的负能量或真空改善；慢坐标、完整 gauge 轨道及法向联络在同阶的贡献仍需计算。当前尚未改善实际 \(O(m)\) 真空包络或 \(u^{3/4}\) 熵指数。
+
 其他可复用结果如下。
 
 * [算符核查](../work/operator-audit.md)直接验证 \(H_N=\frac1{16}\sum_\alpha Q_\alpha^2\geq0\)，并核对了 gauge action、定义域与调节后的热迹有限性。[独立复核](../work/operator-review.md)检查了代数和形式定义域。
