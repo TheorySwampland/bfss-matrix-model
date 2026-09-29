@@ -209,6 +209,8 @@ An exact scalar-envelope compression, interior Weyl-chamber boxes, and their ele
 
 For \(N=2\), the subsequent [complete relative spectral theorem](relative-spectral-bound.md) proves matching bounds on the original singlet trace: \(m^9Z_{2,m}(\beta)\to128\beta^{-9}\), \(m^9\mathscr N_{2,m}(u)\to128u^9/9!\), and \(E_{2,m}(t)\to9t/4\). It uses all nine slow coordinates, the complete Cartan fermion fiber, a global adaptive-coordinate upper bound, and the discrete Weyl projection. Thus that rank has exact finite-threshold relative count and heat limits despite the failure of the scalar-dilation route. The result gives no constants uniform in rank and does not establish (11) below for all energies or the prescribed ordered limit.
 
+The [full Cartan tube construction](fixed-rank-cartesian-infrared.md) extends the lower contribution to every fixed rank: with \(k=9(N-1)\), \(\liminf_{m\downarrow0}m^k\mathscr N_{N,m}(u)\ge256^{N-1}u^k/(N!k!)\) and \(\liminf_{m\downarrow0}m^kZ_{N,m}(\beta)\ge256^{N-1}/(N!\beta^k)\). It improves the earlier one-matrix infrared power by retaining all Cartan positions and fermions in actual normal-tube trial subspaces. A matching upper bound is known here only at rank two; higher-rank cluster strata and rank-uniform estimates remain unresolved.
+
 ## Relative counting criterion for energy
 
 A mass-uniform energy bound needs less information than a finite zero-mass pressure. There is a concrete spectral formulation of that distinction.

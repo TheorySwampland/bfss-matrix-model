@@ -2,6 +2,8 @@
 
 This note proves a lower spectral count for the exact BFSS singlet Hamiltonian in [the problem](../input/problem.md). At each fixed rank, the one-matrix infrared multiplicity occurs in every positive physical energy window, with an explicit leading lower coefficient. No energy subtraction or restriction of the physical trace is made. The result supplies no relative upper count, no upper heat-ratio estimate, and no uniform estimate for the prescribed rank-first limit.
 
+The later [full Cartan construction](fixed-rank-cartesian-infrared.md) strengthens this fixed-rank lower bound by using all nine matrix directions and every Cartan fermion state. With \(k=9(N-1)\), it proves \(\liminf m^k\mathscr N_{N,m}(u)\ge256^{N-1}u^k/(N!k!)\). The one-matrix proof below remains a separate exact-compression argument. Matching full-trace upper bounds and relative thermal limits are established in the [rank-two theorem](relative-spectral-bound.md) only.
+
 ## Statement
 
 Write \(r=N-1\) and define the unshifted count

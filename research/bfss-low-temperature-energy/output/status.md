@@ -36,6 +36,18 @@
 
 这些结论针对原完整 singlet Hamiltonian，未作能量减除。下界保留九维慢变量和全部 \(256\) 个 Cartan fermion 态；上界用自适应主色轴、完整快变量热迹及全空间 IMS 覆盖，并保留 Weyl 投影的 \(1/2\) 因子。热迹收敛通过正谱测度和凸性分别推出谱计数与能量收敛；相对热迹和相对谱计数也有精确极限。见 [谱与热极限定理](../work/relative-spectral-bound.md)、[全局上界](../work/su2-global-heat-upper.md)、[匹配下界](../work/su2-infrared-count.md)和[独立复核](../work/su2-global-heat-review.md)。**这里先固定 \(N=2\) 再去质量，尚不控制题面要求的先取大 \(N\) 极限，也不构成对题面的否定。**
 
+对每个一般固定秩，新的 [全 Cartan 红外下界](../work/fixed-rank-cartesian-infrared.md)已保留全部九个空间方向。令 \(k=9(N-1)\)，则
+
+\[
+\liminf_{m\downarrow0}m^k\operatorname{Tr}_{\rm singlet}\mathbf1_{[0,u]}(H_{N,m})
+\ge\frac{256^{N-1}u^k}{N!\,k!},
+\qquad
+\liminf_{m\downarrow0}m^kZ_{N,m}(\beta)
+\ge\frac{256^{N-1}}{N!\,\beta^k}.
+\]
+
+证明在正则交换流形的真实法向管内构造精确 singlet 等距嵌入；缩小快变量管径后，完整度量误差仍不破坏横向零点能抵消。有限 Dirichlet 方盒计数再给出全部 Cartan fermion 重数和 Weyl 因子。见 [独立复核](../work/fixed-rank-cartesian-review.md)。\(N>2\) 时匹配上界仍未建立，常数未对秩一致。同一记录还证明带任意有限外部表示的 \(SU(2)\) 内部球热迹至多为 \(C_\beta\dim(\mathcal R_+)(1+L)^9\)，但它尚不控制与其他块的相互作用。
+
 新的 [动量空间酉变换试探态](../work/unitary-momentum-trial.md)在保留完整 fermion singlet 熵的同时，给出了严格的混合态能量改善。令 \(M_N\) 为完整 fermion singlet 维数；在频率二的 Gaussian 动量波函数上施加 \(U_\tau(P)=e^{i\tau F(P)/(2N)}\)，取固定 \(\tau=10^{-3}\)，则对每个 \(N\ge2\)、\(0<m\le1\)，
 
 \[

@@ -697,3 +697,25 @@ For the normalized global valley at \(L=R/\sqrt N\ge1\), this gives distance to 
 The root read both complete sources and checked the radial dilation, normalization by \(N\), full-column bound, weighted compression identity, recursive norm contractions, constants, net radii, and sphere dimension. Independent audits passed both notes. Exact rational/integer computations verified the six root-factor bounds, the constant change from 64 to 65, and the cap exponents. The cited bounded-operator literature was opened; the new proof does not invoke it as an unproved input.
 
 This is a relative geometric cover, not a thermal estimate. Its original-coordinate error can grow with radius, and the selected spectral projections need not vary smoothly. Gauge-compatible quantum localization, control of collision strata, and preservation of transverse boson–fermion cancellation remain the required next steps. The fixed-gap directional obstructions therefore remain valid for their specified class of covers.
+
+The commuting approximation and cover batch was committed as `0160509`.
+
+### General fixed-rank Cartan contribution
+
+[fixed-rank-cartesian-infrared.md](fixed-rank-cartesian-infrared.md) extends the complete nine-direction lower construction to every fixed rank. With \(k=9(N-1)\), it proves
+
+\[
+\liminf_{m\downarrow0}m^k\mathscr N_{N,m}(u)
+\ge\frac{256^{N-1}u^k}{N!k!},
+\qquad
+\liminf_{m\downarrow0}m^kZ_{N,m}(\beta)
+\ge\frac{256^{N-1}}{N!\beta^k}.
+\]
+
+The construction uses the normal bundle of the regular commuting manifold, with ordered first Cartan component only as a label convention. Each positive root has two gauge-orbit directions and sixteen real normal directions; the orbit Jacobian is \(c_N\prod\omega_{ab}^2\). Dividing by the exact tube density defines a gauge-equivariant isometry for all \(256^{N-1}\) Cartan fermion labels. The root fast vacuum is torus-neutral and cancels its complete bosonic zero-point energy.
+
+At slow scale \(R\), the fast support radius is \(R^{-1/4}\), larger than the Gaussian width \(R^{-1/2}\) but small enough to make the coarse inverse-metric error times the fast kinetic energy tend to zero. The full normal connection, Jacobian derivatives, angular fermion derivatives, cubic and quartic potentials, and residual Yukawa operator are bounded on arbitrary vector-valued envelopes. The resulting compressed form has slow kinetic coefficient \(1+O(R^{-1/2})\) and scalar error \(O(R^{-1/4})\). Taking \(R=m^{-1}\), counting finitely many Dirichlet boxes in a common injective tube, and then exhausting the chamber gives the exact Cartan phase volume and its \(1/N!\) factor.
+
+The same note records a short upper corollary already supported by the rank-two analysis. For any finite external gauge representation \(\mathcal R\), the combined-invariant SU(2) Dirichlet-ball trace obeys \(Z^{\mathcal R,D}_{2,m}(\beta;L)\le C_\beta\dim(\mathcal R_+)(1+L)^9\), uniformly in \(m\ge0\), radius, and representation. The external generators only change a retained unitary connection; the final heat bound does not depend on their Casimir. This controls an isolated charged two-particle cluster, not its cross interaction with other clusters.
+
+The root read the entire construction, charged corollary, and [written review](fixed-rank-cartesian-review.md). The tube geometry, componentwise derivative bounds, residual torus action, physical form domain, spectral coefficient, and external-representation heat argument all passed. A root request made the factor of two between raw complex entries and orthonormal real root coordinates explicit. Independent audits corrected three display omissions and then passed. These are fixed-rank lower bounds; only at \(N=2\) is a matching global upper bound available, and none of the new estimates is uniform in the prescribed rank-first limit.

@@ -4,6 +4,8 @@ The adaptive-coordinate [global upper bound](su2-global-heat-upper.md) and the [
 
 The limit here takes \(m\downarrow0\) at fixed \(N=2\). It neither interchanges the prescribed limits nor establishes a statement uniform in rank.
 
+The subsequent [fixed-rank Cartan theorem](fixed-rank-cartesian-infrared.md) proves the analogous full Cartan coefficient as a lower bound at every fixed \(N\): \(\liminf m^{9(N-1)}Z_{N,m}(\beta)\ge256^{N-1}/(N!\beta^{9(N-1)})\). The equality and relative thermal conclusions below still rely on the matching upper bound proved specifically for \(N=2\).
+
 ## Statement
 
 Write
