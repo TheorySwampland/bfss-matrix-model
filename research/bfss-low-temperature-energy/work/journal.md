@@ -805,3 +805,15 @@ H_{\rm normal}(D)\ge\tfrac14H_{\rm fast}^{(0)}(D)
 Two min–max comparisons yield the complete cone heat bound \(e^{978\beta(N^2-1)/\rho^2}256^{N-1}\prod_{a<b}\coth(\beta\omega_{ab}/8)^{16}\). All root excitations and Cartan fermion labels remain present. Neither the mass nor the largest background amplitude enters the error.
 
 The root read the entire normal-fiber source and [independent review](normal-fiber-completion-review.md), checking the divergence, exact form closure, retained ordinary excitation, orthogonal fermion coefficient restriction, 978 constant, and root and Cartan trace multiplicities. An additional fermion specialist passed the same constants. These results control the complete interacting frozen fiber. Lifting them to the actual kinetic geometry, controlling the slow heat trace, and treating collision strata remain distinct obligations; no global trace or prescribed limit is inferred.
+
+The nonlinear normal-fiber batch was committed as `10e77b3`.
+
+### Frozen noncommuting block
+
+[full-fast-cancellation.md](full-fast-cancellation.md) proves a different frozen-model estimate, allowing noncommuting internal blocks. It keeps the axial gauge's orbit-induced fast kinetic matrix \(G_{ij}=\delta_{ij}+D_iD_1^{-2}D_j\) and the full quadratic Hessian \(L_{ij}=\delta_{ij}\sum_ID_I^2-D_iD_j+2[D_i,D_j]\). If \(D_1=R1+A_1\), \(D_i=A_i\), and \(\max_I\|A_I\|\le R/20\) on the cross Hom space, the bosonic zero-point trace differs from \(8\operatorname{Tr}\sqrt{\sum_ID_I^2}\) by at most \(11\,000\,000 J^2/R^3\), where \(J^2=\sum_{I<J}\|[A_I,A_J]\|_{\rm HS}^2\). Fermionic trace-square-root concavity bounds the negative vacuum term by the same reference with the opposite sign.
+
+The bosonic proof is dimension free. Analytic word coefficients vanish after commutative specialization. Sorting each word produces a commutator; taking its real trace forces a second commutator when the remaining word is reversed. Absolute coefficient majorants and a fourth derivative estimate sum the resulting bounds. The complete oscillator therefore has ground energy at least \(-11\,000\,000J^2/R^3\) and heat trace at most \(e^{11\,000\,000\beta J^2/R^3}\coth(\beta R/4)^{16kl}\). For actual left-minus-right block operators, \(J^2\le2V_{\rm int}\).
+
+The root read the complete source, including the independent audit record, and checked the Hessian convention, complex mode factor, trace-concavity sign, word sorting, analytic majorant, scalar gaps, and internal-potential normalization. An independent finite NumPy check through `uv` verified the boson and Dirac matrices and the Clifford identity to relative error below \(7\cdot10^{-16}\).
+
+The exact limitation is retained: the full gauge-orbit square contains \([Z,P_A]\), which can interfere with the principal fast momentum. Dropping slow derivatives does not automatically retain \(G\). Omitting \(G\) instead fails even for commuting backgrounds. Thus this theorem neither compares the complete physical chart nor removes the regulator-dependent separation from the existing local trace theorem. It supplies a controlled principal model for a future comparison.
