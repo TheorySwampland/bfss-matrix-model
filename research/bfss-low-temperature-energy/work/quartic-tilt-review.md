@@ -214,4 +214,4 @@ Gaussian averaging again gives (11). The initial vacuum is a pure quasi-free sta
 
 The Duhamel derivatives place exponentials between the color-contracted fermion factors. Applying (6) with \(M=e^{-s\tau F(x)}\) introduces \(\|e^{-s\tau F(x)}\|\), which has no established relative bound by the projected normalization. At fixed \(x\), \(P_s\) need not commute with either \(F(x)\) or the insertions. The insertion theorem does not supply that missing comparison.
 
-The review therefore confirms the claimed improvement in color scaling and both limitations of generic analytic routes. It leaves the normalized full-tilt quartic expectation open, exactly as stated in the source note.
+The review confirms the insertion theorem and both limitations of generic analytic routes. That theorem alone did not resolve the normalized full-tilt quartic expectation. The subsequent [transport and Ward proof](normalized-quartic-control.md), independently checked in [quartic transport review](quartic-transport-review.md), resolves it on a rank-independent real tilt interval using the reviewed fundamental representation bound.

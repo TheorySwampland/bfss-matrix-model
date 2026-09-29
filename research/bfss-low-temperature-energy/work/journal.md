@@ -416,3 +416,27 @@ Two independent analytic obstructions were checked. A positive quartic source di
 This continuation is **progress**. It proves rank-uniform pressure approximation by exact finite singlet compressions, arbitrary-state cluster Yukawa estimates, actual BFSS noncoercivity and dilation obstructions, an exact finite-rank Euclidean sign certificate, and a color insertion bound with the required pre-normalization rank scaling. Independent reviews passed, the exact integer certificate ran successfully, and local links, paired math delimiters, control characters, and whitespace were checked.
 
 The objective remains active. The principal missing comparisons are now stated more concretely: rank uniqueness inside finite occupation windows; full interacting local trace control or a BFSS relative-counting estimate; and normalized projected Duhamel control for the quartic tilt. No requested full-sequence energy limit, finite ordered thermal mass removal, target \(14/5\) asymptotic, or rigorous disproof of the complete proposition has been obtained.
+
+## Continuation 5
+
+The continuation started from clean commit `aea6edf`. The root read the complete entry and supplied problem again, inspected the current status, and classified the preceding turn as **progress**. The original ordered thermal-limit objective remains unchanged. Parallel investigations pursued normalized quartic control, actual local cluster traces, finite-window rank comparison, and relative heat estimates.
+
+### Normalized quartic completion
+
+The central new result resolves the full Yukawa-tilt quartic gap recorded in the earlier continuation. [quartic-transport-bound.md](quartic-transport-bound.md) proves normalized spectral tails for any positive initial fermion density, including the entire fermion-singlet projection. Its key relative estimate compares two quadratic Clifford exponentials using the bounded one-particle norm of one endpoint. It therefore avoids an exponential in the many-body norm, which scales with \(N^2\).
+
+On the set \(\max_I\|X_I\|\le8/\sqrt\omega\), the logarithmic weight has a trace-norm Lipschitz comparison that remains an upper bound even for an unrestricted second endpoint. Its infimum extension globally majorizes the actual weight and equals it on that set. The extension's matrix gradients have operator norm at most \(NL\). A stationary Langevin coupling with the Gaussian ensemble gives the exact displacement bound \(L/(2\omega)\). On \(|\tau|\le\sqrt\omega/144\), Gaussian net tails show that the extension measure assigns more than half its mass to the equality set. Thus the actual normalized measure is bounded by twice the extension measure. Adjoining free scalar centers before forming the extension preserves the original observables and avoids a tracefree-gradient normalization issue.
+
+This establishes \(\langle V_B\rangle=O(N^2)\) for the normalized full tilt. The stronger [normalized-quartic-control.md](normalized-quartic-control.md) proves
+
+\[
+\left|\langle V_B\rangle-\frac{9d}{\omega^2}\right|
+\le\frac{2\cdot10^{11}}{\omega^3}d\tau^2,
+\qquad d=N^2-1,\quad |\tau|\le\frac{\sqrt\omega}{144},
+\]
+
+for every initial fermion-singlet density. The singlet Ward identity replaces a first derivative insertion by two commutator insertions with prefactor \(\tau^2/(2N)\). Fundamental and antifundamental color estimates bound their rows by \(60(N-1)|v|\). Conjugation on homogeneous quadratic Clifford operators has amplified norm at most \(4\|S\|^2\): an orthogonal dilation proves the real-contraction case, and Fourier polarization supplies the complex case. Moving the two insertions to the normalized midpoint density therefore keeps the correct denominator and gives a logarithmic-score bound of order \(N\tau^2r\) times a fixed exponential of the matrix norm.
+
+The exact Gaussian Poisson solution \(Q=V_B/4+(N/\omega)r^2\), with \(-\mathcal LQ=V_B-9d/\omega^2\), reduces the quartic increment to the expectation of \(\nabla Q\cdot\nabla\log w\). The normalized spectral tails control that expectation with the required rank scaling. A separate determinant Hessian calculation gives the sharper constant \(2\cdot10^8\) for the specified pure Gaussian vacuum. Combined with its previously proved linear Yukawa gain, this establishes a strict total-energy improvement at a fixed positive tilt, uniformly in rank. The mixed family now has complete energy and entropy estimates, but a mixed-state finite-tilt gain is not inferred from the quartic bound alone.
+
+The root independently derived and checked the relative Clifford comparison, extension orientation, stationary coupling, tail constants, Ward signs, color row, completely bounded quadratic conjugation, Gaussian Poisson identity, and explicit moment bound. [quartic-transport-review.md](quartic-transport-review.md) records separate independent audits of the transport, pure increment, and general singlet increment. No complex zero-free disk, global Hessian bound, phase replacement, or unnormalized numerator division is used. The earlier analytic counterexamples remain valid, and the affected route notes were updated to distinguish those failed shortcuts from the completed real-parameter estimate.

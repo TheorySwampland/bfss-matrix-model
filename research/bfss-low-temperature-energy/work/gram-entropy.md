@@ -1,6 +1,6 @@
 # Gram entropy
 
-This note proves a rank-uniform entropy bound for the full Yukawa-tilted singlet mixture in [Gibbs trial](gibbs-trial.md#correlated-fermion-gaussian). At fixed oscillator frequency \(\omega>0\), the entropy density remains positive for every sufficiently small fixed tilt \(\tau\), independently of \(N\). It also bounds the normalized Yukawa expectation, radius, and kinetic energy. The quartic potential is the remaining term without a planar bound for the full tilt. A single-matrix specialization below controls every energy term. The Gaussian operator lemma, color Casimir estimate, and kinetic estimate have passed an [independent review](correlated-review.md).
+This note proves a rank-uniform entropy bound for the full Yukawa-tilted singlet mixture in [Gibbs trial](gibbs-trial.md#correlated-fermion-gaussian). At fixed oscillator frequency \(\omega>0\), the entropy density remains positive for every sufficiently small fixed tilt \(\tau\), independently of \(N\). It also bounds the normalized Yukawa expectation, radius, and kinetic energy. The subsequent [normalized quartic theorem](normalized-quartic-control.md) completes the energy estimate on a rank-independent tilt interval. A single-matrix specialization below has a simpler exact quartic identity. The Gaussian operator lemma, color Casimir estimate, and kinetic estimate have passed an [independent review](correlated-review.md).
 
 The [entry](../ENTRY.md) and [complete problem](../input/problem.md) were read. All states below belong to the exact gauge-singlet space of that problem. Write \(d=N^2-1\), \(D=9d\), \(F(x)=V_F(x)\), and
 
@@ -354,9 +354,9 @@ Equations (17) and (19) are a complete rank-uniform energy and entropy estimate 
 
 The entropy density in this example is at least \(7/4-(10/3)\tau^2\). In (20), the coefficient of \(L_{1,N}'\) is nonpositive whenever \(\tau m^2\le8\), including at zero mass. A quantitative lower bound on \(L_{1,N}'\) could produce an improvement over the uncorrelated energy. The estimates here alone do not establish such an improvement, nor do they bring the energy threshold down to zero.
 
-## Remaining energy issue
+## Direct insertion limitation
 
-For the full nine-matrix tilt, the quartic potential requires more than the radius estimate (10): its direct pointwise bound by a constant times \(Nr^4\) has the wrong large-\(N\) scaling. Using an exponential numerator bound from (4), then dividing only by \(Z_\tau\ge M_N\), leaves an unwanted factor \(\exp(c\tau^2N^2)\). Thus the entropy, Yukawa term, regulator, and kinetic term have planar bounds at a fixed full tilt, but the quartic term still prevents a complete energy estimate for that state. The single-matrix specialization avoids this quartic issue through (18), while retaining the negative Yukawa term explicitly in (19).
+For the full nine-matrix tilt, the quartic potential requires more than the radius estimate (10): its direct pointwise bound by a constant times \(Nr^4\) has the wrong large-\(N\) scaling. Using an exponential numerator bound from (4), then dividing only by \(Z_\tau\ge M_N\), leaves an unwanted factor \(\exp(c\tau^2N^2)\). These direct estimates therefore do not complete the full-tilt energy bound. The single-matrix specialization avoids this issue through (18), while the normalized transport and Ward argument below resolves the full case.
 
 The subsequent [quartic insertion theorem](quartic-tilt-bound.md#bilinear-insertion), confirmed by an [independent review](quartic-tilt-review.md), resolves a color-scaling issue before normalization. For every bounded fermion operator \(M\), define \(C_c(M)=\sum_{a,b}f^{abc}B_{Ia}MB_{Jb}\). Then
 
@@ -365,4 +365,28 @@ The subsequent [quartic insertion theorem](quartic-tilt-bound.md#bilinear-insert
 \le4N[10(N-1)]^4\|M\|^2.
 \]
 
-Its \(O(N^5)\) scaling matches the \(O(\tau^4/N^3)\) prefactor obtained by Gaussian integration by parts on the Wick-ordered quartic remainder. However, the resulting Duhamel terms contain exponential interleaving operators. Their operator norms have no established bound relative to the projected normalization \(Z_\tau\); \(P_s\) need not commute with them or with \(F(x)\). The insertion theorem therefore does not prove the normalized full-tilt quartic expectation bound.
+Its \(O(N^5)\) scaling matches the \(O(\tau^4/N^3)\) prefactor obtained by Gaussian integration by parts on the Wick-ordered quartic remainder. The insertion theorem alone does not supply the relative normalization of those fourfold Duhamel terms. The subsequent argument uses its fundamental representation estimate in a different way, through a double gauge commutator and a first-order Gaussian Poisson identity.
+
+## Complete mixed energy
+
+[Quartic transport](quartic-transport-bound.md) controls the normalized matrix operator-norm tails. The [singlet Ward estimate](normalized-quartic-control.md#singlet-score) then proves
+
+\[
+\left|\langle V_B\rangle_{\rho_\tau}-\frac{9d}{\omega^2}\right|
+\le\frac{2\cdot10^{11}}{\omega^3}d\tau^2,
+\qquad |\tau|\le\frac{\sqrt\omega}{144}.
+\]
+
+This is valid for every initial fermion-singlet density, including \(P_s/M_N\). The proof and [independent review](quartic-transport-review.md) keep the actual normalized projected trace. Combining it with (11) and (16), for \(0\le\tau\le\sqrt\omega/144\), gives
+
+\[
+\begin{aligned}
+\langle H_{N,m}\rangle_{\rho_\tau}
+\le{}&d\,c_m(\omega)
+-\left(1+\frac{\tau\omega}{4}\right)L_N'(\tau)\\
+&+d\tau^2\left[30(1+e)
++\frac{60m^2}{\omega^2}+\frac{2\cdot10^{11}}{\omega^3}\right].
+\end{aligned}
+\]
+
+Together with (6), this is a complete rank-uniform energy and entropy estimate for the full nine-matrix mixed tilt. The displayed constants are loose. A strictly negative total energy change for this mixed state would need a quantitative lower bound on \(L_N'(\tau)\) at fixed positive tilt; the pure Gaussian vacuum has a separate proved gain. Neither conclusion gives the target low-energy entropy asymptotic or a full thermal limit.

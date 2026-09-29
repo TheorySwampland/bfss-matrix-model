@@ -4,7 +4,17 @@
 
 ## 已得结果
 
-最新结果证明了**固定正质量下，完整 singlet 热压力的有限振子截断误差对所有秩一致趋零**。令 \(Q_N=P^2/(2N)+Nr^2/2-9(N^2-1)/2\)，把原 Hamiltonian 压缩到 \(Q_N\le KN^2\) 的完整 singlet 子空间，并保留所有相容的 fermion 态。其归一化压力 \(p_{N,m}^{(K)}\) 满足
+最新结果补齐了**完整九矩阵 Yukawa 相关态的归一化四次势估计**。对任意初始 fermion singlet 密度矩阵，令 \(\rho_\tau\) 为以频率 \(\omega\) 的 Gaussian 波函数和 \(e^{-\tau F/2}\) 构造的正规化相关态。现在已证明
+
+\[
+\left|\langle V_B\rangle_{\rho_\tau}-\frac{9(N^2-1)}{\omega^2}\right|
+\le\frac{2\cdot10^{11}}{\omega^3}(N^2-1)\tau^2,
+\qquad |\tau|\le\frac{\sqrt\omega}{144}.
+\]
+
+这是真正对秩一致的固定参数区间，保留了 singlet 投影和实际归一化分母。证明先用单粒子 Clifford 比较、Lipschitz 延拓和带有界漂移的 Gaussian 耦合控制本征值尾部，再用 singlet Ward 恒等式及 Gaussian Poisson 恒等式控制四次势增量。见 [归一化尾部定理](../work/quartic-transport-bound.md)、[四次势增量](../work/normalized-quartic-control.md)和[独立复核](../work/quartic-transport-review.md)。结合此前的熵、动能、质量势及 Yukawa 界，完整混合相关态已有完整能量／熵估计。指定纯 Gaussian fermion 真空的常数可降为 \(2\cdot10^8\)，并可证明固定小正相关参数下总能量严格降低；这个数值很弱的变分改善没有建立目标低能熵或任何完整热极限。
+
+固定正质量的压力方面，已证明**完整 singlet 热压力的有限振子截断误差对所有秩一致趋零**。令 \(Q_N=P^2/(2N)+Nr^2/2-9(N^2-1)/2\)，把原 Hamiltonian 压缩到 \(Q_N\le KN^2\) 的完整 singlet 子空间，并保留所有相容的 fermion 态。其归一化压力 \(p_{N,m}^{(K)}\) 满足
 
 \[
 0\le p_{N,m}(\beta)-p_{N,m}^{(K)}(\beta)
@@ -93,8 +103,8 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 * [谱计数分析](../work/spectral-route.md)已由现有界控制固定质量下的高能尾部，并证明了条件 Laplace 原理。所需低能累计熵的精确目标是 \(s_0(u)=s_*+\frac{14}{9}A^{5/14}u^{9/14}+o(u^{9/14})\)；在相关压力表示成立时，它与上述压力渐近等价。这个低能态数估计仍未建立。
 * [singlet 变分构造](../work/gibbs-trial.md)通过 min–max 原理证明：在 \((N^2-1)(27/4+9m^2/8)\) 以下至少有 \(\exp[(7/4-o(1))N^2]\) 个本征态。这是上述多块构造的内部块输入；单独使用该原始试探族时，其能量阈值不能降到零。独立复核见 [变分复核](../work/gibbs-review.md)。
 * 同一分析证明了所定义的完整投影各向同性振子试探族的局限：其能量始终至少为 \(5.896668\ldots(N^2-1)\)。[单矩阵相关态](../work/single-matrix-bound.md)超出了该试探族，并把原 Gaussian 基态上界严格改善为 \((1-N^{-2})(6169/972+2285m^2/1944)\)。这一步的精确动能抵消为上述平滑频率构造提供了基础；[相关态复核](../work/correlated-review.md)检查了其全部常数。
-* [Gram 熵估计](../work/gram-entropy.md)证明完整 Yukawa 相关 singlet 混合态满足 \(\liminf_N S/N^2\geq7/4-60\tau^2/\omega\)，因此固定小相关参数下仍有正熵密度。Gaussian 算符矩估计与 Hermite 展开还控制了该态的动能、半径及 Yukawa 项；单矩阵混合态可进一步获得完整能量上界。完整九矩阵相关态的四次势能控制仍缺失。
-* 新的 [四次势插入界](../work/quartic-tilt-bound.md)证明，对任意有界 fermion 算符 \(M\)，若 \(C_c(M)=\sum_{a,b}f^{abc}B_{Ia}MB_{Jb}\)，则 \(\|\sum_cC_c(M)^*C_c(M)\|\le4N[10(N-1)]^4\|M\|^2\)。这个 \(N^5\) 界与 Wick 四次余项分部积分后的 \(N^{-3}\) 因子相容，修复了归一化前的秩计数问题；[独立复核](../work/quartic-tilt-review.md)通过。投影迹中交错指数因子的相对归一化仍缺控制，因此尚未得到完整四次势期望界。正四次源积分发散及一个纯 Gaussian fermion 反例也排除了仅凭现有一般解析性假设补上这一缺口。
+* [Gram 熵估计](../work/gram-entropy.md)证明完整 Yukawa 相关 singlet 混合态满足 \(\liminf_N S/N^2\geq7/4-60\tau^2/\omega\)，因此固定小相关参数下仍有正熵密度。Gaussian 算符矩估计与 Hermite 展开控制其动能、半径及 Yukawa 项；新的归一化四次势定理已补齐完整混合态的能量上界。混合态在固定正相关参数下是否有严格的总能量改善，仍需相应 Yukawa 增益下界。
+* [四次势插入界](../work/quartic-tilt-bound.md)证明，对任意有界 fermion 算符 \(M\)，若 \(C_c(M)=\sum_{a,b}f^{abc}B_{Ia}MB_{Jb}\)，则 \(\|\sum_cC_c(M)^*C_c(M)\|\le4N[10(N-1)]^4\|M\|^2\)。其基本与反基本表示界直接用于新的 Ward 证明。正四次源积分发散和纯 Gaussian fermion 的复零点反例仍排除了特定解析性捷径，但不妨碍现在已证的实参数归一化估计；[原插入复核](../work/quartic-tilt-review.md)保留了这些区别。
 * [完整相关态分析](../work/correlated-control.md)证明归一化、所有径向矩和有限参数 Yukawa 增益的一致界，并给出 \(SU(2)\) 显式反例：完整相关态的空间对数归一化 Hessian 无一致上界。因此不能把单矩阵的凸性证明直接用于完整九矩阵态。
 * [BMN 变分路线](../work/deformation-bound.md)将其真空上界归结为选定 BPS 态的总半径上界，这条路线本身的半径缺口仍在。上述平滑频率构造独立解决了真空能量趋零的问题，保持原标量调节 Hamiltonian 与完整 singlet 空间。
 * [来源核查](../work/source-audit.md)从一致的黑 D0 公式化简出 \(A=7.4071661487682\ldots\)，确认了耦合约定；这仍是重力侧结果。相同记录明确区分了标量质量、BMN、亚稳态模拟和联合温标极限的适用范围。
@@ -113,7 +123,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 完整序列的唯一性仍需独立解决。新的 [有限截断定理](../work/planar-variational-route.md#planar-consequence)把一个具体任务分离出来：在 \(Q_N\le KN^2\) 的有限空间内，比较不同秩的精确 singlet Gibbs 变分值，并证明秩上、下包络差随 \(K\) 趋零。连续空间的截断误差已受控，但有限维本身不保证秩极限。[分块路线](../work/planar-existence.md)检查直接次可加论证的障碍；新的精确嵌入克服了所选低能试探态的 singlet 构造与界面控制问题，但尚不比较任意块的完整热迹。[谱计数路线](../work/spectral-route.md)将目标改写为累计态数估计，并明确其充分条件。
 
-变分路线已建立任意小正能量密度下的指数态数下界。下一项关键任务是建立足以约束完整热迹的上界，并提高低能计数精度；当前下界的幂次和常数均不能识别目标方程。仅重新优化 Gaussian 分块比例不能改善这组已证估计之间的 \(u^{3/4}\) 指数关系，见多块定理中的 Hölder 界；这不是实际 BFSS 熵的上界。完整九矩阵指数相关态仍缺四次势能增量的 \(O(N^2\tau^2)\) 估计；新插入界已给出相容的秩尺度，下一步是控制投影 Duhamel 项相对于归一化分母的大小。完整热态的混合响应与秩序列唯一性仍需独立推进。
+变分路线已建立任意小正能量密度下的指数态数下界。下一项关键任务是建立足以约束完整热迹的上界，并提高低能计数精度；当前下界的幂次和常数均不能识别目标方程。仅重新优化 Gaussian 分块比例不能改善这组已证估计之间的 \(u^{3/4}\) 指数关系，见多块定理中的 Hölder 界；这不是实际 BFSS 熵的上界。完整九矩阵相关态的 \(O(N^2\tau^2)\) 四次势增量现已证明，后续需要更精确的混合态 Yukawa 增益及足以改变低能熵尺度的相关构造。完整热态的混合响应与秩序列唯一性仍需独立推进。
 
 [热红外估计](../work/thermal-infrared-bound.md#relative-counting-criterion-for-energy)给出一个更具体的充分条件：相对于基态的累计态数若满足秩与质量一致的倍增界 \(\mathcal N(2u)\le e^{DN^2}\mathcal N(u)\)，则原热能量满足 \(E_{N,m}(t)\le g_N(m)+2Dt\)。这个倍增界尚未证明；它允许相消不影响能量的红外体积因子。冻结横向量子振子能消除静态负能井，但其零质量碰撞区域仍需完整相互作用控制。新的 bosonic 热迹证明已无条件改善热上界的对数系数；纯四次零维积分的一致前因子本身仍未证明，且系数改善没有消除剩余发散。
 

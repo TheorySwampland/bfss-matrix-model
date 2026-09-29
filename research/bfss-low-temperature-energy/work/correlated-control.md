@@ -1,6 +1,6 @@
 # Correlated control
 
-This note gives rank-uniform control of the normalization, all radial moments, and the Yukawa contribution for the full nine-matrix exponential trial state in [Gibbs trial](gibbs-trial.md#correlated-fermion-gaussian), and imports the kinetic estimate from [Gram entropy](gram-entropy.md#kinetic-estimate). It also gives an explicit \(SU(2)\) counterexample to a global spatial-Hessian bound for that normalization. The cumulant bound, explicit Yukawa interval, and Hessian counterexample passed an [independent review](correlated-review.md). The quartic-potential estimate remains open for this full trial family, so these results do not prove a uniform decrease of its total energy.
+This note gives rank-uniform control of the normalization, all radial moments, and the Yukawa contribution for the full nine-matrix exponential trial state in [Gibbs trial](gibbs-trial.md#correlated-fermion-gaussian), and imports the kinetic estimate from [Gram entropy](gram-entropy.md#kinetic-estimate). It also gives an explicit \(SU(2)\) counterexample to a global spatial-Hessian bound for that normalization. The cumulant bound, explicit Yukawa interval, and Hessian counterexample passed an [independent review](correlated-review.md). The subsequent [normalized quartic theorem](normalized-quartic-control.md) supplies the previously missing quartic increment and proves a uniform decrease of the full trial's total energy at a sufficiently small fixed positive tilt.
 
 The [entry](../ENTRY.md), [complete problem](../input/problem.md), and repository instruction were read. No ensemble or Hamiltonian convention is changed. Write \(d=N^2-1\), \(D=9d\), \(r^2=\sum_I\operatorname{Tr}X_I^2\), and
 
@@ -366,7 +366,7 @@ The operator, Casimir, and kinetic estimates have passed an [independent review]
 \tag{26}
 \]
 
-In view of (12), (19), and (26), the sole remaining estimate sufficient for a total energy bound \(E_\tau\le E_0-cd\tau+Cd\tau^2\) for the full nine-matrix family is
+In view of (12), (19), and (26), the additional estimate needed for a total energy bound \(E_\tau\le E_0-cd\tau+Cd\tau^2\) for the full nine-matrix family is
 
 \[
 \mathbb E_{\nu_\tau}V_B-\mathbb E_{\mu_\omega}V_B
@@ -374,7 +374,7 @@ In view of (12), (19), and (26), the sole remaining estimate sufficient for a to
 \tag{27}
 \]
 
-on a common interval. It does not follow from (6) or (10). The elementary commutator bound controls \(V_B\) by a constant times \(Nr^4\), and (10) then gives only order \(N^3\), losing a power of \(N\). The counterexample (22) prevents a global spatial-convexity shortcut. An estimate resolving the integrated angular dependence of the quartic potential remains necessary for the full trial family.
+on a common interval. It does not follow from (6) or (10). The elementary commutator bound controls \(V_B\) by a constant times \(Nr^4\), and (10) then gives only order \(N^3\), losing a power of \(N\). The counterexample (22) prevents a global spatial-convexity shortcut. The separate transport and Gaussian Poisson argument described below supplies (27).
 
 The [quartic insertion theorem](quartic-tilt-bound.md), which passed an [independent review](quartic-tilt-review.md), gives a sharper reduction. Wick ordering and (11) yield
 
@@ -395,4 +395,23 @@ The middle correction is already \(O(d\tau^2)\). For every bounded fermion opera
 \le4N[10(N-1)]^4\|M\|^2.
 \]
 
-This has the required planar scaling after the four Gaussian integrations by parts in the Wick remainder. It still leaves the normalization issue: the Duhamel factors interleaved between the insertions are exponentials of \(F(x)\), and their operator norms are not controlled relative to \(Z_\tau\). The initial vacuum projection, like the full fermion-singlet projection in the mixed state, need not commute with those factors. Thus the reviewed insertion bound does not establish (27), and no normalized full-tilt quartic-energy bound is claimed.
+This has the required planar scaling after the four Gaussian integrations by parts in the Wick remainder. The insertion estimate alone leaves a relative normalization issue, because the initial vacuum projection need not commute with the interleaved exponentials. The new proof avoids that fourfold expansion.
+
+[Quartic transport](quartic-transport-bound.md) first proves normalized operator-norm tails on \(|\tau|\le\sqrt\omega/144\). A local determinant score bound, which retains its exponential dependence on the matrix norm and is compatible with (22), can then be integrated in the exact Gaussian Poisson identity. The result is
+
+\[
+\left|\langle V_B\rangle_\tau-\frac{9d}{\omega^2}\right|
+\le\frac{2\cdot10^8}{\omega^3}d\tau^2.
+\]
+
+The full derivation and [independent review](quartic-transport-review.md) establish all normalizations and constants. Writing
+\(C_{m,\omega}=30(1+e)+18m^2/\omega^2+2\cdot10^8/\omega^3\), the [total-energy consequence](normalized-quartic-control.md#strict-energy-improvement) is
+
+\[
+\langle H_{N,m}\rangle_\tau
+\le d\,c_m(\omega)-\frac{2d\tau}{\omega}
++C_{m,\omega}d\tau^2
+\le d\,c_m(\omega)-\frac{d\tau}{\omega}
+\]
+
+whenever \(0<\tau\le\min\{\sqrt\omega/5000,1/(\omega C_{m,\omega})\}\). Thus the full nine-matrix tilt has a proved finite-parameter energy improvement, uniformly in rank. This particular bound is numerically weak and does not improve the separate vanishing-vacuum theorem or establish a thermal limit.
