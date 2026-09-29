@@ -45,16 +45,15 @@
 
 证明将近交织矩阵的奇异值截断到 \(2/\sqrt q\)；自伴块矩阵的 Lipschitz 函数演算保证缺陷不增。不同平移间的重叠由精确交织恒等式控制，三维网格的逆距离平方行和与正 frame 算子的秩计数给出矛盾。缩放 \(B,b_j\) 后，间距平方按缩放量平方增长。平移选择还可用 gauge 不变的 Lipschitz IMS 分解实现：若保证的最小奇异值为 \(r\)，环境动能系数为 \(1/(2M)\)，总定位误差至多 \(2J/(Mr^2)\)，标签熵至多 \(\log J\)，平均 Casimir 代价精确保留。见 [独立复核](../work/translated-expander-gap-review.md)。该结果无需内部幅度、径向或 Gibbs 假设，但本身不提供全局法向坐标或完整 \(SU(M)\) 恢复的动能上界。
 
-[固定 spectator 全局法向管](../work/fixed-spectator-tube.md)现补齐一个几何步骤。固定不可约新增块 \(B\)，允许角块 \(A\) 任意变化，令 \(\mathcal C_B=\{U(A\oplus B)U^*\}\)。当 \(B\) 伴随间距为 \(g>0\)、\(A\) 与 \(B\) 的矩形间距为 \(c>0\) 时，对每个法向 \(Y\) 及**任意**竞争基点 \(D'\in\mathcal C_B\)，
+[固定 spectator 全局法向管](../work/fixed-spectator-tube.md)与新的 [改进管宽定理](../work/fixed-spectator-reach.md)补齐一个几何步骤。固定不可约新增块 \(B\)，允许角块 \(A\) 任意变化，令 \(\mathcal C_B=\{U(A\oplus B)U^*\}\)。当 \(B\) 伴随间距为 \(g>0\)、\(A\) 与 \(B\) 的矩形间距为 \(c>0\) 时，对每个法向 \(Y\) 及**任意**竞争基点 \(D'\in\mathcal C_B\)，
 
 \[
 \|D+Y-D'\|^2
-\ge\|Y\|^2+(1-2K\,a(Y))\|D-D'\|^2,\qquad
-K=3\sqrt{\max\{4/c,2/g\}}
-\left(1+\sqrt3+\frac{2B_*}{\sqrt c}\right).
+\ge\|Y\|^2+
+\left(1-\frac{24a(Y)}{\sqrt{\min(c,g)}}\right)\|D-D'\|^2.
 \]
 
-这里 \(B_*^2=\sum_I\|B_I\|_{\rm op}^2\)、\(a(Y)=\max_I\|Y_I\|_{\rm op}\)，没有角块幅度假设。极分解对齐与精确块恒等式控制任意竞争角块，给出闭基集上的唯一最近点；在 \(a(Y)<1/(4K)\) 上得到全局单射光滑法向坐标及二 Lipschitz 最近点投影。精确密度包含基流形因子 \(\det_{\mathbb C}(\mathcal L_{A,B}^*\mathcal L_{A,B})\) 和法向 Jacobian \(\det(1-S_Y)\)，由此得到正确等变法向截面到完整 singlet Hilbert 空间的等距映射，见 [独立复核](../work/fixed-spectator-tube-review.md)。它尚无所需的能量比较；跨块法向维数只有 \(8nq\) 个复方向。对平移扩展子缩放，保证的管宽为 \(O(\Lambda q/n)\)，直接各向同性振子代价与新增块四次势无法同时趋于零。该事实限制当前构造的用法，没有排除更精细的法向态或更强几何估计。
+这里 \(a(Y)=\max_I\|Y_I\|_{\rm op}\)，没有角块幅度或 spectator 范数假设。新证明只保留弦的 spectator 列：法向条件精确消去线性项，剩余项由两个轨道间距控制。在 \(a(Y)<\sqrt{\min(c,g)}/48\) 上得到全局单射光滑法向坐标及二 Lipschitz 最近点投影。精确密度仍包含基流形因子 \(\det_{\mathbb C}(\mathcal L_{A,B}^*\mathcal L_{A,B})\) 和法向 Jacobian \(\det(1-S_Y)\)，从正确等变法向截面给出完整 singlet Hilbert 空间的等距映射，见 [原几何复核](../work/fixed-spectator-tube-review.md)与[新管宽复核](../work/fixed-spectator-reach-review.md)。对缩放平移扩展子，保证的管宽改善为 \(\Lambda\sqrt{q/n}\) 的常数倍；直接振子尺度代价 \(\Lambda^{-2}\) 与新增块四次势尺度 \((q/n)\Lambda^4\) 现可同时趋零。跨块法向仍只有 \(8nq\) 个复方向，完整带电法向态及其物理能量比较尚未由此得到。
 
 已把**原完整热态的固定质量秩极限问题严格化归到一个明确谷区**。令 \(d=N^2-1\)、\(R^2=\sum_I\operatorname{Tr}X_I^2\)，取质量与温度无关的区域
 
@@ -477,7 +476,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 完整序列的唯一性仍需独立解决。[径向核心定理](../work/radial-core-reduction.md)允许在每个固定质量下，直接比较一个实际空间球中的不同秩 singlet Gibbs 变分值，完整系统的压力、态和能量误差均已指数控制。另一条 [有限截断定理](../work/planar-variational-route.md#planar-consequence)则把任务放在 \(Q_N\le KN^2\) 的有限空间内，要求秩上、下包络差随 \(K\) 趋零。两种截断本身都不保证秩极限。[分块路线](../work/planar-existence.md)检查直接次可加论证的障碍；精确嵌入克服了所选低能试探态的 singlet 构造与界面控制问题，但尚不比较任意块的完整热迹。[谱计数路线](../work/spectral-route.md)将目标改写为累计态数估计，并明确其充分条件。
 
-物理恢复的下一步已有更明确界面：[分块子群态](../work/block-charge-recovery.md)控制了完整 Hamiltonian 与熵，但未满足完整 Gauss 约束；[固定 spectator 坐标](../work/fixed-spectator-tube.md)保证全局唯一性与正确 singlet 测度，却要求八方向法向截面及新的能量估计。需要构造与实际法向核束相容的带电载体，控制基体积行列式、Jacobian 与联络导数，并改善当前管宽或使用更有结构的法向态。不能直接把两个独立结论相乘当作已完成的恢复。
+物理恢复的下一步已有更明确界面：[分块子群态](../work/block-charge-recovery.md)控制了完整 Hamiltonian 与熵，但未满足完整 Gauss 约束；[固定 spectator 坐标](../work/fixed-spectator-tube.md)保证全局唯一性与正确 singlet 测度，新的 [管宽改进](../work/fixed-spectator-reach.md)已消除此前的直接尺度冲突。仍需构造与实际八方向法向核束相容的带电载体，控制基体积行列式、Jacobian 与联络导数，并估计完整相互作用。不能直接把各个独立结论相乘当作已完成的恢复。
 
 变分路线已建立任意小正能量密度下的指数态数下界，相关块构造已严格改善其系数。当前下界的幂次和常数均不能识别目标方程。新的试探族熵上界已包括完整慢变量熵、非 Gaussian 根分布和满足所述路径预算的簇内相关，但仍不是完整 BFSS 谱熵上界。[酉快模修正](../work/unitary-fast-correction.md)提供了超出独立 Gaussian 的冻结构造；下一步需在真实坐标拉回的超荷中保留内部慢变量、轨道与法向联络，核对共同分级展开，再估计对秩一致的完整余项。仅有负冻结二阶系数不说明实际低能计数有所改善。完整热态的混合响应与秩序列唯一性仍需独立推进。
 

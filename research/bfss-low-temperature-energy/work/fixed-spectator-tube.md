@@ -6,6 +6,8 @@ The complete [entry](../ENTRY.md) and [problem](../input/problem.md) were read. 
 
 The geometric and Hilbert-space statements passed the [independent review](fixed-spectator-tube-review.md).
 
+The later [fixed-spectator reach theorem](fixed-spectator-reach.md) improves the global chord constant to \(12/\sqrt{\min(c,g)}\). It extends this note's geometry and isometry to a larger cone and removes the scale conflict of the older width discussed below. The proof here remains a valid weaker estimate.
+
 ## Base and statement
 
 Fix \(M=n+q\), with \(n,q\ge1\), and a Hermitian nine-tuple \(B\) of size \(q\). Assume its adjoint gap
@@ -282,7 +284,7 @@ The first constraint has complex codimension \(nq\) by (3). Orthogonality to the
 
 ## Scale limitation
 
-For the [translated expander family](translated-expander-gap.md), scaled by \(\Lambda\) and with \(\zeta=q/n\), the available bounds have the sizes
+For the [translated expander family](translated-expander-gap.md), scaled by \(\Lambda\) and with \(\zeta=q/n\), the bound proved in this note has the sizes
 
 \[
 g\asymp\Lambda^2,\qquad
@@ -295,5 +297,7 @@ K=O((\Lambda\zeta)^{-1}).
 Thus the theorem guarantees a normal operator-norm width of order \(\Lambda\zeta\). It does not prove a width of order \(\sqrt c=\Lambda\sqrt\zeta\). This loss matters for the physical trial construction.
 
 For example, a naive isotropic cross oscillator at frequency \(\omega\) has characteristic operator-norm width of order \(\omega^{-1/2}\). Fitting that scale into the guaranteed cone would suggest \(\omega\gtrsim(\Lambda\zeta)^{-2}\), with normalized oscillator cost of order \(1/(\Lambda^2\zeta)\); the classical spectator quartic cost is of order \(\zeta\Lambda^4\). These two expressions cannot both tend to zero as \(\zeta\downarrow0\). This is a limitation of that direct use of the present width, not an impossibility theorem for a more structured normal state or a sharper geometric estimate.
+
+The later [improved reach](fixed-spectator-reach.md) does prove width proportional to \(\Lambda\sqrt\zeta\), by an exact spectator-column cancellation. The two costs in that improved design calculation are \(\Lambda^{-2}\) and \(\zeta\Lambda^4\), which can both vanish. Thus the preceding conflict limits only direct use of this note's older estimate; it is not a remaining geometric obstruction.
 
 The result establishes global nearest-point uniqueness, a smooth gauge-invariant normal chart, and the associated exact Hilbert-space map. A physical recovery theorem still needs a compatible eight-direction charged screen, quantitative control of the induced kinetic and Jacobian terms, and a useful bound on the complete interacting energy. No rank-pressure inequality or thermal limit follows from the geometric theorem alone.
