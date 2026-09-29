@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-09-29T07:44:20.863700+00:00",
+  "checked_at": "2026-09-29T08:00:47.590168+00:00",
   "design_only": true,
   "status": "passed",
   "template_generic_section": "byte-identical",
@@ -14,5 +14,13 @@
   "work_and_output": "empty except .gitkeep",
   "remote_write": false,
   "mathematical_proof_revalidation": false,
-  "note": "Original source documents retain their original navigation; local-link checking covers the newly authored design documents. This validates input integrity and design completeness, not the research conjecture."
+  "note": "Checks cover the corrected design, newly imported upstream evidence and preservation of previously validated material. Original source navigation is retained; authored local links were checked. No research proof or program was executed.",
+  "review_revision": {
+    "template_common_text": "byte-identical",
+    "partial_outcome_menu_in_objective": false,
+    "research_started": false,
+    "mathematical_program_executed": false,
+    "previously_checked_source_material": "unchanged from 17f2975475be8bbe5aaff878c729654bde617e9f",
+    "complete_proposition": "unchanged and byte-identical to authoritative proposition"
+  }
 }
