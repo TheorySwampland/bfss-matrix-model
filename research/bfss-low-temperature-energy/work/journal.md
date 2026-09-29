@@ -850,3 +850,24 @@ The commuting manifold is minimal: each diagonal tangent line has zero second fu
 The resulting actual closed-form bound retains the complete horizontal square, one quarter of the fast reference excitation, and both positive mass terms, with total scalar error \(986d/\rho_0^2\). All original cubic, quartic, and Yukawa terms enter through the exact nonlinear fiber theorem. The root independently rederived both rank counts, the shape constant, and the Jacobian sign, and read both the full metric source and theorem. The primary Haag–Lampart–Teufel source was opened to check the general metric and bending convention; the BFSS constants are proved directly in the notes.
 
 The horizontal square still contains the real drift \(-\tfrac12\mathcal H\log J\). Dropping it removes slow kinetic control, while treating it as a skew-Hermitian connection is unjustified. This theorem therefore establishes a physical local form comparison, not a full heat bound. The remaining work includes an injective normal cover with controlled localization, a horizontal trace estimate, and collision or noncommuting cluster regions.
+
+The actual normal-tube form batch was committed as 0b58bc3.
+
+### Horizontal Jacobian control
+
+[horizontal-jacobian-bound.md](horizontal-jacobian-bound.md) closes the real horizontal drift estimate on the same regular operator-norm cone. The stronger contraction \(\|S_Z\|_{\rm HS}^2\le4N\|Z\|^2/\rho^2\) controls the norm of the complete shape map. Minimality then bounds the vertical gradient of \(\log J\) without an additional normal-dimension factor. Gauge equivariance expresses every orbital horizontal derivative as its pairing with the compensating normal rotation; a single color Parseval estimate controls their full squared sum.
+
+For a Cartan variation, the normalized root orbit frame has purely normal derivative and is intrinsically parallel. The normal-parallel vector has ambient derivative \(Y'=-S_YH\). Explicit shape blocks on Cartan plus orbit tangents retain the derivative of this vector, the inverse root frequency, and the normalized root direction. The root sums are \(N\|H\|^2\), so the derivative is bounded by a constant times \(\sqrt N\,a\|H\|/\rho^2\), where \(a=\max_I\|Y_I\|_{\rm op}\). This is a bound on the whole Cartan derivative functional; summing an extra tangent dimension would be incorrect.
+
+The result is
+
+\[
+|\nabla^h\log J|^2\le\frac{N^3}{10\rho^2},
+\qquad
+\langle\nabla^h\log J,(1-S_Y)^{-2}\nabla^h\log J\rangle
+\le\frac{N^3}{5\rho^2}.
+\]
+
+Young's inequality now retains horizontal kinetic coefficient \(64/(441N)\), at least one quarter of the original \(1/(2N)\), with scalar cost at most \(d/(30\rho^2)\). The complete local physical form consequently retains one quarter of the ordinary unitary-connection horizontal form, one quarter of the complete fast reference Hamiltonian, and the original mass potential, with total scalar cost \(987d/\rho_0^2\).
+
+The root independently derived the shape contraction, orbital equivariance estimate, and a parallel Cartan-block proof, then read the complete final source and [durable audit](horizontal-jacobian-review.md). Two independent collaborators checked the improved \((2\sqrt2+1)\) block derivative constant, moving-frame terms, weighted drift, and closed-form consequence. No upper root-frequency bound enters. The result removes the local real-drift obstruction; injectivity, collision coverage, and the complete heat trace still require their own arguments.
