@@ -769,3 +769,39 @@ The root read the complete theorem and [IMS review](valley-ims-review.md), check
 [valley-frozen-oscillator-obstruction.md](valley-frozen-oscillator-obstruction.md) and its [review](valley-frozen-oscillator-review.md) give a complementary form-level limitation. For an allowed tube width \(h\), choose \(N=2\lceil8/h^2\rceil\) and collapse one previously separated color pair while adding a transverse entry. An invariant open neighborhood remains strictly inside the actual valley and the metric orbit tube. Its unique nearest reference is \(R\operatorname{sign}(X_1)\). The normalized scalar Dirichlet ground state, tensored with an invariant fermion vacuum, is a genuine full-singlet trial vector with energy at most \((21+2m^2)N^2R^2\) but frozen quadratic expectation at least \(h^2N^2R^4/18\). The cover's width satisfies the required growth condition, excluding the specified fixed-center quadratic fraction with only an \(O_m(N^2R^2)\) repair.
 
 The root checked the nearest-orbit uniqueness, sign-projector estimate, actual valley margin, ball Rayleigh quotient, and singlet normalization. This is a genuine form obstruction for the stated family of tubes; it does not prove a thermal obstruction, assert that every selected net contains such a tube, or exclude adaptive physical fast modes. The unresolved thermal input remains the actual orbit-tube trace bound.
+
+The complete valley localization batch was committed as `4004bee`.
+
+### Nonlinear normal fiber
+
+[gaussian-fast-quartic.md](gaussian-fast-quartic.md) proves a rank-uniform arbitrary-state estimate for the actual commutator quartic in the normal fiber of a regular commuting background. If every root-vector frequency is at least \(r>0\), the normal cone satisfies \(\max_I\|Y_I\|_{\rm op}<\varepsilon r\), and \(\mathcal K_\Omega\) is the reference oscillator excitation energy, then
+
+\[
+\frac N2\langle\sum_{I<J}\|[Y_I,Y_J]\|_{\rm HS}^2\rangle
+\le128\varepsilon^2\langle\mathcal K_\Omega\rangle
++\frac{18(N^2-1)}{r^2}\|\Psi\|^2.
+\]
+
+The intrinsic Gaussian covariance is bounded by \((2Nr)^{-1}\). Its spatial correlations are root dependent, but its real color blocks are independent, so each commutator still has mean zero. Wick contraction with the exact adjoint Casimir gives the baseline \(18(N^2-1)/(Nr^2)\). Spectral clipping provides an \(8\varepsilon r\)-Lipschitz scalar extension of the commutator norm and decreases each pairwise commutator. Gaussian logarithmic Sobolev and transport inequalities, combined with the oscillator ground-state transform, control the tilted measure for every vector-valued state. No frequency condition number or low-occupation hypothesis enters. Dirichlet closure and positive mixed-state extension are explicit.
+
+The root authored this proof and opened the primary Ledoux–Nourdin–Peccati source to verify its normalization. The [full Gaussian review](gaussian-fast-quartic-review.md) independently checked every constant, the ambient covariance kernel, the intrinsic transport domain, the clipping contraction, and the vector-valued closure. A second reader and a separate Wick calculation agreed.
+
+[normal-fiber-completion.md](normal-fiber-completion.md) supplies the complementary exact nonlinear identity. Write \(L_D^*L_D=\Omega^2\), \(U=L_D\Omega^{-1}\), and \(b=U^*Q(Y)\). Every off-diagonal output root of \(Q\) omits its own input root, giving \(\operatorname{div}b=0\). The full cubic and quartic potential then satisfies
+
+\[
+H_{\rm B}-\tfrac12\operatorname{Tr}\Omega
+=\frac1{2N}\sum_j\bigl(\partial_j+N(\Omega Y+b)_j\bigr)^*
+\bigl(\partial_j+N(\Omega Y+b)_j\bigr)
++\frac N2\|(1-UU^*)Q(Y)\|^2\ge0.
+\]
+
+This exact identity holds on every Dirichlet subdomain without a size bound. The nonlinear first-order operators are not canonical annihilators. Recovering ordinary oscillator excitation instead uses the preceding Gaussian inequality. The reviewed fermion row bound \(\sum B_j^2\le240N(N^2-1)\) then absorbs the complete normal Yukawa coupling using the ordinary annihilators. On the cone of width \(\rho/32\), this proves
+
+\[
+H_{\rm normal}(D)\ge\tfrac14H_{\rm fast}^{(0)}(D)
+-978(N^2-1)/\rho^2.
+\]
+
+Two min–max comparisons yield the complete cone heat bound \(e^{978\beta(N^2-1)/\rho^2}256^{N-1}\prod_{a<b}\coth(\beta\omega_{ab}/8)^{16}\). All root excitations and Cartan fermion labels remain present. Neither the mass nor the largest background amplitude enters the error.
+
+The root read the entire normal-fiber source and [independent review](normal-fiber-completion-review.md), checking the divergence, exact form closure, retained ordinary excitation, orthogonal fermion coefficient restriction, 978 constant, and root and Cartan trace multiplicities. An additional fermion specialist passed the same constants. These results control the complete interacting frozen fiber. Lifting them to the actual kinetic geometry, controlling the slow heat trace, and treating collision strata remain distinct obligations; no global trace or prescribed limit is inferred.

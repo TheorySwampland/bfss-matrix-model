@@ -28,6 +28,18 @@
 
 [冻结振子反例](../work/valley-frozen-oscillator-obstruction.md)进一步用实际 singlet Dirichlet 态证明：仅凭上述相对 Hilbert–Schmidt 管宽，不能保留管中心横向二次势的固定正份额，同时只付出 \(O_m(N^2R^2)\) 标量误差。管内近碰撞可以使真实势远小于该冻结二次势。该结论只排除指定的中心冻结比较，不排除适应实际构型的快慢分解；见 [复核](../work/valley-frozen-oscillator-review.md)。
 
+对正则交换背景的法向快变量，现已建立**保留全部非线性相互作用的质量、秩一致纤维比较**。记最小根向量间距为 \(\rho>0\)，在 \(\max_I\|Y_I\|_{\rm op}<\rho/32\) 的 Dirichlet 纤维上，
+
+\[
+H_{\rm normal}(D)\ge\frac14H_{\rm fast}^{(0)}(D)-\frac{978(N^2-1)}{\rho^2},
+\qquad
+\operatorname{Tr}e^{-\beta H_{\rm normal}^{D,\mathrm{cone}}}
+\le e^{978\beta(N^2-1)/\rho^2}256^{N-1}
+\prod_{a<b}\coth(\beta\omega_{ab}/8)^{16}.
+\]
+
+这里 \(H_{\rm fast}^{(0)}\) 是零点能已被完整背景费米子抵消的参考激发算符；原 Hamiltonian 未作额外能量减除。证明用散度严格为零的二次法向向量场完成非线性平方，再以 Gaussian 运输和谱截断控制真实交换子四次项，最后吸收全部剩余 Yukawa 项。标量误差为 \(O(N^2/\rho^2)\)，不要求根频率比有界，也不限制费米子态。见 [Gaussian 估计](../work/gaussian-fast-quartic.md)、[非线性完成与热迹](../work/normal-fiber-completion.md)及各自的[复核](../work/gaussian-fast-quartic-review.md)、[复核](../work/normal-fiber-completion-review.md)。目前这仍是冻结法向纤维定理；真实慢变量度量、Jacobian 与碰撞区域必须另行控制，才能约束完整热迹。
+
 现在已确定**固定秩 \(N=2\) 的完整红外热迹、谱计数和热能量极限**。对每个固定 \(\beta,u>0\)，
 
 \[
