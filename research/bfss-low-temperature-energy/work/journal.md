@@ -237,3 +237,39 @@ uv run research/bfss-low-temperature-energy/work/check-block-entropy.py
 The check passed actual normalized Hermitian commutator contractions for block ranks \((2,2,2)\) and \((1,2,3)\), with unequal internal frequencies and cross gaps. It separates same-interface and three-block contributions, checks the relative-center covariance, and verifies the integer rounding algebra. The largest displayed eight-direction quartic discrepancy was below \(6\times10^{-14}\); the center-covariance discrepancy was below \(4.2\times10^{-17}\). The finite calculation verifies coefficients and supplements the independent analytic proof.
 
 These are lower bounds only. Hölder's inequality shows that changing the Gaussian block fractions alone cannot improve the exponent relating this certified entropy rate to this energy bound; it is not a BFSS entropy upper bound. The required full-sequence limits, finite thermal mass removal, target \(u^{9/14}\) entropy, and exact energy coefficient remain open.
+
+This block batch was committed as `a79a54c`.
+
+### Thermal upper-bound audit
+
+[thermal-infrared-bound.md](thermal-infrared-bound.md) records a separate investigation of the mass-removal upper-bound gap. Its complete proof passed [thermal-infrared-review.md](thermal-infrared-review.md). The root also read both records and repaired two malformed LaTeX control characters identified by the reviewer.
+
+The full-space static Golden–Thompson functional \(\mathcal G_{N,m}\), which bounds the actual singlet heat trace from above, itself obeys
+
+\[
+\mathcal G_{N,m}(\beta)\ge
+\frac12(2\beta)^{-9(N^2-1)/2}m^{18(N^2-1)}
+\exp\!\left[\frac{32\beta(N^2-1)}{3m^2}-492008\beta N^2\right].
+\]
+
+Thus its normalized logarithm diverges after taking rank first and then removing mass. The proof thickens an explicit commuting center by a set with rank-uniform Gaussian probability; its volume exactly cancels the free-kernel \(N^{9(N^2-1)/2}\) factor. Retaining the entire quartic potential in this particular static bound does not repair it. This is a lower bound on an auxiliary upper-bound functional, not a lower bound on the actual partition function.
+
+The exact frozen transverse quantum trace cancels the static negative linear fermion energy at large root gaps. At zero mass its root factor is \(\coth(\beta|\Delta|/2)^{16}\), and the one-matrix Weyl factor leaves a nonintegrable \(|\Delta|^{-14}\) collision singularity. This auxiliary trace omits indefinite Yukawa terms and is not itself a BFSS trace bound. It identifies the missing quantum and block-collision control.
+
+In contrast, the scalar-envelope isometry gives the genuine BFSS inequality
+
+\[
+Z_{N,m}(\beta)\ge
+e^{-\beta(N^2-1)(6+m^2+m/2)}
+\prod_{j=2}^N(1-e^{-\beta mj})^{-1}.
+\]
+
+It proves a fixed-rank infrared divergence exponent at least \(N-1\), whose normalized coefficient vanishes in the prescribed rank-first order. This distinguishes an actual infrared trace divergence from the extensive artifact in the static upper-bound functional.
+
+The audit also proves a conditional route to mass-uniform thermal energy: a relative spectral-count doubling bound \(\mathcal N(2u)\le e^{DN^2}\mathcal N(u)\), uniform in rank and mass, would imply \(E_{N,m}(t)\le g_N(m)+2Dt\). The physical ground energy is restored in this conclusion. The doubling premise is unproved. A further comparison retaining the bosonic quartic potential would halve the current logarithmic mass coefficient if a zero-dimensional bosonic integral had a bounded normalized logarithm uniformly in rank. The primary fixed-rank convergence theorem supplies no such uniform prefactor. This conditional improvement therefore does not replace the established thermal bound.
+
+### Continuation outcome
+
+This continuation made substantive progress: actual exponential low-energy singlet multiplicity, stronger multi-block entropy and pressure lower envelopes, and a rigorous separation of failed static upper bounds from actual infrared trace growth. All significant new constructions were independently reviewed; finite Fock and matrix-contraction checks passed. Local Markdown links, math delimiters, control characters, and whitespace were checked before committing each batch.
+
+The research objective remains active. The next decisive estimates concern a full quantum upper comparison through eigenvalue collisions, relative counting or thermal response sufficient for finite regulator removal, and a global rank comparison establishing a unique planar limit. No required full-sequence thermal limit or exact \(14/5\) coefficient has yet been proved or refuted.
