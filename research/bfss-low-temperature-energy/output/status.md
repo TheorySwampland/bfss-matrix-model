@@ -160,6 +160,8 @@ P_-(\beta)&:=\liminf_{m\downarrow0}\liminf_{N\to\infty}
 
 对每个固定有限分块比例 \(f_i>0\)、\(\sum_i f_i=1\)，构造保留 \(\exp[(s_F\sum_i f_i^2+o(1))N^2]\) 个精确正交标签，其均匀混合态的平均能量密度可任意接近 \(c_{\rm corr}\sum_i f_i^{7/3}\)。[动量定位定理](../work/momentum-localization.md)用一阶传播方程证明矩阵算符范数的传播速度与秩无关，故固定幅度截断仅损失指数小的范数；IMS 正性和 Gram 归一化保留全部熵。新的 [相关块定理](../work/correlated-block-entropy.md)进一步控制内部 boson–fermion 相关态的完整 gauge 轨道动能、跨块相互作用和调节势，见 [独立复核](../work/correlated-block-review.md)。该改善是平均能量界，谱计数使用密度矩阵的秩界与 Markov 不等式，并未声称整个试探空间都有同一能量上界。此前 [Gaussian 多块定理](../work/multi-block-entropy.md#exact-fermion-entropy-corollary)在旧常数 \(27/4\) 下确有一致子空间界。等比例优化给出上述改进，\(s_F\) 可替换为显式 \(C_9\)；指数仍与目标 \(u^{9/14}\) 熵及 \(\beta^{-9/5}\) 压力相容，没有匹配上界或完整序列收敛结论。
 
+[自适应 Gaussian 熵定理](../work/adaptive-gaussian-entropy.md)还给出一个严格的试探族范围结论：纯 Gaussian 快坐标可逐根选取任意精度，费米子密度矩阵可任意跨根纠缠，但与快坐标独立时，完整四次势满足 \(\langle V_4\rangle/N^2\ge28A^2\)，其中 \(A=N^{-2}\sum_{a<b}\sigma_{ab}^{-1}\)。结合振子频率失配及熵不等式，得到 \(S/N^2\le8(N-1)\log2/N^2+[16/(\sqrt e\,28^{1/4})]u^{3/4}\)，并有更小的显式常数。单矩阵谱坐标中的精确 singlet 等距构造把同一结论提升到原 Hamiltonian 上的指定试探族：共用一个慢变量包络、条件 boson Gaussian 为纯态、费米子标签逐点等距且与横向坐标独立。此前 Gaussian 分块族属于其二次型闭包；新的动量相关块族超出了该独立性假设。见 [独立复核](../work/adaptive-gaussian-review.md)。这说明仅调整该 Gaussian 族的根间距或精度无法产生目标 \(u^{9/14}\) 熵尺度；它不是完整 BFSS 谱熵的上界。含热 boson 激发的扩展仍仅在冻结纤维层面成立。
+
 另一条独立构造给出了显式的质量范围：对 \(0<u\le e^{-2}\) 和 \(0<m<u/[512\log(1/u)]\)，
 
 \[

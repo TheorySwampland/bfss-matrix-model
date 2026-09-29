@@ -950,7 +950,7 @@ The correlated block batch was committed as b92ae49.
 
 [block-normal-quadratic.md](block-normal-quadratic.md) improves the frozen noncommuting comparison by using the actual Euclidean normal complement \(\ker D^*\). Write \(S=D^*D\ge r^2\), \(U=DS^{-1/2}\), and \(\mathscr H=1_9S+2([D_I,D_J])\). The full normal Hessian is \(P\mathscr HP\), including the internal-curvature pairing. Trace-square-root compression, a vanishing first variation, and the identity \(D^*\mathscr HD=S^2+F_{\rm curv}-K\) give the vacuum defect \(-(1+2\sqrt2)J^2/r^3\) when the curvature matrix has norm at most \(r^2/2\). The favorable sign \(\operatorname{Tr}S^{-3/2}K\ge0\) removes any largest-frequency dependence. The Clifford trace bounds the full fermionic ground energy in the same comparison.
 
-For exactly two blocks, the linear normal commutator is cross block and the quadratic normal commutator is block diagonal. Their cubic pairing vanishes identically. Dropping only the positive quartic and absorbing the full linear Yukawa term retains \(N_b/2+F_{\rm exc}\), with additional scalar cost \(480d/r^2\), on every normal state and without a normal-amplitude cutoff. The defect satisfies \(J^2\le2V_{m int}\).
+For exactly two blocks, the linear normal commutator is cross block and the quadratic normal commutator is block diagonal. Their cubic pairing vanishes identically. Dropping only the positive quartic and absorbing the full linear Yukawa term retains \(N_b/2+F_{\rm exc}\), with additional scalar cost \(480d/r^2\), on every normal state and without a normal-amplitude cutoff. The defect satisfies \(J^2\le2V_{\rm int}\).
 
 [block-normal-geometry.md](block-normal-geometry.md) distinguishes the block-scalar stratum, whose internal kinetic is vertical, from a selected partially noncommuting branch, whose internal matrices are horizontal. Both are minimal. On the latter, the shape bound is \(10a_Y/r\) and the curvature bound is \(20Nq/r^2\), where \(q=N^2-\sum_sn_s^2\). Vertical Jacobian flattening costs at most \(11q/r^2\) on \(a_Y<r/32\), independently of internal amplitudes. Combining this with the two-block theorem gives a genuine physical compact-core inequality with the complete horizontal square and total scalar cost \(491d/r^2\), besides the internal-commutator defect. Closed-form extension is stated only over relatively compact base patches until signed internal terms are controlled coherently.
 
@@ -960,9 +960,9 @@ The root rederived the quadratic proof, two-block nonlinear estimate, Casimir cu
 
 [block-normal-completion.md](block-normal-completion.md) retains every cubic, quartic, and Yukawa term for any block count. The adapted normal oscillator uses the full curvature Hessian. Its nonlinear vector field \(b=\Omega^{-1}L^*Q_{\rm cross}\) has zero divergence because each output block pair depends only on paths through a third block. The estimate \(\|\Omega^{-1}L^*\|^2\le3/2\) controls the signed residual in the exact completion; unlike the commuting case, that residual is not asserted to be positive. A new Gaussian bound allows arbitrary color and spatial covariance, including a nonzero mean commutator, and gives \(\mathbb E\|Q\|^2\le36d/(N\rho_f^2)\).
 
-On \(a_Y<\rho_f/64\), with \(\rho_f=g/\sqrt2\), ordinary excitation recovery and full fermionic absorption leave \(5N_b/16+F_{\rm exc}\), with scalar loss \(1032d/\rho_f^2\) and quartic loss \(2(1+2\sqrt2)V_{m int}/g^3\). The root read the entire source and [independent audit](block-normal-completion-review.md), rechecking the general covariance mean, block-pair divergence, signed remainder, and all coefficients.
+On \(a_Y<\rho_f/64\), with \(\rho_f=g/\sqrt2\), ordinary excitation recovery and full fermionic absorption leave \(5N_b/16+F_{\rm exc}\), with scalar loss \(1032d/\rho_f^2\) and quartic loss \(2(1+2\sqrt2)V_{\rm int}/g^3\). The root read the entire source and [independent audit](block-normal-completion-review.md), rechecking the general covariance mean, block-pair divergence, signed remainder, and all coefficients.
 
-[coherent-block-stability.md](coherent-block-stability.md) controls that internal quartic loss in a precisely defined joint model with canonical internal derivatives. On \(a_A<g/32\), the full internal Yukawa norm is at most \(72d_{m int}a_A\). The exact identity \(H_{m int}-\varepsilon V_{m int}=(1-\varepsilon)H_{m int}+\varepsilon(T_A+M_A+F_{m int})\) therefore retains \(\theta H_{m int}\), where \(\theta=1-2(1+2\sqrt2)/g^3\), with total scalar cost \(2082d/g^2\). The stronger two-block fiber estimate reduces this to \(498d/g^2\) and removes the fast-amplitude cutoff.
+[coherent-block-stability.md](coherent-block-stability.md) controls that internal quartic loss in a precisely defined joint model with canonical internal derivatives. On \(a_A<g/32\), the full internal Yukawa norm is at most \(72d_{\rm int}a_A\). The exact identity \(H_{\rm int}-\varepsilon V_{\rm int}=(1-\varepsilon)H_{\rm int}+\varepsilon(T_A+M_A+F_{\rm int})\) therefore retains \(\theta H_{\rm int}\), where \(\theta=1-2(1+2\sqrt2)/g^3\), with total scalar cost \(2082d/g^2\). The stronger two-block fiber estimate reduces this to \(498d/g^2\) and removes the fast-amplitude cutoff.
 
 The model's full ordinary heat trace is bounded by its retained internal traces times a complete fast excitation factor and \(256^{K-1}\) relative-fermion multiplicity. The proof first enlarges the moving Dirichlet fiber to the full fixed normal space, then uses fixed isotropic Hermite compressions. Finite-fiber Golden–Thompson and a partial trace over fast modes retain the complete internal matrix heat operator. Uniform oscillator form equivalence and strong semigroup convergence justify the infinite-fiber limit. The root opened Golden's primary publication record and read the full [coherent-block audit](coherent-block-stability-review.md), checking the bounded-perturbation argument and form exhaustion directly.
 
@@ -975,7 +975,7 @@ The quadratic and geometric batch was committed as b03985a, and the nonlinear co
 [fermion-weighted-gap.md](fermion-weighted-gap.md) proves an all-state residual Yukawa bound for every fixed regular commuting background. For \(S_2=\sum_{a<b}\omega_{ab}^{-2}\) and \(\kappa=\max_{p<q}\omega_{pq}^{-1}\sum_{c\ne p,q}(\omega_{pc}^{-2}+\omega_{qc}^{-2})\),
 
 \[
--F_1\le\delta N_b+rac{4096\kappa}{\delta}F_{\rm exc}
+-F_1\le\delta N_b+\frac{4096\kappa}{\delta}F_{\rm exc}
 +\frac{4096}{\delta}S_2.
 \]
 
@@ -984,3 +984,22 @@ Each root coefficient splits into a bounded local color factor, including Cartan
 If \(\kappa\le\delta^2/4096\), the cost is absorbed by \(\delta(N_b+F_{\rm exc})\) plus the weighted scalar. Ordered collinear clusters of size one or two have summable inverse-square external rows; fixed sufficiently large intercluster spacing therefore gives a rank-independent condition and \(S_2=O(N)\). The root read the extended complete source and [independent audit](fermion-weighted-gap-review.md), checking the Majorana normalization, covariance scalar, triangle support, all-state CAR estimate, weighted reindexing, domain extension, and example constants. The author and separate fermion/combinatorial auditors also checked the general-background extension.
 
 The scalar improvement is for Yukawa alone. The present bosonic nonlinear comparison still pays its global minimum-gap cost, so no improved complete fast-fiber heat theorem follows yet. The result keeps every fermion state and does not infer physical Gibbs weight, collision coverage, or a thermal limit from its separated-pair example.
+
+The weighted Yukawa batch was committed as 0632566.
+
+### Adaptive Gaussian trial-class entropy
+
+[adaptive-gaussian-entropy.md](adaptive-gaussian-entropy.md) proves a restriction of a broad but explicit variational class. For arbitrary regular commuting root directions, independent pure root Gaussians of precisions \(\sigma_{ab}\), and any normal-coordinate-independent fermion density, the exact quartic expectation has path coefficients between 56 and 57. With \(A=N^{-2}\sum_{a<b}\sigma_{ab}^{-1}\), this gives \(\langle V_4\rangle/N^2\ge28A^2\). The complete root quadratic and background fermion expectation is \(4(\sigma-\omega)^2/\sigma+\omega q\), which dominates \(\sigma q/4\). Thus frequency adaptation cannot remove the reciprocal-precision quartic cost without paying oscillator mismatch.
+
+Finite-dimensional Gibbs variation then gives
+
+\[
+\frac{S}{N^2}\le\frac{8(N-1)\log2}{N^2}
++\frac{16}{\sqrt e\,28^{1/4}}u^{3/4},
+\]
+
+with a further explicit constant improvement from joint optimization. The frozen theorem permits arbitrary rootwise thermal Gaussian boson occupations as well, with a different constant and the same exponent. It does not allow coordinate-dependent fermion factors or general boson correlations.
+
+The actual-singlet corollary uses the exact single-matrix Vandermonde isometry, a common longitudinal envelope, pure conditional transverse Gaussians, centered independent Cartan Gaussians, and pointwise isometric torus-fixed fermion labels. The full longitudinal kinetic is nonnegative; the remaining Cartan quartic terms have zero interference after centering and positive square. The original regulated Hamiltonian therefore dominates the same averaged frozen energy, while the label entropy is preserved exactly. This proves the same entropy inequality for that specified actual singlet family. The older Gaussian block family lies in its form-domain closure after internal-wall cutoffs, because its flattened envelope contains the internal Vandermondes. The momentum-correlated block family does not satisfy the boson–fermion independence hypothesis.
+
+The root read the complete source and [independent audit](adaptive-gaussian-review.md), checking the path and backtracking Wick factors, oscillator mismatch, entropy optimization, exact singlet isometry, and collision-wall approximation. A separate reviewer independently checked the frozen coefficients. Raw-byte validation caught escaped-LaTeX control characters in the source, review, and root journal additions; these were repaired before final validation. This result rules out the target entropy exponent only within the stated trial class. It is not a matching BFSS spectral upper bound and does not resolve any prescribed thermal limit.
