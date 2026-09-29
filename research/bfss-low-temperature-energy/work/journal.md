@@ -829,3 +829,24 @@ The same note proves a global recovery statement after canonical replacement of 
 Exact carrier entropy bookkeeping isolates the positive conditional thermalization defect \(R_A\). The positive trace chain \(Z(K_s)\le\operatorname{Tr}(P_Ne^{-\beta L_s})\le\operatorname{Tr}(P_{SU(n)}e^{-\beta L_s})\) exposes separate compression and projection gaps, and bounds \(R_A\) only after those gaps are included. The actual Casimir moment reduces a sufficient charged-sector estimate to weights with \(C_2=o(N^3)\) when \(k=o(N)\); an equivalent soft Gauss penalty still lacks recovery at the required scale. None of these reductions closes the sector comparison or rank uniqueness.
 
 The root read the complete proof and [independent review](conditional-rank-review.md), checking the domain restriction, exact coefficients and constants, trace Jensen direction, subnormalized data processing, total filter success probability, countable charge entropy, and signs of every thermalization term. Separate audits covered the filter and low-Casimir target. Root review requested repair of inline mathematical delimiters and one escaped control character in the review; the mathematics required no correction.
+
+The full-Gauss compression batch was committed as `6c677b8`.
+
+### Actual normal-tube form
+
+[normal-tube-lift.md](normal-tube-lift.md) lifts the nonlinear fast theorem to the actual physical singlet Dirichlet form on an injective gauge-invariant normal-bundle domain with \(\rho\ge\rho_0>0\) and \(\max_I\|Y_I\|_{\rm op}<\rho/32\). Local normal frames may be patched; the domain, coordinate addition map, and hypotheses are intrinsic. Global injectivity is expressly assumed, rather than inferred from a bound on the differential.
+
+The complete [metric derivation](normal-tube-metric-review.md) shows that horizontal lifts and normal derivatives diagonalize the Euclidean metric into \((1-S_Y)^2\) and the identity. Thus the inverse kinetic form retains its exact normal coefficient. Conjugation by \(J^{1/2}\), with \(J=\det(1-S_Y)\), leaves an explicit nonnegative horizontal square and the vertical scalar potential
+
+\[
+V_J=\frac1{8N}\sum_b\left[
+(\operatorname{Tr}(1-S_Y)^{-1}S_b)^2
+-2\operatorname{Tr}((1-S_Y)^{-1}S_b(1-S_Y)^{-1}S_b)
+\right].
+\]
+
+The commuting manifold is minimal: each diagonal tangent line has zero second fundamental form, and the same-root orbit acceleration is again diagonal. Direct commutator estimates give \(\|S_Y\|\le3(1+\sqrt5)\max_I\|Y_I\|_{\rm op}/\rho\). The adjoint Casimir bounds the mixed and orbit–orbit squared curvature sums, yielding \(\|\mathrm{II}\|^2\le2N(N-1)(N+18)/\rho^2\). Consequently \(V_J\ge-8d/\rho^2\) on the cone. The original mass separates because the base position is tangent to the commuting cone and orthogonal to its normal vector.
+
+The resulting actual closed-form bound retains the complete horizontal square, one quarter of the fast reference excitation, and both positive mass terms, with total scalar error \(986d/\rho_0^2\). All original cubic, quartic, and Yukawa terms enter through the exact nonlinear fiber theorem. The root independently rederived both rank counts, the shape constant, and the Jacobian sign, and read both the full metric source and theorem. The primary Haag–Lampart–Teufel source was opened to check the general metric and bending convention; the BFSS constants are proved directly in the notes.
+
+The horizontal square still contains the real drift \(-\tfrac12\mathcal H\log J\). Dropping it removes slow kinetic control, while treating it as a skew-Hermitian connection is unjustified. This theorem therefore establishes a physical local form comparison, not a full heat bound. The remaining work includes an injective normal cover with controlled localization, a horizontal trace estimate, and collision or noncommuting cluster regions.
