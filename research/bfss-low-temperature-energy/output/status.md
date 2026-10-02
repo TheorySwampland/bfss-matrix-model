@@ -171,6 +171,16 @@ H_{\rm exc}+V_{\rm move}
 
 由此得到该族的幅度一致冻结标量热迹上界；见 [二十式复核](../work/ordered-oblique-divergence-diagnostic-review.md)和 [可复现矩阵检查](../work/ordered-oblique-divergence-check.py)。无限制 Gaussian 检验不留在该球内，且大 \(R/r\) 时所选坐标并非最大坐标，故未成为 coarea 热反例。正面的球内界也尚未控制一般秩、实际含 \(P_B\) 的移动导数或递归子块热迹。
 
+[中央谱隙快模热界](../work/central-gap-curl-heat.md)在 \(D_1=rI\)、其余八个 Hermitian 差分算子任意非交换时，已证明正线性交换子振子的零点能覆盖精确快 fermion 最低能。记 \(D=(D_2,\ldots,D_9)^{\mathsf T}\)、\(S=\sum_ID_I^2\)、\((K_0)_{ij}=\delta_{ij}S-D_jD_i\)、\(G=I+r^{-2}DD^*\)。八维实 Clifford 平均和一个迹伸缩不等式给出
+
+\[
+\frac12\operatorname{Tr}\left|\sum_I\Gamma^I\otimes D_I\right|
+\le\operatorname{Tr}\sqrt{K_0+DD^*}
+\le\operatorname{Tr}\sqrt{G^{1/2}K_0G^{1/2}}.
+\]
+
+所有 boson 与 fermion 激发频率均至少为 \(r\)，故冻结标量热迹至多为 \((1-e^{-\beta r})^{-16pq}\)；保留完整快 Fock 空间及任意有限外部电荷时，热迹至多为 \(\dim\mathcal A\,\coth(\beta r/2)^{16pq}\)，无外部 Casimir 或幅度代价。独立复核见 [完整证明审查](../work/central-gap-curl-heat-review.md)。这一步使用正线性交换子平方，尚未加入实际势中的有符号内部曲率配对，也未加入含 \(P_B\) 的移动动能。非中央 \(D_1\)、完整子块热比较和全局覆盖仍未解决。
+
 [交换背景法向投影](../work/commuting-normal-schatten-four.md)另证明，对各自两两交换的两个内部九元组，精确 Hilbert–Schmidt 法向投影 \(P=1-D(D^*D)^{-1}D^*\)（此处 \(D\) 是全部九个跨块差分算子的列）满足 \(\|P\|_{\ell^2(S_4)}\le28+18\sqrt2\)，行、列 Schatten 四范数上的范数均小于 \(79\)。常数独立于秩、幅度、谱宽和最小正间隙，并保留有限 Schatten 放大。有限矩阵符号乘子恒等式与球面平均给出完整证明，相应横向四次矩无秩损失，见 [十八式复核](../work/commuting-normal-schatten-four-review.md)。这不是算符范数端点界，也未推广到非交换背景或背景导数。
 
 原固定阈值谷区还有**无算符范数截断的对秩一致交换矩阵逼近**。对总归一化 Hilbert–Schmidt 范数为一的九矩阵组 \(Y\)，记有序交换子总范数为 \(\varepsilon\)，则存在同迹、范数不增的两两交换组 \(C\)，满足 \(\|Y-C\|_2\le64\varepsilon^{1/13122}\)。证明对 \(T=(\sum_IY_I^2)^{1/2}\) 作随机谱分箱，保留全部高幅度尾部，再按各箱实际权重拼合有限深度的交换逼近。故在谷区半径 \(L=R/\sqrt N\ge1\) 处，距离至交换单位球至多为 \(h_L=\min\{1,65L^{-1/8748}\}\)，并有至多 \((27/h_L)^{N^2+9N}\) 个半径 \(2h_L\) 球的完整覆盖。见 [构造证明](../work/valley-commuting-approximation.md)和[覆盖定理](../work/valley-commuting-cover.md)。原坐标中的逼近误差仍可随半径增长。
