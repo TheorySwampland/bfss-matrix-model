@@ -1,6 +1,6 @@
 # 研究状态
 
-截至 2026-09-30，**完整命题尚未解决**。目前没有针对题面全部假设的严格否定，也没有证明所要求的三个极限。以下结果保持 [题面](../input/problem.md) 的 Hamiltonian、完整 singlet 热迹、正标量质量、无能量减除和极限次序。
+截至 2026-10-02，**完整命题尚未解决**。目前没有针对题面全部假设的严格否定，也没有证明所要求的三个极限。以下结果保持 [题面](../input/problem.md) 的 Hamiltonian、完整 singlet 热迹、正标量质量、无能量减除和极限次序。
 
 ## 已得结果
 
@@ -454,7 +454,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 这里 \(E_{\rm G}\) 是保留九个内部与相对慢 boson 的 Gaussian 能量。条件快 Gaussian 与两次 fermion 酉旋转消去半径除以 \(R\) 的项；四次势、条件 Gaussian 导数、两次旋转导数、fermion 修正和两个轨道项的静态系数为 \(7+1+8+8-24-4+4=0\)。完整角动量与谐和 Jacobian 均已计入，余项对块分割和标签一致；质量另增加至多 \(CN^2m^2(R^2+w^{-1}+R^{-1})+o(N^2)\)。见 [完整复核](../work/physical-block-dressing-review.md)。独立的 [实际 \(SU(2)\) 修正](../work/physical-two-block-correction.md)还对固定正则角向片 \(K\subset\mathbb R^9\setminus\{0\}\)、\(K\cap(-K)=\varnothing\) 内的任意紧支撑、伸缩到间距 \(L\) 的慢包络保留自由慢动能，并给出 \(O_K(L^{-5})\|f\|_{H^1}^2\) 余项；见 [复核](../work/physical-two-block-correction-review.md)。前一结论仅适用于指定慢 Gaussian 族，后一结论仅在固定秩二成立。
 
-新的 [直接多块修正](../work/physical-multiblock-dressing.md)在同一个实际谱坐标图内处理任意固定块数 \(K\)，没有递归套用两块定理。对任意正整数块秩之和 \(N\)，完整 singlet 等距嵌入保留全部不变慢 fermion 标签，满足
+新的 [直接多块修正](../work/physical-multiblock-dressing.md)在同一个实际谱坐标图内处理任意固定块数 \(K\)、固定 \(w>0\) 和充分大的固定 \(R\ge R_0(w)\)，没有递归套用两块定理。对任意正整数块秩之和 \(N\)，完整 singlet 等距嵌入保留全部不变慢 fermion 标签，满足
 
 \[
 \|\mathcal I^*H_N\mathcal I-E_{\rm G}I\|
@@ -517,7 +517,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 [挤压生成元估计](../work/adaptive-quadratic-generator.md)则在原始固定 Schur 载体上保留数目保持、配对创造和湮灭的全部项。若其实际单粒子导数具有行、列平方和界 \(a\)，两组平均颜色矩阵具有 Gram 界 \(b\)，则 flavor 平均后的导数至多为 \(D+4a\ell+4(b+a/r)(C+n\ell)\)；分区行数不超过 \(r\le n/4\) 时可取 \(D+14(b+a/r)C\)。这里 \(D\) 是精确真空项，\(C\) 是原始两组颜色 Casimir 之和；见 [独立复核](../work/adaptive-quadratic-generator-review.md)。该代数定理不提供指定自适应矩阵的 \(a,b\) 界，不能与真空结论合并宣称带电导数已受控。完整支撑、物理度量与相互作用仍需在同一个态上闭合。
 
-[带电导数反例](../work/adaptive-charged-derivative-obstruction.md)已进一步检验指定 Kato 标架和正四次根挤压在原始截断载体上的实际作用。在 \(B=0\)、\(q=\zeta n\)、\(\sum_I\operatorname{Tr}A_I^2=7n\)、跨块谱隙至少为一和 \(C_\lambda/n^3\to2\zeta^4\) 下，flavor 平均后的一个单位方向物理导数动能除以 \(n^2\) 仍至少增长如 \(c_\zeta\sqrt n\)。精确色旋转均值保留了这一项；实际法向联络以未放大的项出现，不能抵消其增长，见 [完整复核](../work/adaptive-charged-derivative-review.md)。因此只靠径向核心、跨块谱隙和输入 Casimir 不能证明该指定挤压的统一导数误差界。此例缺少 spectator 伴随谱隙，也未排除补偿性的输入导数、不同标架或利用实际输入相关性的构造。
+[带电导数反例](../work/adaptive-charged-derivative-obstruction.md)已进一步检验指定 Kato 标架和正四次根挤压在原始截断载体上的实际作用。在 \(B=0\)、\(q=\zeta n\)、\(\sum_I\operatorname{Tr}A_I^2=7n\)、跨块谱隙至少为一和 \(C_\lambda/n^3\to2\zeta^4\) 下，flavor 平均后的一个单位方向物理导数动能除以 \(n^2\) 仍至少增长如 \(c_\zeta\sqrt n\)。精确色旋转均值保留了这一项；实际法向联络以未放大的项出现，不能抵消其增长，见 [完整复核](../work/adaptive-charged-derivative-review.md)。后续 [扩展子版本](../work/adaptive-expander-derivative-obstruction.md)取分居不同空间方向的角块与 spectator，利用 \(\sum_I B_I^2=dI\) 得到精确二维块约化，在跨块谱隙至少 \(1+d\)、spectator 伴随谱隙至少 \(2d(1-\rho)>0\) 时保留相同的 \(\sqrt n\) 增长；见 [完整复核](../work/adaptive-expander-derivative-review.md)与[有限矩阵检查](../work/check-adaptive-expander-derivative.py)。它精确处理总迹去除并保持径向核心。因此这两个谱隙和输入 Casimir 也不足以证明该指定未截断挤压的统一导数误差界；补偿性的输入导数、协方差不变的酉规范、不同载体和实际输入相关性仍未被排除。
 
 [法向截断反例](../work/normal-screen-cutoff-obstruction.md)进一步说明现有 Gaussian 载体不能直接作一致管内截断。在合法的 \(A=0\) 扩展子基点，真实标架保持每个颜色行的长度，自适应精度为标量。允许的权重 \(\lambda=(L,0,\ldots,-L)\)、\(L\sim q\sqrt n\)、\(C_\lambda\le32nq^2\) 使两个极端行的平方半径服从 Gamma 律；固定频率、固定管宽下，截断 Gram 范数至多为 \(\exp[-L\log n+O(L)]\)。该上界对每个 flavor 旋转均成立；见 [复核](../work/normal-screen-cutoff-obstruction-review.md)。标量升频会使这一个未截断 Gaussian 构造的动能超出 \(n^2\) 尺度，但所证明的一般紧支撑角动量下界仅为 \(O(\zeta n^2/\Lambda^2)\)，并不排除重建载体。反例未估计实际 Gibbs 态在相应表示或基点邻域中的权重。
 
@@ -525,7 +525,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 [紧支撑载体](../work/compact-screen-source.md)已在八方向参考空间提供一个替代 Gaussian 的精确构造：将正、负多项式分别乘以矩阵球行列式权重并在整个 Schur 因子上作标量归一化，保留原有颜色表示、相对 \(U(1)\) 电荷、fermion 标签及所有内积。其支撑满足 \(\|[Z_+,Z_-]\|_{\rm op}\le a\)，物理平直动能至多为 \(C(nq+C_\lambda/n)/a^2\)。两次矩阵分部积分给出线性 Casimir 界，避免用小 Gaussian 截断质量作分母；见 [独立复核](../work/compact-screen-source-review.md)。在输运前，取半径为物理管宽可得到兼容的小代价，但真实法向输运的支撑和该新权重的完整导数仍未受控；既有固定 Gaussian 占据数定理不能直接用于它。
 
-[原生权重反例](../work/native-normal-frame-obstruction.md)还排除了一种仅依赖 Hilbert–Schmidt 等距性的推广：任意坐标标架可把两个行列式载体的活跃模式集中到输出的两个矩阵行，使直接乘以输出矩阵球权重后的动能超出 \(a^{-2}(nq+C_\lambda/q)\) 任意固定倍数，即使标签满足 \(C_\lambda<32nq^2\)。精确 Gram 归一化不修复该失效，因为所需上界等价于未归一化能量与 Gram 的算符比较；见 [复核](../work/native-normal-frame-obstruction-review.md)。此例没有实现为实际 Sylvester 法向标架，且只针对固定未旋转载体；flavor 平均后的原生 Gram 通道及实际矩形结构仍未被排除。
+[原生权重反例](../work/native-normal-frame-obstruction.md)还排除了一种仅依赖 Hilbert–Schmidt 等距性的推广：存在一个坐标标架把两个行列式载体的活跃模式集中到输出的两个矩阵行，使直接乘以输出矩阵球权重后的动能超出 \(a^{-2}(nq+C_\lambda/q)\) 任意固定倍数，即使标签满足 \(C_\lambda<32nq^2\)。精确 Gram 归一化不修复该失效，因为所需上界等价于未归一化能量与 Gram 的算符比较；见 [复核](../work/native-normal-frame-obstruction-review.md)。此例没有实现为实际 Sylvester 法向标架，且只针对固定未旋转载体；flavor 平均后的原生 Gram 通道及实际矩形结构仍未被排除。
 
 [热红外估计](../work/thermal-infrared-bound.md#relative-counting-criterion-for-energy)给出一个更具体的充分条件：相对于基态的累计态数若满足秩与质量一致的倍增界 \(\mathcal N(2u)\le e^{DN^2}\mathcal N(u)\)，则原热能量满足 \(E_{N,m}(t)\le g_N(m)+2Dt\)。这个倍增界尚未证明；它允许相消不影响能量的红外体积因子。冻结横向量子振子能消除静态负能井，但其零质量碰撞区域仍需完整相互作用控制。新的 bosonic 热迹证明已无条件改善热上界的对数系数；纯四次零维积分的一致前因子本身仍未证明，且系数改善没有消除剩余发散。
 
