@@ -121,6 +121,10 @@ Summing proves (17), with no loss in the coefficient of the input kinetic term. 
 
 ## Full normal completion
 
+This completion requires the additional regular-spectator hypothesis now stated explicitly in the source: the joint commutant of \(B\) is scalar, equivalently the positive adjoint gap in equation (1) of [fixed-spectator-tube.md](fixed-spectator-tube.md). The map
+\(\Gamma_B:(Y_I)_I\mapsto\sum_I[B_I,Y_I]\)
+from nine traceless Hermitian spectator blocks has rank \(q^2-1\), because its adjoint has kernel equal to the traceless joint commutant. Hence its kernel has real dimension \(9(q^2-1)-(q^2-1)=8(q^2-1)\). Without this hypothesis that dimension claim fails; for example, \(B=0\) and \(q>1\) give dimension \(9(q^2-1)\). The cross-normal estimates, including constants \(13\) and \(234\), use only the cross gap and remain valid without spectator regularity.
+
 The normal conditions in the fixed-spectator tube source require scalar \(AA\) blocks, the cross constraint \(L^*Z=0\), the spectator constraint \(\sum_I[B_I,Y_{BB,I}]=0\), and total tracelessness. The spectator traceless constraint and the relative scalar generators depend only on the fixed spectator and the ranks. They therefore define fixed ambient diagonal subspaces as \(A\) varies.
 
 A constant vector in either such subspace has zero ambient derivative and remains normal. Derivatives of cross vectors remain off-diagonal, orthogonal to both fixed diagonal subspaces. Thus the corner normal connection has no mixing with these factors, and their fixed scalar wavefunctions add zero corner derivative.

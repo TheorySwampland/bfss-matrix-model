@@ -225,6 +225,14 @@ There is no \(1+\eta\) loss on the original corner kinetic form. The map \(\psi\
 
 ## Full normal support
 
+For this full normal completion, additionally assume that the fixed spectator is regular: its joint commutant consists only of scalars, equivalently it satisfies the adjoint-gap hypothesis in equation (1) of [fixed-spectator-tube.md](fixed-spectator-tube.md),
+\[
+\sum_I\|[B_I,T]\|_{\rm HS}^2
+\ge g\left\|T-\frac{\operatorname{Tr}T}{q}1_q\right\|_{\rm HS}^2,
+\qquad g>0.
+\]
+This extra hypothesis ensures that the traceless spectator normal space has real dimension \(8(q^2-1)\). It is not needed for the cross-normal estimates (3)–(4) or the vertical constant \(13\), which require only the cross gap (1).
+
 At a fixed spectator representative, the traceless spectator normal space and the nine relative scalar directions are independent of \(A\). Their defining orthogonality conditions involve only \(B\). Constant ambient vectors in those subspaces remain normal for every corner \(A\), so their corner normal connection is trivial and has no mixing with the cross normal bundle.
 
 Use the present cross vacuum at radius \(a/3\), and tensor the fixed normalized spectator and relative scalar functions from [normal-cutoff-gram.md](normal-cutoff-gram.md#full-normal-support-and-scale), each with block operator norm strictly below \(a/3\). The full normal vacuum \(\Phi_A\) then has unit norm, occupies every one of the
