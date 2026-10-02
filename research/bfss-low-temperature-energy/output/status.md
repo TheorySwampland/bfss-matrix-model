@@ -157,7 +157,19 @@ Z_{N,m}(\beta)
 \right]\,dB\,dY.
 \]
 
-该恒等式保留任意外部表示、全部费米子及原正质量势，适用于任意不变开集的 Dirichlet 闭形式。对交换背景的系数冻结模型，完成角动量平方后，所有根的八个复横向频率仍为完整根长，故快 boson 与 fermion 零点能精确抵消。真实移动算符还含 \(C_Y^*P_B\)；湮灭算符恒等式将其交叉项化为明确的二次标量散度。见 [二十九式复核](../work/ordered-oblique-block-kinetic-review.md)。该散度、非交换二次曲率和完整非线性项的一致估计尚未完成，冻结抵消不能直接作为宽块热迹比较。
+该恒等式保留任意外部表示、全部费米子及原正质量势，适用于任意不变开集的 Dirichlet 闭形式。对交换背景的系数冻结模型，完成角动量平方后，所有根的八个复横向频率仍为完整根长，故快 boson 与 fermion 零点能精确抵消。真实移动算符还含 \(C_Y^*P_B\)；湮灭算符恒等式将其交叉项化为明确的二次标量散度。见 [二十九式复核](../work/ordered-oblique-block-kinetic-review.md)。该散度和非交换非线性项已有下述部分控制，但一般宽块热迹比较仍未完成。
+
+[有序标量分块能量](../work/ordered-scalar-block-energy.md)对任意内部幅度严格控制完整费米最低能：若 \(y^2=\sum_I\|Y_I\|_{\rm HS}^2\)，则 \(0\le\epsilon_{\rm f}(B)+\epsilon_{\rm s}(B)-\epsilon_F(B+Y)\le8Ny^2/r\)。精确势为 \(V_{\rm lin}+N\|\mathcal F_B+\mathcal Q_Y\|^2/2\)，而纯交叉势满足尖锐界 \(V_Y\le Ny^4/4\)。因此在 \(y^2\le\rho^2=Cpq/(Nr)\) 上，费米余项至多为 \(8Cpq/r^2\)，内部势可保留为 \((\sqrt{V_{\rm int}}-\sqrt N\rho^2/2)_+^2\)。这已给出保留全部混合动能的真实标量紧核心形式比较，见 [三十三式复核](../work/ordered-scalar-block-energy-review.md)。把曲率再换成标量余项仍会在宏观两块时产生 \(O(N^3/r^2)\) 代价，未得到所需广延上界。
+
+[移动散度检验](../work/ordered-oblique-divergence-diagnostic.md)完整计算了 \(p=2,q=1\) 交换背景在非交换方向上的导数：一个内部幅度 \(R\) 会产生 \(-R/(2r^2)\) 级的负二次系数，但固定物理横向球上的各向异性不确定性可补偿该增长。在 \(\rho^2=2C/(3r)\)、\(r^3\ge C/12\) 下，所有冻结 Dirichlet 态满足
+
+\[
+H_{\rm exc}+V_{\rm move}
+\ge\left(1-\frac{C}{24r^3}\right)H_{\rm exc}
+-\frac{32C^2/3+C}{r^2}.
+\]
+
+由此得到该族的幅度一致冻结标量热迹上界；见 [二十式复核](../work/ordered-oblique-divergence-diagnostic-review.md)和 [可复现矩阵检查](../work/ordered-oblique-divergence-check.py)。无限制 Gaussian 检验不留在该球内，且大 \(R/r\) 时所选坐标并非最大坐标，故未成为 coarea 热反例。正面的球内界也尚未控制一般秩、实际含 \(P_B\) 的移动导数或递归子块热迹。
 
 [交换背景法向投影](../work/commuting-normal-schatten-four.md)另证明，对各自两两交换的两个内部九元组，精确 Hilbert–Schmidt 法向投影 \(P=1-D(D^*D)^{-1}D^*\)（此处 \(D\) 是全部九个跨块差分算子的列）满足 \(\|P\|_{\ell^2(S_4)}\le28+18\sqrt2\)，行、列 Schatten 四范数上的范数均小于 \(79\)。常数独立于秩、幅度、谱宽和最小正间隙，并保留有限 Schatten 放大。有限矩阵符号乘子恒等式与球面平均给出完整证明，相应横向四次矩无秩损失，见 [十八式复核](../work/commuting-normal-schatten-four-review.md)。这不是算符范数端点界，也未推广到非交换背景或背景导数。
 
