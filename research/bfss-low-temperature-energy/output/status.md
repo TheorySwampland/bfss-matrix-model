@@ -452,7 +452,16 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 \le C(1+w^2+w^{-4})N^2/R^3+o_{R,w}(N^2).
 \]
 
-这里 \(E_{\rm G}\) 是保留九个内部与相对慢 boson 的 Gaussian 能量。条件快 Gaussian 与两次 fermion 酉旋转消去半径除以 \(R\) 的项；四次势、条件 Gaussian 导数、两次旋转导数、fermion 修正和两个轨道项的静态系数为 \(7+1+8+8-24-4+4=0\)。完整角动量与谐和 Jacobian 均已计入，余项对块分割和标签一致；质量另增加至多 \(CN^2m^2(R^2+w^{-1}+R^{-1})+o(N^2)\)。见 [完整复核](../work/physical-block-dressing-review.md)。独立的 [实际 \(SU(2)\) 修正](../work/physical-two-block-correction.md)还对固定正则角向片 \(K\subset\mathbb R^9\setminus\{0\}\)、\(K\cap(-K)=\varnothing\) 内的任意紧支撑、伸缩到间距 \(L\) 的慢包络保留自由慢动能，并给出 \(O_K(L^{-5})\|f\|_{H^1}^2\) 余项；见 [复核](../work/physical-two-block-correction-review.md)。前一结论仅适用于指定慢 Gaussian 族，后一结论仅在固定秩二成立；尚无任意相关内部态或增长块数下的拼接定理，因此当前实际 \(O(m)\) 真空包络和 \(u^{3/4}\) 熵指数仍未改善。
+这里 \(E_{\rm G}\) 是保留九个内部与相对慢 boson 的 Gaussian 能量。条件快 Gaussian 与两次 fermion 酉旋转消去半径除以 \(R\) 的项；四次势、条件 Gaussian 导数、两次旋转导数、fermion 修正和两个轨道项的静态系数为 \(7+1+8+8-24-4+4=0\)。完整角动量与谐和 Jacobian 均已计入，余项对块分割和标签一致；质量另增加至多 \(CN^2m^2(R^2+w^{-1}+R^{-1})+o(N^2)\)。见 [完整复核](../work/physical-block-dressing-review.md)。独立的 [实际 \(SU(2)\) 修正](../work/physical-two-block-correction.md)还对固定正则角向片 \(K\subset\mathbb R^9\setminus\{0\}\)、\(K\cap(-K)=\varnothing\) 内的任意紧支撑、伸缩到间距 \(L\) 的慢包络保留自由慢动能，并给出 \(O_K(L^{-5})\|f\|_{H^1}^2\) 余项；见 [复核](../work/physical-two-block-correction-review.md)。前一结论仅适用于指定慢 Gaussian 族，后一结论仅在固定秩二成立。
+
+新的 [直接多块修正](../work/physical-multiblock-dressing.md)在同一个实际谱坐标图内处理任意固定块数 \(K\)，没有递归套用两块定理。对任意正整数块秩之和 \(N\)，完整 singlet 等距嵌入保留全部不变慢 fermion 标签，满足
+
+\[
+\|\mathcal I^*H_N\mathcal I-E_{\rm G}I\|
+\le CK^2N^2(1+w^2+w^{-4})R^{-3}+o_{K,R,w}(N^2).
+\]
+
+新增三角项对 \(\gamma=\alpha+\beta\) 的系数为 \(28/(\alpha\beta)-32/(\alpha\beta)+[4/(\alpha\beta)-8/\gamma^2]+8/\gamma^2=0\)，共同因子为 \(n_an_bn_c/N\)。前两个非零 Yukawa 激发的分母均为完整 boson 加 fermion 能量 \(2\gamma\)；见 [三角审计](../work/multiblock-triangle-audit.md)与[精确证书](../work/check-multiblock-triangle.py)。[旋转引理](../work/multiblock-rotation-bound.md)通过共同 Clifford 通道控制完整导数列范数，其常数无需随块数增长；见 [旋转复核](../work/multiblock-rotation-bound-review.md)。完整物理余项保留中心直径和条件轨道协方差，明确产生上述 \(K^2\)；正质量代价另为 \(CN^2m^2(K^2R^2+w^{-1}+R^{-1})+o(N^2)\)，见 [完整复核](../work/physical-multiblock-dressing-review.md)。小余项只在固定 \(K,R,w\) 后取 \(N\) 极限时一致，尚不控制任意相关内部态或同时增长的 \(K(N)\)。等比例慢 Gaussian 的最优内部能量仍为 \(27K^{-4/3}/4\)，故当前实际 \(O(m)\) 真空包络和 \(u^{3/4}\) 熵指数均未改善。
 
 其他可复用结果如下。
 
@@ -502,7 +511,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 [法向载体矩估计](../work/normal-screen.md)通过只平均新增 flavor、保留任意角块相关性，进一步绕开了直接二阶占据数损失。在 \(8q\le n/4\)、\(n\le M\le2n\) 的所述有限次数载体上，固定 Gaussian 尺度的标架导数动能至多为 \(CC_\lambda/(qc)\)，实际法向坐标的自四次势至多为 \(C(qn+\ell+C_\lambda/q)\)。四次势证明不要求搬运后的载体仍满足原来的湮灭恒等式；该四次势界对任意单粒子压缩映射也成立。另在径向核心上，压缩二次矩阵 \(F_A=V_A^*W_A^2V_A\) 给出等距的自适应 Gaussian，其静态振子能量至多为 \(C(qn+\sqrt{nC_\lambda})\)，并保留上述四次势尺度。见 [完整复核](../work/normal-screen-review.md)。**固定尺度的导数定理不能直接用于这个自适应压缩态**：后者改变参考占据数与 Schur 分解。自适应压缩及其标架的导数、管内支撑、完整物理相互作用和接近一的动能系数仍需在同一个试探态上控制。
 
-变分路线已建立任意小正能量密度下的指数态数下界，相关块构造已严格改善其系数。当前下界的幂次和常数均不能识别目标方程。新的试探族熵上界已包括完整慢变量熵、非 Gaussian 根分布和满足所述路径预算的簇内相关，但仍不是完整 BFSS 谱熵上界。[物理两块修正](../work/physical-block-dressing.md)已保留全部慢坐标和轨道项，给出指定 Gaussian 族的对秩一致界面余项；下一步需将其扩展到受控的多块结构或相关内部态，并核对总几何与导数代价。仅有两块界面抵消不说明实际低能计数有所改善。完整热态的混合响应与秩序列唯一性仍需独立推进。
+变分路线已建立任意小正能量密度下的指数态数下界，相关块构造已严格改善其系数。当前下界的幂次和常数均不能识别目标方程。新的试探族熵上界已包括完整慢变量熵、非 Gaussian 根分布和满足所述路径预算的簇内相关，但仍不是完整 BFSS 谱熵上界。[物理多块修正](../work/physical-multiblock-dressing.md)现已保留全部慢坐标、三角项和轨道项，给出指定 Gaussian 族的 \(CK^2N^2/R^3\) 界面余项。下一步需处理相关内部态的导数和轨道响应，或其他能改变内部能量与熵关系的构造；Gaussian 界面抵消本身尚未改善实际低能计数。完整热态的混合响应与秩序列唯一性仍需独立推进。
 
 [自适应真空导数](../work/adaptive-normal-vacuum.md)已控制实际法向空间变化：对 \(p=\omega^2+\kappa\sum_I A_I^2\)、\(F=V^*(1_9\otimes p\otimes1_q)V\)，有 \(\sum_a\|\nabla_a\phi_{\sqrt F}\|^2\le64\kappa hq\operatorname{Tr}p^{-1}+32hq\operatorname{Tr}p/(\omega^2c)\)，其中 \(h=n-n^{-1}\)。在径向核心和 \(c\gtrsim\Lambda^2q/n\) 上，物理真空导数代价为 \(O(nq+n^2/\Lambda^2)\)；见 [复核](../work/adaptive-normal-vacuum-review.md)。另一方面，[固定谱隙反例](../work/adaptive-normal-derivative-obstruction.md)在固定 \(n=4,q=1,c=2\) 下证明单位方向的真空导数平方随角块幅度线性增长；[完整复核](../work/adaptive-normal-derivative-obstruction-review.md)给出精确渐近系数 \(3\sqrt{30}/400\)。该反例离开固定径向核心，因而不否定前一估计。
 
