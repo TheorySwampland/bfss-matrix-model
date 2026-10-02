@@ -546,6 +546,12 @@ B_{N,n}=\frac{\sum_\lambda p_\lambda a_\lambda+\chi_A}{n^2-1}
 
 [精确角块耦合流](../work/corner-coupling-flow.md)给出了上述相互作用项的来源。对 \(T+M+vV+\xi F+uW\)，自然角块伸缩的可观测量流为 \((v,\xi,u)\mapsto(xv,\sqrt x\,\xi,u+(1-x)v)\)，并满足半群律。实际 Gibbs 的伸缩变分恒等式保留 \(W\)，未使联合缺陷自动消失。逆向匹配物理点需要 \(u=-(1-x)/x<0\)，对应形式在真实光滑 singlet 上无下界。另一族能量为 \(O(N^2)\) 的物理 singlet 给出精确压缩能量超额 \((1-x)(n^2-1)\)，排除仅由不变性与现有矩界推出普适次广延误差；它没有确定实际 Gibbs 的误差。见 [完整复核](../work/corner-coupling-flow-review.md)。
 
+[角块伸缩余量](../work/corner-dilation-slack.md)精确优化实际 Gibbs 角块的单参数 boson 伸缩，保留有符号 Yukawa 项、所有电荷概率和熵。得到的功提取量由伸缩导数的平方上下控制，固定质量下为 \(O((1-n/N)^2N^2)\)；它给出扇区相对熵的下界。完整组合缺陷在精确改写后不变，故不能把这一功量重复计为新的独立抵消。见 [二十二式复核](../work/corner-dilation-slack-review.md)。
+
+[Gram 分区比较](../work/gram-cell-coupling-reduction.md)将实际空间 Gram 矩阵按 \(1/n\) 网格分区，保留外部分支，定位动能为 \(O_K(1)\)、标签熵为 \(O_K(\log n)\)。实际角块的逐分支优化伸缩从原扇区相对熵提取完整功量，同时保留输出相对熵。在精确有界 Dirichlet 径向域内，同一分区将 \(W_n\) 替换为各向异性二次势和修正四次势，未丢弃分区边界；归一化压力误差为 \(O((1+\log n)/n^2)\)。直接作用于原始完整 singlet Gibbs 态时，变分最优性给出平均提取功 \(O(\log N)\)，进而内部活跃分支的平均绝对 virial 余量至多为 \(C_{m,I,K}N\sqrt{1+\log N}\)。此结论无需 Gram 集中，却不能直接转移到带电角块。见 [二十六式复核](../work/gram-cell-coupling-reduction-review.md)。
+
+[重叠载体补偿](../work/overlap-carrier-compensation.md)用保留有符号条件熵的偏置覆盖证明 \(J/[\gamma(N^2-1)]\ge\vartheta(2L_A+I_{\rm mult})/(n^2-1)-2\vartheta\Lambda/(n+1)\)。每个固定非平凡秩比例都有正的 \(\vartheta\)；保留嵌套覆盖余量后，\(n\ge N-n\) 时可取 \(\vartheta=\alpha\min\{1,(N-n)/(n-1)\}\)，等半分时趋于 \(1/4\)。保留实际条件边界态的联合相对熵满足 \(R_{\rm joint}=R_{\rm sec}+I_{\rm mult}+C_{\rm ch}\)。上述 Gram 通道保持该联合参考，因此从 \((1-\vartheta)R_{\rm sec}+\vartheta R_{\rm joint}\) 中提取功的系数仍为一，仅付对数定位与熵代价。见 [二十九式及嵌套覆盖复核](../work/overlap-carrier-compensation-review.md)。剩余载体项、带电热迹超额与相互作用缺陷尚无趋零的组合上界；三项新结果均未证明完整压力或能量极限。
+
 [张量颜色放大](../work/tensor-color-amplification.md)另构造保留所有目标模式的环境态，使 \(n\mapsto kn\)、熵精确乘 \(k^2\)，并可精确保留 \(Q_n\le Kn^2\) 到 \(Q_{kn}\le K(kn)^2\) 的占据窗口。但相对于所需的 \(k^2\) 因子，原四次势的非 Gaussian 部分至多保留 \(1/k\)，Yukawa 期望至多保留 \(1/\sqrt k\)。固定占据窗口内的实际源 singlet 例子给出正、负两种广延能量误差；输出仍非完整目标 singlet。见 [全部二十八式复核](../work/tensor-color-amplification-review.md)。这些结果约束指定放大方法，没有排除相关放大、实际热态中的补偿或题面极限。
 
 [实际 Gibbs 相关放大](../work/correlated-color-amplification.md)进一步证明：存在与秩无关的 \(c_b,m_0,\beta_0>0\)，使所有 \(n\ge2\)、\(0<m\le m_0\)、\(\beta\ge\beta_0\) 的完整物理 Gibbs 态满足
