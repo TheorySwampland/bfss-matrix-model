@@ -179,7 +179,18 @@ H_{\rm exc}+V_{\rm move}
 \le\operatorname{Tr}\sqrt{G^{1/2}K_0G^{1/2}}.
 \]
 
-所有 boson 与 fermion 激发频率均至少为 \(r\)，故冻结标量热迹至多为 \((1-e^{-\beta r})^{-16pq}\)；保留完整快 Fock 空间及任意有限外部电荷时，热迹至多为 \(\dim\mathcal A\,\coth(\beta r/2)^{16pq}\)，无外部 Casimir 或幅度代价。独立复核见 [完整证明审查](../work/central-gap-curl-heat-review.md)。这一步使用正线性交换子平方，尚未加入实际势中的有符号内部曲率配对，也未加入含 \(P_B\) 的移动动能。非中央 \(D_1\)、完整子块热比较和全局覆盖仍未解决。
+所有 boson 与 fermion 激发频率均至少为 \(r\)，故冻结标量热迹至多为 \((1-e^{-\beta r})^{-16pq}\)；保留完整快 Fock 空间及任意有限外部电荷时，热迹至多为 \(\dim\mathcal A\,\coth(\beta r/2)^{16pq}\)，无外部 Casimir 或幅度代价。独立复核见 [完整证明审查](../work/central-gap-curl-heat-review.md)。这一步使用正线性交换子平方，尚未加入实际势中的有符号内部曲率配对，也未加入含 \(P_B\) 的移动动能。非中央第一差分与任意横向不对易并存的一般抵消、完整子块热比较和全局覆盖仍未解决。
+
+[非中央谱隙与交换横向快模](../work/noncentral-commuting-curl-heat.md)证明了互补情形：允许 \(e=D_1\ge rI\) 任意非中央，要求八个横向差分算子彼此对易，但不要求 \([e,D_j]=0\)。令 \(G=I+De^{-2}D^*\)，正线性交换子矩阵满足 \(K_0=I_8\otimes S-DD^*\)。一个保单位、保迹的正平均给出对每个 \(z>0\) 的行列式比较，积分后得到更强的标量惯性界
+
+\[
+\det\!\left(zI+G^{1/2}K_0G^{1/2}\right)\ge\det(zI+S)^8,
+\qquad
+E_{\rm B}\ge8\operatorname{Tr}\sqrt S
+\ge\frac12\operatorname{Tr}\left|\sum_I\Gamma^I\otimes D_I\right|.
+\]
+
+完整 boson、fermion 谱隙仍至少为 \(r\)，且保留任意有限电荷后的冻结热迹同样至多为 \(\dim\mathcal A\,\coth(\beta r/2)^{16pq}\)。对实际矩形块差分，横向差分对易等价于两块各自的横向矩阵对易；因此在 \(Y_1=0\) 上有符号曲率配对精确为零，\(K_0\) 就是实际冻结二次 Hessian。内部 \([B_1,B_j]\) 仍可任意。见 [二十八式独立复核](../work/noncentral-commuting-curl-heat-review.md)。这一精确对易背景集合未必是开域；实际块导数、cross Yukawa 混合和完整热迹仍需另行控制。
 
 [交换背景法向投影](../work/commuting-normal-schatten-four.md)另证明，对各自两两交换的两个内部九元组，精确 Hilbert–Schmidt 法向投影 \(P=1-D(D^*D)^{-1}D^*\)（此处 \(D\) 是全部九个跨块差分算子的列）满足 \(\|P\|_{\ell^2(S_4)}\le28+18\sqrt2\)，行、列 Schatten 四范数上的范数均小于 \(79\)。常数独立于秩、幅度、谱宽和最小正间隙，并保留有限 Schatten 放大。有限矩阵符号乘子恒等式与球面平均给出完整证明，相应横向四次矩无秩损失，见 [十八式复核](../work/commuting-normal-schatten-four-review.md)。这不是算符范数端点界，也未推广到非交换背景或背景导数。
 
