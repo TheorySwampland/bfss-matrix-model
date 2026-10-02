@@ -1652,3 +1652,20 @@ For a common off-diagonal color support, the CP norm is at most \(\sqrt{b_Pb_Q}\
 The root read all thirty-one source equations, the entire [independent review](harmonic-cp-generator-review.md), and the complete [symbolic checker](check-harmonic-cp-generator.py). Independent rederivation checked the color transpose, both Haar contractions, harmonic compression, the one-body correction \(rB_K-E_K\), orthogonal output bidegrees, Casimir bounds, positive-part bound and rectangular CP estimate. The author and reviewer ran the exact script successfully: both compressed identities hold on the full twelve-dimensional tested harmonic kernel and fail unrestrictedly, and a three-color example saturates the strict CP improvement. No particular actual-frame norm follows from this algebra alone.
 
 The independent native-vacuum audit also identified an omitted hypothesis only in the full-normal completion: the stated spectator normal dimension requires a fixed irreducible spectator, equivalently a positive adjoint gap. The corner source, its review and canonical statement now specify that regular-chart hypothesis. The cross-normal constants \(13\) and \(234\) continue to require only their stated cross gap and rank range.
+
+### Summed derivative on the explicit family
+
+[summed-cayley-family.md](summed-cayley-family.md) proves the full sum over all nine traceless Hermitian corner directions for the zero-spectator radial family, bounded through the larger full Hermitian sum. Its covariant coefficient splits into finitely many exceptional-color directions, exceptional-to-bulk roots and scalar-flavor bulk directions. The CP maps have norms at most \(CrR\sqrt n\); the Hermitian one-body matrix has Hilbert–Schmidt norm at most \(C(nR+n^{3/2})\), and the vacuum trace is at most \(Cr(nR+n^2)\).
+
+[summed-cayley-local-gauge.md](summed-cayley-local-gauge.md) supplies a single smooth equivariant color unitary, equal to the identity along the entire radial-orbit family. An actual variable-width tubular extension prescribes its normal first derivative. The remaining tangent mean is bounded in the actual orbit metric: the high compressed subspace has only physical high-color image, the low subspace has high-color leakage \(O(R^{-1})\), and the high/low color orbit gap compensates the dilation ratio. In the radial direction the moving spectral-basis terms cancel the actual frame connection exactly. Thus the construction is not a collection of independently chosen pointwise jets.
+
+On the original harmonic carrier the total derivative is at most
+\[
+C\left[r(n^2+nR)+\left(1+\frac{n+R\sqrt n}{r}\right)C_\lambda
++(nR+n^{3/2})\sqrt{C_\lambda}\right].
+\]
+At \(R=\sqrt n\), \(r=8q\le n/4\) and \(C_\lambda\le32nq^2\), division by \(2(n+q)n^2\) gives \(Cq/n\). The same map preserves the Gaussian covariance, and its static value on the family remains the matched Cayley map.
+
+The root read both twenty-three-equation sources, both complete [family](summed-cayley-family-review.md) and [local-gauge](summed-cayley-local-gauge-review.md) reviews, and both complete [summed](check-summed-cayley-gauge.py) and [local](check-summed-cayley-local-gauge.py) scripts. Independent checks covered the spectral pairs, extrinsic compression, finite spectral divided differences, color support, CP square sums, exact one-body trace, orbit stabilizer and metric, physical high-color leakage, radial connection sign, compatible normal jets and the final hard-charge scaling. The full-Hermitian nine-direction matrix checks and eight radial/spectral plus forty orbit tests were run successfully by the authors and reviewers. The scripts supplement the proofs and do not test the abstract tubular extension or full physical energy.
+
+The neighborhood width is not controlled uniformly and the derivative estimate is only at the displayed family points. The spectator is zero; the high physical-color leakage property fails for the earlier expander family. No supported carrier, whole-core comparison, Gibbs weight or thermal limit is inferred. This completes this bounded gauge branch for the present continuation.
