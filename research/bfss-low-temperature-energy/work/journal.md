@@ -1746,3 +1746,36 @@ The continuous relative-center constraint is essential. A merely discrete-center
 The root read both complete sources, all twenty-three and nineteen numbered equations, and both complete [growing-range](growing-rank-recovery-review.md) and [charge-shape](deleted-corner-charge-shape-review.md) reviews. Independent rederivation checked the normal dimension, frequency, inverse-Gram error, full orbit and geometric assembly, explicit parameter balance, rational diagram containment, all tensor constituents, relative center, carrier neutrality, commuting square bounds and localized moment transfer. The root also checked the rational Pieri statement in [Howe–Lee–Wang, Proposition 3.3.2, printed page 8](https://preprint.press.jhu.edu/ajm/sites/default/files/AJM-howe-lee-wang.pdf). The charge review supplies a separate exterior/Pieri proof of its coordinate box.
 
 The new range still assumes the stated radial, energy and hard charge cutoffs. The shape theorem closes only the representation and degree step; its smaller possible carrier rank does not by itself control moving-state energy. Both results preserve the original thermal target and leave rank uniqueness and mass removal open. The next assembly tests charge-dependent constant frequencies against the actual Gibbs moments rather than discarding a charge tail.
+
+### Moment recovery and actual Gibbs state
+
+[moment-screen-recovery.md](moment-screen-recovery.md) removes the hard Casimir cutoff while keeping an explicit carrier-shape assumption. In each charge, its common full-normal Gaussian has fixed corner-independent frequency proportional to \(a^{-2}(1+L_\lambda/n)\). The occupation-band tail and exact branch Gram inverse consequently have the same uniform lower bound at every finite degree. The state is constructed separately in each charge and then mixed, so no coherent isometry between different Gaussian frequencies is required.
+
+The all-degree vertical energy is \(Ca^{-2}(1+L_\lambda/n)(nq+L_\lambda)\). Retaining its excitation term, the actual corner Casimir allowance and the complete orbit derivative gives the moment parameter
+
+\[
+\mathfrak B=1+\frac{\overline L}{n}
++\frac{\overline C}{nq^2}
++\frac{\overline{L^2}}{n^2q}.
+\]
+
+The degree-dependent Gram remainder has an additional uniformly bounded factor \(ne^{-4n}\) relative to its second-moment term. The same conservative radius, complete normal cutoff, full fermion action and exact geometric maps are used for all energy terms. Original positive corner energy is bounded after charge and spatial averages, without a uniform bound on the energy of a normalized conditional branch. Positive-form summation proves that the countable mixture has finite physical energy and entropy. Entropy concavity loses at most \(H(p_\lambda)+\mathbb E\log d_\lambda+\log(256n/q)\); orthogonality of different charge outputs is not assumed. For \(z=(q/n)b^2\le1\) and \(\mathfrak B\le C_0b\), the compatible parameters give energy allowance \(Cn^2z^{1/7}\).
+
+[gibbs-mesoscopic-recovery.md](gibbs-mesoscopic-recovery.md) verifies all these hypotheses for the actual full-singlet Gibbs state. Radial IMS localization changes its energy and entropy by exponentially small terms on the \(N^2\) scale. The exact Haar deletion estimate and boundary oscillator entropy then cost \(O(kN)\). The actual shape theorem realizes every corner charge in the added modes. Since the radial multiplier commutes with the charge observables, the first Casimir and first and second degree moments transfer from the full Gibbs state without a commutation claim for the boundary oscillator number. Their scales are \(O(kn^2)\), \(O(kn)\), and \(O(k^2n^2)\). The charge Shannon entropy and representation entropy together are bounded by the actual boundary entropy \(O(kn)\).
+
+Consequently \(\mathfrak B\le C_{m,I}(1+k+kn/q^2+k^2/q)\). For \(q=\lceil\sqrt n\rceil\), \(k=o(n^{1/4})\), \(M=N-k+q\), and \(\theta_N=((1+k)^4/n)^{1/14}\), one full output singlet state obeys
+
+\[
+\operatorname{Tr}\sigma H_{M,m}
+\le\operatorname{Tr}\rho_NH_{N,m}+C_{m,I}n^2\theta_N,
+\qquad
+S(\sigma)\ge S(\rho_N)-C_{m,I}kn,
+\qquad
+p_{M,m}(\beta)\ge p_{N,m}(\beta)-C_{m,I}\theta_N.
+\]
+
+Every actual charge is retained. The source also records a sharper independent free-energy conditioning inequality, but the main theorem does not use it. The pressure normalization uses the two-sided fixed-mass pressure bound and is valid for negative pressures. The energy estimate concerns the constructed variational state, not the output Gibbs energy.
+
+The root read all twenty-three equations of each complete source and both entire independent [moment](moment-screen-recovery-review.md) and [Gibbs](gibbs-mesoscopic-recovery-review.md) reviews. Independent rederivation checked the unbounded-degree vertical term, all moment factors, the Gram remainder, same-state multiplication, countable form domain, nonorthogonal entropy mixture, actual radial entropy, commuting moment transfer, degree support, integer rank range and pressure normalization. A further independent challenge reviewer read both sources, the shape pair, the five original recovery pairs and their geometry, derivative and entropy dependencies; no unresolved issue remained. Both author branches froze their reviewed pairs before canonical integration.
+
+The canonical lead now states this actual-Gibbs result and removes the superseded claim that charge conditioning is still required for this range. The output rank is larger than the input by about \(\sqrt n\), and the error bound has not been shown to accumulate usefully over many steps. Full rank uniqueness, mass removal and the prescribed low-temperature law remain unresolved. The independent global rank and mass-uniform trace investigations continue separately.

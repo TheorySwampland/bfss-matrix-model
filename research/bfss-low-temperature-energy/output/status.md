@@ -4,6 +4,30 @@
 
 ## 已得结果
 
+[实际 Gibbs 介观恢复](../work/gibbs-mesoscopic-recovery.md)现已将完整物理恢复用于题面的真实热态，保留所有角块电荷。固定 \(m>0\) 和紧正逆温度区间，令 \(n=N-k\)、\(k=o(n^{1/4})\)、\(q=\lceil\sqrt n\rceil\)、\(M=n+q\)，并记 \(\theta_N=((1+k)^4/n)^{1/14}\)。存在同一个完整 \(SU(M)\)-singlet 态 \(\sigma\)，满足
+
+\[
+\operatorname{Tr}\sigma H_{M,m}
+\le\operatorname{Tr}\rho_NH_{N,m}+C_{m,I}n^2\theta_N,
+\qquad
+S(\sigma)\ge S(\rho_N)-C_{m,I}kn,
+\qquad
+p_{M,m}(\beta)\ge p_{N,m}(\beta)-C_{m,I}\theta_N.
+\]
+
+这里 \(\rho_N\) 是完整 singlet Gibbs 态，\(p_{r,m}=r^{-2}\log Z^s_{r,m}\)。一色删除时压力误差为 \(O(n^{-1/14})\)，熵损失为 \(O(n)\)。证明先对实际 Gibbs 态作指数小误差的径向 IMS 定位，再利用真实边界表示的形状、Casimir 矩和次数矩，逐电荷构造并混合物理 singlet 分支。见 [完整独立复核](../work/gibbs-mesoscopic-recovery-review.md)。能量界针对变分态 \(\sigma\)，不是两个秩的 Gibbs 能量比较。输出秩 \(M>N\)；该单向局部比较尚不能控制多步累积误差或证明完整秩唯一性，所有常数仍依赖固定正质量。
+
+其核心 [矩控制恢复定理](../work/moment-screen-recovery.md)取消硬 Casimir 截断。对满足明确表示形状、径向和能量条件的任意不变角块态，令
+
+\[
+\mathfrak B=1+\frac{\mathbb E L}{n}
++\frac{\mathbb E C_\lambda}{nq^2}
++\frac{\mathbb E L^2}{n^2q},
+\qquad z=\frac qn\mathfrak B^2\le1.
+\]
+
+则同一完整 singlet 态的能量增加至多为 \(Cn^2z^{1/7}\)，熵损失至多为 \(H(p_\lambda)+\mathbb E\log d_\lambda+\log(256n/q)\)。每个电荷采用在角块位置上恒定的完整法向 Gaussian 频率与各自的算符 Gram 归一化；可数混合只需第一 Casimir 矩和第二次数矩。原角块费米子、完整轨道作用及所有相互作用均保留，条件分支的能量在平均后才使用统一界。见 [全部二十三式复核](../work/moment-screen-recovery-review.md)。实际 Gibbs 输入满足 \(\mathfrak B\le C_{m,I}(1+k+kn/q^2+k^2/q)\)，电荷 Shannon 熵与表示熵之和由 \(O(kn)\) 的真实边界熵控制，故得到上述无需电荷条件化的结论。
+
 [介观带电恢复定理](../work/mesoscopic-normal-recovery.md)现已在同一个实际状态上闭合完整 \(SU(n+q)\) singlet 构造、法向支撑、全部动能、四次势、质量项和 Yukawa 项。固定 \(A_0,K,E_0,m>0\)，若 \(9q\le n\)、\(q^2\le A_0n\)，且 \(SU(n)\)-不变角块态 \(\rho\) 满足 \(R_A^2\le Kn\)、\(C_2\le32nq^2\)、有限熵及 \(\operatorname{Tr}\rho H_{n,m}\le E_0n^2\)，则存在完整物理 singlet 态 \(\sigma\)，使
 
 \[
@@ -13,11 +37,11 @@
 S(\sigma)\ge S(\rho)-O_{A_0}(n\log n).
 \]
 
-输入可带非零颜色电荷；这里输入 \(H_{n,m}\) 是保留全部角块费米子的环境空间二次型，输出使用题面完整 singlet 限制，所有耦合和调节项均保持原约定。证明使用[共同 Gaussian 与完整法向截断](../work/mesoscopic-screen-cutoff.md)，对每个 flavor 分支分别作整个屏蔽空间的 Gram 归一化；[角块导数](../work/mesoscopic-corner-derivative.md)、[完整轨道与几何动能](../work/mesoscopic-orbit-kinetic.md)及[全部乘法项](../work/mesoscopic-screen-potential.md)都控制这一归一化状态。原角块费米子作为外部因子保持恒等作用，完整费米子轨道 Casimir 由算符界控制，裸输入动能系数可趋一。见 [独立装配复核](../work/mesoscopic-normal-recovery-review.md)。实际 Gibbs 角块仍须满足所列径向与电荷条件；本定理只覆盖 \(q=O(\sqrt n)\)，不覆盖固定正 \(q/n\)，也不证明完整秩序列唯一性、去质量极限或低温幂次。
+输入可带非零颜色电荷；这里输入 \(H_{n,m}\) 是保留全部角块费米子的环境空间二次型，输出使用题面完整 singlet 限制，所有耦合和调节项均保持原约定。证明使用[共同 Gaussian 与完整法向截断](../work/mesoscopic-screen-cutoff.md)，对每个 flavor 分支分别作整个屏蔽空间的 Gram 归一化；[角块导数](../work/mesoscopic-corner-derivative.md)、[完整轨道与几何动能](../work/mesoscopic-orbit-kinetic.md)及[全部乘法项](../work/mesoscopic-screen-potential.md)都控制这一归一化状态。原角块费米子作为外部因子保持恒等作用，完整费米子轨道 Casimir 由算符界控制，裸输入动能系数可趋一。见 [独立装配复核](../work/mesoscopic-normal-recovery-review.md)。这项较早定理保留硬电荷输入条件，实际 Gibbs 应用由前述矩控制版本完成；本定理只覆盖 \(q=O(\sqrt n)\)，不覆盖固定正 \(q/n\)，也不证明完整秩序列唯一性、去质量极限或低温幂次。
 
 [增长秩恢复定理](../work/growing-rank-recovery.md)保留同样的径向、能量和硬 Casimir 输入条件，将上述共同状态的估计推广到不预设 \(q^2/n\) 上界的情形。令 \(z=(q/n)(1+q^2/n)^2\)。在 \(9q\le n\)、\(0<z\le1\) 上，能量误差至多为 \(C_{m,K,E_0}n^2z^{1/7}\)，熵损失至多为 \(64q^2\log n+\log(256n/q)\)。因此 \(q=o(n^{3/5})\) 时二者均为 \(o(n^2)\)。见 [全部二十三式复核](../work/growing-rank-recovery-review.md)。证明逐项保留增长频率、整个次数带、非交换 Gram 导数和完整轨道项；没有把旧定理的常数直接允许随秩增长。这个范围是充分结论，不是端点不可能性定理，也尚未自动给出实际 Gibbs 输入或完整秩序列极限。
 
-[实际删秩电荷形状](../work/deleted-corner-charge-shape.md)另给出不依赖 Casimir 截断的表示信息。删除 \(k\) 个颜色后，在 \(9k<n=N-k\) 时，每个实际角块最高权都满足 \(\lambda_{9k+1}\le8k\)、\(-\lambda_{n-9k}\le8k\)。取 \(q\ge\lceil9k/4\rceil\)，原有跨块 boson 和 fermion 就能承载其共轭表示，且所选 boson 次数逐扇区满足 \(L_q(\lambda)\le Q_{AB}\le Q_B\)。因此实际 Gibbs 分布有 \(\mathbb E L_q=O_{m,I}(kN)\)、\(\mathbb E L_q^2=O_{m,I}(k^2N^2)\)，这些矩也传到实际径向 IMS 态。见 [独立复核](../work/deleted-corner-charge-shape-review.md)。证明包括所有非 Cartan 张量分量；完整 singlet 的连续相对中心约束保证最高权严格零和，不能只用离散中心中性替代。这里闭合的是表示支撑和次数矩，完整物理恢复的能量仍需另外控制。
+[实际删秩电荷形状](../work/deleted-corner-charge-shape.md)另给出不依赖 Casimir 截断的表示信息。删除 \(k\) 个颜色后，在 \(9k<n=N-k\) 时，每个实际角块最高权都满足 \(\lambda_{9k+1}\le8k\)、\(-\lambda_{n-9k}\le8k\)。取 \(q\ge\lceil9k/4\rceil\)，原有跨块 boson 和 fermion 就能承载其共轭表示，且所选 boson 次数逐扇区满足 \(L_q(\lambda)\le Q_{AB}\le Q_B\)。因此实际 Gibbs 分布有 \(\mathbb E L_q=O_{m,I}(kN)\)、\(\mathbb E L_q^2=O_{m,I}(k^2N^2)\)，这些矩也传到实际径向 IMS 态。见 [独立复核](../work/deleted-corner-charge-shape-review.md)。证明包括所有非 Cartan 张量分量；完整 singlet 的连续相对中心约束保证最高权严格零和，不能只用离散中心中性替代。这里的表示支撑和次数矩现已与前述矩控制恢复组合，闭合指定介观范围内的实际 Gibbs 物理恢复。
 
 [固定质量径向核心定理](../work/radial-core-reduction.md)把**每个固定正质量下的完整 singlet Gibbs 态**限制到实际 Dirichlet 球 \(R^2<2KN\)。对任意紧正逆温度区间和预先指定的 \(\gamma>0\)，可选一个与秩、区间内温度无关的 \(K\)，使
 
@@ -345,7 +369,7 @@ S(\widehat\rho)\ge S(\rho_A)-\mathbb E\log\dim V_\lambda,\qquad
 +L\sqrt{n\bar C}+MqL^4\right].
 \]
 
-这里 \(\bar C=\mathbb E C_\lambda\)，输入满足径向、能量和电荷截断条件。估计保留完整跨块 Yukawa、所有四次势、相对中心与新增块能量；不要求跨块和新增块解纠缠。固定中心平移也已计入。在每个固定正质量与紧正逆温度区间，实际删去 \(k=o(n)\) 个颜色的 Gibbs 角块给出 \(o(n^2)\) 的总变分损失；若 \(\zeta=q/n\)、\(\bar C/n^3=O(\zeta^4)\)，取 \(L=\zeta^{-1/6}\) 可得 \(O(\zeta^{1/3}n^2)\) 能量代价。见 [完整复核](../work/block-charge-recovery-review.md)。**这个子群构造尚未恢复完整 \(SU(M)\) singlet 约束**，所以该子群态不能直接代入完整物理热迹的 Gibbs 变分原理。前述介观恢复定理通过另一套完整法向构造，在 \(q^2=O(n)\) 及其余所列条件下补齐完整约束。
+这里 \(\bar C=\mathbb E C_\lambda\)，输入满足径向、能量和电荷截断条件。估计保留完整跨块 Yukawa、所有四次势、相对中心与新增块能量；不要求跨块和新增块解纠缠。固定中心平移也已计入。在每个固定正质量与紧正逆温度区间，实际删去 \(k=o(n)\) 个颜色的 Gibbs 角块给出 \(o(n^2)\) 的总变分损失；若 \(\zeta=q/n\)、\(\bar C/n^3=O(\zeta^4)\)，取 \(L=\zeta^{-1/6}\) 可得 \(O(\zeta^{1/3}n^2)\) 能量代价。见 [完整复核](../work/block-charge-recovery-review.md)。**这个子群构造尚未恢复完整 \(SU(M)\) singlet 约束**，所以该子群态不能直接代入完整物理热迹的 Gibbs 变分原理。前述介观恢复定理通过另一套完整法向构造补齐完整约束；矩控制版本进一步给出保留全部角块电荷的实际 Gibbs 恢复。
 
 [条件秩恢复](../work/conditional-rank-recovery.md)现给出保留**完整秩 \(N\) Gauss 约束**的比较：令 \(n=N-k\ge N/2\)，将 \(H_{n,m}\otimes1+sQ_B\) 以闭二次型压缩到秩 \(N\) singlet 空间，所得 \(K_s\) 满足 \(|\log Z(K_s)-\log Z_{N,m}|=O(kN)\)，实际 Gibbs 态到其热态的相对熵也为 \(O(kN)\)。精确 Haar 系数和已有实际四阶半径矩证明该结论。以标准振子态替换边界后，还能用完整 \(H_{N,m}\) 的能量退相干及状态相关滤波，以 \(e^{-O(kN)}\) 成功概率恢复一个 Gibbs 变分值损失至多 \(\log2\) 的状态。后者依赖完整秩 \(N\) Hamiltonian，并非局部边界操作或低秩 singlet 映射。完整投影压缩与子群投影之间仍有未受控的正热迹差；角块条件热化相对熵以正号出现，不能由熵记账消除。见 [独立复核](../work/conditional-rank-review.md)。完整秩极限仍未由这些比较推出。
 
@@ -507,7 +531,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 | 题面要求 | 当前可核对证据 | 判定 |
 | --- | --- | --- |
 | 存在 \(t_0>0\)，且每个 \(0<t<t_0\) 都有相应 \(m_0(t)>0\) | 已建立谷区等价所需的低温、小固定质量区间，尚未在该区间证明题面要求的完整极限 | 未完成 |
-| 所有指定固定正质量下，\(E_m(t)=\lim_{N\to\infty}E_{N,m}(t)\) 完整序列存在且有限 | 一致界、压力子序列紧性、实际 Gibbs 降秩与径向核心等价；在 \(q=o(n^{3/5})\) 和所列输入截断下，同一个完整 singlet 态的能量与熵损失均为 \(o(n^2)\)；实际删秩电荷另有确定性形状和次数矩控制 | 证据不足；介观恢复未覆盖一般秩比例，实际输入的条件化比较及完整秩唯一性仍需证明 |
+| 所有指定固定正质量下，\(E_m(t)=\lim_{N\to\infty}E_{N,m}(t)\) 完整序列存在且有限 | 一致界、压力子序列紧性、径向核心等价；实际 Gibbs 态在 \(k=o(n^{1/4})\)、\(q=\lceil\sqrt n\rceil\) 上已有保留全部电荷的完整 singlet 恢复，能量和熵损失均为 \(o(n^2)\)，并给出同温度压力比较 | 证据不足；比较仍单向且局部，完整秩唯一性及 Gibbs 能量极限未证明 |
 | \(e(t)=\lim_{m\downarrow0}E_m(t)\) 存在且有限 | 两块有界内部 singlet 比较已闭合但付出 \(O(MN^2)\) 代价；有界横向柱域上界与全方向补集正压力均已证明；全系统能量上界仍为 \(O_t(\log(1/m))\) | 未完成；无内部幅度截断时的带电表示和与全局质量一致上界仍未受控 |
 | \(e(t)/t^{14/5}\) 的极限等于指定精确系数 | 重力系数核对、条件压力路线、\(u^{3/4}\) 熵下界及 \(\beta^{-3}\) 压力下界 | 未完成；没有目标幂次、精确系数及匹配上界 |
 | 若命题不成立，给出针对全部处方与假设的严格否定 | 已检查的若干可能反例均不能适用于规定次序 | 未获得严格否定 |
@@ -516,7 +540,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 完整序列的唯一性仍需独立解决。[径向核心定理](../work/radial-core-reduction.md)允许在每个固定质量下，直接比较一个实际空间球中的不同秩 singlet Gibbs 变分值，完整系统的压力、态和能量误差均已指数控制。另一条 [有限截断定理](../work/planar-variational-route.md#planar-consequence)则把任务放在 \(Q_N\le KN^2\) 的有限空间内，要求秩上、下包络差随 \(K\) 趋零。两种截断本身都不保证秩极限。[分块路线](../work/planar-existence.md)检查直接次可加论证的障碍；精确嵌入克服了所选低能试探态的 singlet 构造与界面控制问题，但尚不比较任意块的完整热迹。[谱计数路线](../work/spectral-route.md)将目标改写为累计态数估计，并明确其充分条件。
 
-物理恢复已在前述 \(q=o(n^{3/5})\) 和输入截断范围内闭合；更一般的秩比例仍需统一控制带电载体的支撑、导数与相互作用。其几何基础为：[分块子群态](../work/block-charge-recovery.md)控制了完整 Hamiltonian 与熵，但未满足完整 Gauss 约束；[固定 spectator 坐标](../work/fixed-spectator-tube.md)保证全局唯一性与正确 singlet 测度，新的 [管宽改进](../work/fixed-spectator-reach.md)已消除此前的直接尺度冲突。[体积代价估计](../work/spectator-volume-control.md)证明，基体积行列式的半密度代价至多为 \(5\operatorname{Tr}G^{-1}\)，法向 Jacobian 的垂直半密度代价至多为 \(72\mathcal R(D)\)，其中 \(\mathcal R(D)=2\operatorname{Tr}_{\mathbb C}G^{-1}+\operatorname{Tr}_{\mathfrak{su}(q)}\Gamma_B^{-1}\)。两项均为 \(O(n^2/\Lambda^2)\)，与 spectator 四次势兼容；见 [独立复核](../work/spectator-volume-control-review.md)。
+物理恢复已在前述硬截断 \(q=o(n^{3/5})\) 范围内闭合，并已通过矩控制推广到删除 \(k=o(n^{1/4})\) 色的实际 Gibbs 角块，无需电荷条件化。下一步需要能迫使秩上、下包络一致的全局比较；反复使用当前局部恢复尚无可求和的误差控制。更一般的秩比例仍需统一控制带电载体的支撑、导数与相互作用。其几何基础为：[分块子群态](../work/block-charge-recovery.md)控制了完整 Hamiltonian 与熵，但未满足完整 Gauss 约束；[固定 spectator 坐标](../work/fixed-spectator-tube.md)保证全局唯一性与正确 singlet 测度，新的 [管宽改进](../work/fixed-spectator-reach.md)已消除此前的直接尺度冲突。[体积代价估计](../work/spectator-volume-control.md)证明，基体积行列式的半密度代价至多为 \(5\operatorname{Tr}G^{-1}\)，法向 Jacobian 的垂直半密度代价至多为 \(72\mathcal R(D)\)，其中 \(\mathcal R(D)=2\operatorname{Tr}_{\mathbb C}G^{-1}+\operatorname{Tr}_{\mathfrak{su}(q)}\Gamma_B^{-1}\)。两项均为 \(O(n^2/\Lambda^2)\)，与 spectator 四次势兼容；见 [独立复核](../work/spectator-volume-control-review.md)。
 
 [水平 Jacobian 估计](../work/spectator-horizontal-jacobian.md)还证明 \(|\nabla^h\log J|^2\le2304M\mathcal R(D)\)，其动能比较为 \(q_h^J\le8q_h^0+2304\int\mathcal R(D)|u|^2\)。这里 \(q_h^0\) 保留完整裸联络；因子八不是已受控的小损失。更一般地，在 \(\|S_Y\|\le\kappa\le1/2\) 的支撑上，可取裸动能系数 \((1+\delta)/(1-\kappa)^2\)，对应标量系数 \(288(1+\delta^{-1})/(1-\kappa)^2\)。其证明保留移动块坐标中的法向漂移；见 [复核](../work/spectator-horizontal-jacobian-review.md)与[有限几何检查](../work/check-spectator-horizontal.py)。前述介观构造已给出使裸动能系数趋一、同时使这些标量代价次平面的兼容参数选择；一般秩比例下尚缺这样的共同状态控制。
 
