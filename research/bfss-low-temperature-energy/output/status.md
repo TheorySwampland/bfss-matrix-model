@@ -15,6 +15,10 @@ S(\sigma)\ge S(\rho)-O_{A_0}(n\log n).
 
 输入可带非零颜色电荷；这里输入 \(H_{n,m}\) 是保留全部角块费米子的环境空间二次型，输出使用题面完整 singlet 限制，所有耦合和调节项均保持原约定。证明使用[共同 Gaussian 与完整法向截断](../work/mesoscopic-screen-cutoff.md)，对每个 flavor 分支分别作整个屏蔽空间的 Gram 归一化；[角块导数](../work/mesoscopic-corner-derivative.md)、[完整轨道与几何动能](../work/mesoscopic-orbit-kinetic.md)及[全部乘法项](../work/mesoscopic-screen-potential.md)都控制这一归一化状态。原角块费米子作为外部因子保持恒等作用，完整费米子轨道 Casimir 由算符界控制，裸输入动能系数可趋一。见 [独立装配复核](../work/mesoscopic-normal-recovery-review.md)。实际 Gibbs 角块仍须满足所列径向与电荷条件；本定理只覆盖 \(q=O(\sqrt n)\)，不覆盖固定正 \(q/n\)，也不证明完整秩序列唯一性、去质量极限或低温幂次。
 
+[增长秩恢复定理](../work/growing-rank-recovery.md)保留同样的径向、能量和硬 Casimir 输入条件，将上述共同状态的估计推广到不预设 \(q^2/n\) 上界的情形。令 \(z=(q/n)(1+q^2/n)^2\)。在 \(9q\le n\)、\(0<z\le1\) 上，能量误差至多为 \(C_{m,K,E_0}n^2z^{1/7}\)，熵损失至多为 \(64q^2\log n+\log(256n/q)\)。因此 \(q=o(n^{3/5})\) 时二者均为 \(o(n^2)\)。见 [全部二十三式复核](../work/growing-rank-recovery-review.md)。证明逐项保留增长频率、整个次数带、非交换 Gram 导数和完整轨道项；没有把旧定理的常数直接允许随秩增长。这个范围是充分结论，不是端点不可能性定理，也尚未自动给出实际 Gibbs 输入或完整秩序列极限。
+
+[实际删秩电荷形状](../work/deleted-corner-charge-shape.md)另给出不依赖 Casimir 截断的表示信息。删除 \(k\) 个颜色后，在 \(9k<n=N-k\) 时，每个实际角块最高权都满足 \(\lambda_{9k+1}\le8k\)、\(-\lambda_{n-9k}\le8k\)。取 \(q\ge\lceil9k/4\rceil\)，原有跨块 boson 和 fermion 就能承载其共轭表示，且所选 boson 次数逐扇区满足 \(L_q(\lambda)\le Q_{AB}\le Q_B\)。因此实际 Gibbs 分布有 \(\mathbb E L_q=O_{m,I}(kN)\)、\(\mathbb E L_q^2=O_{m,I}(k^2N^2)\)，这些矩也传到实际径向 IMS 态。见 [独立复核](../work/deleted-corner-charge-shape-review.md)。证明包括所有非 Cartan 张量分量；完整 singlet 的连续相对中心约束保证最高权严格零和，不能只用离散中心中性替代。这里闭合的是表示支撑和次数矩，完整物理恢复的能量仍需另外控制。
+
 [固定质量径向核心定理](../work/radial-core-reduction.md)把**每个固定正质量下的完整 singlet Gibbs 态**限制到实际 Dirichlet 球 \(R^2<2KN\)。对任意紧正逆温度区间和预先指定的 \(\gamma>0\)，可选一个与秩、区间内温度无关的 \(K\)，使
 
 \[
@@ -503,7 +507,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 | 题面要求 | 当前可核对证据 | 判定 |
 | --- | --- | --- |
 | 存在 \(t_0>0\)，且每个 \(0<t<t_0\) 都有相应 \(m_0(t)>0\) | 已建立谷区等价所需的低温、小固定质量区间，尚未在该区间证明题面要求的完整极限 | 未完成 |
-| 所有指定固定正质量下，\(E_m(t)=\lim_{N\to\infty}E_{N,m}(t)\) 完整序列存在且有限 | 一致界、压力子序列紧性、实际 Gibbs 降秩与径向核心等价；在 \(q^2=O(n)\) 和所列输入截断下，同一个完整 singlet 态的能量恢复误差为 \(O(n^{2-1/32})\)、熵损失为 \(O(n\log n)\) | 证据不足；介观恢复未覆盖一般秩比例，实际输入的条件化比较及完整秩唯一性仍需证明 |
+| 所有指定固定正质量下，\(E_m(t)=\lim_{N\to\infty}E_{N,m}(t)\) 完整序列存在且有限 | 一致界、压力子序列紧性、实际 Gibbs 降秩与径向核心等价；在 \(q=o(n^{3/5})\) 和所列输入截断下，同一个完整 singlet 态的能量与熵损失均为 \(o(n^2)\)；实际删秩电荷另有确定性形状和次数矩控制 | 证据不足；介观恢复未覆盖一般秩比例，实际输入的条件化比较及完整秩唯一性仍需证明 |
 | \(e(t)=\lim_{m\downarrow0}E_m(t)\) 存在且有限 | 两块有界内部 singlet 比较已闭合但付出 \(O(MN^2)\) 代价；有界横向柱域上界与全方向补集正压力均已证明；全系统能量上界仍为 \(O_t(\log(1/m))\) | 未完成；无内部幅度截断时的带电表示和与全局质量一致上界仍未受控 |
 | \(e(t)/t^{14/5}\) 的极限等于指定精确系数 | 重力系数核对、条件压力路线、\(u^{3/4}\) 熵下界及 \(\beta^{-3}\) 压力下界 | 未完成；没有目标幂次、精确系数及匹配上界 |
 | 若命题不成立，给出针对全部处方与假设的严格否定 | 已检查的若干可能反例均不能适用于规定次序 | 未获得严格否定 |
@@ -512,7 +516,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 完整序列的唯一性仍需独立解决。[径向核心定理](../work/radial-core-reduction.md)允许在每个固定质量下，直接比较一个实际空间球中的不同秩 singlet Gibbs 变分值，完整系统的压力、态和能量误差均已指数控制。另一条 [有限截断定理](../work/planar-variational-route.md#planar-consequence)则把任务放在 \(Q_N\le KN^2\) 的有限空间内，要求秩上、下包络差随 \(K\) 趋零。两种截断本身都不保证秩极限。[分块路线](../work/planar-existence.md)检查直接次可加论证的障碍；精确嵌入克服了所选低能试探态的 singlet 构造与界面控制问题，但尚不比较任意块的完整热迹。[谱计数路线](../work/spectral-route.md)将目标改写为累计态数估计，并明确其充分条件。
 
-物理恢复已在前述介观范围内闭合；超出 \(q^2=O(n)\) 后仍需统一控制带电载体的支撑、导数与相互作用。其几何基础为：[分块子群态](../work/block-charge-recovery.md)控制了完整 Hamiltonian 与熵，但未满足完整 Gauss 约束；[固定 spectator 坐标](../work/fixed-spectator-tube.md)保证全局唯一性与正确 singlet 测度，新的 [管宽改进](../work/fixed-spectator-reach.md)已消除此前的直接尺度冲突。[体积代价估计](../work/spectator-volume-control.md)证明，基体积行列式的半密度代价至多为 \(5\operatorname{Tr}G^{-1}\)，法向 Jacobian 的垂直半密度代价至多为 \(72\mathcal R(D)\)，其中 \(\mathcal R(D)=2\operatorname{Tr}_{\mathbb C}G^{-1}+\operatorname{Tr}_{\mathfrak{su}(q)}\Gamma_B^{-1}\)。两项均为 \(O(n^2/\Lambda^2)\)，与 spectator 四次势兼容；见 [独立复核](../work/spectator-volume-control-review.md)。
+物理恢复已在前述 \(q=o(n^{3/5})\) 和输入截断范围内闭合；更一般的秩比例仍需统一控制带电载体的支撑、导数与相互作用。其几何基础为：[分块子群态](../work/block-charge-recovery.md)控制了完整 Hamiltonian 与熵，但未满足完整 Gauss 约束；[固定 spectator 坐标](../work/fixed-spectator-tube.md)保证全局唯一性与正确 singlet 测度，新的 [管宽改进](../work/fixed-spectator-reach.md)已消除此前的直接尺度冲突。[体积代价估计](../work/spectator-volume-control.md)证明，基体积行列式的半密度代价至多为 \(5\operatorname{Tr}G^{-1}\)，法向 Jacobian 的垂直半密度代价至多为 \(72\mathcal R(D)\)，其中 \(\mathcal R(D)=2\operatorname{Tr}_{\mathbb C}G^{-1}+\operatorname{Tr}_{\mathfrak{su}(q)}\Gamma_B^{-1}\)。两项均为 \(O(n^2/\Lambda^2)\)，与 spectator 四次势兼容；见 [独立复核](../work/spectator-volume-control-review.md)。
 
 [水平 Jacobian 估计](../work/spectator-horizontal-jacobian.md)还证明 \(|\nabla^h\log J|^2\le2304M\mathcal R(D)\)，其动能比较为 \(q_h^J\le8q_h^0+2304\int\mathcal R(D)|u|^2\)。这里 \(q_h^0\) 保留完整裸联络；因子八不是已受控的小损失。更一般地，在 \(\|S_Y\|\le\kappa\le1/2\) 的支撑上，可取裸动能系数 \((1+\delta)/(1-\kappa)^2\)，对应标量系数 \(288(1+\delta^{-1})/(1-\kappa)^2\)。其证明保留移动块坐标中的法向漂移；见 [复核](../work/spectator-horizontal-jacobian-review.md)与[有限几何检查](../work/check-spectator-horizontal.py)。前述介观构造已给出使裸动能系数趋一、同时使这些标量代价次平面的兼容参数选择；一般秩比例下尚缺这样的共同状态控制。
 
