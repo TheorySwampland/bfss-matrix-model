@@ -133,6 +133,20 @@ Z_{N,m}(\beta)
 
 [固定阈值 IMS 障碍](../work/valley-ims-form-obstruction.md)说明为什么需要新分区：旧固定阈值的乘子在实际光滑 singlet 试探族上随逃逸半径线性增长，而原无质量能量保持有界，故不存在有限常数给出质量一致的 \(W_N\le\varepsilon H_{N,m}+C\)。在充分大固定秩的两个局部区域的形式中同时减去旧乘子，也会使谷区形式在零质量下无下界，且其正质量谱底至多为 \(K_N-c_N/m^2\)。见 [十八式复核](../work/valley-ims-form-obstruction-review.md)。这些结论针对旧分区及该减法；原 Hamiltonian 的非负性、固定正质量谷区等价和新的对数定位均不受影响。
 
+[谱 coarea 分裂](../work/spectral-coarea-split.md)给出了适用于整个对数谷区的点态几何信息。若 \(R^2\ge N\)，令 \(\tau_N(R)\) 为该谷区的精确对数阈值，则某个最大 Hilbert–Schmidt 范数坐标存在谱投影 \(P\)，同时满足
+
+\[
+\text{分裂谱隙}\ge\Delta\ge\sqrt{\frac23}\frac{R}{\sqrt{N(N^2-1)}},
+\qquad
+2\sum_I\|PX_I(1-P)\|_{\rm HS}^2
+\le48\sqrt6\,\tau_N(R)\frac{k(N-k)}{N\Delta},
+\quad k=\operatorname{rank}P.
+\]
+
+横向总平方半径的上界是相应振子真空总平方宽度的明确倍数，精确保留阈值因子；压缩与有限树求和另有无深度因子的界。见 [二十八式复核](../work/spectral-coarea-split-review.md)。这仍是 Hilbert–Schmidt 总量，不能直接给出局部热定理所需的算符范数管宽。一族已在原固定阈值谷区内的余弦对角矩阵与路径矩阵，证明该坐标的每个合格谱切割都可违反任何固定管宽常数；它没有排除其他分块坐标。谱选择的平滑定位、真实法向条件和终端热迹仍未由此控制。
+
+[有序谱隙惯性逆](../work/ordered-gap-inertia-inverse.md)则无需内部幅度上界：若两个块在一个空间方向的谱区间有序分离至少 \(r\)，令 \(D_IZ=A_IZ-ZB_I\)、\(G=\sum_ID_I^2\)，则 \(\|(G+z)^{-1}\|_{\rm cb}\le(r^2+\operatorname{Re}z)^{-1}\)、\(\|G^{-\alpha}\|_{\rm cb}\le r^{-2\alpha}\) 及 \(\|e^{-tG}\|_{\rm cb}\le e^{-tr^2}\)。这里 \(\operatorname{Re}z\ge0\)、\(\alpha,t\ge0\)；这些是矩形算符范数及全部矩阵放大上的尖锐界。反对易恒等式还直接给出完整快 fermion Dirac 谱隙 \(|\sum_I\Gamma^I\otimes D_I|\ge r\)，无须内部交换子上界，见 [独立复核](../work/ordered-gap-inertia-inverse-review.md)。惯性逆和 Dirac 谱隙本身仍不控制混合法向投影、移动度量或宽内部块的热迹。
+
 原固定阈值谷区还有**无算符范数截断的对秩一致交换矩阵逼近**。对总归一化 Hilbert–Schmidt 范数为一的九矩阵组 \(Y\)，记有序交换子总范数为 \(\varepsilon\)，则存在同迹、范数不增的两两交换组 \(C\)，满足 \(\|Y-C\|_2\le64\varepsilon^{1/13122}\)。证明对 \(T=(\sum_IY_I^2)^{1/2}\) 作随机谱分箱，保留全部高幅度尾部，再按各箱实际权重拼合有限深度的交换逼近。故在谷区半径 \(L=R/\sqrt N\ge1\) 处，距离至交换单位球至多为 \(h_L=\min\{1,65L^{-1/8748}\}\)，并有至多 \((27/h_L)^{N^2+9N}\) 个半径 \(2h_L\) 球的完整覆盖。见 [构造证明](../work/valley-commuting-approximation.md)和[覆盖定理](../work/valley-commuting-cover.md)。原坐标中的逼近误差仍可随半径增长。
 
 在此基础上，[完整量子定位](../work/valley-quantum-localization.md)已构造覆盖全部谷区的平滑 gauge 不变 IMS 分解，动能误差由与秩、质量无关的常数控制。按 gauge 轨道计数后，每个径向层只需 \((5/h)^{9N}\) 个标签；保留半份质量势即可求和全部层，标签因子至多为 \(\exp[O_\beta(N(1+\log_+(1/m)))]\)。若 \(\mathcal T_N\) 为明确定义的局部轨道管 singlet Dirichlet 热迹的上确界，则谷区去质量后的秩上压力包络严格等于核心区域和 \(\mathcal T_N\) 两者包络的最大值，且核心已有质量一致上界。见 [独立复核](../work/valley-ims-review.md)。这一步保留全部原相互作用；未证明管内热迹的质量一致上界。
