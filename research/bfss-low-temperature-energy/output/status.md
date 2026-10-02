@@ -541,6 +541,8 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 [完整 flavor 平均检验](../work/flavor-native-charge-cost.md)把整个输入颜色行空间装入两个输出列，因而在每个 \(U(8q)\) 旋转下保留相位动量下界。共同平均 Gram 的逆平方根也不消去这个下界；见 [复核](../work/flavor-native-charge-cost-review.md)。对不限标签的任意等距标架，统一电荷项一般需要从 \(C_\lambda/n\) 放宽到至少 \(C_\lambda/q\) 的量级。在实际 Casimir 截断内，所构造序列的下界仅达到 \(nq/a^2\) 量级，而两个完整候选上界均与该真空量级相差至多常数，因此它不否定上述待证平均梯度估计。此坐标标架仍未实现为实际 Sylvester 法向空间。
 
+[原生 Ward 恒等式](../work/native-screen-ward.md)在保留完整 flavor 平均、fermion 和算符 Gram 后，精确给出共同颜色协变性及归一化导数。对固定参考坐标中的实权重映射 \(\mathsf B\)，写 \(\mathsf G=\mathsf B^*\mathsf B=\mathsf H^2\)、\(\mathsf J=\mathsf B\mathsf H^{-1}\)，则诱导联络为 \(\alpha=\frac12[\mathsf H^{-1},d\mathsf H]\)，导数还含一个非负的正交余项；见 [完整复核](../work/native-screen-ward-review.md)。颜色 Ward 方程既不控制这些 Gram 项，也不覆盖全部多项式梯度方向。[共同协变反例](../work/covariant-native-obstruction.md)把一般未旋转标架反例延拓为真正的角块 singlet 配对，证明仅有协变性仍不足以推出对秩和所有支撑半径统一的动能比较；见 [复核](../work/covariant-native-review.md)。它未实现实际 Sylvester 标架，未加入右 flavor 平均，也未给出秩一致的输入动能或 Gibbs 权重，因而不排除实际相关态上的更强估计。
+
 [热红外估计](../work/thermal-infrared-bound.md#relative-counting-criterion-for-energy)给出一个更具体的充分条件：相对于基态的累计态数若满足秩与质量一致的倍增界 \(\mathcal N(2u)\le e^{DN^2}\mathcal N(u)\)，则原热能量满足 \(E_{N,m}(t)\le g_N(m)+2Dt\)。这个倍增界尚未证明；它允许相消不影响能量的红外体积因子。冻结横向量子振子能消除静态负能井，但其零质量碰撞区域仍需完整相互作用控制。新的 bosonic 热迹证明已无条件改善热上界的对数系数；纯四次零维积分的一致前因子本身仍未证明，且系数改善没有消除剩余发散。
 
 全局谷区定理已把所述低温、小固定质量下的实际热极限问题化归到 \(\mathcal V_N\)，完整交换覆盖及平滑量子定位控制了其全部径向层和标签代价。新的两块比较已在有界内部区域闭合 singlet 乘积，但仍需利用实际电荷激发惩罚控制无内部幅度截断时的表示和，并建立相容多块与全局定位估计。参考快模的稳定 singlet 因子不能直接替代这个实际表示和。相对度量覆盖本身仍不保证所需管宽、单射性或正间距。全方向横向补集已有正压力下界，故需要保留该区域；同时舍去横向四次势和角动量的直接比较会产生人工 \(m^{-2}\) 负能井。可继续研究保留这些项的多方向量子比较及其相容定位。实际低能态的非强制性仍排除用总能量一致控制 \(T+V\)；这些具体障碍没有否定题面命题。
