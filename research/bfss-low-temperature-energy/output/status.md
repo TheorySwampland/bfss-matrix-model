@@ -198,7 +198,7 @@ e^{802\beta d/r^2}\,
 \prod_{s=1}^2 Z_{n_s,m}^{(N),{\rm all}}(\beta/4).
 \]
 
-右侧内部普通热迹保留全部带电态和环境耦合 \(1/N\)。两次 Golden–Thompson 比较使用互补变量的正热核对角及快变量偏迹，未假定 fermion 路径权重逐点为正。有限 Hermite 截断和基底穷尽完成无界中心域闭包，见 [联络复核](../work/two-block-canonical-connection-review.md)与[热迹复核](../work/two-block-canonical-heat-review.md)。所需间距与质量无关，也不再支付此前的 \(O(N^2M)\) 内部损失。该结果仍要求选定单射两块分支；下述有界内部 singlet 比较另付 \(O(MN^2)\) 代价。无幅度损失的比较、三块以上的相容估计和全局覆盖仍未完成。
+右侧内部普通热迹保留全部带电态和环境耦合 \(1/N\)。两次 Golden–Thompson 比较使用互补变量的正热核对角及快变量偏迹，未假定 fermion 路径权重逐点为正。有限 Hermite 截断和基底穷尽完成无界中心域闭包，见 [联络复核](../work/two-block-canonical-connection-review.md)与[热迹复核](../work/two-block-canonical-heat-review.md)。所需间距与质量无关，也不再支付此前的 \(O(N^2M)\) 内部损失。该结果仍要求选定单射两块分支；下述有界内部 singlet 比较另付 \(O(MN^2)\) 代价。内部 singlet 乘积的无幅度损失比较、三块以上的相容估计和全局覆盖仍未完成。
 
 新的 [两块 Gauss 热迹比较](../work/two-block-gauss-heat.md)已在更窄的法向域中保留残余 \(H=S(U(n_1)\times U(n_2))\) 投影。设同样的 \(M\le R/64\)，但要求 \(r=R-6M\ge16\)、\(a_Y<r/4096\)。[真实 Hessian 导数](../work/two-block-squeeze-derivative.md)、[boson 压缩](../work/two-block-bosonic-squeeze.md)与[fermion 谱旋转](../work/block-fermion-dressing.md)把快真空等变地变换到残余群作用平凡的参考线，并控制全部内部导数代价。实际完整二次型保留 \(H_{{\rm int},m}^{\rm can}/8+(r/16)Q_{\rm ref}\)、中心酉联络动能和质量势，标量损失至多 \(56000d/r^2\)。相应热迹满足
 
@@ -212,7 +212,19 @@ w_{\lambda^*}(\beta r/16).
 
 \(Z_\lambda\) 是标准内部 Hamiltonian 在表示 \(\lambda\) 的 multiplicity 空间中的 Dirichlet 热迹，不含 \(\dim V_\lambda\)；\(w_\mu(s)=\sum_jm_{\mu,j}e^{-sj}\) 是参考快激发的表示重数生成函数。零次项恰为两个内部 singlet 迹的乘积，但二次项已包含 \(256(1\oplus{\rm adj}_{n_1})\otimes(1\oplus{\rm adj}_{n_2})\)。最高权与 Casimir 给出显式激发惩罚及额外维数分母。热核证明只使用残余投影后正算符的内部对角核；非局域投影不被替换为逐点纤维投影。随中心移动的 Hermite 截断保留完整 Galerkin 二次型及正的法向导数平方，再取闭包。见 [完整复核](../work/two-block-gauss-heat-review.md)及各输入的独立复核。
 
-新的 [有界带电迹比较](../work/bounded-charge-singlet.md)已在 gauge 与反演不变的内部 Dirichlet 区域 \(\max_I\|A_I\|_{\rm op}<M\) 上证明
+[外部电荷两块比较](../work/two-block-external-charge-heat.md)现将局部定理推广到任意有限维外部表示 \(R\)，常数不依赖最高权。在同样的选定单射两块分支上，取 \(r\ge256\)、\(a_Y<r^{-1/2}\)、\(c=1-36/r^3\)。对完整轨道协向量作 Schur 优化后，块动能至少保留系数 \(c\)，无需估计外部 Casimir；内部 Yukawa 的相应小损失仍为 \(O(d/r^2)\)。若各内部 multiplicity 迹满足 \(Z_{i,\lambda_i}(u)\le d_{\lambda_i}B_i(u)\)，则真实局部迹满足
+
+\[
+\frac{Z_{\Omega,R}(\beta)}{\dim R}
+\le e^{56000\beta d/r^2}
+\frac{256\,\coth(\beta r/32)^{16n_1n_2}}
+{[2\sinh(\beta m\sqrt c/2)]^9}
+B_1(\beta/8)B_2(\beta/8).
+\]
+
+这里 \(Z_{\Omega,R}\) 本身是不含 isotypic 维数的 multiplicity 迹；完整 isotypic 迹还有一个 \(\dim R\)。精确残余表示求和给出上式唯一的外部维数因子，允许外部电荷在快真空中由内部表示承载。见 [全部二十八式复核](../work/two-block-external-charge-heat-review.md)。一般环境系数 \(K\ge n\) 的伸缩版本也保留全部归一化，但法向锥必须相应缩小到 \(a_Y<(n/K)^{1/2}/\sqrt r\)。该结果对维数归一化带电迹的局部递推闭合；全局包络、覆盖和定位仍未证明，\(B_i\) 未被认作物理 singlet 迹。
+
+[有界带电迹比较](../work/bounded-charge-singlet.md)已在 gauge 与反演不变的内部 Dirichlet 区域 \(\max_I\|A_I\|_{\rm op}<M\) 上证明
 
 \[
 \frac{Z_\lambda(u)}{\dim V_\lambda}
@@ -260,7 +272,16 @@ e^{(4\sqrt2\beta L+L^2/\beta)N^2}
 
 \(X_1\) 的幅度、全部谱隙和碰撞均不受限制。证明在原二次型核上去除余维三的碰撞集，使用精确单矩阵谱坐标，保留完整角动量平方后才丢弃其正项。纵向 fermion 下端点抵消八个横向矩阵的振子零点能；有界域 Mehler 积分对包括零频率在内的所有频率一致。固定 Dirichlet 纤维投影完成无限维热迹比较，见 [独立复核](../work/bridge-trace-control-review.md)。在 \(\max_{I>1}\|X_I\|_{\rm op}<1/8\) 的柱域内，谱桥压力下界再结合凸性给出实际 Dirichlet 能量的先秩后质量上包络 \(2+16\log2/\beta+1/(2\beta^2)\)。这是该柱域的全态上界，尚不是完整空间的能量界；在每个可选纵向方向之外都具有无界归一化横向半径的构型仍需控制。
 
-[全方向横向补集定理](../work/global-transverse-control.md)已证明该遗漏区域具有正的实际 singlet Dirichlet 压力。令 \(G_{IJ}(X)=N^{-1}\operatorname{Tr}(X_IX_J)\)，对任意固定 \(L,\beta>0\)，
+[谱滤波热迹定理](../work/spectral-filter-heat.md)进一步允许高频横向矩阵分量有任意幅度。取偶光滑 \(\phi=1\) 于 \([-2,2]\)、\(\phi=0\) 于 \(\mathbb R\setminus(-3,3)\)，对固定 \(L,r,\beta>0\)，区域
+
+\[
+\mathcal B_{N,L,r}=\left\{\sum_{I=2}^9
+\|\phi(\operatorname{ad}_{X_1}/r)X_I\|_{\rm HS}^2<NL^2\right\}
+\]
+
+的完整 singlet Dirichlet 热迹有质量无关的先秩后质量压力上包络。显式界只保留 \(N-1\) 个纵向坐标的红外因子，允许全部碰撞与稠密谱桥。证明对任意根子集使用普通湮灭算符吸收完整高频 Yukawa 项，保留精确零点能抵消，再对所有根掩码作 gauge 不变 IMS 定位。其 \(2^{N(N-1)/2}\) 个标签有明确的 \(O(N^2)\) 代价，只有 IMS 误差是次广延；见 [独立复核](../work/spectral-filter-heat-review.md)。该区域严格包含有界横向柱域，仍未覆盖低频横向半径任意大的补集，也未构成全空间的受控覆盖。
+
+[全方向横向补集定理](../work/global-transverse-control.md)已证明有界横向柱域遗漏的区域具有正的实际 singlet Dirichlet 压力。令 \(G_{IJ}(X)=N^{-1}\operatorname{Tr}(X_IX_J)\)，对任意固定 \(L,\beta>0\)，
 
 \[
 \liminf_{m\downarrow0}\liminf_{N\to\infty}
@@ -279,6 +300,22 @@ N^{-2}\log Z^D_{\{\lambda_{\min}(G)>L^2\},N,m}(\beta)
 \]
 
 误差对全部 \(N\ge2\) 一致。保留完整 Yukawa、仍舍去这两项 bosonic 项的比较算符也有至少 \(32\beta/(3m^2)+O_\beta(1)\) 的秩压力下界。大幅度交换横向中心与被保留的正质量势产生了该人工负能井；精确计算比较迹或仅恢复 fermion 算符不能消除它。见 [复核](../work/global-scalar-comparison-review.md)。这些是**上比较算符自身**的发散，不推出原 BFSS 热迹发散，也不否定保留遗漏项的其他上界。
+
+[全局精确标量化简](../work/scalar-fermion-heat-reduction.md)保留原来的全部动能与四次势，并对每个正质量证明
+
+\[
+Z_{N,m}(\beta)\le
+\operatorname{Tr}_{\rm bos,sing}e^{-\beta\mathcal A_{\beta,N,m}}
+\le2^{8d}\operatorname{Tr}_{\rm bos,sing}e^{-\beta\mathcal H^{\min}_{N,m}},
+\quad
+\mathcal A_{\beta,N,m}=T+V+M_m-\beta^{-1}\log\operatorname{Tr}_{\mathcal F_N}e^{-\beta F(X)},
+\quad
+\mathcal H^{\min}_{N,m}=T+V+M_m+\lambda_{\min}F(X).
+\]
+
+带 gauge 插入的 Schatten Hölder 估计保留标量 singlet 投影，无需 fermion 路径权重为正。利用完整环境超荷正性与平滑 Gibbs 纯化，另证明 \(\mathcal H^{\min}_{N,m}\ge-C_*d\) 对全部 \(m\ge0\) 成立，其中 \(C_*=90(2\log2/15)^{2/3}\)；\(\beta\ge(2\log2/15)^{1/3}\) 时 \(\mathcal A_{\beta,N,m}\) 也有同一下界。关键纯化导数平方和至多为 \(30s^2d\)，不需要 fermion 谱隙。见 [完整复核](../work/scalar-fermion-heat-reduction-review.md)。这个稳定性结论针对精确 fermion 势；另给出的更低惯性替代势未由此获得质量无关下界。
+
+该标量化简也对任意外部表示给出 \(Z_R\le(\dim R)\operatorname{Tr}_{\rm bos,sing}e^{-\beta\mathcal A_\beta}\)。若指定 gauge 不变区域中整个伴随惯性 \(S(X)=\sum_I\operatorname{ad}_{X_I}^2\ge r^2I\)，则 \(V\ge Nr^2|X|^2/4\)，进一步得到 \(Z_R^D\le(\dim R)e^{C_{\beta,r}N^2}\)，对所有 \(m\ge0\) 一致，且不限制矩阵幅度。这里使用的是全伴随谱隙，不能由单矩阵根间距或小本征值比例界代替。精确标量算符的全局低能态计数、低惯性补集和质量一致的完整热迹上界仍未解决；也不能对依赖 \(\beta\) 的比较算符求导来识别原 Gibbs 能量。
 
 另有两项针对全局比较路线的精确限制。[方向超荷恒等式](../work/directional-supercharge-comparison.md)在原完整算符上给出 \(T_\perp+V+F_1+\frac78F_\perp\ge0\)。但对所定义的常系数加权超荷正组合，即使混合空间旋转，若动能与四次势的系数不超过原预算，同时完整保留 Yukawa 系数，迹不等式的等号条件迫使回到原超荷平方和，不能留下额外动能预算；见 [复核](../work/directional-supercharge-review.md)。该限制仅针对这类正组合，并非一般热迹比较的不可能性定理。
 
@@ -525,7 +562,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 * [积分后自旋映射核查](../work/integrated-spin-map-obstruction.md)排除了另一项具体正性假设：在自然的 \(\Gamma^9\) 分裂中，对全部 boson 作部分热迹得到的真实映射，其归一化 Choi 矩阵有见证值 \(-2\beta/m^2+O_{N,\beta}(m^{-3})\)。因此在每个固定 \(N,\beta\) 下、充分大质量时，该映射不是完全正映射，见 [独立复核](../work/integrated-spin-map-review.md)。这是积分后算符的结果，但仅适用于所述分裂与大质量范围；它没有证明标量 gauge 热特征标为负，也不约束题面的小质量极限。
 * [红外分析](../work/infrared-limit.md)精确计算了带 Weyl 投影的辅助 Cartan 振子热迹，证明该辅助模型在固定正质量时的压力和能量密度均趋零。该模型不是 BFSS 的不变子空间，不能据此给 BFSS 热迹作上下界。
 * [热红外估计](../work/thermal-infrared-bound.md)通过真正的 singlet 等距嵌入证明原热迹在固定秩下红外发散。[任意正阈值计数](../work/zero-threshold-count.md)进一步证明：对每个固定 \(N\) 和物理能量 \(u>0\)，\(\liminf_{m\downarrow0}m^{N-1}\operatorname{Tr}_{\rm singlet}\mathbf1_{[0,u]}(H_{N,m})\ge u^{N-1}/((N-1)!N!)\)，从而 \(\liminf_{m\downarrow0}m^{N-1}Z_{N,m}(\beta)\ge1/(N!\beta^{N-1})\)。这些一般秩下界未确定完整领先极点；上述 \(N=2\) 定理已独立给出该秩的精确领先项及相对极限，仍不控制先取秩极限。原记录还证明：完整静态 Golden–Thompson 积分上界在先取秩极限后仍随去质量发散，保留四次势不能修复这条特定上界路线。见 [热红外复核](../work/thermal-infrared-review.md)。
-* [分块热迹上界路线](../work/cluster-trace-upper.md)证明了精确 singlet IMS 定位和任意态上的跨块 Yukawa 控制。[局部热迹定理](../work/cluster-local-trace.md)进一步控制实际 Dirichlet singlet 热迹：当所有九个方向的内部无迹块矩阵范数小于固定 \(M\)、跨块谱间距 \(r\ge16/(\varepsilon m^2)\) 时，\(K\) 块区域的热迹至多为 \(e^{C_{\beta,M,r,\varepsilon}N^2}[2\sinh(\beta m/(2\sqrt2))]^{-9(K-1)}\)。相对中心及全部跨块激发均保留；常数对秩和分块一致，取上述质量相关间距后仍对小质量有界，中心因子在先取秩极限后没有压力密度贡献。[热迹复核](../work/cluster-compact-trace-review.md)验证了无限维快变量和体积归一化。[幅度复核](../work/cluster-amplitude-review.md)还证明内部幅度 IMS 误差可吸收到快变量中，并在 \(28M^2<\sigma r^2\) 下以 \(O(N^2M^4/r^3)\) 误差恢复完整内部四次势。新的全局分解已控制四次势占优的补集，有界横向柱域定理现已覆盖全部稠密谱与碰撞；**剩余谷区中各方向横向半径都大的区域及其全局定位仍未受控**。[方向覆盖分析](../work/cluster-direction-cover.md)证明，任意方向的固定间隙递归配合固定幅度叶块不能覆盖该谷区；这些是配置空间障碍，没有推断其 Gibbs 权重。
+* [分块热迹上界路线](../work/cluster-trace-upper.md)证明了精确 singlet IMS 定位和任意态上的跨块 Yukawa 控制。[局部热迹定理](../work/cluster-local-trace.md)进一步控制实际 Dirichlet singlet 热迹：当所有九个方向的内部无迹块矩阵范数小于固定 \(M\)、跨块谱间距 \(r\ge16/(\varepsilon m^2)\) 时，\(K\) 块区域的热迹至多为 \(e^{C_{\beta,M,r,\varepsilon}N^2}[2\sinh(\beta m/(2\sqrt2))]^{-9(K-1)}\)。相对中心及全部跨块激发均保留；常数对秩和分块一致，取上述质量相关间距后仍对小质量有界，中心因子在先取秩极限后没有压力密度贡献。[热迹复核](../work/cluster-compact-trace-review.md)验证了无限维快变量和体积归一化。[幅度复核](../work/cluster-amplitude-review.md)还证明内部幅度 IMS 误差可吸收到快变量中，并在 \(28M^2<\sigma r^2\) 下以 \(O(N^2M^4/r^3)\) 误差恢复完整内部四次势。新的全局分解已控制四次势占优的补集，有界横向柱域定理现已覆盖全部稠密谱与碰撞；新的谱滤波定理还允许高频横向分量有任意幅度，但**低频横向半径大的补集及其全局定位仍未受控**。[方向覆盖分析](../work/cluster-direction-cover.md)证明，任意方向的固定间隙递归配合固定幅度叶块不能覆盖该谷区；这些是配置空间障碍，没有推断其 Gibbs 权重。
 * [完整冻结二次模型](../work/full-fast-cancellation.md)在跨块算符 \(D_1=R1+A_1,D_i=A_i\)、\(\max_I\|A_I\|\le R/20\) 下，将完整 boson／fermion 真空缺陷控制为 \(11\,000\,000\sum_{I<J}\|[A_I,A_J]\|_{\rm HS}^2/R^3\)，并得到全部快激发的热迹界。证明保留轴向规范中轨道诱导的快动量度量；交换背景严格抵消，非交换修正用实迹中的双交换子展开控制。该模型仍冻结了内部背景，真实慢快混合动量需另行控制；上述新的实际块法向热迹定理已独立消除了有界内部区域中的质量相关间距条件。
 * [带电内部块估计](../work/cluster-charge-control.md)在局部区域保留了实际非平凡 gauge 表示。块对参考振子的数算符满足 \(Q_{\rm ref}\ge\phi_N(C_{\rm int})\)，其中 \(\phi_N(s)=(\sqrt{(N-2)^2+8s}-(N-2))/4\)，另有更强的最高权次数惩罚。振子替换误差可由既有间距条件下的纵向质量势吸收，得到包含完整内部 Hamiltonian 和表示惩罚的热迹上界，并可精确分解为带惩罚的内部块热迹乘积。见 [独立复核](../work/cluster-charge-review.md)。有界反演不变区域内现可用 [带电 singlet 比较](../work/bounded-charge-singlet.md)控制每个因子，但需保留表示维数与 \(O(MN^2)\) 代价；无界内部幅度下所需的一般秩完整表示和仍未受控。
 * [电荷振幅控制](../work/charge-amplitude-control.md)在实际秩 \(n\) 内部块的带电重数空间证明 \(H_m\ge\frac12|A_I^aT_a|-c_\lambda\)，其中 \(c_\lambda=[351\pi(C_\lambda+\sqrt{n(n^2-1)C_\lambda})/(1024N)]^{1/3}\)，环境动能系数为 \(N\ge n\)。完整超荷与外部表示的平滑谱定位保留 boson–fermion 抵消，估计对全部幅度及 \(m\ge0\) 成立。当 \(C_\lambda\le2p_\lambda^2+(N-2)p_\lambda\) 时，固定正激发惩罚可吸收系数 \(0<a\le1/2\) 的该线性项，保留一半惩罚，仅付出 \(O(N^{2/5})\) 标量代价；\(a<1/2\) 时所得型闭合，端点仅断言原型域上的不等式。见 [独立复核](../work/charge-amplitude-control-review.md)。这不提供其他物理比较中所需的线性项，也不把带电热迹变成 singlet 热迹；零权谷道仍存在。
@@ -547,7 +584,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 | --- | --- | --- |
 | 存在 \(t_0>0\)，且每个 \(0<t<t_0\) 都有相应 \(m_0(t)>0\) | 已建立谷区等价所需的低温、小固定质量区间，尚未在该区间证明题面要求的完整极限 | 未完成 |
 | 所有指定固定正质量下，\(E_m(t)=\lim_{N\to\infty}E_{N,m}(t)\) 完整序列存在且有限 | 一致界、压力子序列紧性、径向核心等价；实际 Gibbs 态在 \(k=o(n^{1/4})\)、\(q=\lceil\sqrt n\rceil\) 上已有保留全部电荷的完整 singlet 恢复，能量和熵损失均为 \(o(n^2)\)，并给出同温度压力比较 | 证据不足；比较仍单向且局部，完整秩唯一性及 Gibbs 能量极限未证明 |
-| \(e(t)=\lim_{m\downarrow0}E_m(t)\) 存在且有限 | 两块有界内部 singlet 比较已闭合但付出 \(O(MN^2)\) 代价；有界横向柱域上界与全方向补集正压力均已证明；全系统能量上界仍为 \(O_t(\log(1/m))\) | 未完成；无内部幅度截断时的带电表示和与全局质量一致上界仍未受控 |
+| \(e(t)=\lim_{m\downarrow0}E_m(t)\) 存在且有限 | 已有精确标量热迹化简和质量一致稳定性；全伴随谱隙域、低频横向半径有界域有质量一致压力上包络；两块局部比较已对任意外部表示闭合 | 未完成；全局低惯性与低频补集、归一化带电迹包络及去质量能量极限仍未受控 |
 | \(e(t)/t^{14/5}\) 的极限等于指定精确系数 | 重力系数核对、条件压力路线、\(u^{3/4}\) 熵下界及 \(\beta^{-3}\) 压力下界 | 未完成；没有目标幂次、精确系数及匹配上界 |
 | 若命题不成立，给出针对全部处方与假设的严格否定 | 已检查的若干可能反例均不能适用于规定次序 | 未获得严格否定 |
 
@@ -609,7 +646,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 [热红外估计](../work/thermal-infrared-bound.md#relative-counting-criterion-for-energy)给出一个更具体的充分条件：相对于基态的累计态数若满足秩与质量一致的倍增界 \(\mathcal N(2u)\le e^{DN^2}\mathcal N(u)\)，则原热能量满足 \(E_{N,m}(t)\le g_N(m)+2Dt\)。这个倍增界尚未证明；它允许相消不影响能量的红外体积因子。冻结横向量子振子能消除静态负能井，但其零质量碰撞区域仍需完整相互作用控制。新的 bosonic 热迹证明已无条件改善热上界的对数系数；纯四次零维积分的一致前因子本身仍未证明，且系数改善没有消除剩余发散。
 
-全局谷区定理已把所述低温、小固定质量下的实际热极限问题化归到 \(\mathcal V_N\)，完整交换覆盖及平滑量子定位控制了其全部径向层和标签代价。新的两块比较已在有界内部区域闭合 singlet 乘积，但仍需利用实际电荷激发惩罚控制无内部幅度截断时的表示和，并建立相容多块与全局定位估计。参考快模的稳定 singlet 因子不能直接替代这个实际表示和。相对度量覆盖本身仍不保证所需管宽、单射性或正间距。全方向横向补集已有正压力下界，故需要保留该区域；同时舍去横向四次势和角动量的直接比较会产生人工 \(m^{-2}\) 负能井。可继续研究保留这些项的多方向量子比较及其相容定位。实际低能态的非强制性仍排除用总能量一致控制 \(T+V\)；这些具体障碍没有否定题面命题。
+全局谷区定理已把所述低温、小固定质量下的实际热极限问题化归到 \(\mathcal V_N\)，完整交换覆盖及平滑量子定位控制了其全部径向层和标签代价。精确标量化简现给出另一个全局热迹上比较，其质量一致下界尚不能替代低能态计数。全伴随谱隙域与谱滤波区域已有质量一致局部上界，低惯性和大低频横向半径区域仍需控制。外部电荷两块定理对维数归一化 multiplicity 包络闭合局部递推，但仍需构造全局单射分支覆盖、控制定位代价及反复使用 \(\beta/8\) 的温度损失。参考快模的稳定 singlet 因子不能直接替代实际内部带电迹包络。相对度量覆盖本身仍不保证所需管宽、单射性或正间距。全方向横向补集已有正压力下界，故需要保留该区域；同时舍去横向四次势和角动量的直接比较会产生人工 \(m^{-2}\) 负能井。可继续研究保留这些项的多方向量子比较及其相容定位。实际低能态的非强制性仍排除用总能量一致控制 \(T+V\)；这些具体障碍没有否定题面命题。
 
 调节真空下界还证明：若同时取 \(m/t^{7/5}\to\infty\)，目标归一化能量必发散；特别是固定 \(m/t>0\) 后降温不能替代规定的逐次极限。这个结论不否定题面，因为题面先在每个固定正温度去质量。任何分块、低温展开或 bootstrap 论证仍需说明对完整 singlet 热迹及所有相关块尺度的控制，不能预先假定黑洞态占优。
 
