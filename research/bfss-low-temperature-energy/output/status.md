@@ -202,6 +202,12 @@ E_B+\epsilon_f\ge-\Delta_{\rm curl},\qquad
 
 证明先在全部九个平坦 cross 坐标上建立精确超荷平方，再以 curl 矩阵的迹范数三角不等式比较八坐标的实际倾斜振子。完整有限电荷冻结热迹至多为 \(\dim\mathcal A\,e^{\beta\Delta_{\rm curl}}\coth(\beta r/2)^{16pq}\)。Young 不等式可用 \(\delta V_{\rm int}\) 换取 \(pq\max(p,q)/(2N\delta r^2)\) 的标量代价，但不能将这一四次势损失替换成完整子块 Hamiltonian 损失。见 [三十二式独立复核](../work/ordered-curl-curvature-defect-review.md)。该背景曲率缺陷与实际势中依赖 \(Y\) 的有符号曲率配对不同；移动块导数、混合 Yukawa 项和完整 Hessian 仍未进入这个冻结热界。
 
+[相干曲率形式](../work/coherent-curvature-form.md)直接用真实超荷平方族 \(H_{\rm ch}+\lambda\mathcal R_{\rm curv}+\lambda^2V_Y\ge0\) 证明 \(|\langle\mathcal R_{\rm curv}\rangle|\le2\sqrt{\langle H_{\rm ch}\rangle\langle V_Y\rangle}\)。因此可保留 \((1-\varepsilon)H_{\rm ch}\)，仅付 \((\varepsilon^{-1}-1)V_Y\)；这里保留完整子块 fermion 和相对中心，不需要用子块总能量控制裸动能。完整 Fock 空间上另有 \(F(Y)+\eta F_{\rm ex}\ge-8N|Y|^2/(\eta r)\)，不把慢 fermion 算符替换成标量。合并后得到保留完整移动角向动能平方的实际局部形式界，见 [三十四式复核](../work/coherent-curvature-form-review.md)。
+
+[cross 算符截断](../work/cross-operator-cap.md)在同时假设 \(\|\sum_iZ_iZ_i^*\|_{\rm op},\|\sum_iZ_i^*Z_i\|_{\rm op}\le L^2/r\) 时证明 \(V_Y\le4pq(1-1/s)L^4/r^2\)，其中 \(s\le8\) 为横向矩阵数。这使上述相干形式的剩余标量代价为 \(O(pq/r^2)\)，并给出角向系数界 \(\|C_YA^{-1/2}\|^2\le4L^2/r^3\)。该截断比旧 Hilbert–Schmidt 截断强；一个交换背景上的精确 Gaussian 例子表明，即使第一坐标严格具有最大 Hilbert–Schmidt 范数，原始轴向冻结真空落在固定截断内的概率仍可趋零。见 [十七式复核](../work/cross-operator-cap-review.md)。它没有控制实际 Gibbs 的截断概率或补集。
+
+[有序 Gaussian 导数界](../work/ordered-gaussian-fisher.md)对任意 \(e\ge rI\) 和任意横向非交换差分，直接微分实际正 curl 振子的精度方程 \(AGA=K\)。相对 Riccati 导数的 Hilbert–Schmidt 收缩给出平坦块动能代价至多 \(16pq/r^2\)，无需内部幅度或频率上界。归一化实正 Gaussian 使动能交叉项精确消失，故其乘积等距嵌入以系数一保留完整子块 Hamiltonian，并仅增加上述标量代价。见 [十七式及形式闭包复核](../work/ordered-gaussian-fisher-review.md)。这一嵌入使用完整未截断 cross 空间，尚未计入移动角向平方、fermion 基态导数及完整相互作用；不能据此将该真空直接插入算符截断上的相干形式界。
+
 [交换背景法向投影](../work/commuting-normal-schatten-four.md)另证明，对各自两两交换的两个内部九元组，精确 Hilbert–Schmidt 法向投影 \(P=1-D(D^*D)^{-1}D^*\)（此处 \(D\) 是全部九个跨块差分算子的列）满足 \(\|P\|_{\ell^2(S_4)}\le28+18\sqrt2\)，行、列 Schatten 四范数上的范数均小于 \(79\)。常数独立于秩、幅度、谱宽和最小正间隙，并保留有限 Schatten 放大。有限矩阵符号乘子恒等式与球面平均给出完整证明，相应横向四次矩无秩损失，见 [十八式复核](../work/commuting-normal-schatten-four-review.md)。这不是算符范数端点界，也未推广到非交换背景或背景导数。
 
 原固定阈值谷区还有**无算符范数截断的对秩一致交换矩阵逼近**。对总归一化 Hilbert–Schmidt 范数为一的九矩阵组 \(Y\)，记有序交换子总范数为 \(\varepsilon\)，则存在同迹、范数不增的两两交换组 \(C\)，满足 \(\|Y-C\|_2\le64\varepsilon^{1/13122}\)。证明对 \(T=(\sum_IY_I^2)^{1/2}\) 作随机谱分箱，保留全部高幅度尾部，再按各箱实际权重拼合有限深度的交换逼近。故在谷区半径 \(L=R/\sqrt N\ge1\) 处，距离至交换单位球至多为 \(h_L=\min\{1,65L^{-1/8748}\}\)，并有至多 \((27/h_L)^{N^2+9N}\) 个半径 \(2h_L\) 球的完整覆盖。见 [构造证明](../work/valley-commuting-approximation.md)和[覆盖定理](../work/valley-commuting-cover.md)。原坐标中的逼近误差仍可随半径增长。
