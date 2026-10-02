@@ -504,6 +504,10 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 变分路线已建立任意小正能量密度下的指数态数下界，相关块构造已严格改善其系数。当前下界的幂次和常数均不能识别目标方程。新的试探族熵上界已包括完整慢变量熵、非 Gaussian 根分布和满足所述路径预算的簇内相关，但仍不是完整 BFSS 谱熵上界。[物理两块修正](../work/physical-block-dressing.md)已保留全部慢坐标和轨道项，给出指定 Gaussian 族的对秩一致界面余项；下一步需将其扩展到受控的多块结构或相关内部态，并核对总几何与导数代价。仅有两块界面抵消不说明实际低能计数有所改善。完整热态的混合响应与秩序列唯一性仍需独立推进。
 
+[自适应真空导数](../work/adaptive-normal-vacuum.md)已控制实际法向空间变化：对 \(p=\omega^2+\kappa\sum_I A_I^2\)、\(F=V^*(1_9\otimes p\otimes1_q)V\)，有 \(\sum_a\|\nabla_a\phi_{\sqrt F}\|^2\le64\kappa hq\operatorname{Tr}p^{-1}+32hq\operatorname{Tr}p/(\omega^2c)\)，其中 \(h=n-n^{-1}\)。在径向核心和 \(c\gtrsim\Lambda^2q/n\) 上，物理真空导数代价为 \(O(nq+n^2/\Lambda^2)\)；见 [复核](../work/adaptive-normal-vacuum-review.md)。另一方面，[固定谱隙反例](../work/adaptive-normal-derivative-obstruction.md)在固定 \(n=4,q=1,c=2\) 下证明单位方向的真空导数平方随角块幅度线性增长；[完整复核](../work/adaptive-normal-derivative-obstruction-review.md)给出精确渐近系数 \(3\sqrt{30}/400\)。该反例离开固定径向核心，因而不否定前一估计。
+
+[挤压生成元估计](../work/adaptive-quadratic-generator.md)则在原始固定 Schur 载体上保留数目保持、配对创造和湮灭的全部项。若其实际单粒子导数具有行、列平方和界 \(a\)，两组平均颜色矩阵具有 Gram 界 \(b\)，则 flavor 平均后的导数至多为 \(D+4a\ell+4(b+a/r)(C+n\ell)\)；分区行数不超过 \(r\le n/4\) 时可取 \(D+14(b+a/r)C\)。这里 \(D\) 是精确真空项，\(C\) 是原始两组颜色 Casimir 之和；见 [独立复核](../work/adaptive-quadratic-generator-review.md)。该代数定理不提供指定自适应矩阵的 \(a,b\) 界，不能与真空结论合并宣称带电导数已受控。完整支撑、物理度量与相互作用仍需在同一个态上闭合。
+
 [热红外估计](../work/thermal-infrared-bound.md#relative-counting-criterion-for-energy)给出一个更具体的充分条件：相对于基态的累计态数若满足秩与质量一致的倍增界 \(\mathcal N(2u)\le e^{DN^2}\mathcal N(u)\)，则原热能量满足 \(E_{N,m}(t)\le g_N(m)+2Dt\)。这个倍增界尚未证明；它允许相消不影响能量的红外体积因子。冻结横向量子振子能消除静态负能井，但其零质量碰撞区域仍需完整相互作用控制。新的 bosonic 热迹证明已无条件改善热上界的对数系数；纯四次零维积分的一致前因子本身仍未证明，且系数改善没有消除剩余发散。
 
 全局谷区定理已把所述低温、小固定质量下的实际热极限问题化归到 \(\mathcal V_N\)，完整交换覆盖及平滑量子定位控制了其全部径向层和标签代价。新的两块比较已在有界内部区域闭合 singlet 乘积，但仍需利用实际电荷激发惩罚控制无内部幅度截断时的表示和，并建立相容多块与全局定位估计。参考快模的稳定 singlet 因子不能直接替代这个实际表示和。相对度量覆盖本身仍不保证所需管宽、单射性或正间距。全方向横向补集已有正压力下界，故需要保留该区域；同时舍去横向四次势和角动量的直接比较会产生人工 \(m^{-2}\) 负能井。可继续研究保留这些项的多方向量子比较及其相容定位。实际低能态的非强制性仍排除用总能量一致控制 \(T+V\)；这些具体障碍没有否定题面命题。
