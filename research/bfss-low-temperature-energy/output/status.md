@@ -341,7 +341,22 @@ S(\rho_\tau)=\log M_N,
 
 其中 \(m>0\) 固定、\(K\) 充分大，常数与秩无关。因此，若每个固定截断下的秩极限存在，就能推出原连续 Hilbert 空间的压力极限；更弱地，只需截断压力的秩上、下包络之差随 \(K\) 趋零。证明控制了振子截断边界的量子误差和被舍弃分支的熵，见 [有限截断定理](../work/planar-variational-route.md)和[独立复核](../work/galerkin-review.md)。**截断模型的秩极限仍未证明**，质量趋零时常数可能发散，且每个温度的能量极限仍需可微性或独立论证。
 
-新的 [实际 Gibbs 态秩比较](../work/interacting-rank-control.md)进一步证明：在固定正质量和紧温度区间上，\(\langle r^4\rangle=O(N^2)\)、\(\langle Q_N^2\rangle=O(N^4)\)；删去 \(k\) 个颜色后的角块能量增加与边界熵均为 \(O(kN)\)。精确 Haar 平均控制角块四次势，Gauss 约束的纠缠结构给出
+[颜色维数加权秩比较](../work/degree-weighted-rank-comparison.md)给出适用于全部 \(N\ge n\ge2\) 的全局关系。记 \(\Pi_N=(N^2-1)^{-1}\log Z^s_{N,m}\)、\(x=n/N\)，则固定质量和紧逆温度区间上，
+
+\[
+\Pi_N\le\Pi_n+B_{N,n}+\frac{\Lambda_{m,I}}n,
+\qquad
+B_{N,n}=\frac{\sum_\lambda p_\lambda a_\lambda+\chi_A}{n^2-1}
++\frac{\beta(1-x)}{N^2-1}\langle D_{N,x}\rangle_{\rho_N}.
+\]
+
+缺陷公式用于 \(N>n\)，并规定 \(B_{n,n}=0\)。这里 \(p_\lambda\) 是实际 Gibbs 角块电荷分布，\(a_\lambda=\log[Z^{\rm mult}_{n,m,\lambda}/(d_\lambda Z^s_{n,m})]\)、\(\chi_A=H(p)+2\mathbb E\log d_\lambda\)，而 \(D_{N,x}=W_N-V_N-F_N/(1+\sqrt x)\) 中的非负四次项 \(W_N\) 有明确表达。所有温度和质量保持原值，表示维数分母也保留。熵证明对重叠颜色角块使用条件强次可加性，并用仅供证明的纯中心因子控制 Cartan 余项；完整 CAR 边缘态和可数电荷求和均已复核。若能证明 \(\sup_{N\ge n}(B_{N,n})_+\to0\)，就可推出完整压力序列收敛；该联合缺陷界仍未证明。颜色维数与题面 \(N^2\) 归一化的差仅为 \(O(N^{-2})\)。见 [独立复核](../work/degree-weighted-rank-comparison-review.md)。
+
+[精确角块耦合流](../work/corner-coupling-flow.md)给出了上述相互作用项的来源。对 \(T+M+vV+\xi F+uW\)，自然角块伸缩的可观测量流为 \((v,\xi,u)\mapsto(xv,\sqrt x\,\xi,u+(1-x)v)\)，并满足半群律。实际 Gibbs 的伸缩变分恒等式保留 \(W\)，未使联合缺陷自动消失。逆向匹配物理点需要 \(u=-(1-x)/x<0\)，对应形式在真实光滑 singlet 上无下界。另一族能量为 \(O(N^2)\) 的物理 singlet 给出精确压缩能量超额 \((1-x)(n^2-1)\)，排除仅由不变性与现有矩界推出普适次广延误差；它没有确定实际 Gibbs 的误差。见 [完整复核](../work/corner-coupling-flow-review.md)。
+
+[张量颜色放大](../work/tensor-color-amplification.md)另构造保留所有目标模式的环境态，使 \(n\mapsto kn\)、熵精确乘 \(k^2\)，并可精确保留 \(Q_n\le Kn^2\) 到 \(Q_{kn}\le K(kn)^2\) 的占据窗口。但相对于所需的 \(k^2\) 因子，原四次势的非 Gaussian 部分至多保留 \(1/k\)，Yukawa 期望至多保留 \(1/\sqrt k\)。固定占据窗口内的实际源 singlet 例子给出正、负两种广延能量误差；输出仍非完整目标 singlet。见 [全部二十八式复核](../work/tensor-color-amplification-review.md)。这些结果约束指定放大方法，没有排除相关放大、实际热态中的补偿或题面极限。
+
+[实际 Gibbs 态秩比较](../work/interacting-rank-control.md)还证明：在固定正质量和紧温度区间上，\(\langle r^4\rangle=O(N^2)\)、\(\langle Q_N^2\rangle=O(N^4)\)；删去 \(k\) 个颜色后的角块能量增加与边界熵均为 \(O(kN)\)。精确 Haar 平均控制角块四次势，Gauss 约束的纠缠结构给出
 
 \[
 \log Z^s_{N,m}(\beta)
@@ -540,7 +555,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 完整序列的唯一性仍需独立解决。[径向核心定理](../work/radial-core-reduction.md)允许在每个固定质量下，直接比较一个实际空间球中的不同秩 singlet Gibbs 变分值，完整系统的压力、态和能量误差均已指数控制。另一条 [有限截断定理](../work/planar-variational-route.md#planar-consequence)则把任务放在 \(Q_N\le KN^2\) 的有限空间内，要求秩上、下包络差随 \(K\) 趋零。两种截断本身都不保证秩极限。[分块路线](../work/planar-existence.md)检查直接次可加论证的障碍；精确嵌入克服了所选低能试探态的 singlet 构造与界面控制问题，但尚不比较任意块的完整热迹。[谱计数路线](../work/spectral-route.md)将目标改写为累计态数估计，并明确其充分条件。
 
-物理恢复已在前述硬截断 \(q=o(n^{3/5})\) 范围内闭合，并已通过矩控制推广到删除 \(k=o(n^{1/4})\) 色的实际 Gibbs 角块，无需电荷条件化。下一步需要能迫使秩上、下包络一致的全局比较；反复使用当前局部恢复尚无可求和的误差控制。更一般的秩比例仍需统一控制带电载体的支撑、导数与相互作用。其几何基础为：[分块子群态](../work/block-charge-recovery.md)控制了完整 Hamiltonian 与熵，但未满足完整 Gauss 约束；[固定 spectator 坐标](../work/fixed-spectator-tube.md)保证全局唯一性与正确 singlet 测度，新的 [管宽改进](../work/fixed-spectator-reach.md)已消除此前的直接尺度冲突。[体积代价估计](../work/spectator-volume-control.md)证明，基体积行列式的半密度代价至多为 \(5\operatorname{Tr}G^{-1}\)，法向 Jacobian 的垂直半密度代价至多为 \(72\mathcal R(D)\)，其中 \(\mathcal R(D)=2\operatorname{Tr}_{\mathbb C}G^{-1}+\operatorname{Tr}_{\mathfrak{su}(q)}\Gamma_B^{-1}\)。两项均为 \(O(n^2/\Lambda^2)\)，与 spectator 四次势兼容；见 [独立复核](../work/spectator-volume-control-review.md)。
+物理恢复已在前述硬截断 \(q=o(n^{3/5})\) 范围内闭合，并已通过矩控制推广到删除 \(k=o(n^{1/4})\) 色的实际 Gibbs 角块，无需电荷条件化。全局颜色维数比较已把压力唯一性归结到明确的联合缺陷充分条件，下一步需对实际 Gibbs 分布检验其电荷与相互作用补偿；反复使用当前局部恢复尚无可求和的误差控制。更一般的秩比例仍需统一控制带电载体的支撑、导数与相互作用。其几何基础为：[分块子群态](../work/block-charge-recovery.md)控制了完整 Hamiltonian 与熵，但未满足完整 Gauss 约束；[固定 spectator 坐标](../work/fixed-spectator-tube.md)保证全局唯一性与正确 singlet 测度，新的 [管宽改进](../work/fixed-spectator-reach.md)已消除此前的直接尺度冲突。[体积代价估计](../work/spectator-volume-control.md)证明，基体积行列式的半密度代价至多为 \(5\operatorname{Tr}G^{-1}\)，法向 Jacobian 的垂直半密度代价至多为 \(72\mathcal R(D)\)，其中 \(\mathcal R(D)=2\operatorname{Tr}_{\mathbb C}G^{-1}+\operatorname{Tr}_{\mathfrak{su}(q)}\Gamma_B^{-1}\)。两项均为 \(O(n^2/\Lambda^2)\)，与 spectator 四次势兼容；见 [独立复核](../work/spectator-volume-control-review.md)。
 
 [水平 Jacobian 估计](../work/spectator-horizontal-jacobian.md)还证明 \(|\nabla^h\log J|^2\le2304M\mathcal R(D)\)，其动能比较为 \(q_h^J\le8q_h^0+2304\int\mathcal R(D)|u|^2\)。这里 \(q_h^0\) 保留完整裸联络；因子八不是已受控的小损失。更一般地，在 \(\|S_Y\|\le\kappa\le1/2\) 的支撑上，可取裸动能系数 \((1+\delta)/(1-\kappa)^2\)，对应标量系数 \(288(1+\delta^{-1})/(1-\kappa)^2\)。其证明保留移动块坐标中的法向漂移；见 [复核](../work/spectator-horizontal-jacobian-review.md)与[有限几何检查](../work/check-spectator-horizontal.py)。前述介观构造已给出使裸动能系数趋一、同时使这些标量代价次平面的兼容参数选择；一般秩比例下尚缺这样的共同状态控制。
 
