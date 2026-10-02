@@ -476,11 +476,30 @@ B_{N,n}=\frac{\sum_\lambda p_\lambda a_\lambda+\chi_A}{n^2-1}
 
 因此 \(\sup_{N\ge n}(\mathcal K_{N,n})_+\to0\) 与完整压力序列收敛等价；这里规定 \(\mathcal K_{n,n}=0\)。该判据保留了尚未控制的载体熵、重叠相关和相互作用补偿，不是收敛证明。见 [全部二十八式复核](../work/gibbs-corner-entropy-gap-review.md)。
 
+[实际电荷尾界](../work/charge-carrier-tail.md)现对所有较大原始秩一致控制这个组合中的高 Casimir 部分。中心中性表示满足 \(\log d_\lambda\le n^2g(C_\lambda/n^3)\)，其中 \(g(v)=(1+v)\log(1+v)-v\log v\)。实际角块的 \(\mathbb E C_\lambda\le cn^3\) 因而给出
+
+\[
+\frac1{n^2}\mathbb E\!\left[\mathbf1_{\{C_\lambda>rn^3\}}\log d_\lambda\right]
+\le\frac cr g(r),\qquad r\ge c.
+\]
+
+将维数保留在 \(a_\lambda+2\log d_\lambda=\log(d_\lambda Z_\lambda^{\rm mult}/Z_n^s)\) 内，其完整带权电荷项的单侧截断误差进一步降为 \(Bn^2c/r\)。所有实际概率均保留，没有对带电扇区取上确界。见 [十七式复核](../work/charge-carrier-tail-review.md)。这把尾部误差控制在自然 \(n^3\) Casimir 尺度以上，尚未控制留下的主体与相互作用、重叠熵之间的补偿。同一完整 Gaussian 参考的精确电荷分布具有 \(O(n)\) 标签熵和正的 \(n^2\) 级载体熵；对该参考，优化 soft Casimir 惩罚并支付其精确一阶矩仍保留完整投影代价。这是参考算符的结论，未下传为相互作用 BFSS 的下界。
+
 [相对熵整理](../work/gibbs-corner-relative-entropy.md)还把保留标签项后的组合精确写成 \(\sum_\lambda p_\lambda a_\lambda+\chi_A-R_{\rm sec}=\log(Z_n^a/Z_n^s)-D(\widehat\rho_A\Vert\gamma_n^a)\)，其中 \(a\) 表示完整环境空间，\(\widehat\rho_A\) 是实际伸缩角块态。数据处理、完整投影向子群投影的松弛和边界参考态比较均未给出所需方向的额外补偿，见 [独立复核](../work/gibbs-corner-relative-entropy-review.md)。[实际 Gibbs 插值](../work/gibbs-corner-interpolation.md)构造了稳定的正向耦合路径，但其相对熵恒等式给出的是相互作用缺陷的下界；反向路径含负四次项并无下界。一个有限维 Gibbs 例子说明现有一般信息论条件不能保证所需抵消，未被用作 BFSS 反例。见 [十八式复核](../work/gibbs-corner-interpolation-review.md)。
 
 [精确角块耦合流](../work/corner-coupling-flow.md)给出了上述相互作用项的来源。对 \(T+M+vV+\xi F+uW\)，自然角块伸缩的可观测量流为 \((v,\xi,u)\mapsto(xv,\sqrt x\,\xi,u+(1-x)v)\)，并满足半群律。实际 Gibbs 的伸缩变分恒等式保留 \(W\)，未使联合缺陷自动消失。逆向匹配物理点需要 \(u=-(1-x)/x<0\)，对应形式在真实光滑 singlet 上无下界。另一族能量为 \(O(N^2)\) 的物理 singlet 给出精确压缩能量超额 \((1-x)(n^2-1)\)，排除仅由不变性与现有矩界推出普适次广延误差；它没有确定实际 Gibbs 的误差。见 [完整复核](../work/corner-coupling-flow-review.md)。
 
 [张量颜色放大](../work/tensor-color-amplification.md)另构造保留所有目标模式的环境态，使 \(n\mapsto kn\)、熵精确乘 \(k^2\)，并可精确保留 \(Q_n\le Kn^2\) 到 \(Q_{kn}\le K(kn)^2\) 的占据窗口。但相对于所需的 \(k^2\) 因子，原四次势的非 Gaussian 部分至多保留 \(1/k\)，Yukawa 期望至多保留 \(1/\sqrt k\)。固定占据窗口内的实际源 singlet 例子给出正、负两种广延能量误差；输出仍非完整目标 singlet。见 [全部二十八式复核](../work/tensor-color-amplification-review.md)。这些结果约束指定放大方法，没有排除相关放大、实际热态中的补偿或题面极限。
+
+[实际 Gibbs 相关放大](../work/correlated-color-amplification.md)进一步证明：存在与秩无关的 \(c_b,m_0,\beta_0>0\)，使所有 \(n\ge2\)、\(0<m\le m_0\)、\(\beta\ge\beta_0\) 的完整物理 Gibbs 态满足
+
+\[
+-\langle F_n\rangle_\rho\ge\frac{c_b}{2}n^2.
+\]
+
+证明结合纯玻色谱下界、实际 singlet 低能试探态与精确相对熵恒等式；近 Gibbs 态另支付 \(D(\sigma\Vert\rho)/\beta\)，有限占据版本在每个固定 \((m,\beta)\) 上对秩一致。任意联合态若具有精确物理源边际，就必然支撑于各副本 singlet 子空间的张量积，故跨副本相关性本身不能恢复混合 Yukawa 单项。对使用固定独立中心 Gaussian 辅助态及不变费米真空的 Pauli 倍增，Yukawa 差至少为 \(7c_bn^2/4\)。
+
+同一记录也构造了一个严格改善四次能的实际 Gibbs 边际耦合。令 \(d=n^2-1\)、\(C_{\rm rad}=\sum_I\operatorname{Tr}A_I^2/(9d)\)、\(\eta_n=\tfrac12\|\sqrt\rho(C_{\rm rad}-\langle C_{\rm rad}\rangle)\sqrt\rho\|_1>0\)。保持同一纯辅助态后，相关倍增的完整能量相对独立乘积降低 \(36d^2\eta_n^2\)，熵损失至多为 \(\log(8/3)\)。见 [二十四式及相对熵扩展复核](../work/correlated-color-amplification-review.md)。\(\eta_n\) 的秩规模仍未知，故没有得到完整能量误差的符号；这些输出也仍需恢复目标 \(SU(2n)\) singlet 约束。
 
 [实际 Gibbs 态秩比较](../work/interacting-rank-control.md)还证明：在固定正质量和紧温度区间上，\(\langle r^4\rangle=O(N^2)\)、\(\langle Q_N^2\rangle=O(N^4)\)；删去 \(k\) 个颜色后的角块能量增加与边界熵均为 \(O(kN)\)。精确 Haar 平均控制角块四次势，Gauss 约束的纠缠结构给出
 
@@ -681,7 +700,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 完整序列的唯一性仍需独立解决。[径向核心定理](../work/radial-core-reduction.md)允许在每个固定质量下，直接比较一个实际空间球中的不同秩 singlet Gibbs 变分值，完整系统的压力、态和能量误差均已指数控制。另一条 [有限截断定理](../work/planar-variational-route.md#planar-consequence)则把任务放在 \(Q_N\le KN^2\) 的有限空间内，要求秩上、下包络差随 \(K\) 趋零。两种截断本身都不保证秩极限。[分块路线](../work/planar-existence.md)检查直接次可加论证的障碍；精确嵌入克服了所选低能试探态的 singlet 构造与界面控制问题，但尚不比较任意块的完整热迹。[谱计数路线](../work/spectral-route.md)将目标改写为累计态数估计，并明确其充分条件。
 
-物理恢复已在前述硬截断 \(q=o(n^{3/5})\) 范围内闭合，并已通过矩控制推广到删除 \(k=o(n^{1/4})\) 色的实际 Gibbs 角块，无需电荷条件化。全局颜色维数比较已把压力唯一性归结到保留全部相对熵和重叠熵余量的等价判据；电荷标签和五项熵余量归一化后统一为 \(O(1/n)\)，下一步需控制剩余载体熵、重叠相关与相互作用的联合符号；反复使用当前局部恢复尚无可求和的误差控制。更一般的秩比例仍需统一控制带电载体的支撑、导数与相互作用。其几何基础为：[分块子群态](../work/block-charge-recovery.md)控制了完整 Hamiltonian 与熵，但未满足完整 Gauss 约束；[固定 spectator 坐标](../work/fixed-spectator-tube.md)保证全局唯一性与正确 singlet 测度，新的 [管宽改进](../work/fixed-spectator-reach.md)已消除此前的直接尺度冲突。[体积代价估计](../work/spectator-volume-control.md)证明，基体积行列式的半密度代价至多为 \(5\operatorname{Tr}G^{-1}\)，法向 Jacobian 的垂直半密度代价至多为 \(72\mathcal R(D)\)，其中 \(\mathcal R(D)=2\operatorname{Tr}_{\mathbb C}G^{-1}+\operatorname{Tr}_{\mathfrak{su}(q)}\Gamma_B^{-1}\)。两项均为 \(O(n^2/\Lambda^2)\)，与 spectator 四次势兼容；见 [独立复核](../work/spectator-volume-control-review.md)。
+物理恢复已在前述硬截断 \(q=o(n^{3/5})\) 范围内闭合，并已通过矩控制推广到删除 \(k=o(n^{1/4})\) 色的实际 Gibbs 角块，无需电荷条件化。全局颜色维数比较已把压力唯一性归结到保留全部相对熵和重叠熵余量的等价判据；电荷标签和五项熵余量归一化后统一为 \(O(1/n)\)，实际带权电荷尾也已控制，下一步需控制留下的载体熵、重叠相关与相互作用的联合符号。[恢复链预算](../work/recovery-chain-cost.md)证明，当前估计中的正误差预算即使优化全部中间整数秩、几何参数和保留自由熵下界的截断，也不能在固定秩比上趋零。其未特化预算至少为 \(c(q/n)^{1/7}\)；若每步预算均至多为 \(\varepsilon\)，固定倍增的总预算至少为 \(c'\varepsilon^{-6}\)。见 [十七式复核](../work/recovery-chain-cost-review.md)。这是现有上界预算的限制，不是实际压力损失下界；保留先前舍去的有利动能系数或证明新的相互作用抵消仍可能改进比较。更一般的秩比例仍需统一控制带电载体的支撑、导数与相互作用。其几何基础为：[分块子群态](../work/block-charge-recovery.md)控制了完整 Hamiltonian 与熵，但未满足完整 Gauss 约束；[固定 spectator 坐标](../work/fixed-spectator-tube.md)保证全局唯一性与正确 singlet 测度，新的 [管宽改进](../work/fixed-spectator-reach.md)已消除此前的直接尺度冲突。[体积代价估计](../work/spectator-volume-control.md)证明，基体积行列式的半密度代价至多为 \(5\operatorname{Tr}G^{-1}\)，法向 Jacobian 的垂直半密度代价至多为 \(72\mathcal R(D)\)，其中 \(\mathcal R(D)=2\operatorname{Tr}_{\mathbb C}G^{-1}+\operatorname{Tr}_{\mathfrak{su}(q)}\Gamma_B^{-1}\)。两项均为 \(O(n^2/\Lambda^2)\)，与 spectator 四次势兼容；见 [独立复核](../work/spectator-volume-control-review.md)。
 
 [水平 Jacobian 估计](../work/spectator-horizontal-jacobian.md)还证明 \(|\nabla^h\log J|^2\le2304M\mathcal R(D)\)，其动能比较为 \(q_h^J\le8q_h^0+2304\int\mathcal R(D)|u|^2\)。这里 \(q_h^0\) 保留完整裸联络；因子八不是已受控的小损失。更一般地，在 \(\|S_Y\|\le\kappa\le1/2\) 的支撑上，可取裸动能系数 \((1+\delta)/(1-\kappa)^2\)，对应标量系数 \(288(1+\delta^{-1})/(1-\kappa)^2\)。其证明保留移动块坐标中的法向漂移；见 [复核](../work/spectator-horizontal-jacobian-review.md)与[有限几何检查](../work/check-spectator-horizontal.py)。前述介观构造已给出使裸动能系数趋一、同时使这些标量代价次平面的兼容参数选择；一般秩比例下尚缺这样的共同状态控制。
 
