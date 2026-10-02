@@ -545,6 +545,10 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 对原始 harmonic 带电载体，[原生能量推导](../work/native-screen-energy.md#harmonic-charged-reduction)把 flavor 平均后的问题化为加权多项式梯度与其 Gram 的算符比较；在 \(C_\lambda\le32nq^2\) 上，尚缺 \(\mathsf D\le Cn^2q\,a^{-2}\mathsf G\)，见 [完整复核](../work/native-screen-energy-review.md)。多项式插入会破坏上述真空证明使用的对数凹性；带电算符 Gram 的导数也不能用标量归一化的均值消去公式替代。
 
+[原生径向吸收](../work/native-radial-absorption.md)把同次数 harmonic 载体的径向多项式梯度吸收到完整动能中，在硬截断范围上留下完整球面角向梯度问题。另一次精确径向分部积分给出 \(p\mathbb ET=N\)、\(\mathbb EU=p\,\operatorname{Var}(T)\)，从而对任意复 Hilbert–Schmidt 等距标架证明完整相对算符界 \(\mathsf K\le81nq^2a^{-2}\mathsf G\)；见 [全部十五式复核](../work/native-radial-absorption-review.md)。该界保留 flavor 平均、外部相关性和精确 Gram 归一化，但比目标仍多一个 \(q\)，且没有自动推广到不同次数间存在 Gram 交叉项的直和。
+
+[原生混合载体](../work/native-mixed-screen.md)则在实际 \(A=0\) 的颜色分离法向标架上闭合带电竖直估计。此处输出矩阵球权重精确等于完整 \(n\times8q\) 参考矩阵球权重。混合 trace-free 系数载体有标量 Gram，且加权多项式梯度满足 \(\mathsf D\le8C_\lambda a^{-2}\mathsf G\)，归一化竖直动能至多为 \(a^{-2}(11nq+5C_\lambda/n)\)。见 [完整复核](../work/native-mixed-screen-review.md)。短证明使用一个最高权系数的模与梯度恒等式及联合酉不变性；独立的 Haar 块范数和导数分支计算进一步改善电荷常数。该结论保留原始混合 boson 与 fermion 耦合，但仅在固定标量角块成立，未控制正测度邻域、移动 Gram 或完整物理态。
+
 [完整 flavor 平均检验](../work/flavor-native-charge-cost.md)把整个输入颜色行空间装入两个输出列，因而在每个 \(U(8q)\) 旋转下保留相位动量下界。共同平均 Gram 的逆平方根也不消去这个下界；见 [复核](../work/flavor-native-charge-cost-review.md)。对不限标签的任意等距标架，统一电荷项一般需要从 \(C_\lambda/n\) 放宽到至少 \(C_\lambda/q\) 的量级。在实际 Casimir 截断内，所构造序列的下界仅达到 \(nq/a^2\) 量级，而两个完整候选上界均与该真空量级相差至多常数，因此它不否定上述待证平均梯度估计。此坐标标架仍未实现为实际 Sylvester 法向空间。
 
 [原生 Ward 恒等式](../work/native-screen-ward.md)在保留完整 flavor 平均、fermion 和算符 Gram 后，精确给出共同颜色协变性及归一化导数。对固定参考坐标中的实权重映射 \(\mathsf B\)，写 \(\mathsf G=\mathsf B^*\mathsf B=\mathsf H^2\)、\(\mathsf J=\mathsf B\mathsf H^{-1}\)，则诱导联络为 \(\alpha=\frac12[\mathsf H^{-1},d\mathsf H]\)，导数还含一个非负的正交余项；见 [完整复核](../work/native-screen-ward-review.md)。颜色 Ward 方程既不控制这些 Gram 项，也不覆盖全部多项式梯度方向。[共同协变反例](../work/covariant-native-obstruction.md)把一般未旋转标架反例延拓为真正的角块 singlet 配对，证明仅有协变性仍不足以推出对秩和所有支撑半径统一的动能比较；见 [复核](../work/covariant-native-review.md)。它未实现实际 Sylvester 标架，未加入右 flavor 平均，也未给出秩一致的输入动能或 Gibbs 权重，因而不排除实际相关态上的更强估计。
