@@ -492,7 +492,7 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 | 题面要求 | 当前可核对证据 | 判定 |
 | --- | --- | --- |
 | 存在 \(t_0>0\)，且每个 \(0<t<t_0\) 都有相应 \(m_0(t)>0\) | 已建立谷区等价所需的低温、小固定质量区间，尚未在该区间证明题面要求的完整极限 | 未完成 |
-| 所有指定固定正质量下，\(E_m(t)=\lim_{N\to\infty}E_{N,m}(t)\) 完整序列存在且有限 | 一致界、压力子序列紧性、实际 Gibbs 降秩与径向核心等价；分块子群恢复与完整 singlet 几何等距映射；已控制法向标架、标量测度代价及分开的载体导数和静态矩 | 证据不足；自适应导数、管内支撑和完整 Gauss 能量恢复尚无受控结合，秩唯一性仍缺失 |
+| 所有指定固定正质量下，\(E_m(t)=\lim_{N\to\infty}E_{N,m}(t)\) 完整序列存在且有限 | 一致界、压力子序列紧性、实际 Gibbs 降秩与径向核心等价；分块子群恢复与完整 singlet 几何等距映射；法向标架、标量测度代价及同一个紧支撑真空的垂直和角块导数界 | 证据不足；任意带电载体的支撑、导数和完整 Gauss 能量恢复尚无受控结合，秩唯一性仍缺失 |
 | \(e(t)=\lim_{m\downarrow0}E_m(t)\) 存在且有限 | 两块有界内部 singlet 比较已闭合但付出 \(O(MN^2)\) 代价；有界横向柱域上界与全方向补集正压力均已证明；全系统能量上界仍为 \(O_t(\log(1/m))\) | 未完成；无内部幅度截断时的带电表示和与全局质量一致上界仍未受控 |
 | \(e(t)/t^{14/5}\) 的极限等于指定精确系数 | 重力系数核对、条件压力路线、\(u^{3/4}\) 熵下界及 \(\beta^{-3}\) 压力下界 | 未完成；没有目标幂次、精确系数及匹配上界 |
 | 若命题不成立，给出针对全部处方与假设的严格否定 | 已检查的若干可能反例均不能适用于规定次序 | 未获得严格否定 |
@@ -537,7 +537,9 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 [原生权重反例](../work/native-normal-frame-obstruction.md)还排除了一种仅依赖 Hilbert–Schmidt 等距性的推广：存在一个坐标标架把两个行列式载体的活跃模式集中到输出的两个矩阵行，使直接乘以输出矩阵球权重后的动能超出 \(a^{-2}(nq+C_\lambda/q)\) 任意固定倍数，即使标签满足 \(C_\lambda<32nq^2\)。精确 Gram 归一化不修复该失效，因为所需上界等价于未归一化能量与 Gram 的算符比较；见 [复核](../work/native-normal-frame-obstruction-review.md)。此例没有实现为实际 Sylvester 法向标架，且只针对固定未旋转载体；flavor 平均后的原生 Gram 通道及实际矩形结构仍未被排除。
 
-[原生紧支撑真空](../work/native-screen-energy.md)现直接在任意复 Hilbert–Schmidt 等距像上取矩阵球行列式权重。负对数行列式的凸 Hessian、径向恒等式与分部积分给出真实 \(8nq\) 复维跨块法向纤维上的垂直动能：当 \(9q\le n\) 时，\(T_{\rm cross}\le17nq/a^2\)；加入 spectator 和相对标量坐标后，完整法向真空仍为 \(Cnq/a^2\)，支撑半径为 \(a\)。这不依赖标架保持参考矩阵球。对原始 harmonic 带电载体，同一推导把 flavor 平均后的问题精确化为加权多项式梯度与其 Gram 的算符比较；在 \(C_\lambda\le32nq^2\) 上，尚缺 \(\mathsf D\le Cn^2q\,a^{-2}\mathsf G\)。见 [完整复核](../work/native-screen-energy-review.md)。这里只证明固定基点的真空垂直动能，没有控制移动权重、归一化和基点导数。
+[原生紧支撑真空](../work/native-screen-energy.md)直接在实际复法向空间上取矩阵球行列式权重，不依赖标架保持参考矩阵球。新的[环境逆矩估计](../work/native-screen-inverse-moment.md)利用偶对数凹密度的 Prékopa 边缘定理，恢复子空间分部积分缺少的环境梯度，证明 \(\mathbb E\operatorname{Tr}(R^2-R)\le13n^2/(81q)\)。由此，[同一真空的角块导数](../work/native-screen-corner-derivative.md)在 \(9q\le n\)、跨块谱隙 \(G\ge c\) 上同时满足 \(T_{\rm cross}\le13nq/a^2\) 与物理协变角块导数代价至多 \(234nq/c\)，完整包括标量 Gram 的导数；见 [逆矩复核](../work/native-screen-inverse-moment-review.md)和[导数复核](../work/native-screen-corner-derivative-review.md)。真空为实函数，因而与任意输入张量相乘时裸联络动能的交叉项精确为零，输入系数保持一。加入固定 spectator 和相对标量因子后，完整法向真空仍有支撑半径 \(a\)、垂直代价 \(Cnq/a^2\) 及相同角块导数界；这尚未计入管度量、轨道和完整相互作用。
+
+对原始 harmonic 带电载体，[原生能量推导](../work/native-screen-energy.md#harmonic-charged-reduction)把 flavor 平均后的问题化为加权多项式梯度与其 Gram 的算符比较；在 \(C_\lambda\le32nq^2\) 上，尚缺 \(\mathsf D\le Cn^2q\,a^{-2}\mathsf G\)，见 [完整复核](../work/native-screen-energy-review.md)。多项式插入会破坏上述真空证明使用的对数凹性；带电算符 Gram 的导数也不能用标量归一化的均值消去公式替代。
 
 [完整 flavor 平均检验](../work/flavor-native-charge-cost.md)把整个输入颜色行空间装入两个输出列，因而在每个 \(U(8q)\) 旋转下保留相位动量下界。共同平均 Gram 的逆平方根也不消去这个下界；见 [复核](../work/flavor-native-charge-cost-review.md)。对不限标签的任意等距标架，统一电荷项一般需要从 \(C_\lambda/n\) 放宽到至少 \(C_\lambda/q\) 的量级。在实际 Casimir 截断内，所构造序列的下界仅达到 \(nq/a^2\) 量级，而两个完整候选上界均与该真空量级相差至多常数，因此它不否定上述待证平均梯度估计。此坐标标架仍未实现为实际 Sylvester 法向空间。
 
