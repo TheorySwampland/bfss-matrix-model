@@ -147,6 +147,20 @@ Z_{N,m}(\beta)
 
 [有序谱隙惯性逆](../work/ordered-gap-inertia-inverse.md)则无需内部幅度上界：若两个块在一个空间方向的谱区间有序分离至少 \(r\)，令 \(D_IZ=A_IZ-ZB_I\)、\(G=\sum_ID_I^2\)，则 \(\|(G+z)^{-1}\|_{\rm cb}\le(r^2+\operatorname{Re}z)^{-1}\)、\(\|G^{-\alpha}\|_{\rm cb}\le r^{-2\alpha}\) 及 \(\|e^{-tG}\|_{\rm cb}\le e^{-tr^2}\)。这里 \(\operatorname{Re}z\ge0\)、\(\alpha,t\ge0\)；这些是矩形算符范数及全部矩阵放大上的尖锐界。反对易恒等式还直接给出完整快 fermion Dirac 谱隙 \(|\sum_I\Gamma^I\otimes D_I|\ge r\)，无须内部交换子上界，见 [独立复核](../work/ordered-gap-inertia-inverse-review.md)。惯性逆和 Dirac 谱隙本身仍不控制混合法向投影、移动度量或宽内部块的热迹。
 
+[有序斜切片动能](../work/ordered-oblique-block-kinetic.md)现给出这个宽块区域的精确坐标：取 \(Y_1=0\)，由 \(X_1\) 的唯一有序谱投影选块，无须限制其余内部或横向幅度。记 \(L_IK=[K,B_I]\)、\(A=L_1^*L_1\)、\(D=(L_2,\ldots,L_9)\)、\((C_YK)_j=[K,Y_j]\)。切片密度为 \(\mathfrak p(B_1)^2\)，其中 \(\mathfrak p\) 是全部跨块谱差的乘积，且对完整块坐标 Laplacian 调和。乘以 \(\mathfrak p\) 消去密度后，真实动能形式精确成为
+
+\[
+\frac1{2N}\int\!\left[
+\|P_Bf\|^2+\|P_Yf\|^2+
+\left\|A^{-1/2}
+(\boldsymbol\ell f-C_Y^*P_Bf-D^*P_Yf)\right\|^2
+\right]\,dB\,dY.
+\]
+
+该恒等式保留任意外部表示、全部费米子及原正质量势，适用于任意不变开集的 Dirichlet 闭形式。对交换背景的系数冻结模型，完成角动量平方后，所有根的八个复横向频率仍为完整根长，故快 boson 与 fermion 零点能精确抵消。真实移动算符还含 \(C_Y^*P_B\)；湮灭算符恒等式将其交叉项化为明确的二次标量散度。见 [二十九式复核](../work/ordered-oblique-block-kinetic-review.md)。该散度、非交换二次曲率和完整非线性项的一致估计尚未完成，冻结抵消不能直接作为宽块热迹比较。
+
+[交换背景法向投影](../work/commuting-normal-schatten-four.md)另证明，对各自两两交换的两个内部九元组，精确 Hilbert–Schmidt 法向投影 \(P=1-D(D^*D)^{-1}D^*\)（此处 \(D\) 是全部九个跨块差分算子的列）满足 \(\|P\|_{\ell^2(S_4)}\le28+18\sqrt2\)，行、列 Schatten 四范数上的范数均小于 \(79\)。常数独立于秩、幅度、谱宽和最小正间隙，并保留有限 Schatten 放大。有限矩阵符号乘子恒等式与球面平均给出完整证明，相应横向四次矩无秩损失，见 [十八式复核](../work/commuting-normal-schatten-four-review.md)。这不是算符范数端点界，也未推广到非交换背景或背景导数。
+
 原固定阈值谷区还有**无算符范数截断的对秩一致交换矩阵逼近**。对总归一化 Hilbert–Schmidt 范数为一的九矩阵组 \(Y\)，记有序交换子总范数为 \(\varepsilon\)，则存在同迹、范数不增的两两交换组 \(C\)，满足 \(\|Y-C\|_2\le64\varepsilon^{1/13122}\)。证明对 \(T=(\sum_IY_I^2)^{1/2}\) 作随机谱分箱，保留全部高幅度尾部，再按各箱实际权重拼合有限深度的交换逼近。故在谷区半径 \(L=R/\sqrt N\ge1\) 处，距离至交换单位球至多为 \(h_L=\min\{1,65L^{-1/8748}\}\)，并有至多 \((27/h_L)^{N^2+9N}\) 个半径 \(2h_L\) 球的完整覆盖。见 [构造证明](../work/valley-commuting-approximation.md)和[覆盖定理](../work/valley-commuting-cover.md)。原坐标中的逼近误差仍可随半径增长。
 
 在此基础上，[完整量子定位](../work/valley-quantum-localization.md)已构造覆盖全部谷区的平滑 gauge 不变 IMS 分解，动能误差由与秩、质量无关的常数控制。按 gauge 轨道计数后，每个径向层只需 \((5/h)^{9N}\) 个标签；保留半份质量势即可求和全部层，标签因子至多为 \(\exp[O_\beta(N(1+\log_+(1/m)))]\)。若 \(\mathcal T_N\) 为明确定义的局部轨道管 singlet Dirichlet 热迹的上确界，则谷区去质量后的秩上压力包络严格等于核心区域和 \(\mathcal T_N\) 两者包络的最大值，且核心已有质量一致上界。见 [独立复核](../work/valley-ims-review.md)。这一步保留全部原相互作用；未证明管内热迹的质量一致上界。
