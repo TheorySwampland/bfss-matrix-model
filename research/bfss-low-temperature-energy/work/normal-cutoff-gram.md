@@ -6,6 +6,8 @@ The complete [entry](../ENTRY.md) was read. The normal frame and static dilation
 
 The complete equations (1)–(19) passed the [independent review](normal-cutoff-gram-review.md).
 
+The later [compact screen source](compact-screen-source.md) constructs such a charged source in the reference coordinate space, with a Casimir-linear kinetic bound. Its transport still incurs the scale loss identified below, so that construction does not close the physical application of this theorem.
+
 ## Haar estimate
 
 Equip complex rectangular matrices with the Hilbert–Schmidt norm. Let \(T:M_{n,r}(\mathbb C)\to M_{n,s}(\mathbb C)\) be complex linear, with Hilbert-space operator norm at most \(t>0\). For fixed \(Y\) with \(\|Y\|_{\rm op}\le b\), Haar measure on \(U(r)\) satisfies
