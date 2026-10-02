@@ -192,6 +192,16 @@ E_{\rm B}\ge8\operatorname{Tr}\sqrt S
 
 完整 boson、fermion 谱隙仍至少为 \(r\)，且保留任意有限电荷后的冻结热迹同样至多为 \(\dim\mathcal A\,\coth(\beta r/2)^{16pq}\)。对实际矩形块差分，横向差分对易等价于两块各自的横向矩阵对易；因此在 \(Y_1=0\) 上有符号曲率配对精确为零，\(K_0\) 就是实际冻结二次 Hessian。内部 \([B_1,B_j]\) 仍可任意。见 [二十八式独立复核](../work/noncentral-commuting-curl-heat-review.md)。这一精确对易背景集合未必是开域；实际块导数、cross Yukawa 混合和完整热迹仍需另行控制。
 
+[一般有序谱隙曲率缺陷](../work/ordered-curl-curvature-defect.md)对任意 \(e=D_1\ge rI\) 和任意非交换横向差分证明
+
+\[
+E_B+\epsilon_f\ge-\Delta_{\rm curl},\qquad
+\Delta_{\rm curl}=\operatorname{Tr}\sqrt{e^{-1}\sum_{I<J}[D_I,D_J]^*[D_I,D_J]e^{-1}}
+\le\frac1r\sqrt{\frac{2pq\max(p,q)}N}\sqrt{V_{\rm int}}.
+\]
+
+证明先在全部九个平坦 cross 坐标上建立精确超荷平方，再以 curl 矩阵的迹范数三角不等式比较八坐标的实际倾斜振子。完整有限电荷冻结热迹至多为 \(\dim\mathcal A\,e^{\beta\Delta_{\rm curl}}\coth(\beta r/2)^{16pq}\)。Young 不等式可用 \(\delta V_{\rm int}\) 换取 \(pq\max(p,q)/(2N\delta r^2)\) 的标量代价，但不能将这一四次势损失替换成完整子块 Hamiltonian 损失。见 [三十二式独立复核](../work/ordered-curl-curvature-defect-review.md)。该背景曲率缺陷与实际势中依赖 \(Y\) 的有符号曲率配对不同；移动块导数、混合 Yukawa 项和完整 Hessian 仍未进入这个冻结热界。
+
 [交换背景法向投影](../work/commuting-normal-schatten-four.md)另证明，对各自两两交换的两个内部九元组，精确 Hilbert–Schmidt 法向投影 \(P=1-D(D^*D)^{-1}D^*\)（此处 \(D\) 是全部九个跨块差分算子的列）满足 \(\|P\|_{\ell^2(S_4)}\le28+18\sqrt2\)，行、列 Schatten 四范数上的范数均小于 \(79\)。常数独立于秩、幅度、谱宽和最小正间隙，并保留有限 Schatten 放大。有限矩阵符号乘子恒等式与球面平均给出完整证明，相应横向四次矩无秩损失，见 [十八式复核](../work/commuting-normal-schatten-four-review.md)。这不是算符范数端点界，也未推广到非交换背景或背景导数。
 
 原固定阈值谷区还有**无算符范数截断的对秩一致交换矩阵逼近**。对总归一化 Hilbert–Schmidt 范数为一的九矩阵组 \(Y\)，记有序交换子总范数为 \(\varepsilon\)，则存在同迹、范数不增的两两交换组 \(C\)，满足 \(\|Y-C\|_2\le64\varepsilon^{1/13122}\)。证明对 \(T=(\sum_IY_I^2)^{1/2}\) 作随机谱分箱，保留全部高幅度尾部，再按各箱实际权重拼合有限深度的交换逼近。故在谷区半径 \(L=R/\sqrt N\ge1\) 处，距离至交换单位球至多为 \(h_L=\min\{1,65L^{-1/8748}\}\)，并有至多 \((27/h_L)^{N^2+9N}\) 个半径 \(2h_L\) 球的完整覆盖。见 [构造证明](../work/valley-commuting-approximation.md)和[覆盖定理](../work/valley-commuting-cover.md)。原坐标中的逼近误差仍可随半径增长。
