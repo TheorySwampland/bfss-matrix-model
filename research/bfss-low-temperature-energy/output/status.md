@@ -513,7 +513,19 @@ B_{N,n}=\frac{\sum_\lambda p_\lambda a_\lambda+\chi_A}{n^2-1}
 
 证明结合纯玻色谱下界、实际 singlet 低能试探态与精确相对熵恒等式；近 Gibbs 态另支付 \(D(\sigma\Vert\rho)/\beta\)，有限占据版本在每个固定 \((m,\beta)\) 上对秩一致。任意联合态若具有精确物理源边际，就必然支撑于各副本 singlet 子空间的张量积，故跨副本相关性本身不能恢复混合 Yukawa 单项。对使用固定独立中心 Gaussian 辅助态及不变费米真空的 Pauli 倍增，Yukawa 差至少为 \(7c_bn^2/4\)。
 
-同一记录也构造了一个严格改善四次能的实际 Gibbs 边际耦合。令 \(d=n^2-1\)、\(C_{\rm rad}=\sum_I\operatorname{Tr}A_I^2/(9d)\)、\(\eta_n=\tfrac12\|\sqrt\rho(C_{\rm rad}-\langle C_{\rm rad}\rangle)\sqrt\rho\|_1>0\)。保持同一纯辅助态后，相关倍增的完整能量相对独立乘积降低 \(36d^2\eta_n^2\)，熵损失至多为 \(\log(8/3)\)。见 [二十四式及相对熵扩展复核](../work/correlated-color-amplification-review.md)。\(\eta_n\) 的秩规模仍未知，故没有得到完整能量误差的符号；这些输出也仍需恢复目标 \(SU(2n)\) singlet 约束。
+同一记录也构造了严格改善四次能的实际 Gibbs 边际耦合。令 \(d=n^2-1\)、\(C_{\rm rad}=\sum_I\operatorname{Tr}A_I^2/(9d)\)、\(\eta_n=\tfrac12\|\sqrt\rho(C_{\rm rad}-\langle C_{\rm rad}\rangle)\sqrt\rho\|_1>0\)。保持同一纯辅助态后，相关倍增的完整能量相对独立乘积降低 \(36d^2\eta_n^2\)，熵损失至多为 \(\log(8/3)\)。进一步把径向与全部四十四个无迹空间协方差通道共同条件中心化，得到保持每个精确边际的量子耦合；其能量收益为 \(\|\sqrt{\rho^{\otimes k^2}}U\sqrt{\rho^{\otimes k^2}}\|_1/(2k^2)>0\)，熵损失至多 \(\log2\)。有限占据实际 Gibbs 态的夹心易感性给出明确收益下界，但尚未证明这些收益达到 \(n^2\) 级。
+
+完整能量差现可在另一个明确区域确定符号。对任意 \(k,n\ge2\)，设所有源边际为未截断的实际 \(\rho_{n,m,\beta}\)，辅助态为独立纯实中心各向同性 Gaussian 及不变费米真空。实际 Gibbs 伸缩维里恒等式、纯玻色谱下界和交叉四次项非负性共同给出
+
+\[
+\langle H_{kn,m}\rangle_\Sigma-k^2\langle H_{n,m}\rangle_\rho
+\ge\frac{c_b}{64}(kn)^2,
+\qquad
+S(\Sigma)-\beta\langle H_{kn,m}\rangle_\Sigma
+\le k^2\log Z_{n,m}(\beta)-\frac{\beta c_b}{64}(kn)^2.
+\]
+
+这里 \(0<m\le e^{-1}\)、\(96m^{2/5}\log(1/m)\le c_b/64\)，且 \(\beta\ge\max\{2,64P_m/c_b\}\)；\(P_m\) 是原文明确的固定质量振子压力上界。结论对放大倍数、张量颜色基、任意源相关性和正辅助方差一致，温度阈值依赖质量。Pauli 倍增还有较宽参数区间上的 \(c_bn^2/2\) 缺口。见 [三十五式及相对熵扩展复核](../work/correlated-color-amplification-review.md)。因此上述相关改善在该区域不能弥补指定构造的完整亏损；结论限于目标 singlet 恢复之前的环境输出，不约束后续恢复、其他放大映射或题面的逐次极限，也未对有限占据 Gibbs 态使用未截断维里恒等式。
 
 [实际 Gibbs 态秩比较](../work/interacting-rank-control.md)还证明：在固定正质量和紧温度区间上，\(\langle r^4\rangle=O(N^2)\)、\(\langle Q_N^2\rangle=O(N^4)\)；删去 \(k\) 个颜色后的角块能量增加与边界熵均为 \(O(kN)\)。精确 Haar 平均控制角块四次势，Gauss 约束的纠缠结构给出
 

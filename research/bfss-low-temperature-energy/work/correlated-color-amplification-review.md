@@ -1,8 +1,8 @@
 # Correlated color amplification review
 
-All twenty-four numbered equations and the unnumbered relative-entropy extension in [Correlated color amplification](correlated-color-amplification.md) pass this independent audit. The complete [entry](../ENTRY.md), [problem](../input/problem.md), source, and preceding [tensor product calculation](tensor-color-amplification.md) and [review](tensor-color-amplification-review.md) were read. The imported scalar heat estimate, regulated vacuum bound, and finite-occupation pressure estimate were checked in their original notes. Separate independent checks also verified the local-support argument, the untruncated leakage estimate, and the extensive Gibbs Yukawa bound.
+All thirty-five numbered equations and the unnumbered relative-entropy extension in [Correlated color amplification](correlated-color-amplification.md) pass this independent audit. The complete [entry](../ENTRY.md), [problem](../input/problem.md), revised source, and preceding [tensor product calculation](tensor-color-amplification.md) and [review](tensor-color-amplification-review.md) were read. The imported scalar heat estimate, regulated vacuum bound, finite-occupation pressure estimate, and fixed-mass pressure secant were checked in their original notes. Separate independent checks also verified the local-support argument, the untruncated leakage estimate, the extensive Gibbs Yukawa bound, and the dilation justification for the actual Gibbs virial identity.
 
-The new thermal conclusion is a negative Yukawa expectation bounded away from zero at order \(n^2\), uniformly in a fixed low-temperature, small-positive-mass region. The amplification conclusion is restricted to the specified tensor dilation with physical source marginals. Its correlated construction strictly lowers the quartic energy with bounded entropy loss, but the size of that improvement and the target singlet recovery remain unresolved.
+The thermal conclusion is a negative Yukawa expectation bounded away from zero at order \(n^2\), uniformly in a fixed low-temperature, small-positive-mass region. More strongly, the specified tensor dilation has a positive complete energy and free-entropy deficit of order \((kn)^2\) for every coupling of the exact physical Gibbs marginals in the stated fixed-mass low-temperature region. An explicit quantum coupling strictly improves the source product, with entropy cost at most \(\log2\), while remaining subject to that deficit. The target singlet recovery, other amplification maps, and the prescribed thermal limits remain outside the result.
 
 ## Thermal bound
 
@@ -188,7 +188,7 @@ This proves (22). The strict positivity of \(\eta\) and of the coefficient sum m
 
 The finite-occupation variant remains inside the product of source occupation windows, even after taking the correlated mixture. The previously proved oscillator intertwining then gives the exact target window. The source correctly conditions strictness on a nonscalar compressed radial observable and does not infer it for a trivial cutoff.
 
-## Fluctuation and scope
+## Fluctuation estimate
 
 The decomposition in source (24) follows from \(\operatorname{tr}Q=0\):
 
@@ -200,6 +200,191 @@ W(R^\mu,R^\nu)
 
 For any coupling with the same marginals, the scalar covariance has magnitude at most \(\operatorname{Var}_\rho(C_{\rm rad})\). Applying Cauchy–Schwarz to the vector of spatial matrix entries bounds the second expectation by \(\langle\operatorname{tr}Q^2\rangle_\rho\). Because every \(L_{\mu\nu}\ge0\), summing proves (24). This comparison keeps the same independent auxiliary state, as stated in the final source.
 
-The coefficient sum is \(O_k(n^4)\). Accordingly, the proposed \(o(n^{-2})\) concentration condition would imply an \(o(n^2)\) quartic correction, but no such condition is proved. Strict positivity of \(\eta\) at every finite rank also supplies no uniform lower bound on its size. The entropy estimate does not by itself turn the energy improvement into a favorable free-energy or target singlet comparison.
+The coefficient sum is \(O_k(n^4)\). Accordingly, the proposed \(o(n^{-2})\) concentration condition would imply an \(o(n^2)\) quartic correction, but no such condition is proved. Strict positivity of \(\eta\) at every finite rank also supplies no uniform lower bound on its size. The subsequent quantum construction controls its own entropy cost more sharply, and the complete comparison uses positivity and the Gibbs virial identity instead of assuming concentration.
 
-The source therefore correctly leaves open compensation of the full amplification error, target \(SU(kn)\) singlet recovery, all full-sequence thermal limits, and the requested low-temperature coefficient. None of the proved estimates changes the prescribed model or the order of limits.
+## Quantum coupling
+
+There are \(9\cdot10/2-1=44\) real symmetric tracefree spatial channels. Each factor in every edge of source (25) is centered in \(\rho\). In a partial trace that keeps any one site, at least one centered factor is traced out. Thus every one-site marginal of \(D_0\) is zero, as asserted.
+
+Each term of \(U\) involves two different source copies. Under the product state \(\sigma\), its squared expectation is therefore controlled by a product of local fourth-radius moments. Consequently \(U\sqrt\sigma\) is Hilbert–Schmidt, and \(\sqrt\sigma U\sqrt\sigma\) is a self-adjoint trace-class operator. This proves that the construction uses the actual untruncated Gibbs state without introducing a finite-dimensional proxy.
+
+For a bounded \(A\), the map \(\mathcal E_\mu\) in source (26) is a unital completely positive conditional expectation. Since the reference is a product state,
+
+\[
+\mathcal E_\mu^2=\mathcal E_\mu,\qquad
+\mathcal E_\mu\mathcal E_\nu(A)
+=\operatorname{Tr}(\sigma A)I\quad(\mu\ne\nu).
+\]
+
+These identities cancel all terms in \(\mathcal E_\mu(B)\). The numerator defining \(B\) has norm at most \(1+l+(l-1)=2l\), so \(\|B\|\le1\). Partial tracing the sandwiched state gives
+
+\[
+\operatorname{Tr}_{\widehat\mu}\Omega_t
+=\sqrt\rho\,[I-t\mathcal E_\mu(B)]\sqrt\rho
+=\rho.
+\]
+
+Thus positivity, normalization, and every exact source marginal in (26) hold. In particular, the fixed source energies and all source entropies retain their intended meaning.
+
+The one-site and constant corrections in \(B\) pair to zero with \(D_0\), by its zero partial traces. Hence
+
+\[
+\operatorname{Tr}(BD_0)=\frac{\|D_0\|_1}{2l}.
+\]
+
+The centered \(U\) differs from the full cross quartic only by fixed one-site expectations and a constant. This proves the exact energy decrease in source (27).
+
+Strictness also holds for the untruncated state. The coefficient sum is positive and \(c>0\), so at zero source coordinates \(U=72c^2\sum_{\mu<\nu}L_{\mu\nu}>0\). Thus the centered polynomial multiplication operator is not zero, including on the physical tensor source space. If its sandwich \(D_0\) vanished, faithfulness of \(\sigma\) and the Hilbert–Schmidt domain statement would force \(U\) to vanish on a dense domain and hence as a closed multiplication operator. This contradiction proves \(G>0\).
+
+For completeness, the relative-entropy bound in (27) remains valid in the noncommuting case. On the Hilbert–Schmidt space, the positive relative modular operator \(L_\omega R_{\sigma^{-1}}\), with vector \(\sqrt\omega\), has logarithmic expectation \(D(\omega\Vert\sigma)\) and first moment \(\operatorname{Tr}(\omega^2\sigma^{-1})\). Scalar Jensen for its spectral measure gives
+
+\[
+D(\omega\Vert\sigma)
+\le\log\operatorname{Tr}(\omega^2\sigma^{-1}).
+\]
+
+Here the first moment is finite. In an eigenbasis \(\sigma=\operatorname{diag}(p_i)\), writing \(X=I-tB\) and \(\omega=\sqrt\sigma X\sqrt\sigma\) gives directly
+
+\[
+\operatorname{Tr}(\omega^2\sigma^{-1})
+=\sum_{i,j}p_j|X_{ij}|^2
+=\operatorname{Tr}(\sigma X^2)
+=1+t^2\operatorname{Tr}(\sigma B^2).
+\]
+
+This computation uses \(\operatorname{Tr}\sigma B=0\); it does not assume \([B,\sigma]=0\). Finite spectral truncations or the relative modular spectral measure justify the infinite-dimensional statement. The marginal entropy identity is exact, and the independent pure auxiliary state and unitary dilation preserve it. Thus all entropy and free-entropy inequalities in (27) pass. For \(\beta G\le2\), the selected \(t=\beta G/2\) gives a lower improvement \((\beta G)^2/4>0\); for \(\beta G\ge2\), \(t=1\) gives at least \(\beta G-1>0\).
+
+## Finite susceptibility
+
+For the actual Gibbs state of the physical finite occupation compression, the oscillator inequality gives
+
+\[
+\operatorname{tr}R=\frac{R_n^2}{d}
+\le\frac{2}{nd}\left(Kn^2+\frac{9d}{2}\right)I
+=r_KI.
+\]
+
+Compression of the positive multiplication inequalities, independently in the two source sites, preserves
+
+\[
+0\le W(R^\mu,R^\nu)
+\le(\operatorname{tr}R^\mu)(\operatorname{tr}R^\nu).
+\]
+
+This does not require compressed entries within one spatial Gram matrix to commute. Put \(x=\operatorname{tr}R^\mu\), \(y=\operatorname{tr}R^\nu\), and \(r=r_K\). The centered pair obeys
+
+\[
+72c^2-8c(x+y)
+\le U_{\mu\nu}
+\le xy-8c(x+y)+72c^2,
+\qquad 0\le x,y\le r,\quad0\le c\le r/9.
+\]
+
+The lower expression is at least \(-8r^2/9\). The upper bilinear expression has its maximum at a corner of \([0,r]^2\); its four corner values are at most \(r^2\). Since \(x\) and \(y\) lie in different source factors, their joint scalar functional calculus applies. Summing with nonnegative \(L_{\mu\nu}\) proves the norm bound in source (28).
+
+In the susceptibility expansion, two distinct edges leave a centered singleton and hence vanish under the product trace. Within a repeated edge, the scalar radial channel is orthogonal to each tracefree channel by spatial invariance. The symmetric tracefree representation of \(SO(9)\) is irreducible, giving
+
+\[
+\operatorname{Tr}(\sqrt\rho Q_\alpha\sqrt\rho Q_\gamma)
+=b_{1/2}\delta_{\alpha\gamma}.
+\]
+
+The scalar contribution is \(72^2a_{1/2}^2=5184a_{1/2}^2\); the tracefree contribution is \(44b_{1/2}^2\). This checks the full susceptibility formula in (28), including the absence of cross-edge and cross-channel terms. Trace duality then gives \(\chi_{1/2}\le\|D_0\|_1\|U\|\), which proves its lower bound for \(G\).
+
+For fixed \(k,K\), the coefficient sum is of order \(n^4\), its squared-coefficient sum is of order \(n^8\), and \(r_K=O_K(n^{-1})\). Consequently the proposed \(n^{-2}\) lower bound on either local midpoint susceptibility would imply an \(n^2\) gain. No such susceptibility estimate is assumed or proved. Strictness in a finite compression requires the stated nonscalar interaction condition. The exact occupation intertwining remains valid for this correlated state, since every marginal has the specified support.
+
+## Complete energy comparison
+
+The auxiliary state in this part has the fixed independent normalized real positive Gaussian wavefunction proportional to \(\exp[-k\sum_I\operatorname{Tr}B_I^2/(4\delta)]\), with arbitrary positive variance parameter \(\delta\), and the invariant fermion vacuum. This specifies the minimum kinetic energy at that variance and excludes an unaccounted Gaussian phase. Formula (29) combines the previously checked quadratic terms, exact local-singlet Yukawa coefficient, and quartic compression. Only two coordinates in the same source copy can survive a mixed auxiliary quartic. The Gaussian contractions therefore give \(72d(l-1)c\delta+36(l-1)\delta^2\) for arbitrary source correlations, with the displayed positive auxiliary quadratic energy.
+
+For two positive semidefinite spatial Gram matrices,
+
+\[
+\operatorname{tr}(R^\mu R^\nu)
+\le\operatorname{tr}R^\mu\,\operatorname{tr}R^\nu.
+\]
+
+Their entries are commuting multiplication operators before compression, so \(W(R^\mu,R^\nu)\ge0\) pointwise, hence also in every relevant form expectation. Together with \(L_{\mu\nu}\ge0\), this verifies every nonnegative term discarded from (29). Finite target energy follows from the actual source fourth-radius moments and Cauchy–Schwarz across different copies; no additional joint moment hypothesis is needed.
+
+The Gibbs virial statement in (30) is justified by the finite scalar variational argument, also recorded in [thermal-scaling.md](thermal-scaling.md). With \(Q=T+V+\mathsf M\), the common form comparison
+
+\[
+\frac12Q-\frac{32d}{m^2}
+\le H_{n,m}
+\le\frac32Q+\frac{32d}{m^2}
+\]
+
+identifies the form domain and proves that its finite separate Gibbs expectations survive every fixed coordinate dilation. The dilations preserve the physical singlet subspace and the entropy. Evaluating their energy by the positive-form spectral sum of \(\rho\) gives exactly the finite exponential expression in the source. Gibbs minimality then sets its derivative at zero equal to zero. This proof uses neither an unbounded trace commutator nor heat-trace differentiation.
+
+The virial relation gives
+
+\[
+E=3\langle V_n\rangle+\frac32\langle F_n\rangle+2\mathcal M.
+\]
+
+Separately, the scalar bosonic floor acts on the full scalar tensor fermion space and hence on every physical state, so
+
+\[
+E\ge c_bn^2+\langle F_n\rangle+\mathcal M.
+\]
+
+These verify all three assertions in (30).
+
+The color bounds in (31) follow from \(k\le\mathcal Q_k\le k^2\) and the Hilbert–Schmidt Cauchy–Schwarz estimate
+
+\[
+\left|\sum_\mu\operatorname{Tr}s_\mu^3\right|^2
+\le\left(\sum_\mu\operatorname{Tr}s_\mu^2\right)
+\left(\sum_\mu\operatorname{Tr}s_\mu^4\right)
+=l\mathcal Q_k.
+\]
+
+Thus \(b^2\le la\) and
+
+\[
+\tau\ge\frac{(\sqrt l-\sqrt a)^2}{2}
+\ge\frac l2(1-1/\sqrt2)^2>\frac l{24}.
+\]
+
+The last strict numerical inequality is correct: it is equivalent to \(17>12\sqrt2\).
+
+Subtracting \(lE\) from (29), dropping its positive final terms, and eliminating \(\langle V_n\rangle\) with (30) gives the first line of (32). Under \(E\le c_bn^2/16\), the scalar floor gives \(-\langle F_n\rangle\ge15c_bn^2/16+\mathcal M\). Hence
+
+\[
+\Delta E
+\ge\left(\frac{15}{16}\tau-\frac l{48}\right)c_bn^2
+\ge\frac{7l}{384}c_bn^2
+\ge\frac{c_b}{64}M^2.
+\]
+
+Every coefficient and inequality direction in (32) therefore passes. The bound is independent of the tensor basis, coupling, and auxiliary variance, and is uniform in both integer ranks under the stated energy condition.
+
+The fixed-mass oscillator estimate gives \(p_{n,m}(1)\le P_m\) with exactly the constant in source (33); the maximum with zero handles the factor \((n^2-1)/n^2\) without an incorrect sign comparison. Nonnegativity of the physical Hamiltonian makes pressure decreasing. Convexity at \(\beta\), the backward secant to \(\beta/2\), and the actual ground-state lower bound for pressure therefore give
+
+\[
+\frac{E}{n^2}
+\le\frac{p_{n,m}(\beta/2)-p_{n,m}(\beta)}{\beta/2}
+\le2\varepsilon(m)+\frac{2P_m}{\beta},
+\qquad\beta\ge2.
+\]
+
+This checks source (33) against equations (20)–(22) of [gibbs-correlation-bound.md](gibbs-correlation-bound.md). The parameters in (34) make the two terms on its right at most \(c_b/32\) each, proving the required \(c_b/16\) energy ceiling uniformly in rank.
+
+For the raw dilated output, the pure independent auxiliary factor gives \(S(\Sigma)=S(\Omega)\), and subadditivity gives \(S(\Omega)\le lS(\rho)\). Combining the energy lower bound with \(S(\rho)-\beta E=\log Z_{n,m}(\beta)\) proves the free-entropy comparison in (34). This is an entropy statement about the constructed ambient state itself, before any target singlet projection or recovery.
+
+For Pauli doubling, \(a=1\), \(b=1/2\), and \(\tau=2\), giving
+
+\[
+\Delta E\ge-E+2\mathcal M-2\langle F_n\rangle
+\ge2c_bn^2-3E+4\mathcal M.
+\]
+
+The mass and temperature conditions in (35) give \(E\le c_bn^2/2\), so its final lower bound and free-entropy deficit follow. This independently checks the larger sufficient region stated for that particular basis.
+
+## Scope
+
+The complete error has a proved positive sign in the fixed-mass low-temperature regions (34)–(35), for every exact-marginal coupling in the specified dilation and auxiliary class. The finite-occupation construction and susceptibility estimate remain valid as stated, but the virial argument is not transferred to a finite occupation Gibbs compression: that subspace is not invariant under continuous coordinate dilation. The complete energy theorem uses the actual untruncated Gibbs marginals.
+
+The threshold \(\beta_*(m)\) may grow as \(m\downarrow0\), so this result supplies no mass-uniform low-temperature region in the order of limits required by the problem. The target states remain ambient states. Their energy and free-entropy deficits do not bound the true target singlet Gibbs pressure; target recovery may change both the source marginals and entropy. A target gauge twirl preserves the energy but can increase entropy, and it does not impose physical singlet support. Approximate marginals, different auxiliary states, other amplification maps, and parameters outside the displayed region require separate estimates.
+
+Within that scope, the positive quantum improvement over the independent product and the positive complete deficit relative to the sum of source Gibbs values are fully compatible. No theorem here establishes or disproves a full-sequence thermal limit, mass removal, or the requested low-temperature coefficient.
