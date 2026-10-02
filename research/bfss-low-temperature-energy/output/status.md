@@ -508,6 +508,10 @@ c_*=16\sqrt{30}-\frac{173}{2}=1.1356092008\ldots.
 
 [挤压生成元估计](../work/adaptive-quadratic-generator.md)则在原始固定 Schur 载体上保留数目保持、配对创造和湮灭的全部项。若其实际单粒子导数具有行、列平方和界 \(a\)，两组平均颜色矩阵具有 Gram 界 \(b\)，则 flavor 平均后的导数至多为 \(D+4a\ell+4(b+a/r)(C+n\ell)\)；分区行数不超过 \(r\le n/4\) 时可取 \(D+14(b+a/r)C\)。这里 \(D\) 是精确真空项，\(C\) 是原始两组颜色 Casimir 之和；见 [独立复核](../work/adaptive-quadratic-generator-review.md)。该代数定理不提供指定自适应矩阵的 \(a,b\) 界，不能与真空结论合并宣称带电导数已受控。完整支撑、物理度量与相互作用仍需在同一个态上闭合。
 
+[法向截断反例](../work/normal-screen-cutoff-obstruction.md)进一步说明现有 Gaussian 载体不能直接作一致管内截断。在合法的 \(A=0\) 扩展子基点，真实标架保持每个颜色行的长度，自适应精度为标量。允许的权重 \(\lambda=(L,0,\ldots,-L)\)、\(L\sim q\sqrt n\)、\(C_\lambda\le32nq^2\) 使两个极端行的平方半径服从 Gamma 律；固定频率、固定管宽下，截断 Gram 范数至多为 \(\exp[-L\log n+O(L)]\)。该上界对每个 flavor 旋转均成立；见 [复核](../work/normal-screen-cutoff-obstruction-review.md)。标量升频会使这一个未截断 Gaussian 构造的动能超出 \(n^2\) 尺度，但所证明的一般紧支撑角动量下界仅为 \(O(\zeta n^2/\Lambda^2)\)，并不排除重建载体。反例未估计实际 Gibbs 态在相应表示或基点邻域中的权重。
+
+[截断 Gram 定理](../work/normal-cutoff-gram.md)对一个另行给定的紧矩阵支撑源证明真正的算符下界 \((1-\varepsilon)I\le G\le I\)。逐 Kraus 归一化得到保持残余等变性的物理量子通道，熵损失至多为 \(-\log(1-\varepsilon)\)；Gram 逆平方根的导数平方和至多为 \(B_A\varepsilon^2/(1-\varepsilon)^3\)。证明还纳入其余 spectator 法向和相对中心坐标；见 [完整复核](../work/normal-cutoff-gram-review.md)。但通用 Haar 支撑估计要求源半径 \(b\) 满足 \(b^2t^2\lesssim\kappa^2\Lambda^2\zeta^2\)，比物理管宽平方多损失一个 \(\zeta\)。配合通常的定位动能尺度，这仍与 spectator 势能的小代价要求冲突；实际源的导数和完整相互作用也未由 Gram 定理控制。
+
 [热红外估计](../work/thermal-infrared-bound.md#relative-counting-criterion-for-energy)给出一个更具体的充分条件：相对于基态的累计态数若满足秩与质量一致的倍增界 \(\mathcal N(2u)\le e^{DN^2}\mathcal N(u)\)，则原热能量满足 \(E_{N,m}(t)\le g_N(m)+2Dt\)。这个倍增界尚未证明；它允许相消不影响能量的红外体积因子。冻结横向量子振子能消除静态负能井，但其零质量碰撞区域仍需完整相互作用控制。新的 bosonic 热迹证明已无条件改善热上界的对数系数；纯四次零维积分的一致前因子本身仍未证明，且系数改善没有消除剩余发散。
 
 全局谷区定理已把所述低温、小固定质量下的实际热极限问题化归到 \(\mathcal V_N\)，完整交换覆盖及平滑量子定位控制了其全部径向层和标签代价。新的两块比较已在有界内部区域闭合 singlet 乘积，但仍需利用实际电荷激发惩罚控制无内部幅度截断时的表示和，并建立相容多块与全局定位估计。参考快模的稳定 singlet 因子不能直接替代这个实际表示和。相对度量覆盖本身仍不保证所需管宽、单射性或正间距。全方向横向补集已有正压力下界，故需要保留该区域；同时舍去横向四次势和角动量的直接比较会产生人工 \(m^{-2}\) 负能井。可继续研究保留这些项的多方向量子比较及其相容定位。实际低能态的非强制性仍排除用总能量一致控制 \(T+V\)；这些具体障碍没有否定题面命题。
