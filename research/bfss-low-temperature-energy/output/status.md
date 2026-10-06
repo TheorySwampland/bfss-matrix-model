@@ -634,7 +634,17 @@ D(p\Vert r)+\sum_jp_jD(\rho_j\Vert\Gamma_j^{\rm pin})
 
 [加钉响应控制](../work/pinned-susceptibility-control.md)通过两个正钉扎强度的比较，在原实际标签律下证明真实加钉参考的平均钉势为 \(O(1)\)。将 Gram 二次源吸收到平移后的正钉势，并保留其标量热对数修正，得到宽度 \(O(N^{-1})\) 的源区间上 \(O(N^2)\) Kubo–Mori 协方差及 \(O(N^2|h_1-h_0|^2)\) 双向相对熵界；相邻秩的角块归一化误差可求和。Yukawa 耦合的对应二阶余项目前只在系数积分后满足广延界，由此获得同一几乎处处系数上的整条链可求和性，不能排除物理系数一为例外。返回系数一的现有连接公式仍付出一阶代价；完整 CAR 展开把缺少的上界具体化为一个分支内中心化四费米子项。见 [二十五式完整复核](../work/pinned-susceptibility-control-review.md)。这控制了指定参考余项，未控制完整热差、模期望与相互作用的组合，也未证明压力或能量极限。
 
-[物理 Yukawa 条件化](../work/pinned-yukawa-instrument.md)另以宽度 \(N\) 的谱 Gaussian 直接记录完整 Yukawa 算符。其矩阵 Kraus 算符的反 Hermitian 联络一般非零；精确动能公式保留该项。电流 Casimir 界与二次 Clifford 共轭的单粒子频率界将实际 Gibbs 测量功控制到 \(O(\sqrt N)\)。由此，完整输入记录散度和宽度 \(O(N^{-1})\) 的有限 Yukawa 源余项分别为 \(O(\sqrt N)\)，相邻秩归一化后均为可求和的 \(O(N^{-3/2})\)，并覆盖物理系数一处的实际删除步长。见 [十八式完整复核](../work/pinned-yukawa-instrument-review.md)。新参考有额外 Yukawa 二次钉势，不能把这个结论称为原未加钉系统的广延响应界。该通道也未被证明跨颜色切割分解，故原角块电荷与熵传递不能直接沿用；完整删秩接口、热差和四次相互作用仍须处理。
+[物理 Yukawa 条件化](../work/pinned-yukawa-instrument.md)另以宽度 \(N\) 的谱 Gaussian 直接记录完整 Yukawa 算符。其矩阵 Kraus 算符的反 Hermitian 联络一般非零；精确动能公式保留该项。电流 Casimir 界与二次 Clifford 共轭的单粒子频率界将实际 Gibbs 测量功控制到 \(O(\sqrt N)\)。由此，完整输入记录散度和宽度 \(O(N^{-1})\) 的有限 Yukawa 源余项分别为 \(O(\sqrt N)\)，相邻秩归一化后均为可求和的 \(O(N^{-3/2})\)，并覆盖物理系数一处的实际删除步长。见 [十八式完整复核](../work/pinned-yukawa-instrument-review.md)。新参考有额外 Yukawa 二次钉势，不能把这个结论称为原未加钉系统的广延响应界。该通道也未被证明跨颜色切割分解，故原角块电荷与熵传递不能直接沿用；下述联合定理另行处理删秩接口，热差和四次相互作用仍须控制。
+
+[联合加钉秩比较](../work/joint-pinned-rank-comparison.md)现将 Gram 与完整 Yukawa 的联合测量直接接入原压力恒等式。两通道精确可交换，总测量功为原 Yukawa 功加 \(5\langle R^2\rangle/(2N)\)，仍为 \(O(\sqrt N)\)。新分支无需保持原角块电荷律：实际删去 \(k=N-n\) 个颜色的表示支撑，连同新分支的占据数矩，直接给出平均电荷 Shannon 熵至多 \((34k+1)\log(N+1)+2q_*k\)。保留原负 Cartan 项后，完整有符号熵修正的上界为
+
+\[
+\overline e_{N,n}\le
+\frac{(34k+1)\log(N+1)+2q_*k}{n^2-1}
++\frac{\Lambda k}{n(N+1)}+\frac{\Lambda k}{N^2-1}.
+\]
+
+固定 \(k\) 时，该上界与原态条件化误差合为可求和的 \(O(N^{-3/2}+\log N/N^2)\)；一个真实联合钉扎记录预算还将模期望替换余量控制为可求和的 \(O(N^{-3/2})\)。新的带电热对数和条件边界项均从新分支重新证明可积，未沿用旧电荷概率。见 [三十式完整复核](../work/joint-pinned-rank-comparison-review.md)。有限 Gram–Yukawa 源步保留完成平方的全部标量及一阶热对数变化；只证明二阶余量小，不能据此消去一阶项。完整上比较仍保留带电热迹、表示载体、真实边界模期望、相互作用和重叠相关的主组合，尚无其充分符号或趋零上界。因此这里得到的是若干误差的可求和控制，不是压力极限或低温定律。
 
 [矩阵 Gram Hardy 界](../work/matrix-gram-hardy.md)通过正则化 \(\det(X^{\mathsf T}X+\epsilon I)^{-(d-10)/4}\) 直接在完整环境动能形式域证明 \(T_N\ge(N^2-11)^2\operatorname{tr}(Q^{-1})/(8N^2)\)，其中 \(Q_{IJ}=\operatorname{Tr}(X_IX_J)/N\)、\(d=N^2-1\)、\(N\ge4\)。结合 Gram 本征值不等式和原 bracket 四次势的点态界，任意有限 \(T_N,W_N\) 期望的态均满足
 
