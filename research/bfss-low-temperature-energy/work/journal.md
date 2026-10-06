@@ -2388,3 +2388,9 @@ The normalized capped Gaussian has uniformly bounded shifted fast energy as the 
 This fixed-gap argument includes every fixed oscillator-width cap tau=ell/sqrt(r). It is distinct from the earlier growing-gap vacuum-persistence argument. The slow shell's regulator, kinetic and interaction costs are not bounded uniformly, so no actual slow Gibbs estimate or physical heat theorem is contradicted. Mere decay of a proposed angular sequence is not enough for the proof; its weighted sum must be finite.
 
 The root read all twenty-four main equations, the separate twenty-four-equation bosonic derivation, the full twenty-four-row review, and all final canonical changes. The independent analytic and operator checks agree. Canonical promotion preserves every mathematical block and all proof prose modulo provenance and links. Validation is limited to the frozen seven-file package and touched status/journal. The original full-sequence limits and low-temperature coefficient remain unresolved.
+
+### Requested pause and handoff
+
+Owner requested finishing the current batch, saving and committing the completed result, confirming that every subagent had stopped, and then pausing the goal. The final two research commits are `1e803d2` for the physical gradient and spectral response reductions and `444cc65` for the fixed-cap projected charge obstruction. Their staged validation passed, and the worktree was clean after the second commit. No next research batch was opened.
+
+The root's final whole-thread inventory confirmed all 31 listed subagents completed, including the three branch coordinators and every listed descendant. The [continuation handoff](continuation18-handoff.md) records the current principal result, exact final manifests, verification scope, remaining actual-Gibbs estimates, and unchanged completion audit. The requested administrative action is a pause; the original research goal is not achieved.
