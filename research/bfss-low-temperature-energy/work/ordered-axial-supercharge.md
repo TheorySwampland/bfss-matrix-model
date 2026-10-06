@@ -1,6 +1,6 @@
 # Ordered axial supercharge
 
-**Unreviewed draft, frozen at the requested pause.** This current-assignment draft was saved before the branch stopped. Its twenty-seven equations have not received a complete independent source review. The assertions below are provisional and are excluded from the completed result and canonical status. No continuation or new estimate is authorized by this record.
+All twenty-seven equations, the external-representation extension, and the Dirichlet graph-form closure passed the [independent whole-source review](ordered-axial-supercharge-review.md). The draft preserved at the previous pause was reviewed after Owner resumed the original task; no substantive correction was required.
 
 The full BFSS supercharge has an exact expression on the ordered two-block slice with \(Y_1=0\). Its cross momentum in the distinguished direction becomes the complete orbital covector, including the live block derivative. Removing the coordinate density produces a first-order drift which cancels the fermion-generator commutator. The resulting flat-measure operator contains an explicit symmetrized cubic fermion term. Its summed square is the actual reduced Hamiltonian on the compact core and on the corresponding Dirichlet form closure.
 

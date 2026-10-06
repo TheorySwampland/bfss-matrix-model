@@ -1,8 +1,8 @@
 # 研究状态
 
-截至 2026-10-02，**完整命题尚未解决**。目前没有针对题面全部假设的严格否定，也没有证明所要求的三个极限。以下结果保持 [题面](../input/problem.md) 的 Hamiltonian、完整 singlet 热迹、正标量质量、无能量减除和极限次序。
+截至 2026-10-06，**完整命题尚未解决**。目前没有针对题面全部假设的严格否定，也没有证明所要求的三个极限。以下结果保持 [题面](../input/problem.md) 的 Hamiltonian、完整 singlet 热迹、正标量质量、无能量减除和极限次序。
 
-本批已按 Owner 指示收尾，进入暂停交接；完成结果、提交记录和剩余问题见 [交接](../work/continuation17-handoff.md)。下文后续方向是未解决问题的记录，不代表继续执行。
+上一批的完成结果、提交记录和剩余问题见 [暂停交接](../work/continuation17-handoff.md)。Owner 已于 2026-10-06 恢复原目标；本轮详细协调记录在 [msg/](../msg/continuation18.md)，继续研究尚未闭合的实际 Gibbs 秩比较与完整移动块估计。
 
 ## 已得结果
 
@@ -160,6 +160,8 @@ Z_{N,m}(\beta)
 \]
 
 该恒等式保留任意外部表示、全部费米子及原正质量势，适用于任意不变开集的 Dirichlet 闭形式。对交换背景的系数冻结模型，完成角动量平方后，所有根的八个复横向频率仍为完整根长，故快 boson 与 fermion 零点能精确抵消。真实移动算符还含 \(C_Y^*P_B\)；湮灭算符恒等式将其交叉项化为明确的二次标量散度。见 [二十九式复核](../work/ordered-oblique-block-kinetic-review.md)。该散度和非交换非线性项已有下述部分控制，但一般宽块热迹比较仍未完成。
+
+[完整轴向超荷](../work/ordered-axial-supercharge.md)进一步给出实际一阶算符：缺少的 \(X_1\) cross 动量精确变成 \(L_1^{-*}(\ell-C_Y^*P_B-D^*P_Y)\)。密度变换的漂移与 fermion 电荷交换子抵消，留下 Hermitian 三次 fermion 项；全部超荷的平方和仍是原 Hamiltonian。若只保留平坦坐标导数，则平方相对于原平坦动能加完整势和 Yukawa 项，少了 \(F_{\rm f}(B_\perp)/8+F_Y/16\)，不能将其识别为标准子块与快模之和。见 [二十七式及闭包复核](../work/ordered-axial-supercharge-review.md)。完整公式保留移动导数和有限外部表示，但尚未提供这些项的秩一致估计或新的热迹比较。
 
 [有序标量分块能量](../work/ordered-scalar-block-energy.md)对任意内部幅度严格控制完整费米最低能：若 \(y^2=\sum_I\|Y_I\|_{\rm HS}^2\)，则 \(0\le\epsilon_{\rm f}(B)+\epsilon_{\rm s}(B)-\epsilon_F(B+Y)\le8Ny^2/r\)。精确势为 \(V_{\rm lin}+N\|\mathcal F_B+\mathcal Q_Y\|^2/2\)，而纯交叉势满足尖锐界 \(V_Y\le Ny^4/4\)。因此在 \(y^2\le\rho^2=Cpq/(Nr)\) 上，费米余项至多为 \(8Cpq/r^2\)，内部势可保留为 \((\sqrt{V_{\rm int}}-\sqrt N\rho^2/2)_+^2\)。这已给出保留全部混合动能的真实标量紧核心形式比较，见 [三十三式复核](../work/ordered-scalar-block-energy-review.md)。把曲率再换成标量余项仍会在宏观两块时产生 \(O(N^3/r^2)\) 代价，未得到所需广延上界。
 

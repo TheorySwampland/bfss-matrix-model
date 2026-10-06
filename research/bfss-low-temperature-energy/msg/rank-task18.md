@@ -1,0 +1,9 @@
+# Actual Gibbs rank task
+
+Resume the unfinished actual-state rank comparison after Owner's explicit continuation. Read [coordination](continuation18.md), the full entry and problem, and the current [handoff](../work/continuation17-handoff.md). You own `msg/rank-response18.md` and any genuinely new rank-route proof file agreed in your response; do not edit status or journal or commit.
+
+The previous branch had unassembled Gaussian Gram conditioning calculations: a 45-coordinate Gaussian pointer, exact continuum IMS cost, countable bins with logarithmic entropy, and a channel that is a mixture of product unitaries across color cuts. The missing step is a complete actual-state construction preserving the relevant conditional boundary reference and controlling the original all-rank defect. Recover only details useful to that task; do not rerun the finished corner, Gram-cell, or overlap proofs merely for reassurance.
+
+Develop the complete Gaussian-conditioning comparison if it gives a new quantitative route from the full Gibbs conditional variational control to the actual charged corner. Retain all conditional correlations, charge coherence, and exact input/output relative entropies. The selected branch boundary state can differ from the unconditioned reference: treat this explicitly. Seek a bound on the surviving combined defect, rather than only another positive term of unspecified scale. A construction-specific obstruction must be scoped to its actual hypotheses.
+
+Use one or more independently checkable intermediate results if the full defect remains open. Write detailed derivations and status in your owned message file, notify root with its path, and obtain independent review for any proof promoted to durable `work/` content. Further delegation is permitted when useful; relay Owner's file-backed communication and no-redundant-verification preferences to descendants.
