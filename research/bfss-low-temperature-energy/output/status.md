@@ -684,6 +684,10 @@ D(p\Vert r)+\sum_jp_jD(\rho_j\Vert\Gamma_j^{\rm pin})
 
 新的正参考形式域为 \(\mathcal Q(H)\cap\mathcal Q(R^4)\cap\mathcal Q(V^2)\)。实际分支的中心化势平方控制了每个占据标签的形式域，但推导从未求和裸 \(V^2\) 或势标签二阶矩。正晶格热和、同一参考内的强度比较以及可数一阶求导给出 \(O(\sqrt N)\) 完整记录与 \(O(N^{-1})\) 势源步的双向有限散度；固定删除后的归一化预算可求和。全部完成平方标量和原态的一阶 \(V\) 热响应仍保留。新的全局势通道不保持角块独立旋转，故旧角块电荷概率不能直接沿用；此定理尚未提供新系综的完整秩接口或热极限。
 
+[四次势角块方差](../work/quartic-corner-variance.md)现给出完整角块势的有限秩展开。记 \(P\) 为 Haar 秩 \(n=N-k\) 投影、\(Q=I-P\)，原系数为 \(N/4\) 的角块势满足 \(V_A=V-\operatorname{Tr}(QK)+\mathcal E_Q\)，其中 \(K=\frac12\sum_I\{X_I,\nabla_I V\}\)、\(\operatorname{Tr}K=4V\)，且 \(\|\mathcal E_Q\|_{L^2(P)}\le Ck^2R^4/N\)。完整均值仍为 \(\mathbb E_PV_A=\alpha x[xV+(1-x)W_N]\)，保留 Gram 项。精确投影协方差与余项的双向三角不等式给出实际原 Gibbs 方差 \(O_k(N^3)\)；在每个固定正删除数下，所需的 \(O_k(N^2)\) 界等价于尚未证明的 \(\langle\operatorname{Tr}(K-4VI/N)^2\rangle_\rho=O(N^4)\)。见 [完整推导与独立复核](../work/quartic-corner-variance-review.md)。
+
+同批的 [实际 Gibbs 混合矩证明](../msg/quartic-corner-moment18.md)以径向截断和本征态 IMS 恒等式严格建立全部固定阶 \(\langle R^{2p}V^q\rangle_\rho=O(N^{p+2q})\)，包括 \(\langle V^2\rangle,\langle R^8\rangle=O(N^4)\)。它也补出原势标签二阶矩和已选参考的平均裸势平方矩；这些加强不是此前测量或可数一阶求导的前提。现有矩层级只能将响应矩阵平方界为 \(O(N^5)\)。显式 [尖峰与物理 singlet 构造](../msg/quartic-corner-spike18.md)具有相同的 \(H^2,V^2,R^8\) 阶数，而相邻角块方差为 \(\Theta(N^3)\)，故这些标量矩阶本身不足以闭合目标。该态不是规定的 Gibbs 态；它不否定实际热关联目标。新的势钉扎输运、完整主秩比较及热极限仍需证明。
+
 [完整缺陷秩比较](../work/complete-defect-rank-comparison.md)现将上述三通道与依赖标签的 Gram 源合并，给出原完整缺陷 \(K_{N,n}=(1-x)(W_N-V_N)-(1-\sqrt x)F_N\) 的实际记录与双向有限源定理。在固定删除的明确秩尾上，完整精确参考记录和源散度均为 \(O_k(\sqrt N)\)，精确源与线性化源的实际概率加权热差为 \(O_k(1)\)。实际输入恒等式为 \(\Theta(\lambda_1)-\Theta(\lambda_0)=-\beta\Delta\lambda\langle K_{N,n}\rangle_\rho+A(\lambda_1)-A(\lambda_0)\)，其中每个 \(A\) 非负并受完整记录预算控制。该式保留全部原缺陷及源标量，不为一阶压力差赋予符号。
 
 同一定理对新三标签分支重新证明了占据数、颜色切割熵、对数级电荷熵、带电热对数和真实边界交叉熵的可积性。逐态的删除边界表示支持替代了任何旧电荷概率假设；带符号 Cartan 抵消仍给出 \(O_k(\log N/N^2)\) 上允许量。标准角块继续只加入 Gram 和 Yukawa 钉势，完整势钉扎保留在真实全秩参考中。联动替换角块热迹和相对熵后，所有辅助上允许量为可求和的 \(O_k(N^{-3/2}+\log N/N^2)\)，且只使用一次选定参考预算；见 [二十四式完整复核](../work/complete-defect-rank-comparison-review.md)。主比较仍显式含带电热迹与载体、真实角块及边界模期望、完整相互作用或其压力增量、重叠相关和带符号熵项。它们的联合上界尚未建立，故仍不能推出完整序列压力或能量极限。
