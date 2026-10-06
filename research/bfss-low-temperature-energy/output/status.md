@@ -655,7 +655,18 @@ D(p\Vert r)+\sum_jp_jD(\rho_j\Vert\Gamma_j^{\rm pin})
 
 固定 \(k\) 时，该上界与原态条件化误差合为可求和的 \(O(N^{-3/2}+\log N/N^2)\)；一个真实联合钉扎记录预算还将模期望替换余量控制为可求和的 \(O(N^{-3/2})\)。新的带电热对数和条件边界项均从新分支重新证明可积，未沿用旧电荷概率。见 [三十式完整复核](../work/joint-pinned-rank-comparison-review.md)。有限 Gram–Yukawa 源步保留完成平方的全部标量及一阶热对数变化；只证明二阶余量小，不能据此消去一阶项。完整上比较仍保留带电热迹、表示载体、真实边界模期望、相互作用和重叠相关的主组合，尚无其充分符号或趋零上界。因此这里得到的是若干误差的可求和控制，不是压力极限或低温定律。
 
-[联合 Yukawa 角块输运](../work/joint-yukawa-corner-transport.md)又将完整带电热迹和相对熵组合替换为标准低秩的联合加钉版本。实际角块钉势的平均成本仅为 \(O_k(1)\)，故归一化后的单向替换代价为可求和的 \(O_k(N^{-2})\)；非正的 singlet 热差仍保留。真正完整物理分离参考的成本目前为 \(O_k(N)\)。证明给出未伸缩 Yukawa 角块的精确 twirl 系数 \(a=n(n^2-1)/[N(N^2-1)]\)，并将平方偏差分解为已受控的标量项和明确的四费米收缩。联合测量对此分离成本的改变量仅为 \(O_k(1)\)，所以缺失的改进可直接表述为原 Gibbs 态的四费米矩；标量 Gram 分离所需的单迹四阶矩仍是另一项独立条件。见 [十六式完整复核](../work/joint-yukawa-corner-transport-review.md)。所有平方先在环境空间形成再限制到 singlet，保留中间非 singlet 分量。此结果没有把真实参考边际等同于标准角块 Gibbs 态，也尚未估计加钉后的主比较组合。
+[联合 Yukawa 角块输运](../work/joint-yukawa-corner-transport.md)又将完整带电热迹和相对熵组合替换为标准低秩的联合加钉版本。实际角块钉势的平均成本仅为 \(O_k(1)\)，故归一化后的单向替换代价为可求和的 \(O_k(N^{-2})\)；非正的 singlet 热差仍保留。证明给出未伸缩 Yukawa 角块的精确 twirl 系数 \(a=n(n^2-1)/[N(N^2-1)]\)，并将平方偏差分解为标量项和明确的四费米收缩。联合测量对此分离成本的改变量仅为 \(O_k(1)\)。见 [十六式完整复核](../work/joint-yukawa-corner-transport-review.md)。所有平方先在环境空间形成再限制到 singlet，保留中间非 singlet 分量。此结果没有把真实参考边际等同于标准角块 Gibbs 态，也尚未估计加钉后的主比较组合。
+
+新的 [一致 Yukawa 角块方差界](../work/uniform-yukawa-corner-variance.md)补齐了上述四费米上界，而且对全部 \(N>n\ge2\) 成立。相邻秩的纯投影协方差分成两个正交正分量；在完整 Fock 空间先对响应求和，再用加权 CAR 电流估计，可得环境算符方差上界。Haar 嵌套旗的矩阵鞅把它推广为
+
+\[
+\mathcal V_{N,n}(X)\le\frac{16C_*}{9}Na(1-a)R^2I,
+\qquad
+\mathcal B_F(N,n)\le\frac{16C_*\kappa_F}{9N}\langle R^2\rangle_\rho,
+\qquad C_*=213888.
+\]
+
+实际联合通道保持半径均值，故固定正质量下的真实 Yukawa 分离代价为对两秩一致的 \(O(1)\)，除以 \(n^2-1\) 后为 \(O(n^{-2})\)。这里无需假定实际通道保持方差，也无需额外的原 Gibbs 四费米矩条件。见 [三十四式完整复核](../work/uniform-yukawa-corner-variance-review.md)。固定 Gram 强度下，完整分离仍受标量 Gram 的 \(O_k(N)\) 代价限制；真实分离边际的识别、一阶热差和主秩比较组合仍未闭合。
 
 [矩阵 Gram Hardy 界](../work/matrix-gram-hardy.md)通过正则化 \(\det(X^{\mathsf T}X+\epsilon I)^{-(d-10)/4}\) 直接在完整环境动能形式域证明 \(T_N\ge(N^2-11)^2\operatorname{tr}(Q^{-1})/(8N^2)\)，其中 \(Q_{IJ}=\operatorname{Tr}(X_IX_J)/N\)、\(d=N^2-1\)、\(N\ge4\)。结合 Gram 本征值不等式和原 bracket 四次势的点态界，任意有限 \(T_N,W_N\) 期望的态均满足
 
