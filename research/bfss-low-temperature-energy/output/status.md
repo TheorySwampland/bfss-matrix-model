@@ -216,6 +216,22 @@ E_B+\epsilon_f\ge-\Delta_{\rm curl},\qquad
 
 [实际移动 curl 比较](../work/ordered-live-curl-comparison.md)现已在 \(rI\le e\le arI\)、\(\|D\|\le br\) 的谱盒及上述双侧算符截断中，保留完整子块能量的共同系数、实际移动湮灭平方、正轨道余项、全部剩余快 fermion 激发和原质量项。物理导数列的 Casimir 恒等式与 Riccati 方程给出 \(|\mathcal V_{\rm move}|\le Nc_W(a,b)|Y|^2/(2r)\)，故标量损失为 \(C(a,b,L,\varepsilon,\eta)pq/r^2\)。背景曲率 \(\Delta_{\rm curl}\) 仍单独保留；只有再假设 \(\sum_{I<J}[D_I,D_J]^*[D_I,D_J]\le\rho^2r^{-2}I\) 时，它才至多为 \(\rho pq/r^2\)。见 [二十六式及实际 Dirichlet 闭包复核](../work/ordered-live-curl-comparison-review.md)。这是一条移动二次型界，快平方仍含子块导数，尚不提供乘积热迹或全局覆盖。
 
+[完整 boson 压缩](../work/ordered-bosonic-squeeze.md)把实际正 curl 振子等变地变换到固定参考占据数 \(N_0\)，适用于整个快 Hilbert 空间。完整带电冻结激发在保留正轨道余项后至少控制 \(N_0/\sqrt{1+b^2}\)，无需外部电荷范数界。物理半密度导数通过完整子块超荷控制；任意固定谱盒的激发误差系数随较小块秩 \(q\) 增长，而在 \(b\le[32(a+1)]^{-1}\) 下，新的矩形行列范数 Riccati 与分数幂估计使该系数与两个块秩均无关。实际截断精确保留为 \(\rho(S(B)z)\le L/\sqrt r\)。见 [完整导数、形式闭包及行列范数复核](../work/ordered-bosonic-squeeze-review.md)。
+
+[实际局部参考热迹比较](../work/ordered-live-reference-heat.md)进一步移除快平方中的子块导数：先把产生的裸子块动能损失精确补回完整子块系数，再顺次使用完整 fermion dressing 和 boson 压缩。在上述小横向条件、双侧 cross 截断及曲率列限制内，可取
+
+\[
+\widehat H_{N,m}\ge cH_{\rm ch}+\gamma_BN_0+\tfrac r2\mathsf n_{\rm ex}
++M_m(B)+\tfrac{Nm^2}{2}|S(B)z|^2-\mathcal R_{\rm ref},
+\]
+\[
+c\ge1-2r^{-1/2}-4Lr^{-3/2},\qquad
+\gamma_B\ge\frac1{4\sqrt{1+b^2}},\qquad
+\mathcal R_{\rm ref}/N^2\le C(a,b,L,\rho)r^{-1/2}.
+\]
+
+这条实际 Dirichlet 形式界保留全部快激发、任意慢快相关性和有限外部表示。零延拓至包含真实支撑的乘积域后，min–max 给出残余群投影的局部热迹上界：子块使用原质量与逆温度 \(\beta c\)，相对中心因子为 \(256/[2\sinh(\beta m\sqrt c/2)]^9\)，快 boson、fermion 具有各自的完整占据权重。若完整带电子块有维数归一化包络 \(B_p,B_q\)，则其乘积再乘 \([(1+e^{-\beta r/2})/(1-e^{-\beta r\gamma_B})]^{16pq}\)、中心因子和 \(e^{\beta\mathcal R_{\rm ref}}\) 即为相应外部维数归一化上界。见 [三十五式及投影热迹复核](../work/ordered-live-reference-heat-review.md)。代价为 \(O(N^2/\sqrt r)\)，不能改称更强的 \(O(pq/r^2)\)；谱盒、曲率限制、真实截断、全局覆盖与完整子块包络仍需各自处理。
+
 [有界剪切 Gaussian 截断](../work/bounded-shear-gaussian-cap.md)另证明：只要 \(e\ge rI\) 且 \(\|De^{-1}\|\le S\)，选取依赖 \(S\) 的固定内外算符半径，实际 curl Gaussian 落在内截断的概率至少为 \(1-2e^{-aN}\)。同一个正规化截断真空以系数一保留完整平坦子块形式，导数代价至多为 \(16pq/[(1-2e^{-aN})r^2]\)；实际标量截断梯度含必要的 \(1+S^2\) 因子，冻结振子 IMS 代价指数小。相关 Gaussian 的 Wick 恒等式还给出未截断 cross 四次势期望至多为 \((s^2-1)(1+S^2)pq/(4r^2)\)，截断后除以保留概率。见 [独立复核](../work/bounded-shear-gaussian-cap-review.md)。剪切条件解决该真空与截断的相容性，但完整移动形式域和热激发比较仍需另行证明。
 
 [交换背景法向投影](../work/commuting-normal-schatten-four.md)另证明，对各自两两交换的两个内部九元组，精确 Hilbert–Schmidt 法向投影 \(P=1-D(D^*D)^{-1}D^*\)（此处 \(D\) 是全部九个跨块差分算子的列）满足 \(\|P\|_{\ell^2(S_4)}\le28+18\sqrt2\)，行、列 Schatten 四范数上的范数均小于 \(79\)。常数独立于秩、幅度、谱宽和最小正间隙，并保留有限 Schatten 放大。有限矩阵符号乘子恒等式与球面平均给出完整证明，相应横向四次矩无秩损失，见 [十八式复核](../work/commuting-normal-schatten-four-review.md)。这不是算符范数端点界，也未推广到非交换背景或背景导数。
