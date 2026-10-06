@@ -608,6 +608,15 @@ D(p\Vert r)+\sum_jp_jD(\rho_j\Vert\Gamma_j^{\rm pin})
 
 [角块 Gram 钉扎传递](../work/corner-gram-pin-transport.md)给出精确四阶 Haar 估计：令 \(\alpha=(n^2-1)/(N^2-1)\)、\(x=n/N\)，则 \(\mathbb E_U\|Q_A-\alpha Q\|_{\mathrm F}^2\le32\alpha^2(1-x)(\operatorname{tr}Q)^2/n\)。由此，把原钉势分成角块与边界钉势，在实际完整分支上的平均附加代价为 \(O(n)\)。取 \(\epsilon=1/N\)，原加钉记录相对熵为 \(O(1)\)，分离后的真实物理 Gibbs 参考因此满足对全部 \(N>n\) 一致的角块归一化 \(O(1/n)\) 数据处理界，并保留新的标签相对熵。完整带电热项与相对熵组合还可在同一精度替换为真正的低秩规范钉扎参考；热对数与两类余项必须一起替换。见 [二十七式完整复核](../work/corner-gram-pin-transport-review.md)。分离的完整物理参考与规范低秩参考仍是不同对象，原四次势、Yukawa 耦合及 Gauss 约束尚未因此分解。
 
+[物理分离钉势](../work/physical-separated-pin.md)进一步计算混合四阶 Haar 矩，证明分离钉势在完整 singlet 形式域上精确等于一个规范不变四次多项式。其非负附加势满足更具体的点态界
+
+\[
+\mathcal W_{N,n}\le\kappa\left[15(\operatorname{tr}Q)^2+
+\frac{13n}{N^2}\operatorname{Tr}\left(\sum_I X_I^2\right)^2\right].
+\]
+
+若能将实际 Gibbs 的最后一个单迹矩改善到 \(O(N)\)，分离代价、完整记录散度便都是 \(O(1)\)，角块归一化误差为 \(O(n^{-2})\)。这个新矩界尚未证明；[十三式完整复核](../work/physical-separated-pin-review.md)还给出真实 singlet 的非 Gibbs 例子，说明已有半径矩和 \(O(N^2)\) 能量界本身不足以推出它。精确规范平均仍保留原相互作用，未把物理参考分解为张量积。
+
 [细分辨率加钉秩比较](../work/fine-pinned-rank-comparison.md)进一步证明，\(\epsilon=1/N\) 下原完整秩表达式具有对所有 \(N>n\) 一致的单向 \(O(1/n)\) 条件化上界；\(O(\log N)\) 标签熵仅除以全秩维数，实际电荷信息项保持负号。完整记录的 \(O(1)\) 散度预算又把扇区和联合相对熵余项精确分解为真实加钉边际的模期望与非负余量，该余量除以 \(n^2-1\) 为 \(O(n^{-2})\)。装配式保留全部载体、电荷热项、实际条件边界、重叠相关和有符号相互作用；同步输运实际态与参考态时，角块提取功与模期望变化精确抵消。见 [二十七式完整复核](../work/fine-pinned-rank-comparison-review.md)。尚未控制的是这些真实模期望与原相互作用的完整组合，不能由小的参考余量推出跨秩压力唯一性。
 
 [矩阵 Gram Hardy 界](../work/matrix-gram-hardy.md)通过正则化 \(\det(X^{\mathsf T}X+\epsilon I)^{-(d-10)/4}\) 直接在完整环境动能形式域证明 \(T_N\ge(N^2-11)^2\operatorname{tr}(Q^{-1})/(8N^2)\)，其中 \(Q_{IJ}=\operatorname{Tr}(X_IX_J)/N\)、\(d=N^2-1\)、\(N\ge4\)。结合 Gram 本征值不等式和原 bracket 四次势的点态界，任意有限 \(T_N,W_N\) 期望的态均满足
