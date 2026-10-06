@@ -568,6 +568,16 @@ B_{N,n}=\frac{\sum_\lambda p_\lambda a_\lambda+\chi_A}{n^2-1}
 
 [实际 Gaussian Gram 条件化](../work/gaussian-gram-conditioning.md)进一步用连续高斯乘子及可数箱保留全部物理分支，无需外部截断。分辨率 \(\epsilon\) 下，精确 IMS 代价为 \(e_\epsilon=5\langle R^2\rangle/(2N^3\epsilon^2)\)，平均 Gram 平方误差至多为 \(225\epsilon^2/2\)；同一遗忘通道在每个颜色切割上都是乘积酉混合，其熵增至多为 \(\beta e_\epsilon\)。取 \(\epsilon=1/n\)，原完整秩比较表达式的平均改变量统一为 \(O_{m,I}((1+\log n)/n^2)\)，对全部 \(N>n\) 成立。联合相对熵逐支使用自己的实际条件边界参考；完整物理反演与伸缩共用一个 \(O_{m,I}(1+\log n)\) 功预算，平均绝对 virial 余量为 \(O_{m,I}(N\sqrt{1+\log n})\)。见 [四十五式完整复核](../work/gaussian-gram-conditioning-review.md)。装配后的角块上比较保留输出相对熵、载体、电荷热项、重叠相关与剩余能量，其组合仍未获得趋零的上界。
 
+[加钉 Gibbs 比较](../work/gaussian-pinned-gibbs.md)把完整 Gaussian 分支与真正的物理 Gibbs 族联系起来。取 \(U_j=\kappa N^2\|Q-\epsilon j\|_{\mathrm F}^2\)、\(r_j=Z_j^{\rm pin}/\sum_k Z_k^{\rm pin}\)，则实际分支满足
+
+\[
+D(p\Vert r)+\sum_jp_jD(\rho_j\Vert\Gamma_j^{\rm pin})
+\le45\log\!\left(1+\frac{\sqrt\pi}{\epsilon N\sqrt{\beta\kappa}}\right)
++\beta e_\epsilon+\frac{225}{2}\beta\kappa N^2\epsilon^2.
+\]
+
+在 \(\epsilon=1/n\) 时，右侧除以 \(N^2\) 对全部 \(N>n\) 一致为 \(O_{m,I,\kappa}(n^{-2})\)；同一加钉配分函数之和与原压力也有这个精度。标签相对熵保留在左侧，记录熵在上界中精确消去。取足够强的固定钉势还使原本无下界的负 \(W\) 反向耦合稳定，从而将实际相互作用缺陷上界化为按原分支概率加权的反向热自由能差及上述次广延误差。见 [十二式完整复核](../work/gaussian-pinned-gibbs-review.md)。这些加权热差尚未估计；真实加钉全秩态的角块边际也未被证明接近低秩 Gibbs 态，故尚未得到跨秩压力比较。
+
 [矩阵 Gram Hardy 界](../work/matrix-gram-hardy.md)通过正则化 \(\det(X^{\mathsf T}X+\epsilon I)^{-(d-10)/4}\) 直接在完整环境动能形式域证明 \(T_N\ge(N^2-11)^2\operatorname{tr}(Q^{-1})/(8N^2)\)，其中 \(Q_{IJ}=\operatorname{Tr}(X_IX_J)/N\)、\(d=N^2-1\)、\(N\ge4\)。结合 Gram 本征值不等式和原 bracket 四次势的点态界，任意有限 \(T_N,W_N\) 期望的态均满足
 
 \[

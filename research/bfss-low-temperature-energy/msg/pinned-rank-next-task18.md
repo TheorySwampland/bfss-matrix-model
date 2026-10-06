@@ -1,0 +1,11 @@
+# Pinned rank comparison task
+
+The Gaussian conditioning, conditional floor, matrix Gram Hardy, and pinned Gibbs proofs are completed and frozen. Root is integrating the pinned pair. Owner's original full thermal objective remains active; use msg/ for detailed communication and avoid repeating settled verification.
+
+The next target is the retained actual rank-comparison expression after Gaussian pinning. The new recorded divergence is O(N²/n²), including its classical label term, and survives data processing to a corner plus its actual conditional boundary. Investigate whether this controls a nontrivial part of the complete charged heat/carrier/output-relative-entropy/overlap expression when the reference is the true marginal of the full pinned Gibbs state. Do not replace that marginal by an independent lower-rank Gibbs state. The backward pinning secant is available but its weighted free energies cannot be summed over centers without the actual center law.
+
+Aim for one new quantitative inequality that reduces the remaining obstruction, rather than another equivalent relative-entropy identity. In particular, consider retaining the original label divergence and the conditional mutual information together with the Gibbs variational principle for the corner-plus-boundary channel. Can a reference with its exact Hamiltonian of mean force give a variational bound whose difference from the actual lower-rank Hamiltonian is controlled by the narrow Gram pin? If not, identify a specific leading operator or conditional fluctuation which survives the pin and derive a quantitative actual-model estimate for it. A generic finite-dimensional information counterexample is already known and should not be repeated.
+
+Keep all normalized factors, actual charge probabilities, finite/countable sum domains, mass dependence, and the distinction between full-rank and lower-rank thermality. The goal is movement toward the original all-rank pressure or energy comparison; do not infer that the unestimated backward heat difference is small merely because the input relative entropy is subplanar.
+
+Write msg/pinned-rank-response18.md. Use independent checks for genuinely new claims. Root owns canonical edits and commits. A complete independently checked theorem may be proposed for a separate work/ pair, without extending earlier finished files.
