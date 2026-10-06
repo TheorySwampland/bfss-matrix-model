@@ -566,6 +566,8 @@ B_{N,n}=\frac{\sum_\lambda p_\lambda a_\lambda+\chi_A}{n^2-1}
 
 [Gram 分区比较](../work/gram-cell-coupling-reduction.md)将实际空间 Gram 矩阵按 \(1/n\) 网格分区，保留外部分支，定位动能为 \(O_K(1)\)、标签熵为 \(O_K(\log n)\)。实际角块的逐分支优化伸缩从原扇区相对熵提取完整功量，同时保留输出相对熵。在精确有界 Dirichlet 径向域内，同一分区将 \(W_n\) 替换为各向异性二次势和修正四次势，未丢弃分区边界；归一化压力误差为 \(O((1+\log n)/n^2)\)。直接作用于原始完整 singlet Gibbs 态时，变分最优性给出平均提取功 \(O(\log N)\)，进而内部活跃分支的平均绝对 virial 余量至多为 \(C_{m,I,K}N\sqrt{1+\log N}\)。此结论无需 Gram 集中，却不能直接转移到带电角块。见 [二十六式复核](../work/gram-cell-coupling-reduction-review.md)。
 
+[实际 Gaussian Gram 条件化](../work/gaussian-gram-conditioning.md)进一步用连续高斯乘子及可数箱保留全部物理分支，无需外部截断。分辨率 \(\epsilon\) 下，精确 IMS 代价为 \(e_\epsilon=5\langle R^2\rangle/(2N^3\epsilon^2)\)，平均 Gram 平方误差至多为 \(225\epsilon^2/2\)；同一遗忘通道在每个颜色切割上都是乘积酉混合，其熵增至多为 \(\beta e_\epsilon\)。取 \(\epsilon=1/n\)，原完整秩比较表达式的平均改变量统一为 \(O_{m,I}((1+\log n)/n^2)\)，对全部 \(N>n\) 成立。联合相对熵逐支使用自己的实际条件边界参考；完整物理反演与伸缩共用一个 \(O_{m,I}(1+\log n)\) 功预算，平均绝对 virial 余量为 \(O_{m,I}(N\sqrt{1+\log n})\)。见 [四十五式完整复核](../work/gaussian-gram-conditioning-review.md)。装配后的角块上比较保留输出相对熵、载体、电荷热项、重叠相关与剩余能量，其组合仍未获得趋零的上界。
+
 [矩阵 Gram Hardy 界](../work/matrix-gram-hardy.md)通过正则化 \(\det(X^{\mathsf T}X+\epsilon I)^{-(d-10)/4}\) 直接在完整环境动能形式域证明 \(T_N\ge(N^2-11)^2\operatorname{tr}(Q^{-1})/(8N^2)\)，其中 \(Q_{IJ}=\operatorname{Tr}(X_IX_J)/N\)、\(d=N^2-1\)、\(N\ge4\)。结合 Gram 本征值不等式和原 bracket 四次势的点态界，任意有限 \(T_N,W_N\) 期望的态均满足
 
 \[
@@ -576,6 +578,8 @@ B_{N,n}=\frac{\sum_\lambda p_\lambda a_\lambda+\chi_A}{n^2-1}
 \]
 
 该界无需 Gibbs 性、条件化或半径矩条件，并在逐分支任意标量伸缩后保持成立。物理 singlet Gaussian 序列使左侧趋于 \(729/16\)，故领先普适常数渐近尖锐；有限秩常数未声称最优。见 [十五式及完整形式域复核](../work/matrix-gram-hardy-review.md)。它不以原相互作用总能量控制动能；固定质量下可用的动能界仍未证明对去质量一致，正的 bracket 下界本身也没有确定完整秩比较的符号。
+
+[条件角块能量下界](../work/conditional-corner-energy-floor.md)把这一伸缩不变乘积用于任意可数物理态系综，允许逐分支反演及完整标量伸缩。先优化原完整分支以获得精确 virial 后，其平均动能至多为 \(C_*=\bar t+2\sqrt{\bar t\bar e}+5\bar e/3\)。令 \(x=n/N\)、\(\bar b\) 为完整分支提取功除以 \(N^2\)，则优化后角块能量除以 \(\alpha N^2\) 相对于原完整能量的平均余量满足 \(\overline{\mathcal R}\ge(1-x)[\Phi_c(C_*)-\bar e]-x\bar b\)，其中 \(\Phi_c\) 是明确的正递减凸函数，普适分支常数可取 \(c\to729/16\)。Gaussian 系综有 \(\bar b/(1-x)=O_{m,I}((1+\log n)/n)\)，对全部较大秩一致。见 [二十六式、反演及常数代入复核](../work/conditional-corner-energy-floor-review.md)。正余量仍要求验证 \(\bar e<\Phi_c(C_*)\) 的实际定量间隔；该条件未在题面去质量、低温极限中建立，且正能量余量仍可能被完整带电熵项补偿。
 
 [重叠载体补偿](../work/overlap-carrier-compensation.md)用保留有符号条件熵的偏置覆盖证明 \(J/[\gamma(N^2-1)]\ge\vartheta(2L_A+I_{\rm mult})/(n^2-1)-2\vartheta\Lambda/(n+1)\)。每个固定非平凡秩比例都有正的 \(\vartheta\)；保留嵌套覆盖余量后，\(n\ge N-n\) 时可取 \(\vartheta=\alpha\min\{1,(N-n)/(n-1)\}\)，等半分时趋于 \(1/4\)。保留实际条件边界态的联合相对熵满足 \(R_{\rm joint}=R_{\rm sec}+I_{\rm mult}+C_{\rm ch}\)。上述 Gram 通道保持该联合参考，因此从 \((1-\vartheta)R_{\rm sec}+\vartheta R_{\rm joint}\) 中提取功的系数仍为一，仅付对数定位与熵代价。见 [二十九式及嵌套覆盖复核](../work/overlap-carrier-compensation-review.md)。剩余载体项、带电热迹超额与相互作用缺陷尚无趋零的组合上界；三项新结果均未证明完整压力或能量极限。
 
