@@ -566,6 +566,17 @@ B_{N,n}=\frac{\sum_\lambda p_\lambda a_\lambda+\chi_A}{n^2-1}
 
 [Gram 分区比较](../work/gram-cell-coupling-reduction.md)将实际空间 Gram 矩阵按 \(1/n\) 网格分区，保留外部分支，定位动能为 \(O_K(1)\)、标签熵为 \(O_K(\log n)\)。实际角块的逐分支优化伸缩从原扇区相对熵提取完整功量，同时保留输出相对熵。在精确有界 Dirichlet 径向域内，同一分区将 \(W_n\) 替换为各向异性二次势和修正四次势，未丢弃分区边界；归一化压力误差为 \(O((1+\log n)/n^2)\)。直接作用于原始完整 singlet Gibbs 态时，变分最优性给出平均提取功 \(O(\log N)\)，进而内部活跃分支的平均绝对 virial 余量至多为 \(C_{m,I,K}N\sqrt{1+\log N}\)。此结论无需 Gram 集中，却不能直接转移到带电角块。见 [二十六式复核](../work/gram-cell-coupling-reduction-review.md)。
 
+[矩阵 Gram Hardy 界](../work/matrix-gram-hardy.md)通过正则化 \(\det(X^{\mathsf T}X+\epsilon I)^{-(d-10)/4}\) 直接在完整环境动能形式域证明 \(T_N\ge(N^2-11)^2\operatorname{tr}(Q^{-1})/(8N^2)\)，其中 \(Q_{IJ}=\operatorname{Tr}(X_IX_J)/N\)、\(d=N^2-1\)、\(N\ge4\)。结合 Gram 本征值不等式和原 bracket 四次势的点态界，任意有限 \(T_N,W_N\) 期望的态均满足
+
+\[
+\left(\frac{\langle T_N\rangle}{N^2}\right)^2
+\frac{\langle W_N\rangle}{N^2}
+\ge\frac{729}{16}\frac{N}{N+2}
+\left(1-\frac{11}{N^2}\right)^4.
+\]
+
+该界无需 Gibbs 性、条件化或半径矩条件，并在逐分支任意标量伸缩后保持成立。物理 singlet Gaussian 序列使左侧趋于 \(729/16\)，故领先普适常数渐近尖锐；有限秩常数未声称最优。见 [十五式及完整形式域复核](../work/matrix-gram-hardy-review.md)。它不以原相互作用总能量控制动能；固定质量下可用的动能界仍未证明对去质量一致，正的 bracket 下界本身也没有确定完整秩比较的符号。
+
 [重叠载体补偿](../work/overlap-carrier-compensation.md)用保留有符号条件熵的偏置覆盖证明 \(J/[\gamma(N^2-1)]\ge\vartheta(2L_A+I_{\rm mult})/(n^2-1)-2\vartheta\Lambda/(n+1)\)。每个固定非平凡秩比例都有正的 \(\vartheta\)；保留嵌套覆盖余量后，\(n\ge N-n\) 时可取 \(\vartheta=\alpha\min\{1,(N-n)/(n-1)\}\)，等半分时趋于 \(1/4\)。保留实际条件边界态的联合相对熵满足 \(R_{\rm joint}=R_{\rm sec}+I_{\rm mult}+C_{\rm ch}\)。上述 Gram 通道保持该联合参考，因此从 \((1-\vartheta)R_{\rm sec}+\vartheta R_{\rm joint}\) 中提取功的系数仍为一，仅付对数定位与熵代价。见 [二十九式及嵌套覆盖复核](../work/overlap-carrier-compensation-review.md)。剩余载体项、带电热迹超额与相互作用缺陷尚无趋零的组合上界；三项新结果均未证明完整压力或能量极限。
 
 [张量颜色放大](../work/tensor-color-amplification.md)另构造保留所有目标模式的环境态，使 \(n\mapsto kn\)、熵精确乘 \(k^2\)，并可精确保留 \(Q_n\le Kn^2\) 到 \(Q_{kn}\le K(kn)^2\) 的占据窗口。但相对于所需的 \(k^2\) 因子，原四次势的非 Gaussian 部分至多保留 \(1/k\)，Yukawa 期望至多保留 \(1/\sqrt k\)。固定占据窗口内的实际源 singlet 例子给出正、负两种广延能量误差；输出仍非完整目标 singlet。见 [全部二十八式复核](../work/tensor-color-amplification-review.md)。这些结果约束指定放大方法，没有排除相关放大、实际热态中的补偿或题面极限。
