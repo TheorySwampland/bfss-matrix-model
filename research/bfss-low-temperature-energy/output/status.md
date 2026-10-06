@@ -244,6 +244,15 @@ c\ge1-2r^{-1/2}-4Lr^{-3/2},\qquad
 
 [不平衡分块树热预算](../work/ordered-imbalance-tree-heat.md)用两个独立 Young 参数，把实际导数解耦的主余量改善为 \(C_{\rm imb}(p+q)\sqrt{pq}/\sqrt r\)。在总环境系数为 \(N\) 的任意二叉秩树上，令 \(\gamma_v=(n_v/N)^{1/3}\)、\(z_v=n_v/\sqrt{p_vq_v}\)，并要求实际间距 \(r_v\ge R\max(1,\gamma_vz_v^2)\)。随较大子块的立方根秩差选择两次完整 dressing 的损失后，每条路径保留至少 \(b_*\beta\ge\beta/2\) 的逆温度，两种完整快激发均保留正谱隙。全部标量代价至多为 \(A_RN^2\)，其中 \(A_R\to0\)；固定有界终端的完整带电包络给出与质量无关的平面阶递归上界，另有至多 \(N-1\) 个明确的中心振子因子。见 [二十三式及质量、树预算复核](../work/ordered-imbalance-tree-heat-review.md)。最低间距处的定位代价可条件性地为 \(O(RN)\)，但所需真实梯度界、相容覆盖、全部补集及标签求和尚未构造；该递归乘积尚不是完整 BFSS 热迹的全局上界。
 
+[稀疏根图形式比较](../work/sparse-root-graph-form.md)另沿非分块方向保留完整变量。固定慢边图即使不闭合为 Lie 子代数，按快颜色数的奇偶拆分原结构张量，仍能得到精确正超荷平方。将慢慢交换子漏入快根的项保留在正参考 \(H_{\rm r}\) 中后，最大图度 \(\Delta\)、逐顶点慢幅度 \(\sigma\) 及完整快 Gram 截断 \(\tau\) 给出
+
+\[
+H_{N,m}\ge\theta H_{\rm r}+M_m
+-\frac{\theta}{1-\theta}N^2(2\Delta\sigma^2\tau^2+\tau^4).
+\]
+
+误差不含对角坐标的总跨度；固定 \(\Delta,\sigma,L\)，取 \(\tau^2=L^2/R\)、\(\theta=1-R^{-1/2}\)，即可使归一化误差趋零。见 [二十六式完整复核](../work/sparse-root-graph-form-review.md)。参考算符仍保留四次慢快源项及配对的半份混合 Yukawa；尚无它的快谱隙、热迹界或物理移动图坐标。真实三色 singlet 例子还排除了无幅度截断、仅依赖图与间距的加性慢势比较，故不能直接丢掉这些相互作用。
+
 [有界剪切 Gaussian 截断](../work/bounded-shear-gaussian-cap.md)另证明：只要 \(e\ge rI\) 且 \(\|De^{-1}\|\le S\)，选取依赖 \(S\) 的固定内外算符半径，实际 curl Gaussian 落在内截断的概率至少为 \(1-2e^{-aN}\)。同一个正规化截断真空以系数一保留完整平坦子块形式，导数代价至多为 \(16pq/[(1-2e^{-aN})r^2]\)；实际标量截断梯度含必要的 \(1+S^2\) 因子，冻结振子 IMS 代价指数小。相关 Gaussian 的 Wick 恒等式还给出未截断 cross 四次势期望至多为 \((s^2-1)(1+S^2)pq/(4r^2)\)，截断后除以保留概率。见 [独立复核](../work/bounded-shear-gaussian-cap-review.md)。剪切条件解决该真空与截断的相容性，但完整移动形式域和热激发比较仍需另行证明。
 
 [交换背景法向投影](../work/commuting-normal-schatten-four.md)另证明，对各自两两交换的两个内部九元组，精确 Hilbert–Schmidt 法向投影 \(P=1-D(D^*D)^{-1}D^*\)（此处 \(D\) 是全部九个跨块差分算子的列）满足 \(\|P\|_{\ell^2(S_4)}\le28+18\sqrt2\)，行、列 Schatten 四范数上的范数均小于 \(79\)。常数独立于秩、幅度、谱宽和最小正间隙，并保留有限 Schatten 放大。有限矩阵符号乘子恒等式与球面平均给出完整证明，相应横向四次矩无秩损失，见 [十八式复核](../work/commuting-normal-schatten-four-review.md)。这不是算符范数端点界，也未推广到非交换背景或背景导数。

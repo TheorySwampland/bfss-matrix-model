@@ -1,0 +1,9 @@
+# Sparse slow graph task
+
+The completed ordered local theorem and imbalance tree budget are frozen. Their deterministic fixed-gap tree cannot cover dense commuting point clouds: many small adjacent gaps can coexist with arbitrarily large spread, while the transitive closure of the small-distance graph is one full block. Repeating the same binary geometry cannot solve this obstruction.
+
+Investigate one different mechanism on actual BFSS variables near a commuting background D = diag(d_1,...,d_N), with d_i in R^9. Declare the root pairs of distance at most R slow and the remaining pairs fast. The slow edge set need not define a Lie subalgebra. In a spread dense cloud its degree can be small even though it is connected. Can its degree, or the number of length-two paths entering a fast edge, replace block rank in a complete supercharge or quartic estimate? The target is an explicit all-state form identity or inequality retaining every fermion, root coordinate, and Gauss constraint, with a scalar error controlled by this sparse graph data. A quantified algebraic obstruction in actual BFSS would also be useful.
+
+Start from the exact root-indexed cubic supercharge and commutator potential, not a free-oscillator or ground-state replacement. Identify the extra terms created by a non-closed slow edge set and see whether the already proved fermionic representation estimate or bosonic row/column norm calculus controls them. Separate a correct pointwise/frozen identity from physical moving-frame and domain claims. No global thermal claim is authorized without those steps.
+
+Read the entry and problem. Use the completed source as a dependency; do not repeat settled whole-unit verification. Write a focused response under msg/, with independent checking of any new decisive algebra. Do not edit frozen sources, status, journal, or commit. The root is completing the current canonical batches separately.

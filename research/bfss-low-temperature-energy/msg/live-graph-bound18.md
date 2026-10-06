@@ -1,0 +1,288 @@
+# Sparse graph bound
+
+This note answers the [sparse graph task](live-graph-next-task18.md) using the actual BFSS commutator and cubic supercharge. The complete entry and problem were read. Its main inputs are the independently checked [commutator calculation](live-graph-leak18.md), [fermion calculation](live-graph-fermion18.md), and [Clifford coefficient calculation](live-graph-clifford18.md). The separate [assembled response](live-graph-response18.md) gives a parity deformation retaining a positive interacting graph reference.
+
+The new conclusion is an all-state, fixed-projection supercharge comparison with a scalar error controlled by sparse graph data and explicit amplitude caps. Retaining the slow leakage in the positive reference removes the nondecaying leakage error. Every original kinetic coordinate, Majorana generator, and physical Gauss constraint remains present. This does not construct a moving physical chart or a reference heat trace.
+
+## Fixed projection
+
+Fix a commuting reference tuple \(D^0_I=\operatorname{diag}(d^0_{i,I})\), and let the slow graph \(G\) have edge \(ij\) when \(|d_i^0-d_j^0|\le R\). Only this reference and graph are frozen. The actual matrix tuple is
+
+\[
+X=D^0+S+Y=B+Y,
+\qquad P_{\rm s}S=S,\quad P_{\rm f}Y=Y,
+\qquad B=D+A,
+\tag{1}
+\]
+
+where \(D=\operatorname{diag}X\) is variable, \(A\) contains the slow off-diagonal entries, and \(P_{\rm s}\) retains every traceless diagonal color and both real root colors on each slow edge. Thus no diagonal coordinate is frozen or deleted. Set
+
+\[
+\Delta=\max_i\deg_G(i),\qquad
+\mu=\max_{ij\ {\rm fast}}|N_G(i)\cap N_G(j)|,
+\qquad
+s_i^A=\sum_{I,j}|(A_I)_{ij}|^2,
+\qquad s_i^Y=\sum_{I,j}|(Y_I)_{ij}|^2.
+\tag{2}
+\]
+
+An empty maximum is zero. Commutator-array norms below always sum over \(I<J\); Hilbert–Schmidt norms sum over ordered color entries. These two conventions are both needed for the displayed constants.
+
+## Actual cubic column
+
+Use the problem's orthonormal Hermitian basis and \(\{\psi_\alpha^a,\psi_\beta^b\}=\delta_{\alpha\beta}\delta_{ab}\). With
+
+\[
+C_{IJ}=-i[X_I,X_J],\qquad
+K_\alpha=N^{-1/2}\sum_{I,a,\beta}
+p_I^a\Gamma^I_{\alpha\beta}\psi_\beta^a,
+\]
+\[
+W_\alpha=\sqrt N\sum_{I<J,a,\beta}
+C_{IJ}^a\Gamma^{IJ}_{\alpha\beta}\psi_\beta^a,
+\qquad Q_\alpha=K_\alpha+W_\alpha,
+\qquad H_N=\frac1{16}\sum_\alpha Q_\alpha^2,
+\tag{3}
+\]
+
+the exact root-indexed superpotential is
+
+\[
+W_\alpha=-i\sqrt N\sum_{I<J,\beta,i,j,k}
+\Gamma^{IJ}_{\alpha\beta}
+\bigl((X_I)_{ik}(X_J)_{kj}-(X_J)_{ik}(X_I)_{kj}\bigr)
+(\psi_\beta)_{ji}.
+\tag{4}
+\]
+
+Equation (3) is the full-space traced square identity from the [operator audit](../work/operator-audit.md#positivity). Equation (4) is the same actual cubic expression, with all root and diagonal fermion entries retained. A slow graph fails closure exactly when a slow length-two color path has a fast endpoint pair.
+
+## Commutator estimate
+
+Define the Hermitian leakage and mixed array
+
+\[
+L_{IJ}=P_{\rm f}(-i[B_I,B_J])=P_{\rm f}(-i[A_I,A_J]),
+\qquad
+M_{IJ}=[A_I,Y_J]+[Y_I,A_J].
+\]
+
+The independently checked bounds are
+
+\[
+\boxed{
+\sum_{I<J}\|L_{IJ}\|_{\rm HS}^2
+\le\mu\sum_i(s_i^A)^2,
+\qquad
+\sum_{I<J}\|M_{IJ}\|_{\rm HS}^2
+\le4\Delta\sum_i s_i^A s_i^Y.
+}
+\tag{5}
+\]
+
+The second bound holds before projection, so it also holds after either color projection. The diagonal part of \(B\) contributes only to fast output in the full mixed commutator. In particular it contributes neither to \(L\) nor to the slow projection of \([B,Y]+[Y,B]\).
+
+At a fast pair \(ij\), the leakage is exactly the sum of spatial wedges \(-i\sum_{k\in N(i)\cap N(j)}a_{ik}\wedge a_{kj}\), where \(a_{ik}=((A_I)_{ik})_I\). The inequality \(|u\wedge v|^2\le|u|^2|v|^2\), followed by Cauchy–Schwarz over common neighbors, proves the first estimate without an extra factor of two. The mixed estimate follows from the weighted adjacency matrices \(W_{ik}=|a_{ik}|\) and \(U_{ij}=|y_{ij}|\), since each mixed entry has wedge norm at most \((WU+UW)_{ij}\).
+
+On the cap \(s_i^A\le\sigma^2\), the leakage potential satisfies
+
+\[
+V_L:=\frac N2\sum_{I<J}\|L_{IJ}\|_{\rm HS}^2
+\le\frac{N^2}2\mu\sigma^4.
+\tag{6}
+\]
+
+Without a slow-amplitude cap there is no scalar bound of this kind even for the three-vertex path: scaling two noncommuting slow root matrices makes \(V_L\) grow quartically while \(\Delta,\mu,R\) stay fixed. The [commutator note](live-graph-leak18.md#geometric-sharpness) also supplies geometric examples proving necessity of the common-neighbor dependence and sharpness of the mixed constants.
+
+## Coherent leakage deletion
+
+Apply the same superpotential map as in (3) to \(L\):
+
+\[
+W_{L,\alpha}=\sqrt N\sum_{I<J,a,\beta}
+L_{IJ}^a\Gamma^{IJ}_{\alpha\beta}\psi_\beta^a,
+\qquad Q_{{\rm cut},\alpha}=Q_\alpha-W_{L,\alpha}.
+\tag{7}
+\]
+
+The full kinetic column is unchanged. Define the positive averaged-square form \(H_{\rm cut}=16^{-1}\sum_\alpha Q_{{\rm cut},\alpha}^2\), and let \(F_{\rm mix}(S)\) denote the complete slow-fast fermion Yukawa term generated by the slow bosons. Direct spin tracing gives
+
+\[
+\boxed{
+\frac1{16}\sum_\alpha W_{L,\alpha}^2=V_L,
+\qquad
+H_{\rm cut}
+=T+\frac N2\sum_{I<J}\|C_{IJ}-L_{IJ}\|_{\rm HS}^2
++F(X)-\frac12F_{\rm mix}(S)\ge0.
+}
+\tag{8}
+\]
+
+The coefficient \(1/2\) is essential. Differentiating \(L\) uses a slow kinetic color and a fast output fermion color; the full mixed Yukawa contains both color orientations. More explicitly, the mixed kinetic–leakage trace is
+
+\[
+\frac1{16}\sum_\alpha\{K_\alpha,W_{L,\alpha}\}
+=\frac i2\sum_{I,\beta,\gamma}
+\sum_{a,c\in\mathfrak h_{\rm s},\ b\in\mathfrak h_{\rm f}}
+f^{abc}S_I^c\Gamma^I_{\beta\gamma}\psi_\beta^a\psi_\gamma^b
+=\frac12F_{\rm mix}(S).
+\tag{9}
+\]
+
+A diagonal slow boson makes no contribution to this mixed term. The [fermion derivation](live-graph-fermion18.md) contains a separate direct check of (8)–(9).
+
+Applying vector-valued Young's inequality to \(Q=Q_{\rm cut}+W_L\), for \(0<\theta<1\), gives the all-state form comparison
+
+\[
+\boxed{
+H_{N,m}\ge(1-\theta)H_{\rm cut}+M_m
+-(\theta^{-1}-1)V_L
+\ge(1-\theta)H_{\rm cut}+M_m
+-\frac{N^2}2(\theta^{-1}-1)\mu\sigma^4.
+}
+\tag{10}
+\]
+
+Here \(M_m=Nm^2\sum_I\operatorname{Tr}X_I^2/2\) retains its original coefficient. No separate positivity assumption on the bare kinetic or quartic part of a signed slow Hamiltonian is used. On a fixed open row-cap region the leakage column is bounded by (6), so the compact-core graph forms for \(Q\) and \(Q_{\rm cut}\) have equivalent norms. Thus (10) extends to their common Dirichlet form closure. The positive scalar mass can be added by its closed form sum.
+
+This reference still contains all fast–fast and mixed commutator terms except the specified slow leakage, and it retains the corresponding remaining Yukawa. It has no asserted tensor-product or heat-trace formula. The nonvanishing per-\(N^2\) allowance \(\mu\sigma^4\) remains a limitation when slow amplitudes are fixed.
+
+## Fermion and Clifford estimate
+
+For an unordered bosonic root \(e=ab\), let \(\chi_e\) indicate a slow edge, \(c_e\) count common slow neighbors, \(m_e=\deg(a)+\deg(b)-2\chi_e-2c_e\), and \(f_e=N-2-c_e-m_e\). For either normalized real root color and a unit spatial direction, the exact Yukawa coefficient norms on the full Clifford module are
+
+\[
+\boxed{
+\|B_{e,\rm ss}\|=8\sqrt2(c_e+\chi_e),\qquad
+\|B_{e,\rm ff}\|=8\sqrt2 f_e,\qquad
+\|B_{e,\rm mix}\|=8\sqrt2(m_e+1-\chi_e).
+}
+\tag{11}
+\]
+
+Every Cartan Majorana is included. These formulas follow from one local root–Cartan skew block and the disjoint root-triangle skew blocks. They identify a limitation of graph sparsity: on the degree-two path, a slow boson \(S_2=s\,t_{12}^{\rm R}\) has \(\|F_{\rm ff}(S)\|=8\sqrt2(N-3)|s|\). A scalar treatment that discards this whole term still pays its fast-fermion multiplicity; retaining it in a coherent reference remains possible.
+
+At fixed \(D^0\), choose the sixteen real transverse fast coordinates per unordered root and ordinary bosonic excitation \(N_{{\rm b},\rm f}\). Let \(\omega_e=|d_a^0-d_b^0|>R\) on fast roots and \(r_e=1+\deg(a)+\deg(b)-c_e\). Completion of the ordinary annihilation squares proves
+
+\[
+\pm\bigl(F_{\rm ss}(Y)+F_{\rm mix}(Y)\bigr)
+\le\delta N_{{\rm b},\rm f}
++\frac{1024}{N\delta}\sum_{e\ {\rm fast}}\frac{r_e^2}{\omega_e^2}
+\le\delta N_{{\rm b},\rm f}
++\frac{512(N-1)(1+2\Delta)^2}{\delta R^2}.
+\tag{12}
+\]
+
+This is explicitly a frozen normal-fiber corollary. It does not identify the physical kinetic operator after eliminating longitudinal coordinates by Gauss law. The polynomial algebra and (10) retain all nine spatial directions without making that elimination.
+
+The remaining slow-coordinate mixed term also obeys
+
+\[
+\pm F_{\rm mix}(S)
+\le\varepsilon F_{{\rm ex},D^0}
++\frac8{\varepsilon R}\sum_{I,e\ {\rm slow}}m_e|s_{I,e}|_{\mathbb R^2}^2.
+\tag{13}
+\]
+
+The error here is a multiplication function of slow coordinates. It is a scalar constant only after an explicit amplitude restriction. Both (12) and (13) hold for every fermion state, with no vacuum projection.
+
+For one normalized slow Majorana species, the fundamental matrix coefficient satisfies
+
+\[
+\boxed{
+\left\|\sum_{a\in\mathfrak h_{\rm s}}c_a\otimes t^a\right\|
+\le\min\left\{
+\Delta+\sqrt{\frac{1-1/N}{2}},\ \sqrt{2N}
+\right\}.
+}
+\tag{14}
+\]
+
+Its root entries are single CAR creation or annihilation operators of norm one, giving the operator-valued Schur bound \(\Delta\); its diagonal Cartan entries square to \((1-1/N)/2\). The complete-graph bound transfers by a contractive Clifford sign average, without treating the compressed generators as a Lie representation. The degree-squared estimate already suffices for rank-independent coefficients on bounded-degree graphs. No linear-degree squared-norm bound is asserted.
+
+## Parity comparison check
+
+For the parent response's odd commutator tensor,
+
+\[
+C_{\rm o}=P_{\rm f}(-i[A,A]-i[Y,Y])
++P_{\rm s}(-i([A,Y]+[Y,A])),
+\]
+
+assume additionally the matrix Gram cap \(\sum_IY_I^2\le\tau^2I\). Then \(s_i^Y\le\tau^2\) and
+
+\[
+\sum_{I<J}\|[Y_I,Y_J]\|_{\rm HS}^2
+\le2\operatorname{Tr}\left(\sum_IY_I^2\right)^2
+\le2N\tau^4.
+\]
+
+The two output sectors are orthogonal. With any \(a>0\), this verifies the parent response's constants:
+
+\[
+\boxed{
+V_{\rm o}\le N^2\left[
+\frac{1+a}{2}\mu\sigma^4
++2\Delta\sigma^2\tau^2
++(1+a^{-1})\tau^4
+\right].
+}
+\tag{15}
+\]
+
+Equations (10)–(15) and (19) of the assembled response pass this independent check with unordered \(I<J\). Two scope clarifications were sent separately: distinguish the fixed reference diagonal from variable diagonal coordinates, and limit the vanishing odd-tensor assertion to a two-block decomposition. Three or more blocks can have a triangle with three fast colors.
+
+## Retained leakage
+
+The stronger main comparison in the parent response keeps \(L\) inside its positive reference. Remove only
+
+\[
+C_{{\rm err},IJ}
+=P_{\rm s}\bigl(-i([A_I,Y_J]+[Y_I,A_J])\bigr)
++P_{\rm f}(-i[Y_I,Y_J]),
+\]
+\[
+Q_{{\rm r},\alpha}=Q_\alpha-W_{{\rm err},\alpha},
+\qquad
+H_{\rm r}=\frac1{16}\sum_\alpha Q_{{\rm r},\alpha}^2\ge0,
+\qquad
+V_{\rm err}=\frac N2\sum_{I<J}\|C_{{\rm err},IJ}\|_{\rm HS}^2,
+\tag{16}
+\]
+
+where \(W_{\rm err}\) is the same full cubic-column map as in (7). The two terms in \(C_{\rm err}\) have orthogonal color outputs, so (5) and the matrix Gram cap imply
+
+\[
+\boxed{
+V_{\rm err}\le N^2(2\Delta\sigma^2\tau^2+\tau^4),
+\qquad
+H_{N,m}\ge\vartheta H_{\rm r}+M_m
+-\frac{\vartheta}{1-\vartheta}
+N^2(2\Delta\sigma^2\tau^2+\tau^4),
+\quad0<\vartheta<1.
+}
+\tag{17}
+\]
+
+This follows directly by applying vector Young's inequality to \(Q=Q_{\rm r}+W_{\rm err}\); it does not require an independent Lie algebra or supersymmetry algebra for the retained tensor. The column retains every slow leakage term and every fast linear commutator term. The scalar error has no \(\mu\sigma^4\) contribution. On the two stated caps, \(W_{\rm err}\) is a bounded column and the same Dirichlet graph-norm argument used for (10) applies.
+
+For example, let \(r>1\), \(\tau^2=L_0^2/r\), and \(\vartheta=1-r^{-1/2}\). Then the scalar allowance \(E\) in (17) satisfies
+
+\[
+\frac E{N^2}
+\le\frac{2\Delta\sigma^2L_0^2}{\sqrt r}
++\frac{L_0^4}{r^{3/2}}.
+\tag{18}
+\]
+
+Thus it vanishes for fixed \(\Delta,\sigma,L_0\). This removes one limitation of the deletion estimate (10), but does not identify the retained interacting reference with canonical children or free oscillators. In particular, no heat bound follows merely from the small scalar error.
+
+## Physical scope
+
+All full-coordinate formulas retain the original Gauss generators
+
+\[
+G^a=f^{abc}\left(x_I^bp_I^c-\frac i2\psi_\alpha^b\psi_\alpha^c\right).
+\]
+
+They hold on the ambient core and therefore as expectations on any physical singlet vector in the relevant domains. The fixed graph reference need not preserve the singlet subspace; its positive form is evaluated through the full ambient norm, and no independent graph Gauss algebra is introduced. A useful physical localization still requires an equivariant chart, a nonempty invariant domain, the induced kinetic and connection terms, and control when graph edges change at the distance threshold. These steps and reference trace control remain open here. No thermal or mass-removal conclusion is drawn.
