@@ -632,6 +632,8 @@ D(p\Vert r)+\sum_jp_jD(\rho_j\Vert\Gamma_j^{\rm pin})
 
 [加钉响应控制](../work/pinned-susceptibility-control.md)通过两个正钉扎强度的比较，在原实际标签律下证明真实加钉参考的平均钉势为 \(O(1)\)。将 Gram 二次源吸收到平移后的正钉势，并保留其标量热对数修正，得到宽度 \(O(N^{-1})\) 的源区间上 \(O(N^2)\) Kubo–Mori 协方差及 \(O(N^2|h_1-h_0|^2)\) 双向相对熵界；相邻秩的角块归一化误差可求和。Yukawa 耦合的对应二阶余项目前只在系数积分后满足广延界，由此获得同一几乎处处系数上的整条链可求和性，不能排除物理系数一为例外。返回系数一的现有连接公式仍付出一阶代价；完整 CAR 展开把缺少的上界具体化为一个分支内中心化四费米子项。见 [二十五式完整复核](../work/pinned-susceptibility-control-review.md)。这控制了指定参考余项，未控制完整热差、模期望与相互作用的组合，也未证明压力或能量极限。
 
+[物理 Yukawa 条件化](../work/pinned-yukawa-instrument.md)另以宽度 \(N\) 的谱 Gaussian 直接记录完整 Yukawa 算符。其矩阵 Kraus 算符的反 Hermitian 联络一般非零；精确动能公式保留该项。电流 Casimir 界与二次 Clifford 共轭的单粒子频率界将实际 Gibbs 测量功控制到 \(O(\sqrt N)\)。由此，完整输入记录散度和宽度 \(O(N^{-1})\) 的有限 Yukawa 源余项分别为 \(O(\sqrt N)\)，相邻秩归一化后均为可求和的 \(O(N^{-3/2})\)，并覆盖物理系数一处的实际删除步长。见 [十八式完整复核](../work/pinned-yukawa-instrument-review.md)。新参考有额外 Yukawa 二次钉势，不能把这个结论称为原未加钉系统的广延响应界。该通道也未被证明跨颜色切割分解，故原角块电荷与熵传递不能直接沿用；完整删秩接口、热差和四次相互作用仍须处理。
+
 [矩阵 Gram Hardy 界](../work/matrix-gram-hardy.md)通过正则化 \(\det(X^{\mathsf T}X+\epsilon I)^{-(d-10)/4}\) 直接在完整环境动能形式域证明 \(T_N\ge(N^2-11)^2\operatorname{tr}(Q^{-1})/(8N^2)\)，其中 \(Q_{IJ}=\operatorname{Tr}(X_IX_J)/N\)、\(d=N^2-1\)、\(N\ge4\)。结合 Gram 本征值不等式和原 bracket 四次势的点态界，任意有限 \(T_N,W_N\) 期望的态均满足
 
 \[
