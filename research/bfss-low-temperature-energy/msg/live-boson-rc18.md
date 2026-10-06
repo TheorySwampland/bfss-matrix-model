@@ -256,6 +256,6 @@ Here the left resolvent uses the Hilbert lower bound `A>=r/sqrt(g)>=r/2`, while 
 
 ## Scope
 
-The condition allows noncommuting axial blocks with arbitrary fixed spectral width `a`; it is distinct from a narrow perturbation of a scalar center in all nine spatial directions. It is nevertheless a genuine small-transverse-size assumption. The argument supplies neither the full broad-box row and column bound for arbitrary `b` nor a complete live heat-trace comparison.
+The condition allows noncentral axial blocks with arbitrary fixed spectral width `a`, including noncommutation with transverse blocks; it is distinct from a narrow perturbation of a scalar center in all nine spatial directions. It is nevertheless a genuine small-transverse-size assumption. The argument supplies neither the full broad-box row and column bound for arbitrary `b` nor a complete live heat-trace comparison.
 
 An independent branch audit checked the elementary tuple bounds, Banach fixed point, spectral-radius positivity, physical normalization, Sylvester order, numerical constants, and fractional-power integrals. It found a missing `+s` contribution from `Q` in the initial ball estimate; the displayed estimate has been corrected, with no change to its bound or hypotheses. The corrected proof passed that audit. No canonical file was changed by this branch.
