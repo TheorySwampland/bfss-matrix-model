@@ -694,6 +694,14 @@ D(p\Vert r)+\sum_jp_jD(\rho_j\Vert\Gamma_j^{\rm pin})
 
 同批的 [实际 Gibbs 混合矩证明](../msg/quartic-corner-moment18.md)以径向截断和本征态 IMS 恒等式严格建立全部固定阶 \(\langle R^{2p}V^q\rangle_\rho=O(N^{p+2q})\)，包括 \(\langle V^2\rangle,\langle R^8\rangle=O(N^4)\)。它也补出原势标签二阶矩和已选参考的平均裸势平方矩；这些加强不是此前测量或可数一阶求导的前提。现有矩层级只能将响应矩阵平方界为 \(O(N^5)\)。显式 [尖峰与物理 singlet 构造](../msg/quartic-corner-spike18.md)具有相同的 \(H^2,V^2,R^8\) 阶数，而相邻角块方差为 \(\Theta(N^3)\)，故这些标量矩阶本身不足以闭合目标。该态不是规定的 Gibbs 态；它不否定实际热关联目标。新的势钉扎输运、完整主秩比较及热极限仍需证明。
 
+[四次势力响应](../work/quartic-response-force.md)进一步在实际原 Gibbs 态中证明梯度与径向加权梯度的量子 Ward 恒等式，保留完整 Yukawa 导数、动能应力和量子散度修正。Gauss 只控制混合位置—动量阵列的电荷迹；精确空间分解为 \(\mathcal S_0=3\mathfrak a_0-\mathfrak s_0+\tfrac89\langle C_F\rangle\)，其中 \(C_F\le24N(N^2-1)\)，正反对称部分仍需控制。\(\mathcal S_0=O(N^3)\) 与未加权力平方 \(\langle|\nabla V|^2\rangle=O(N^3)\) 等价；现有标量混合矩与 Gauss 尚未证明这个改进。见 [二十式完整复核](../work/quartic-response-force-review.md)。
+
+同一结果使用实际原热态的 Gaussian 径向尾，严格证明 \(\langle|\nabla V|^2\rangle=O(N^3)\) 足以推出 \(\langle R^2|\nabla V|^2\rangle=O(N^4)\)，进而得到目标角块方差 \(O_k(N^2)\)。径向外部余项指数小，固定正质量及紧正温度区间上的常数明确；没有声称去质量一致性。额外径向动能交叉项与 Yukawa 吸收余项均可按所需尺度处理。实际标量双交换子与 Kubo–Mori 恒等式提供等价表达，却未给出缺失的力平方上界；力判据只是响应目标的充分条件。
+
+[四次势谱响应](../work/quartic-spectral-response.md)给出逐点最优常数的估计 \(\operatorname{Tr}K_0^2\le\operatorname{Tr}K^2\le288NB_5\le9216N^2A_8\)，其中 \(B_5\ge0\) 是沿 \(\delta X_I=P_0(X_I^5)\) 的完整四次势变分，\(A_8=\sum_I\operatorname{Tr}X_I^8\)。非交换矩阵证明保留全部三十六个无序方向对；固定 Clifford 块证明两个常数在全秩范围内最优。完整等变正则化流严格建立五次与七次物理 Gibbs Ward 恒等式，给出精确正量子修正和 \(O(N^2)\) Yukawa 吸收余项。见 [三十二式与完整域复核](../work/quartic-spectral-response-review.md)。
+
+因此实际 \(\langle B_5\rangle=O(N^3)\)、更强的五次动能应力界 \(\langle\mathcal T_5\rangle=O(N^3)\)，或 \(\langle A_8\rangle=O(N^2)\)，各自足以改进角块方差；这些输入均未证明。七次应力减去正势响应后的上界与相应八次矩界等价，但五次差值只控制六次矩，不能恢复已减掉的 \(B_5\)。一般物理 singlet 的径向相位族保留 \(H^2,V^2\) 的 \(O(N^4)\) 阶数及所有固定径向矩，却使非线性动能应力变大，排除仅靠这些矩阶闭合应力层级。该族不是 Gibbs 反例。现有实际响应矩界仍为 \(O(N^5)\)，角块方差仍为 \(O_k(N^3)\)。
+
 [完整缺陷秩比较](../work/complete-defect-rank-comparison.md)现将上述三通道与依赖标签的 Gram 源合并，给出原完整缺陷 \(K_{N,n}=(1-x)(W_N-V_N)-(1-\sqrt x)F_N\) 的实际记录与双向有限源定理。在固定删除的明确秩尾上，完整精确参考记录和源散度均为 \(O_k(\sqrt N)\)，精确源与线性化源的实际概率加权热差为 \(O_k(1)\)。实际输入恒等式为 \(\Theta(\lambda_1)-\Theta(\lambda_0)=-\beta\Delta\lambda\langle K_{N,n}\rangle_\rho+A(\lambda_1)-A(\lambda_0)\)，其中每个 \(A\) 非负并受完整记录预算控制。该式保留全部原缺陷及源标量，不为一阶压力差赋予符号。
 
 同一定理对新三标签分支重新证明了占据数、颜色切割熵、对数级电荷熵、带电热对数和真实边界交叉熵的可积性。逐态的删除边界表示支持替代了任何旧电荷概率假设；带符号 Cartan 抵消仍给出 \(O_k(\log N/N^2)\) 上允许量。标准角块继续只加入 Gram 和 Yukawa 钉势，完整势钉扎保留在真实全秩参考中。联动替换角块热迹和相对熵后，所有辅助上允许量为可求和的 \(O_k(N^{-3/2}+\log N/N^2)\)，且只使用一次选定参考预算；见 [二十四式完整复核](../work/complete-defect-rank-comparison-review.md)。主比较仍显式含带电热迹与载体、真实角块及边界模期望、完整相互作用或其压力增量、重叠相关和带符号熵项。它们的联合上界尚未建立，故仍不能推出完整序列压力或能量极限。
