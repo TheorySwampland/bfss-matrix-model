@@ -3312,3 +3312,130 @@ Absent sectors are omitted, and both destination \(r\)-values are smaller. Ortho
 This gives the degree-two annihilator bound in this scalar subclass, with equality on the vacuum, and the literal creator-row bound through range invariance. It does not bound the creator column or settle the general scalar or BFSS case. The existing focused checker proposed the subclass; the creation-route author and same reviewer separately checked the full argument, including the low-dimensional endpoints. Root also checked the scalar argument, and its author read back the exact saved paragraph and both formulas without a correction. No additional artifact or expanded numerical search was needed.
 
 Root read every paragraph and all 70 numbered displays across the three complete sources, and the complete sole [weak-sphere review](../msg/rank-free-weak-plane-hardy-review34.md), [nonabelian-neighborhood review](../msg/nonabelian-double-block-suppression-review34.md), and [polar-carrier review](../msg/homogeneous-polar-carrier-obstruction-review34.md). The mathematical checks passed. The weak-sphere source received notation and convexity-wording corrections; the nonabelian source clarified its generator, carrier, and simple-spectrum notation before closure across crossings. Final provenance changes were read back and the source hashes matched to their sole reviews. The reviews disclose contributions during development, including root's soft angular weight and actual-state cutoff, and do not claim blind discovery. Scoped validation checks the six proof/review files and both canonical records for links, equation numbering, delimiters, whitespace, controls, and source integrity; it does not verify the original conjecture. All completion-audit judgments remain unchanged: the required full-sequence rank-energy limit, mass-removal limit, and exact low-temperature law are unproved, and no strict negation under all prescribed hypotheses has been obtained. The original goal remains active.
+
+
+### Fourth inertia gap comparison
+
+The preceding continuation committed the dimension-uniform weak-sphere Hardy theorem, nonabelian multiplicity-two suppression, and homogeneous carrier obstruction at dd535c6. This continuation reread the entire entry and prescribed problem, and used the new soft directional weight to advance the actual growing-charge comparison. The strongest result is now a same-temperature ordinary Dirichlet comparison on the whole region \(\lambda_4(\mathcal I_X)>N^{-b}\), for every fixed \(0<b<1\). The prescribed mass, coupling, full fermion fiber, and physical singlet denominator are unchanged.
+
+The [shrinking third-gap theorem](../msg/shrinking-third-gap-charge-heat35.md) first retunes the original one-weak estimate without an opaque strong-gap constant. At threshold \(g_1=N^{-c}\), with \(0<c<1\) and \(v=1-c\), take
+\[
+K_1=N^{2v/3},\quad h_1=2^{-40}N^{-(1-v/3)},\quad
+ a_1=N^{-c/2-v/12},\quad \eta_1=N^{-v/12},\quad
+\gamma_1=\frac1{64}N^{-(1-v/6)}.
+\]
+The diffuse kinetic floor is of order \(N^{2+v/3}\), the physical IMS allowance is \(O(N^{1-v/3})\), and the geometric Young cost is \(O(N^{2-v/4})\). Frame Young parameters \(N^{-v/6}\sqrt{L_N}\) and \(N^{-v/12}\sqrt{L_N}\), for \(L_N=\log(100N)\), balance the two actual gap inputs. Thus, uniformly for irreducible \(E\subset\mathrm{ad}^{\otimes s}\), \(s\le B_*N\),
+\[
+\log\frac{Z_E^{\{\lambda_2>N^{-c}\}}(\beta)}{Z_s(\beta)}
+\le C_{c,m,I,B_*}N^{2-(1-c)/12}\sqrt{L_N}.
+\]
+Every label energy and temporary temperature change is retained before the original full-singlet energy bound restores the final \(\beta\).
+
+For a shrinking third gap \(g=N^{-b}\), put \(t=1-b>0\), \(c=(2+b)/3=1-t/3\), and \(K=2^{-8}N^{t/2}\). The actual two-plane concentration partition uses low threshold \(\varepsilon=N^{-c}\). Its soft angular Hardy floor and complete IMS allowance obey
+\[
+\Lambda_N\ge\frac{NK}{10\varepsilon}
+-C\frac{K\log^2(2K)}g\ge c_bN^{2+t/6},
+\qquad
+W_{\rm IMS}\le C\left(\frac1{N\varepsilon}+\frac K g\right)
+=O_b(N^{(1+b)/2}).
+\]
+Concentrated two-plane rounding has \(K\varepsilon/g=2^{-8}N^{-t/6}\to0\), so the entire concentrated branch lies in a canonical three-block tube with strong base gap \(G=g/2\) and smaller total rank \(k\le N^{t/2}\). On its inner region \(\rho<4a_k\), use \(a_k=\sqrt{k}N^{-c/2}\), \(\eta_k=a_k/\sqrt G\). The exact full cycle Jacobian and moving normal connection yield
+\[
+|V_J|\le C\frac{Nk}{G},\qquad
+|\nabla^h\log J|^2\le C\frac{N^2k}{G},\qquad
+T[U_kf]\le(1+C\eta_k)T[f]+C\frac{Nk}{a_k\sqrt G}\|f\|^2.
+\]
+The complete connection row is \(C a_k^2/G\) times the vertical kinetic form, including the radial half-density amplitude. Its singular edge factors are paid by high-dimensional Hardy inequalities. No base norm, horizontal dimension, or extra inverse-gap factor enters. The target has actual minimum inertia greater than \(a_k^2/(2k)=N^{-c}/2\). The geometric relative allowance is \(O(N^{-t/12})\), the scalar Young cost is \(O(N^{2-5t/12})\), and the common frame costs \(O(N^{2-t/6}\sqrt{L_N})\). The outer tube region has \(\lambda_2>N^{-c}\), so the preceding one-weak input closes it. Full ordinary Dirichlet assembly gives
+\[
+\boxed{\displaystyle
+\log\frac{Z_E^{\{\lambda_3>N^{-b}\}}(\beta)}{Z_s(\beta)}
+\le C_{b,m,I,B_*}N^{2-(1-b)/36}\sqrt{L_N}.}
+\]
+In particular \(b=2/3\) gives exponent \(215/108\). All three physical edges, zero-edge form closure, local constancy of unordered ranks, complete coefficient fiber, and common shell labels remain in the proof.
+
+The [four-block transfer](../msg/four-block-charge-heat35.md) extends the physical normal mechanism to six edges. Its canonical regular base has commutant \(\mathbb C^4\), ranks \((N-k,p,q,r)\), \(k=p+q+r<N/2\), and strong base gap \(g\). For a normal displacement \(Y\) in the cone \(\rho=|Y|<2\sqrt g/1024\), let \(Q_Y\) be the inertia form on the three-dimensional traceless block-scalar space. True normality and a Schur estimate give
+\[
+\mathcal I_{B+Y}\ge Q_Y/2\oplus(g/4)I,\qquad
+\operatorname{Tr}Q_Y=\sum_{i<j}r_{ij}^2(1/n_i+1/n_j)
+\ge\rho^2/k,\qquad
+\lambda_3(\mathcal I_{B+Y})\ge\rho^2/(6k).
+\]
+Every edge radius is translated by \(a\), with its exact half-density. The displacement has norm \(\sqrt6a\); when the translated image stays in the same cone and \(a^2/(2k)<g/4\), the three edges meeting the largest block already imply the actual target gap \(\lambda_1>a^2/(2k)\). The full shape retains the orbit-cycle block, and its exact volume is
+\[
+J=\frac{\det_{\mathbb R}(\Gamma+C_Y-D_Y^*D_Y)}{\det_{\mathbb R}\Gamma},\qquad
+\operatorname{Tr}\Gamma^{-1}\le\frac{2Nk}{g},\qquad
+\dim N_B\mathcal B=16[(N-k)k+pq+pr+qr]\le16Nk.
+\]
+In the conjugated cross-orbit connection, with \(A_l=\Pi\operatorname{ad}_{K_l}\Pi\), the complete correction is \(-v_l\cdot\nabla-\tfrac12\operatorname{div}v_l\), where \(v_l=(DF_a)^{-1}A_lF_a-A_lY\). Generator duality controls each complete row without summing generator norms separately. The derivative row costs \(16(R+\sqrt6a)^2/g\); the amplitude row uses \(\int(D_e-1)^2r_e^{-2}|u|^2\le(225/49)\int|\nabla_eu|^2\). Their sum is bounded by \(42(R+\sqrt6a)^2/g\) times the full vertical kinetic form. Consequently, on \(R\le C_0a\),
+\[
+T[U_af]\le\left(1+C_{C_0}\frac a{\sqrt g}\right)T[f]
++C_{C_0}\left(1+\frac{\sqrt g}{a}\right)\frac{Nk}{g}\|f\|^2.
+\]
+The unbounded base retains its original induced measure. Only the normal Jacobian is flattened. Ordinary form closure retains every edge origin, the base boundary, and the radial boundary, together with every original fermion component.
+
+The general inner-union lemma allows any \(N\)-dependent strong gap \(g>0\), smaller-rank cap \(K_N<N/2\), and common actual frame gap \(\gamma\), provided \(a_k=2\sqrt{k\gamma}\), \(a_*=2\sqrt{K_N\gamma}\), \(\sqrt6a_*\le1\), and \((C_0+\sqrt6)a_*<2\sqrt g/1024\), with component radii \(0<R_k\le C_0a_k\). Put \(\delta_*=a_*(1+g^{-1/2})\), and choose \(0<\epsilon\le1\). The resulting full Hamiltonian isometry has relative allowance at most \(C(\delta_*+\epsilon+N^{-1})\). Both its scalar allowance and, when that relative allowance tends to zero, its same-temperature logarithmic heat cost are bounded by a constant times
+\[
+\mathfrak B_N=
+(\delta_*+\epsilon)N^2
++\frac{NK_N}{g}
++\frac{N\sqrt{K_N}}{2\sqrt{\gamma g}}
++(1+\epsilon^{-1})\frac{NL_N}{\gamma}
++N[L_N+\log(1+\gamma^{-1})]
++a_*N^{3/2}.
+\]
+All strong-gap and rank-cap dependence is displayed. The original quartic and mass differences are paid through \(H+B_N\ge0\); the full Yukawa difference gives the last term. Uniformizing component coefficients only on that positive shifted form avoids assuming positivity of the charged Hamiltonian. A single coordinate-defined frame and its mass-controlled shell labels work on the full canonical unordered union. No rank-type heat multiplicity is introduced.
+
+For fixed \(g\), \(K_N=N^{5/12}\), \(a_k=\sqrt kN^{-1/3}\), and \(\gamma=N^{-2/3}/4\), the inner cost is \(O_g(N^{15/8}+N^{11/6}\sqrt{L_N})\). Partition at \(\rho=\sqrt6a_k\); the outer region has \(\lambda_3>N^{-2/3}\), and the physical IMS cost is \(O(N^{-1/3})\). The new third-gap theorem thus proves \(O_{m,g,I,B_*}(N^{215/108}\sqrt{L_N})\) heat comparison on the entire fixed-width four-block tube union with smaller total rank at most \(N^{5/12}\).
+
+The [three-weak-direction theorem](../msg/three-weak-charge-heat35.md) supplies the missing global geometric inclusion. Suppose \(\lambda=\lambda_3(X)\), \(\lambda_4(X)\ge g\), \(N\ge4096K\), \(K\lambda/g\le2^{-80}\), and every unit vector of the actual low space has operator norm at least \(K^{-1/2}\). A maximizer of \(\operatorname{Tr}t^3\) on that three-dimensional sphere has residual \(q=t^2-(\operatorname{Tr}t^3)t-I/N\) orthogonal to the entire low space. Spectral invariance gives the exact estimate
+\[
+\mathcal E_X(q)=\mathcal E_X(t^2)-(
+\operatorname{Tr}t^3)^2\mathcal E_X(t)
+\le4\|t\|_{\rm op}^2\lambda.
+\]
+The rank-adapted two-root cut produces a two-block competitor at squared distance at most \(64K\lambda\). Take a nearest point \(B=\operatorname{diag}(A,C)\) in the entire two-block locus. Then \(Y=X-B\) is truly cross-normal, \(\rho^2\le64K\lambda\), and \(G=\lambda_4(B)>g/2\).
+
+The main new step transfers the low space before claiming any cross gap. For block-diagonal \(d\) and cross-block \(c\), normality identifies the two mixed sums in
+\[
+\mathcal E_X(d+c)
+=\mathcal E_B(d)+\mathcal E_B(c)
++\mathcal E_Y(d)+\mathcal E_Y(c)+4\mathfrak m(d,c),\qquad
+\mathfrak m(d,c)=\operatorname{Re}\sum_J\langle[B_J,d],[Y_J,c]\rangle
+=\operatorname{Re}\sum_J\langle[B_J,c],[Y_J,d]\rangle.
+\]
+If the cross gap is at least \(G\), the first expression spends half the cross energy. If there is a lower complex cross eigenpair, its two real directions plus the relative-scalar zero exhaust all three low slots, so every traceless child direction instead has gap at least \(G\). Writing \(d=d_0+d_+\), the mixed sum vanishes on the central \(d_0\), and the second expression spends half the child energy. Both cases yield \(\mathcal I_B\le2\mathcal I_X\). The two three-planes consequently have squared principal angle at most \(2\lambda/G\); every unit vector of the low space of \(B\) has operator norm greater than \(1/(2\sqrt K)\). Its relative-scalar vector forces the smaller child rank \(p\le4K\), with \(q=N-p\).
+
+Now suppose the exceptional cross pair existed, with eigenvalue \(\lambda_{\rm c}\le2\lambda\). For its unit Hilbert–Schmidt rectangular eigenmatrix \(T:\mathbb C^q\to\mathbb C^p\), both child gaps imply
+\[
+G\|T^*T-I_q/q\|_{\rm HS}^2
+\le4\|T\|_{\rm op}^2\lambda_{\rm c},\qquad
+\|T\|_{\rm op}\le q^{-1/2}+2\sqrt{\lambda_{\rm c}/G},
+\]
+and hence the contradiction
+\[
+1=\|T\|_{\rm HS}^2
+\le p\|T\|_{\rm op}^2
+\le\frac{8K}{N-4K}+\frac{128K\lambda}{g}<1.
+\]
+This argument includes a zero cross eigenvalue and does not misclassify a possible \(M_2\) commutant as abelian by dimension alone.
+
+The remaining two low directions are child-diagonal. If both lie in the large child, rank-adapted two-plane rounding with parameter \(4K\) gives squared child displacement \(4608K\lambda\) and two smaller ranks totaling at most \(528K\). If both lie in the small child, use ordinary three-block rounding, valid even when the rank-adapted size hypothesis fails; its squared displacement is at most \(24K\lambda\). If one lies in each child, the two-root construction gives \(512K\lambda\) per child and three smaller ranks totaling at most \(132K\). Orthogonality to the first cross displacement produces a four-block competitor at squared distance at most \(4672K\lambda\), with three smaller ranks totaling at most \(532K\).
+
+A nearest point in the entire four-projector locus has the same unordered ranks. Conditional expectation of its four minimal projectors onto the competitor's commutant has aggregate squared error at most \(16(4672K\lambda)/g<1/4\); rounding at \(1/2\) preserves all four ranks. Membership in the four-projector locus, together with the fourth-eigenvalue gap, forces the full commutant to be exactly \(\mathbb C^4\). Orbit stationarity supplies final true normality. The result is a canonical four-block endpoint, at squared distance at most \(4672K\lambda\), with strong gap greater than \(g/2\). Its small normal radius makes the endpoint unique and smooth by the established general-block tube theorem. No derivative of the cubic maximizer, preliminary flag, or ordering enters the actual partition.
+
+For fixed \(g\), use \(\varepsilon=N^{-2/3}\), \(K=2^{-10}N^{5/12}\), and three invariant angle cutoffs in \(\lambda_3/\varepsilon\) and \(\sqrt K\mu\). The diffuse branch has floor \(NK/(10\varepsilon)-20K\log^2(8K)/g\ge c_gN^{25/12}\). The concentrated branch lies in the proved four-block tube, while the high branch has \(\lambda_3>N^{-2/3}\). Their physical IMS allowance is at most \(32/(N\varepsilon)+8K/g\). Splitting half the diffuse floor leaves an ambient scalar oscillator with every original fermion and carrier direction. The other two branches have the same \(N^{215/108}\sqrt{L_N}\) allowance. Isometric min--max proves the full \(\lambda_4>g\) comparison, without operator monotonicity of the exponential or a sum over flags.
+
+The explicit inner-union budget also permits a shrinking fourth gap. For \(t=1-b>0\), take \(c=1-t/3\), \(g=N^{-b}\), \(G=g/2\), \(\varepsilon=N^{-c}\), \(K=2^{-10}N^{t/2}\), and the full four-block rank cap \(K_N=N^{t/2}\). In the inner-union lemma use \(\gamma=N^{-c}/4\), \(a_k=\sqrt kN^{-c/2}\), and \(\epsilon=N^{-t/6}\sqrt{L_N}\). Its geometric relative error is \(O(N^{-t/12})\), and its geometric scalar terms are \(O(N^{2-t/2}+N^{2-5t/12})\); the frame costs \(O(N^{2-t/6}\sqrt{L_N})\). The outer four-block tube branch and the global high branch use the third-gap theorem at exponent \(c\), whose cost is \(O(N^{2-t/108}\sqrt{L_N})\). The diffuse floor is \(c_bN^{2+t/6}\), and the IMS cost is \(O_b(N^{(1+b)/2})\). Thus
+\[
+\boxed{\displaystyle
+\log\frac{Z_E^{\{\lambda_4>N^{-b}\}}(\beta)}{Z_s(\beta)}
+\le C_{b,m,I,B_*}N^{2-(1-b)/108}\sqrt{L_N},
+\qquad0<b<1.}
+\]
+This uses the varying-rank-cap inner lemma, not the specialized fixed-gap four-block theorem outside its stated rank cap. Its geometry and constants remain explicit throughout.
+
+For either new whole-region theorem, let \(p_E\) be any actual carrier law with \(\sum_Ep_Eq_E^2\le C_qN^2\). Split at \(q_E=BN\) at fixed \(B\); the head has the proved subquadratic heat cost, while the ambient arbitrary-degree bound gives normalized tail at most \(C_{m,I}C_q/B^2+C_q\log(N^2-1)/(BN)\). Taking \(N\to\infty\) and then \(B\to\infty\) makes the weighted positive heat defect vanish. The actual fixed-color deletion law has precisely this moment bound. No hard charge cutoff, extra carrier division, or substitution of a charged Gibbs state for the actual corner state is made.
+
+The new estimates do not cover the \(b=1\) endpoint and are not uniform as \(b\uparrow1\). Thus the actual Gaussian localization at \(\lambda_1>a/N\) still does not combine directly with them. More than three low directions permit simultaneous low child and cross modes that the present parity argument does not classify. These are remaining mechanisms to investigate, not evidence that the required full-sequence rank-energy, mass-removal, or exact low-temperature limits exist or fail. Every completion-audit judgment remains unchanged.
+
+Root read every paragraph and all 93 numbered displays across the three complete sources, followed by the complete sole [third-gap review](../msg/shrinking-third-gap-charge-heat-review35.md), [four-block review](../msg/four-block-charge-heat-review35.md), and [three-weak review](../msg/three-weak-charge-heat-review35.md). All mathematical and domain checks passed. The final source changes clarified branch and shell notation, general-inner scope, and completed provenance; they were read back. The four-block author also read this entire synthesis and the three new status paragraphs, confirmed the budgets and shrinking-gap application, and identified two radius conditions that are now explicit. Each review records participation during development and distinguishes the subsequent full audit from blind discovery. The final source hashes match their sole reviews. Scoped validation covers the six new proof/review files and both canonical records for equation numbering, links and anchors, delimiters, controls, whitespace, and file integrity. These document checks supplement the derivation and full audits; they do not prove the original conjecture. This continuation is progress, with the original goal active and no claim of a full-sequence rank-energy limit, mass-removal limit, or proof or strict disproof of the specified \(14/5\) law and exact coefficient.
