@@ -1,0 +1,328 @@
+# Suppression near a nonabelian double block
+
+A fixed small Euclidean neighborhood of the multiplicity-two stratum has a kinetic floor of order \(N^3\). Its entire charged Dirichlet heat trace is therefore exponentially suppressed relative to the original full-singlet trace for adjoint degree \(O(N)\). A distance cutoff also bounds the actual Gibbs position probability in the neighborhood of half the radius by \(O_g(N^{-1})\). The mechanism is the diffuseness of all three actual weak inertia generators. It requires neither a new radial transfer nor a nearest-base or normal-tube construction.
+
+The complete [entry](../ENTRY.md) and [problem](../input/problem.md) were reread. Root requested the nonabelian multiplicity-two test beyond the abelian three-block geometry. Lacia derived the physical stratum and normal structure, while the same existing focused reviewer developed and checked the intrinsic weak-cluster suppression. Both derivations were cross-checked. Root proposed the distance-cutoff consequence for actual states, which is included below. The rank-three logarithmic argument is self-contained, using the same adjoint identity as the [earlier inertia Hardy proof](global-inertia-hardy27.md). Lacia then read the complete written source. Root independently checked every paragraph and all 20 displays, and the same existing reviewer completed the sole [full-file audit](nonabelian-double-block-suppression-review34.md), including the actual-state corollary, every form-domain statement, and the final scope. Both complete audits passed without a mathematical correction. This records complete audits of shared development, without claiming blind discovery.
+
+## Statement
+
+Let \(N=2n\ge4\), \(d=N^2-1\), and fix \(m,g,B_*>0\) and \(I=[\beta_-,\beta_+]\Subset(0,\infty)\). All tuples are in the original Euclidean space of nine traceless Hermitian \(N\)-by-\(N\) matrices. The inertia is \(\mathcal I_X=\sum_I\operatorname{ad}_{X_I}^2\), without its physical kinetic coefficient. Define
+
+\[
+\begin{gathered}
+\Sigma_{N,g}^{(2)}=
+\left\{U(A\otimes I_2)U^*:
+U\in SU(N),\ A\in(\mathfrak{su}(n)_{\rm Herm})^9,
+\operatorname{Comm}(A)=\mathbb CI_n,
+\lambda_1(\mathcal I_A)>g\right\},\\
+\Omega_{N,g}^{(2)}=
+\bigcup_{B\in\Sigma_{N,g}^{(2)}}
+\{X:|X-B|<\sqrt g/16\},\qquad
+T[f]=\frac1{2N}\int|\nabla_Xf|^2\,dX,\qquad
+\Lambda_{N,g}=\frac{81N^3}{2g}.
+\end{gathered}
+\tag{1}
+\]
+
+The union in (1) is open and gauge invariant, even though the center set need not be closed or bounded. Membership supplies at least one center \(B\); no minimizing center is chosen. Its inertia kernel has real traceless dimension three, and \(\lambda_4(\mathcal I_B)=\lambda_1(\mathcal I_A)>g\).
+
+Let \(\Omega\) be any invariant open subset of \(\Omega_{N,g}^{(2)}\), including the whole union. For an irreducible carrier \(E\subset\operatorname{ad}^{\otimes s}\), \(0\le s\le B_*N\), retain the complete prescribed fermion fiber \(\mathscr F_N\). Use the ordinary Dirichlet restriction of the original componentwise Hamiltonian on \([L^2(\Omega)\otimes\mathscr F_N\otimes E]^{SU(N)}\). Then
+
+\[
+\begin{gathered}
+T[f]\ge\Lambda_{N,g}\|f\|^2
+\qquad\bigl(f\in H_0^1(\Omega)\otimes\mathscr F_N\otimes E\bigr),\\
+\boxed{\displaystyle
+\log\frac{Z_E^\Omega(\beta)}{Z_s(\beta)}
+\le-\frac{81\beta N^3}{4g}
++C_{m,I}N^2+s\log(N^2-1)
+\le-c_{g,I}N^3+C_{m,I,B_*}N^2,
+\qquad\beta\in I.}
+\end{gathered}
+\tag{2}
+\]
+
+The first estimate is componentwise before gauge restriction. The numerator in the second is a multiplicity trace, with no additional carrier factor or division by \(\dim E\). The denominator is the original unrestricted full-singlet trace at the same rank, mass, and temperature. The trivial carrier is included, and an empty domain uses \(\log0=-\infty\). All constants are independent of the center, its matrix norm, the choice of \(\Omega\), and the representation within the stated degree range. The actual Gibbs position consequence is (20).
+
+## Physical stratum and normal space
+
+Work first at a representative \(B=A\otimes I_2\). Let \(s_a=\sigma_a/\sqrt2\), \(a=1,2,3\), be a trace-orthonormal Hermitian Pauli basis, so \([s_a,s_b]=i\sqrt2\epsilon_{abc}s_c\). The real traceless color space decomposes orthogonally as
+
+\[
+\begin{gathered}
+\mathfrak{su}(N)_{\rm Herm}
+=\bigl(\mathfrak{su}(n)_{\rm Herm}\otimes I_2/\sqrt2\bigr)
+\oplus\bigl(\operatorname{Herm}(n)\otimes\mathfrak{su}(2)_{\rm Herm}\bigr),\\
+\mathcal C_0=\ker\mathcal I_B
+=\operatorname{span}_{\mathbb R}\{t_a=I_n/\sqrt n\otimes s_a\}_{a=1}^3,
+\qquad
+\|t\|_{\rm op}=N^{-1/2}\|t\|_{\rm HS}\quad(t\in\mathcal C_0),\\
+T_B\Sigma_{N,g}^{(2)}
+=\{H_I=\delta A_I\otimes I_2\}
+\oplus\{O_BK:K\in\mathfrak m\},\qquad
+O_ZK=([K,Z_I])_I,\qquad
+\dim T_B\Sigma_{N,g}^{(2)}=12(n^2-1).
+\end{gathered}
+\tag{3}
+\]
+
+In the last line generators are anti-Hermitian, and \(\mathfrak m\) is the anti-Hermitian copy of \(\mathfrak{su}(n)_{\rm Herm}\otimes\mathfrak{su}(2)_{\rm Herm}\), of dimension \(3(n^2-1)\). The remaining nonzero orbit directions, generated by \(\mathfrak{su}(n)\otimes I_2\), already belong to the child variations. Generators \(I_n\otimes\mathfrak{su}(2)\) stabilize \(B\). The two displayed tangent spaces are orthogonal; the strong gap makes \(O_B\) injective on \(\mathfrak m\). On the strong color space, the inertia is \(\mathcal I_A\) with multiplicity four, proving the assertion after (1).
+
+Let \(\mathcal V_A\) be the real space of nine Hermitian child matrices satisfying \(\sum_I[A_I,Z_I]=0\), including their scalar parts. Orthogonality to both tangent factors gives
+
+\[
+\begin{gathered}
+N_B\Sigma_{N,g}^{(2)}
+=\left\{Y=\sum_{a=1}^3Y^a\otimes s_a:Y^a\in\mathcal V_A\right\}
+\simeq\mathcal V_A\otimes\mathbb R^3_{\rm ad},\\
+\dim\mathcal V_A=9n^2-(n^2-1)=8n^2+1,\qquad
+\dim N_B\Sigma_{N,g}^{(2)}=24n^2+3=6N^2+3,\\
+\Gamma=O_B^*O_B|_{\mathfrak m}\ge gI,\qquad
+\Pi_B=P_{\rm spin}-O_B\Gamma^{-1}O_B^*.
+\end{gathered}
+\tag{4}
+\]
+
+Here \(P_{\rm spin}\) projects the tuple space onto \(\operatorname{Herm}(n)\otimes\mathfrak{su}(2)_{\rm Herm}\), and \(\Pi_B\) is the physical normal projection. Surjectivity of the child commutator divergence onto traceless anti-Hermitian matrices follows from the child gap, so the dimension calculation includes all constraints.
+
+This normal bundle has a nontrivial stabilizer action. In a moving tensor frame choose \(K\in\mathfrak m\), allowing an additional stabilizer term. The normal covariant derivative is exactly
+
+\[
+\begin{gathered}
+\nabla^\perp Y=\Pi_B(\widehat Y'+[K,Y]),\\
+\widehat Y'=O_B\Gamma^{-1}O_Y^*H-\Pi_B[K,Y]
+\quad\text{for normal-parallel transport along }\xi=H+O_BK.
+\end{gathered}
+\tag{5}
+\]
+
+The generator may include a stabilizer term \(I_n\otimes\mathfrak{su}(2)\); it acts on the three normal factors by the adjoint rotation. To check the second line, differentiate \(O_B^*Y=0\) in the moving frame. Skewness of the commutator gives \(O_B^*\widehat Y'=O_Y^*H\), fixing its orbit-tangent part. The first line fixes the normal part. These formulas transform covariantly under a change of Pauli frame; such a frame is local notation, not a physical label or a selected fermion state. The suppression proof below does not freeze or estimate this connection.
+
+For a true normal \(Y=\sum_aY^a\otimes s_a\), put \(G_{ab}=\sum_I\operatorname{Tr}_n(Y_I^aY_I^b)\), so \(\operatorname{Tr}G=|Y|^2=\rho^2\). The weak diagonal of the actual inertia is
+
+\[
+Q_{ab}=\langle t_a,\mathcal I_{B+Y}t_b\rangle
+=\frac4N(\rho^2\delta_{ab}-G_{ab}),\qquad
+\operatorname{Tr}Q=\frac{8\rho^2}{N},\qquad
+0\le Q\le\frac{4\rho^2}{N}I_3.
+\tag{6}
+\]
+
+The Pauli commutator identity proves this formula directly. At a fixed normal radius, all weak Rayleigh values are therefore \(O(1/N)\). If every \(Y_I\) has the same Pauli direction, that direction still commutes with \(B+Y\), and a common radial expansion preserves its zero weak eigenvalue. This explains why the previous scalar radial mechanism does not automatically supply a full weak gap here. No impossibility of other transport constructions is inferred.
+
+## Intrinsic weak space throughout the neighborhood
+
+The stronger fact needed for (2) holds for every perturbation \(Y=X-B\) in (1), whether or not it is normal. Put \(\rho=|Y|<\sqrt g/16\). For a Hermitian color matrix \(t\),
+\(\|L_Yt\|\le2\rho\|t\|_{\rm op}\), where \(L_Zt=(i[t,Z_I])_I\). Min--max on \(\mathcal C_0\), followed by the singular-value perturbation bound on its strong complement, gives
+
+\[
+\lambda_3(\mathcal I_X)\le\frac{4\rho^2}{N}<\frac{g}{64N},\qquad
+\lambda_4(\mathcal I_X)\ge(\sqrt g-2\rho)^2
+>\frac{49g}{64}>\frac g2.
+\tag{7}
+\]
+
+Let \(P_3(X)\) be the actual lowest-three spectral projection. For any unit Hermitian \(t\in\operatorname{Ran}P_3(X)\), write \(t=t_0+r\), with \(t_0\in\mathcal C_0\), \(r\perp\mathcal C_0\). Since \(\|t_0\|_{\rm op}\le N^{-1/2}\),
+
+\[
+\begin{gathered}
+\sqrt g\,\|r\|\le\|L_Br\|
+\le\|L_Xt\|+\|L_Yt\|
+\le\frac{4\rho}{\sqrt N}+2\rho\|r\|,\\
+\|r\|\le\frac{4\rho}{\sqrt N(\sqrt g-2\rho)}<\frac2{7\sqrt N},\qquad
+\mathfrak M_3(X):=
+\sup_{\substack{t\in\operatorname{Ran}P_3(X)\ {\rm Herm}\ \|t\|_{\rm HS}=1}}
+\|t\|_{\rm op}
+<\frac9{7\sqrt N}<\frac2{\sqrt N}.
+\end{gathered}
+\tag{8}
+\]
+
+Here \(\|L_Xt\|\le\sqrt{\lambda_3(\mathcal I_X)}\), so no eigenvector choice is required. The actual weak space is diffuse throughout the entire fixed neighborhood. All bounds depend only on \(g,N,\rho\), with no matrix-norm cap or regularity assumption on a choice of center.
+
+## Three-eigenvalue Hardy estimate
+
+For \(G>0\), define the actual invariant open set
+
+\[
+\mathcal D_{N,G}=
+\left\{X:\lambda_4(\mathcal I_X)>G,
+\quad\lambda_3(\mathcal I_X)<G/16,
+\quad\mathfrak M_3(X)<2/\sqrt N\right\}.
+\tag{9}
+\]
+
+The separated spectral projection is smooth and \(\mathfrak M_3\) is continuous on this set. It is defined by a supremum on a three-dimensional unit sphere, independently of any local eigenbasis. No derivative of \(\mathfrak M_3\) is needed below. Equations (7)--(8) imply \(\Omega_{N,g}^{(2)}\subset\mathcal D_{N,g/2}\) for every even \(N\ge4\).
+
+The following pointwise computation supplies a Hardy inequality on its full ordinary Dirichlet domain. Work on complex traceless color matrices and choose a unit Hermitian inertia eigenvector \(t\) of eigenvalue \(\lambda\le G/16\). Set \(A_I=\operatorname{ad}_{X_I}\), \(A_t=\operatorname{ad}_t\), and \(C_I=[A_I,A_t]\). Matrix-unit completeness and the bracket identity give
+
+\[
+\begin{gathered}
+\operatorname{Tr}_{\rm ad}A_t^2=2N,\qquad
+\sum_I\operatorname{Tr}_{\rm ad}C_I^*C_I=2N\lambda,\qquad
+\sum_I[A_I,[A_I,A_t]]=\lambda A_t,\\
+\sum_I A_IA_t^2A_I
+=\tfrac12\{\mathcal I_X,A_t^2\}-\lambda A_t^2+\sum_IC_I^*C_I,\qquad
+(\partial_{I,a}\mathcal I_X)t=-(A_IA_t+C_I)a.
+\end{gathered}
+\tag{10}
+\]
+
+The \(A_I,A_t\) are self-adjoint, and \(C_I^*=-C_I\). The last identity is direct differentiation in a trace-orthonormal Hermitian coordinate direction \(a\). Let \(P_{\rm s}=I-P_3(X)\) and \(R_{\rm s}=P_{\rm s}(\mathcal I_X-\lambda)^{-1}\). Taking traces of (10), with the two-term squared-norm inequality, gives
+
+\[
+\begin{gathered}
+\sum_I\operatorname{Tr}R_{\rm s}A_IA_t^2A_I
+\le\frac{2N(G+\lambda)}{G-\lambda},\qquad
+\sum_I\operatorname{Tr}R_{\rm s}C_IC_I^*
+\le\frac{2N\lambda}{G-\lambda},\\
+\sum_\alpha\langle(\partial_\alpha\mathcal I_X)t,
+R_{\rm s}(\partial_\alpha\mathcal I_X)t\rangle
+\le\frac{4N(G+2\lambda)}{G-\lambda}\le\frac{24}{5}N.
+\end{gathered}
+\tag{11}
+\]
+
+Indeed \(R_{\rm s}\le(G-\lambda)^{-1}P_{\rm s}\) and \(R_{\rm s}\mathcal I_X\le G(G-\lambda)^{-1}P_{\rm s}\); the negative \(-\lambda\) term may be dropped. This contraction contains one color Casimir and no coordinate-radius factor.
+
+First at a point with distinct eigenvalues, choose an orthonormal Hermitian inertia eigenbasis \(t_a\), and put \(V_{ab}=\sum_\alpha|\langle t_a,(\partial_\alpha\mathcal I_X)t_b\rangle|^2\). The universal eigenvalue rows and the improved weak diagonal row are
+
+\[
+V_{aa}=|\nabla\lambda_a|^2\le8\lambda_a,\qquad
+V_{ab}\le4(\lambda_a+\lambda_b),\qquad
+V_{aa}\le16\mathfrak M_3^2\lambda_a\quad(a\le3).
+\tag{12}
+\]
+
+For the first two bounds, the norm of \(\operatorname{ad}_t\) for a unit Hermitian \(t\) is at most \(\sqrt2\). Differentiating the Rayleigh form proves the first bound; polarizing its two terms gives the second. For the final bound, use \(\|\operatorname{ad}_{t_a}\|\le2\|t_a\|_{\rm op}\). These formulas are used in symmetric cluster expressions, so crossings cause no singular eigenvector choice.
+
+For \(\delta>0\), put \(F_\delta=\sum_{a=1}^3\log(\lambda_a+\delta)\) and \(W_\delta=\sum_{a=1}^3(\lambda_a+\delta)^{-1}\). The trace of the logarithm on the separated cluster is smooth, including at internal crossings and at zero eigenvalues. Since \(\Delta_X\mathcal I_X=36N I\), spectral differentiation gives
+
+\[
+\begin{aligned}
+\Delta F_\delta={}&36NW_\delta
+-\sum_{a\le3}\frac{V_{aa}}{(\lambda_a+\delta)^2}
+-2\sum_{a<b\le3}\frac{V_{ab}}{(\lambda_a+\delta)(\lambda_b+\delta)}\\
+&-2\sum_{a\le3}\frac1{\lambda_a+\delta}
+\sum_{b>3}\frac{V_{ab}}{\lambda_b-\lambda_a},\\
+\Delta F_\delta&\ge\left(\frac{132}{5}N-24\right)W_\delta
+\ge18NW_\delta,\\
+|\nabla F_\delta|^2&\le3\sum_{a\le3}
+\frac{16\mathfrak M_3^2\lambda_a}{(\lambda_a+\delta)^2}
+\le\frac{192}{N}W_\delta.
+\end{aligned}
+\tag{13}
+\]
+
+The diagonal row costs at most \(8W_\delta\). Each internal pair costs at most \(8[(\lambda_a+\delta)^{-1}+(\lambda_b+\delta)^{-1}]\); there are two pairs incident to each of the three indices, giving \(16W_\delta\). The strong term costs at most \(48NW_\delta/5\) by (11). This proves the middle line for \(N\ge3\), hence for the stated even \(N\ge4\). Internal divided differences combine into the displayed finite product denominators, so the identity extends across crossings. The last line uses exactly the diffuse condition in (9).
+
+Set \(\phi_\delta=\exp[-3N^2F_\delta/64]\). The scalar ground-state identity and (13) imply
+
+\[
+\begin{gathered}
+-\frac{\Delta\phi_\delta}{\phi_\delta}
+=\frac{3N^2}{64}\Delta F_\delta
+-\frac{9N^4}{4096}|\nabla F_\delta|^2
+\ge\frac{27N^3}{64}W_\delta,\\
+\int|\nabla f|^2
+=\int\phi_\delta^2\left|\nabla(f/\phi_\delta)\right|^2
++\int\left(-\frac{\Delta\phi_\delta}{\phi_\delta}\right)|f|^2,\\
+\boxed{\displaystyle
+T[f]\ge\frac{27N^2}{128}
+\int_{\mathcal D_{N,G}}\left(\sum_{a=1}^3\frac1{\lambda_a(X)}\right)|f(X)|^2\,dX.}
+\end{gathered}
+\tag{14}
+\]
+
+First take compactly supported smooth Hilbert-valued tests. At fixed \(\delta>0\), the auxiliary function and its derivatives are bounded on a compact neighborhood of the support, and integration by parts has no boundary term. Letting \(\delta\downarrow0\) uses monotone convergence of \(W_\delta\). This proves (14) on the compact core, componentwise for any finite coefficient space. The reciprocal integral is a nonnegative extended integral; the inequality proves its finiteness for form vectors.
+
+Approximation in the ordinary Dirichlet kinetic form and Fatou's lemma extend (14) to all of \(H_0^1(\mathcal D_{N,G})\). Nothing is removed at zero inertia, and no Dirichlet boundary is inserted there. Gauge averaging is available because the domain and all scalar functions used above are invariant. For any open \(\Omega\subset\Omega_{N,g}^{(2)}\), zero extension puts \(H_0^1(\Omega)\) in \(H_0^1(\mathcal D_{N,g/2})\), regardless of the geometry or boundedness of its boundary. Equations (7) and (14) therefore give
+
+\[
+\sum_{a=1}^3\lambda_a^{-1}\ge3\lambda_3^{-1}>\frac{192N}{g},
+\qquad
+T[f]\ge\frac{81N^3}{2g}\|f\|^2=\Lambda_{N,g}\|f\|^2.
+\tag{15}
+\]
+
+The inequality is understood in the extended sense at a zero eigenvalue and then by form closure. Thus the first part of (2) holds on the full physical domain, including all reducible configurations allowed by that domain.
+
+## Original Hamiltonian and heat
+
+Keep the full original quartic potential \(V\), scalar mass \(M_m=Nm^2R_X^2/2\), and signed full-Fock Yukawa term. The [componentwise confinement estimate](../work/operator-audit.md#confinement-estimate) gives \(H_{N,m}+B_N\ge T+V+M_m/2\), with \(B_N=32d/m^2\). Splitting off half of (15) yields
+
+\[
+\begin{gathered}
+H_{E,m}^{\Omega}\ge\tfrac12(T+M_m)+\tfrac12\Lambda_{N,g}-B_N,\\
+Z_E^\Omega(\beta)
+\le e^{-\beta\Lambda_{N,g}/2+\beta B_N}
+(\dim E)\,2^{8d}\,[2\sinh(\beta m/4)]^{-9d}.
+\end{gathered}
+\tag{16}
+\]
+
+This is variational min--max: zero extension into the full ambient oscillator form, followed by forgetting the gauge restriction, only enlarges the comparison space. The oscillator is \((T+M_m)/2\), with frequency \(m/2\). Its trace retains the full fermion dimension \(2^{8d}\) and external dimension \(\dim E\). The latter occurs only in this upper bound, not as a factor in the definition of the charged multiplicity trace. No monotonicity of the operator exponential is assumed.
+
+The invariant fermion vacuum multiplied by the normalized radial Gaussian \(\exp(-NR_X^2/2)\) is an original singlet trial state. Its Yukawa expectation vanishes, and its Hamiltonian expectation is \(d(45/4+9m^2/4)\). Scalar spectral Jensen therefore gives the lower bound on the original denominator used below. Also \(\dim E\le d^s\). Thus
+
+\[
+\begin{gathered}
+Z_s(\beta)\ge\exp\{-\beta d(45/4+9m^2/4)\},\\
+\log\frac{Z_E^\Omega(\beta)}{Z_s(\beta)}
+\le-\frac{81\beta N^3}{4g}+C_{m,I}N^2+s\log d
+\le-c_{g,I}N^3+C_{m,I,B_*}N^2\qquad(\beta\in I).
+\end{gathered}
+\tag{17}
+\]
+
+All constants remain uniform on the stated compact positive-temperature interval. The original Hamiltonian form domain is contained in the kinetic form domain by coercivity, so (15)--(17) apply to the ordinary Hamiltonian Dirichlet restriction without an extra domain condition. Confinement gives compact resolvent and finite heat traces before these restrictions. There is no coordinate dilation, altered mass, discarded fermion state, ancillary label, or temperature shift.
+
+## Actual position probability
+
+Let \(r=\sqrt g/16\), put \(d_\Sigma(X)=\inf_{B\in\Sigma_{N,g}^{(2)}}|X-B|\), and write \(U_b=\{X:d_\Sigma(X)<b\}\). In particular \(U_r=\Omega_{N,g}^{(2)}\). The distance is gauge invariant and 1-Lipschitz even if the center set is not closed. Use the explicit Lipschitz cutoff
+
+\[
+\chi(X)=\max\{0,\min\{1,2-2d_\Sigma(X)/r\}\},\qquad
+\chi=1\text{ on }U_{r/2},\qquad
+\chi=0\text{ outside }U_r,\qquad
+|\nabla\chi|\le\frac2r=\frac{32}{\sqrt g}.
+\tag{18}
+\]
+
+For every full ambient kinetic form vector \(\psi\), the product \(\chi\psi\) belongs to \(H_0^1(U_r)\). To verify this ordinary Dirichlet statement, first approximate \(\psi\) by compact smooth vectors and replace \(\chi\) by \((\chi-\delta)_+\). At fixed \(\delta>0\), its compact support stays a positive distance from the complement of \(U_r\), so interior smooth approximation applies. Let \(\delta\downarrow0\) using the bounded cutoff derivative and dominated convergence, then remove the compact approximation. No differentiable nearest-base map or smooth distance function is required.
+
+For a normalized density operator \(\varrho\) with finite original kinetic mean, sum the form estimate over a spectral decomposition of \(\varrho\). The floor (15), the product rule, and (18) give
+
+\[
+\begin{gathered}
+\Lambda_{N,g}\operatorname{Tr}(\varrho\chi^2)
+\le\sum_j T[\chi\varrho^{1/2}e_j]
+\le2\operatorname{Tr}(\varrho T)+\frac{1024}{Ng},\\
+\boxed{\displaystyle
+\operatorname{Tr}(\varrho\mathbf1_{U_{r/2}})
+\le\frac{4g}{81N^3}\operatorname{Tr}(\varrho T)
++\frac{2048}{81N^4}.}
+\end{gathered}
+\tag{19}
+\]
+
+Here \((e_j)\) may be taken to be an orthonormal eigenbasis of the density operator; the sum denotes the Hilbert--Schmidt kinetic form. Finite kinetic mean justifies the sum by monotone convergence. Gauge invariance of \(\chi\) preserves the physical charged or singlet space, and all original coefficient directions remain present.
+
+For the actual unrestricted charged Gibbs state \(\varrho_E(\beta)=e^{-\beta H_{E,m}}/Z_E(\beta)\), the established [growing-charge Gibbs kinetic estimate](growing-charge-gibbs-energy30.md#actual-gibbs-bound) gives \(\operatorname{Tr}(\varrho_E T)\le C_TN^2\), uniformly for \(s\le B_*N\) and \(\beta\in I\), with \(C_T=C_{m,I,B_*}\). Therefore
+
+\[
+\boxed{\displaystyle
+\sup_{\beta\in I}
+\operatorname{Tr}\bigl(\varrho_E(\beta)\mathbf1_{U_{r/2}}\bigr)
+\le\frac{4C_Tg}{81N}+\frac{2048}{81N^4}
+=O_{m,g,I,B_*}(N^{-1}).}
+\tag{20}
+\]
+
+This is an actual position marginal of the full interacting Gibbs state. It follows from the independent kinetic bound and the cutoff form estimate, rather than identifying a restricted heat trace with a probability. Equation (19) also applies to any other state with its own finite kinetic mean; no conditional corner state is replaced by a sector Gibbs reference.
+
+## Scope
+
+The result suppresses the entire original charged Dirichlet trace on a fixed Euclidean neighborhood of every multiplicity-two irreducible block \(A\otimes I_2\) with the stated strong gap. It also suppresses the actual growing-charge Gibbs position probability on the neighborhood of half the radius. Its proof controls the actual three-dimensional weak spectral space throughout the larger neighborhood. It requires no canonical nearest base, injective normal chart, cap on the centers, block enumeration, or chosen spin direction.
+
+No coverage of every configuration with \(\lambda_4>g\) is asserted. Other nonabelian commutant types, multiplicity-two components with additional blocks, and the remaining global rank defect are outside this statement. For conditional corner states, (19) requires their own kinetic control. None of the prescribed planar, mass-removal, or low-temperature limits is proved here.

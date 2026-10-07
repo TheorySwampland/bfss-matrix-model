@@ -3145,3 +3145,170 @@ A bounded follow-up tested whether the Gaussian bridge could gain a linear spect
 For \(r=\lfloor\sqrt N\rfloor\) and \(k=r^2-2\), this lower bound is \(\exp[-O_c(N^{3/2}\log N)]\), contradicting the proposed \(e^{-aNk}\) upper bound at large rank. Root proposed this supported-block test and checked its coordinate count, commutator bound, and Gaussian density change; the same Gibbs-bridge collaborator separately verified the complete argument. No additional artifact was needed for this bounded calculation. This rules out the proposed exponent, not a different indexed Gaussian estimate, an actual Gibbs localization, or the prescribed BFSS limits.
 
 Root read every paragraph and all 74 numbered displays across the three final sources, and the complete sole [Gibbs-bridge review](../msg/gaussian-bridge-gibbs-localization-review33.md), [growing-block review](../msg/growing-three-block-charge-heat-review33.md), and [two-weak-region review](../msg/two-weak-charge-heat-review33.md). The mathematical checks passed without correction. Final changes clarified irreducibility, probability normalization, base and mass notation, provenance, and display formatting. The reviews disclose contributions during development and distinguish full verification from blind discovery. The indexed Gaussian obstruction was also checked independently, and its exact journal statement was read back by that collaborator. Final source hashes are checked against their accepted review hashes. Scoped document validation covers the six proof/review files and both canonical records; equation numbering, link, delimiter, and file-integrity checks do not prove the original conjecture. The completion audit still has no full-sequence rank-energy limit, mass-removal limit, or proof or strict disproof of the specified \(14/5\) law and exact coefficient. This continuation is progress, and the original goal remains active.
+
+
+### Weak spectral sphere and nonabelian suppression
+
+The preceding continuation committed the actual Gaussian-bridge localization and growing-charge comparison on the whole fixed third-gap region at 9ed0926. This continuation reread the complete entry and prescribed problem. It removes the weak-dimension loss in the spectral connection estimate, replaces the small-cap normalization loss by a polynomial remainder, and treats the first nonabelian multiplicity-two neighborhood directly through its actual weak directions. A separate exact oscillator test determines the scope of a proposed homogeneous polar commutator bound. None of these results changes the prescribed Hamiltonian, trace, regulator, or limit order.
+
+The [weak-sphere Hardy theorem](../msg/rank-free-weak-plane-hardy34.md) works on
+\[
+\mathcal U_{k,h}=\{\lambda_k<h/16,\ \lambda_{k+1}>h\},
+\qquad 1\le k<N^2-1 .
+\]
+Let \(P=VV^*\) be the entire smooth low-cluster projection, \(H=V^*\mathcal I_XV\), \(S=\mathcal I_X|_{1-P}\), and \(Z_\alpha=(1-P)\partial_\alpha V\). The improvement concerns the operator \(D=\sum_\alpha Z_\alpha^*SZ_\alpha\), not merely its diagonal entries. For every Hermitian \(w\) in the low cluster, retain the exact identity
+\[
+\sum_J A_JA_w^2A_J
+=\frac12\{\mathcal I_X,A_w^2\}
+-\frac12\{A_w,A_{\mathcal I_Xw}\}
++\sum_J[A_J,A_w]^*[A_J,A_w],
+\qquad A_J=\operatorname{ad}_{X_J}.
+\]
+Here \(A_w=\operatorname{ad}_w\). The mixed term cannot be replaced by an eigenvalue multiple when \(w\) is arbitrary. With \(\eta=1/16\), its trace against the strong inverse is bounded in absolute value using \(\|\mathcal I_Xw\|\le\eta h\|w\|\). Together with the two other terms, this gives the simultaneous coordinate-column norm
+\[
+\sum_\alpha\|S^{-1/2}(1-P)(\partial_\alpha\mathcal I_X)w\|^2
+\le2N(\sqrt{1+2\eta}+\sqrt\eta)^2\|w\|^2.
+\]
+The exact Sylvester equation \(SZ_\alpha-Z_\alpha H=-B_\alpha\) has its convergent Neumann series. Taking the triangle inequality on the entire stacked operator, rather than summing separate input columns, yields
+\[
+D\le
+\frac{2(\sqrt{1+2\eta}+\sqrt\eta)^2}{(1-\eta)^2}NI_k
+\le\frac{32(19+6\sqrt2)}{225}NI_k<4NI_k,
+\qquad C:=\sum_\alpha Z_\alpha^*Z_\alpha\le4N I_k/h .
+\]
+There is no weak-dimension factor.
+
+On the unit-sphere bundle with normalized fiber measure and its metric connection, the exact horizontal identity is
+\[
+\Delta^hH=36NI_k+\{C,H\}-2D\ge\frac{55}{2}NI_k.
+\]
+The anticommutator is bounded below by \(-2\|C\|\|H\|\), without assuming positivity. For \(E(X,v)=\langle v,\mathcal I_Xv\rangle\), the original coordinate derivatives satisfy \(|\nabla^hE|^2\le8E\) and \(|\nabla^hE|^2\le16\|v\|_{\rm op}^2E\). Horizontal vector fields have zero divergence for the original base measure times normalized sphere measure. They need not commute. The positive regularizer \((E+\delta)^{-5N/4}\), constant sphere lift, and ordinary Dirichlet closure therefore give
+\[
+T[f]\ge\frac{25N}{4}\int\|f(X)\|^2
+\int_{S_X}\frac{d\nu_X(v)}{E(X,v)}\,dX
+\ge\frac{25N}{4}\int\frac{\|f(X)\|^2}{\lambda_k(X)}\,dX .
+\]
+All internal crossings and zero eigenvalues are retained. The auxiliary sphere creates no physical heat multiplicity.
+
+For the diffuse branch \(\mu(X):=\min_{v\in S_X,\ \|v\|=1}\|v\|_{\rm op}<2/\sqrt K\), a compact angular cutoff would cost an inverse cap volume of order \(a_k^{-1}K^{(k+1)/2}\). That estimate remains correct but is not needed for the stronger refinement. Put \(G(X,v)=\|v\|_{\rm op}^2\). Since \(1/N\le G\le1\) and \(|\nabla^hG|^2\le16NG/h\), the reciprocal-norm vector field
+\[
+Y_\delta=\frac{N}{2G}\nabla^h\log(E+\delta)
+\]
+has weak divergence satisfying
+\[
+\operatorname{div}^hY_\delta-|Y_\delta|^2
+\ge\frac{N^2}{2G(E+\delta)}
+\left(\frac{23}{2}-2\sqrt2\right)
+\ge\frac{4N^2}{G(E+\delta)} .
+\]
+Only first derivatives of the Lipschitz operator norm enter. Thus square completion gives an everywhere-positive potential, even outside a diffuse angular cap.
+
+Use the positive angular density \(w_s^2\propto e^{-sKG}\). A cap on which \(G<9/K\) has normalized mass at least \(b=a_kK^{-(k-1)/2}\), where \(a_1=1\) and \(a_k=|S^{k-2}|/[|S^{k-1}|(k-1)2^{k-2}]\) for \(k\ge2\). Take \(s=\max\{1,\log(1/b)\}\). Convexity of the logarithmic normalization, whose value at zero is zero, gives
+\[
+\langle KG\rangle_s\le10,\qquad
+\langle G^{-1}\rangle_s\ge K/10,\qquad
+\int|\nabla^hw_s|^2d\nu_X
+=\frac{s^2K^2}{4}\operatorname{Var}_s(\nabla^hG)
+\le\frac{40s^2KN}{h}.
+\]
+The energy reciprocal is first bounded below by \((\lambda_k+\delta)^{-1}\); no correlation between \(G\) and \(E\) is discarded. Normalization cancels the lift's cross term exactly. After restoring the physical coefficient \(1/(2N)\),
+\[
+\frac{NK}{5}\int\frac{\|f(X)\|^2}{\lambda_k(X)}\,dX
+\le T[f]+\frac{20s^2K}{h}\|f\|^2,
+\qquad s\le2k\log(2K).
+\]
+On the further region \(\lambda_k<2\varepsilon\), the floor is \(NK/(10\varepsilon)-20s^2K/h\). The remainder is negligible if \(\varepsilon k^2\log^2(2K)/(Nh)\to0\); suppression above the \(N^2\) energy scale also requires \(NK/\varepsilon\gg N^2\). These conditions are explicit, not a claim of useful suppression for every growing cluster. The theorem still needs geometric classification and assembly to produce a larger global charged heat comparison.
+
+The [nonabelian double-block theorem](../msg/nonabelian-double-block-suppression34.md) examines all \(N=2n\ge4\) and centers \(B=U(A\otimes I_2)U^*\) with \(\operatorname{Comm}(A)=\mathbb CI_n\) and \(\lambda_1(\mathcal I_A)>g\). Their traceless commutant is three-dimensional and every unit vector in it has operator norm \(N^{-1/2}\). The physical stratum has tangent dimension \(12(n^2-1)\). Its normal space is \(\mathcal V_A\otimes\mathbb R^3_{\rm ad}\), where \(\mathcal V_A\) is the kernel of the child commutator divergence on all nine Hermitian matrices, including scalar parts. Thus its actual normal dimension is \(24n^2+3=6N^2+3\). The moving normal connection retains both the full projected orbit action and the stabilizer \(SU(2)\) rotation.
+
+For a normal perturbation \(Y=\sum_aY^a\otimes\sigma_a/\sqrt2\), with \(G_{ab}=\sum_I\operatorname{Tr}(Y_I^aY_I^b)\), the weak form is
+\[
+Q=\frac4N(\operatorname{Tr}G\,I_3-G).
+\]
+All weak values remain \(O(|Y|^2/N)\); a common radial shift leaves a collinear Pauli perturbation's zero weak direction intact. This prevents simply importing the preceding scalar-center radial mechanism. The successful estimate uses the actual low spectral space throughout the neighborhood, without normal coordinates.
+
+Let \(\Omega_{N,g}^{(2)}\) be the union of all Euclidean balls of radius \(\sqrt g/16\) around these centers. For any witnessing center and \(\rho=|X-B|\), min--max and the strong singular-value gap give
+\[
+\lambda_3(\mathcal I_X)\le4\rho^2/N<g/(64N),
+\qquad
+\lambda_4(\mathcal I_X)\ge(\sqrt g-2\rho)^2>g/2.
+\]
+Writing an arbitrary unit vector in the actual lowest-three space as \(t=t_0+r\), relative to the center's commutant, gives
+\[
+(\sqrt g-2\rho)\|r\|\le4\rho/\sqrt N,\qquad
+\|t\|_{\rm op}<9/(7\sqrt N)<2/\sqrt N .
+\]
+These estimates require only existence of a center, and are uniform in its norm.
+
+The smooth cluster logarithm \(F_\delta=\sum_{a=1}^3\log(\lambda_a+\delta)\) satisfies
+\[
+\Delta F_\delta\ge18N\sum_{a=1}^3(\lambda_a+\delta)^{-1},
+\qquad
+|\nabla F_\delta|^2\le\frac{192}{N}
+\sum_{a=1}^3(\lambda_a+\delta)^{-1}.
+\]
+Strong-coordinate contraction controls the external spectral terms; internal divided differences combine into finite product denominators. The regularized ground-state function \(e^{-3N^2F_\delta/64}\) therefore proves
+\[
+T[f]\ge\frac{27N^2}{128}
+\int\left(\sum_{a=1}^3\lambda_a^{-1}\right)\|f\|^2
+\ge\Lambda_{N,g}\|f\|^2,\qquad
+\Lambda_{N,g}=\frac{81N^3}{2g}.
+\]
+Ordinary Dirichlet closure retains reducible points and internal crossings. The estimate holds on the whole open ball union and any invariant open subset; neither an injective tube nor a unique center is used.
+
+Split half of this kinetic floor from the original coercivity bound. Zero extension and variational min--max compare the remaining form with the ambient oscillator \((T+M_m)/2\), retaining all \(2^{8(N^2-1)}\) fermion states and the external carrier. An original invariant Gaussian times the invariant fermion vacuum supplies the same-temperature full-singlet denominator. For \(E\subset\mathrm{ad}^{\otimes s}\), \(s\le B_*N\), this proves
+\[
+\log\frac{Z_E^\Omega(\beta)}{Z_s(\beta)}
+\le-\frac{81\beta N^3}{4g}
++C_{m,I}N^2+s\log(N^2-1)
+\le-c_{g,I}N^3+C_{m,I,B_*}N^2 .
+\]
+This is a full original Dirichlet heat comparison, with no temperature or mass change.
+
+There is also an actual-state consequence on the narrower radius \(\sqrt g/32\), using the same center set. Let \(r=\sqrt g/16\) and choose the invariant Lipschitz cutoff \(\chi=\operatorname{clamp}(2-2\,\operatorname{dist}(X,\Sigma_{N,g}^{(2)})/r,0,1)\). Positive cutoff truncation puts \(\chi\psi\) in the outer ordinary Dirichlet form even for this unbounded, possibly nonclosed center set. Since \(|\nabla\chi|\le32/\sqrt g\), every density matrix with finite original kinetic mean obeys
+\[
+\mathbb P_\rho\{\operatorname{dist}(X,\Sigma_{N,g}^{(2)})<\sqrt g/32\}
+\le\frac{4g\,\operatorname{Tr}(\rho T)}{81N^3}
++\frac{2048}{81N^4}.
+\]
+The actual charged Gibbs bound \(\operatorname{Tr}(\rho_ET)\le C_{B_*,m,I}N^2\) makes this probability \(O_{g,B_*,m,I}(1/N)\). This conclusion is derived from the density matrix itself, separately from the Dirichlet heat estimate. It does not assert coverage of all configurations with \(\lambda_4>g\), and no actual conditional corner state is replaced by a reference Gibbs state.
+
+The [homogeneous polar counterfamily](../msg/homogeneous-polar-carrier-obstruction34.md) addresses the separate same-rank creation route. On two bosonic modes and an \(L\)-dimensional carrier, set
+\[
+M_\kappa=a_1^\dagger I_L+\kappa a_2^\dagger J_L,\qquad
+J_Le_1=0,\quad J_Le_j=e_{j-1}.
+\]
+Its symbol has determinant \(z_1^L\), so every finite number block is injective. The direct sum of its exact normalized polar maps is an isometry \(U_\kappa\) of homogeneous degree one. The paired source and target spans \(f_j^{(r)}=|j-1,r-j\rangle e_j\), \(g_j^{(r)}=|j,r-j\rangle e_j\), \(1\le j\le r\le L\), reduce the multiplier and its adjoint. Their matrix has diagonal \(\sqrt j\), superdiagonal \(\kappa\sqrt{r-j}\), and positive determinant. As \(\kappa\to\infty\) at fixed \(r\), its polar becomes the signed cyclic permutation sending \(f_1^{(r)}\) to \((-1)^{r-1}g_r^{(r)}\).
+
+Using the exact adjacent blocks \(r=L,L-1\) gives
+\[
+\sum_i\|[a_i,U_\kappa]f_1^{(L)}\|^2\longrightarrow2L-1,\qquad
+\|[a_2^\dagger,U_\kappa]f_1^{(L-1)}\|^2\longrightarrow L .
+\]
+The normalized latter output is also a witness for the literal creator-row form. Choosing large finite \(L\) and then large finite \(\kappa\) disproves a coefficient- and carrier-dimension-independent \(CD\) bound for the annihilator column, creator column, and creator row. Every test lies in finitely many exact number sectors; no singular limiting multiplier or artificial oscillator cutoff is the counterexample.
+
+The distinction between operator and averaged bounds matters. For the fixed bosonic input \(|0,L-1\rangle\), the annihilator form averaged over the normalized carrier trace tends to
+\[
+\frac{2L-1}{L}
++\frac{L-1}{L}(\sqrt L-\sqrt{L-1})^2\le2 .
+\]
+This only checks that witness and coefficient limit. It does not prove a general averaged inequality. The example is neither a scalar multiplier nor a covariant BFSS word frame, and leaves the original signed interaction transport open.
+
+A bounded positive scalar check complements this obstruction. In any integer number \(d\ge1\) of modes, set \(P=\frac12\sum_{i=1}^{d}(a_i^\dagger)^2\), and let \(R=(P^*P)^{1/2}\), \(U=PR^{-1}\), \(Q=\sum_i a_i^\dagger a_i\), and \(C=R\sum_i a_i^\dagger R^{-1}a_i\). On the Fischer sector \(\mathcal H_{k,\ell}\), with radial degree \(k\) and harmonic degree \(\ell\),
+\[
+Q=2k+\ell,\qquad
+R=r_{k\ell}:=\sqrt{(k+1)(k+\ell+d/2)},\qquad
+a_i\mathcal H_{k,\ell}\subset
+\mathcal H_{k,\ell-1}\oplus\mathcal H_{k-1,\ell+1}.
+\]
+Absent sectors are omitted, and both destination \(r\)-values are smaller. Orthogonal invariance and the fixed-number multiplicity-free harmonic decomposition make \(C\) scalar on each sector; the \(d=1\) sectors have only \(\ell=0,1\), and reflection pairs the two angular weights when \(d=2\). For a unit vector in the indicated sector,
+\[
+\langle C\rangle
+=r_{k\ell}\sum_{i,\mathrm{dest}}
+\frac{\|\Pi_{\mathrm{dest}}a_iv\|^2}{r_{\mathrm{dest}}}
+\ge2k+\ell,\qquad
+\sum_i[a_i,U]^*[a_i,U]=2Q+2-C-C^*\le2I.
+\]
+This gives the degree-two annihilator bound in this scalar subclass, with equality on the vacuum, and the literal creator-row bound through range invariance. It does not bound the creator column or settle the general scalar or BFSS case. The existing focused checker proposed the subclass; the creation-route author and same reviewer separately checked the full argument, including the low-dimensional endpoints. Root also checked the scalar argument, and its author read back the exact saved paragraph and both formulas without a correction. No additional artifact or expanded numerical search was needed.
+
+Root read every paragraph and all 70 numbered displays across the three complete sources, and the complete sole [weak-sphere review](../msg/rank-free-weak-plane-hardy-review34.md), [nonabelian-neighborhood review](../msg/nonabelian-double-block-suppression-review34.md), and [polar-carrier review](../msg/homogeneous-polar-carrier-obstruction-review34.md). The mathematical checks passed. The weak-sphere source received notation and convexity-wording corrections; the nonabelian source clarified its generator, carrier, and simple-spectrum notation before closure across crossings. Final provenance changes were read back and the source hashes matched to their sole reviews. The reviews disclose contributions during development, including root's soft angular weight and actual-state cutoff, and do not claim blind discovery. Scoped validation checks the six proof/review files and both canonical records for links, equation numbering, delimiters, whitespace, controls, and source integrity; it does not verify the original conjecture. All completion-audit judgments remain unchanged: the required full-sequence rank-energy limit, mass-removal limit, and exact low-temperature law are unproved, and no strict negation under all prescribed hypotheses has been obtained. The original goal remains active.
