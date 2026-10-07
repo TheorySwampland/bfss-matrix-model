@@ -3008,3 +3008,140 @@ The theorem covers the whole specified three-block tube, including its normal ed
 
 
 Root read every paragraph and all 76 numbered displays across the three final sources, then read the complete sole [Gaussian-gap review](../msg/uniform-gaussian-inertia-gap-review32.md), [word-frame review](../msg/gaussian-word-frame-obstruction-review32.md), and [three-block review](../msg/three-block-charge-heat-review32.md). All complete checks passed without a mathematical correction. The three-block source added two precision statements requested by root: the shell range is \(j\ge0\), and the temperature-restoration energy bound uses \([\beta_-/2,\beta_+]\). The reviews disclose their authors' contributions during development and distinguish full verification from blind discovery. Final source hashes match the accepted hashes in the reviews. Scoped validation covers the three proof/review pairs and both canonical records; its link, delimiter, and file-integrity checks do not verify the original thermal conjecture. The full rank-energy limit, mass-removal limit, and specified low-temperature law remain unproved.
+
+
+### Gibbs bridge and growing block comparison
+
+The preceding continuation committed the uniform Gaussian gap, specified word-frame obstruction, and rank-\((N-2,1,1)\) three-block comparison at 2d9a2c0. This continuation reread the complete entry and prescribed problem. It uses the Gaussian theorem in an actual Gibbs estimate, extends the three-block comparison uniformly over growing unordered rank types, and combines an auxiliary circle Hardy inequality with rank-adapted rounding to cover the entire fixed third-gap region. The original full-sequence and low-temperature objectives remain unchanged.
+
+The [Gaussian bridge localization](../msg/gaussian-bridge-gibbs-localization33.md) fixes \(m,B>0\), \(I=[\beta_-,\beta_+]\Subset(0,\infty)\), and the actual charged multiplicity Gibbs state for \(E\subset\mathrm{ad}^{\otimes q}\), \(q\le BN\). Its already proved kinetic mean obeys \(\langle T\rangle\le C_TN^2\), with \(T=-\Delta/(2N)\). The scalar kernel of \(K_\tau=e^{-\tau T}\) has a midpoint bridge of covariance \(\tau I/(2N)\). For \(J_\tau=\mathbf1_{\{\lambda_1<c_*\tau/2\}}\), the uniform Gaussian theorem gives pointwise kernel domination
+\[
+0\le(K_\tau J_\tau K_\tau)(x,y)
+\le2e^{-6N}k_{2\tau}(x,y).
+\]
+Schur integration gives \(\|J_\tau K_\tau\|^2\le2e^{-6N}\). This is an operator-norm conclusion; no operator-order comparison with the free heat operator is inferred. Tensoring with the complete coefficient identity and restricting to the physical invariant subspace introduces no dimension factor.
+
+For \(P_\Lambda=\mathbf1_{[0,\Lambda]}(T)\), the bounded inverse semigroup on its range gives \(\|J_\tau P_\Lambda\|^2\le2e^{-6N+2\tau\Lambda}\). A Hilbert--Schmidt split of \(J_\tau\rho^{1/2}\) retains all off-diagonal spectral correlations and proves, for any density matrix with finite kinetic mean,
+\[
+\operatorname{Tr}\rho J_\tau
+\le4e^{-6N+2\tau\Lambda}
++\frac{2\operatorname{Tr}\rho T}{\Lambda}.
+\]
+Choosing \(\Lambda=8C_TN^2\), \(\tau=N/\Lambda\), and \(a=c_*/(32C_T)\) therefore yields the actual normalized position bound
+\[
+\operatorname{Tr}\rho_E\mathbf1_{\{\lambda_1<2a/N\}}
+\le\frac14+4e^{-4N}
+\le t_*:=\frac14+4e^{-8}<\frac12.
+\]
+The argument uses only the positive scalar free kernel. No free Gibbs state, conditional corner state, or positive interacting path weight is substituted for the actual charged Gibbs state.
+
+An invariant binary cutoff between \(a/N\) and \(2a/N\) has physical IMS mean at most \((4\pi^2/a)t_*\). Positive cutoff truncation and compact physical form approximation put each branch in its ordinary Dirichlet domain without assuming a regular spectral boundary. The cutoff isometry and binary pinching yield
+\[
+(1-p)\log\frac{Z_E^{\rm full}}{Z_E^{\{\lambda_1>a/N\}}}
+\le h(p)+\beta\langle W_{\rm IMS}\rangle,
+\qquad p\le t_*.
+\]
+Here the bad Dirichlet trace is bounded by the very same original charged trace on the left, so its contribution cancels. A fixed positive good probability suffices. Consequently
+\[
+0\le\log\frac{Z_E^{\rm full}(\beta)}{Z_E^{\{\lambda_1>a/N\}}(\beta)}
+\le\frac{h(t_*)+(4\pi^2\beta_+/a)t_*}{1-t_*}
+=:C_{B,m,I}.
+\]
+All original fermions, interactions, rank, mass, and temperature remain in both traces. The constant is rank independent but not mass uniform. This improves the smallest-inertia threshold from the earlier fixed-index \(N^{-2}\) scale to \(a/N\), but does not by itself provide a charged-to-singlet comparison there.
+
+The [growing three-block comparison](../msg/growing-three-block-charge-heat33.md) treats the canonical union of all regular unordered ranks \((N-k,p,q)\), \(k=p+q\le N^{5/12}\), with strong base gap \(\lambda_3(\mathcal I_B)>g\) and normal radius \(r_0=\sqrt g/1024\). The global nearest-base theorem makes this an actual open subset and separates the rank-type components. The intrinsic function \(k(B)\) is locally constant, and the largest block is unique at the allowed ranks.
+
+For the two-dimensional block-center space, the exact normal Schur estimate gives \(\mathcal I_{B+Y}\ge\operatorname{diag}(Q/2,g/4)\). With \(\rho=|Y|\), the weighted trace satisfies
+\[
+\operatorname{Tr}Q
+=\sum_{i<j}r_{ij}^2(1/n_i+1/n_j)
+\ge\rho^2/k,
+\qquad
+\lambda_2(\mathcal I_{B+Y})\ge\rho^2/(4k).
+\]
+Choose \(a_k=\sqrt{k}\,N^{-1/4}\). The outer region \(\rho>2a_k\) is already covered by the preceding \(\lambda_2>N^{-1/2}\) theorem; the inner region \(\rho<4a_k\) translates all three edge radii by \(a_k\). For a traceless block scalar with differences \(u=x_1-x_0\), \(v=x_2-x_0\), its squared norm is \(pu^2+qv^2-(pu+qv)^2/N\le k(u^2+v^2)\). The two edges incident to the largest block thus give target weak energy above \(a_k^2/k\), and the actual target inertia exceeds \(N^{-1/2}/2\).
+
+Every growing-rank geometric factor is retained. The cross-generator count is \(2S\), the normal dimension is \(16S\), and \(S=(N-k)k+pq\le Nk\). Thus \(\operatorname{Tr}\Gamma^{-1}\le2Nk/g\). The full cycle Jacobian has vertical potential bounded by \(C_gNk\) and squared horizontal drift row bounded by \(C_gN^2k\). The complete moving connection still has a dimension-independent whole-row bound; each of the three edge Hardy constants is at most \(225/49\). Product radial half-density transport therefore gives
+\[
+T[U_k\psi]\le(1+C_ga_k)T[\psi]
++C_g(1+a_k^{-1})Nk\|\psi\|^2.
+\]
+Edge origins have zero local \(H^1\) capacity at each fixed rank, and ordinary Dirichlet approximation extends this map over the full inner source. It is invariant under interchange of the smaller blocks. Its base stays fixed, so distinct canonical components have disjoint images and their maps form a single isometry.
+
+The original multiplication displacement has norm \(\sqrt3a_k\). With the original coercivity shift \(H+B_N\ge0\), all Hamiltonian errors are bounded by a vanishing relative coefficient and \(O(N^{7/4}\sqrt{k})\). Increasing a coefficient on the entire union is done on this nonnegative shifted form, not on the signed Hamiltonian. Since \(a_k\le N^{-1/24}\), the uniform radial scalar cost is \(O(N^{47/24})\); the separate Jacobian Young term is only \(Nk/a_k\le N^{35/24}\).
+
+One common carrier frame at gap \(N^{-1/2}/4\), with Young parameter \(N^{-1/4}\sqrt{\log(100N)}\), has physical derivative cost \(O(N^{7/4}\sqrt{\log N})\). The shell labels retain their complete heat sum and mass-controlled energy. There is no extra rank label or sum of separate rank-type heat bounds. Isometric min--max, the original singlet energy bound on \([\beta_-/2,\beta_+]\), and the uniform inner/outer IMS allowance \(O(N^{-1/2})\) yield
+\[
+\log\frac{Z_E^{\Omega_-^{(N)}}(\beta)}{Z_s^{\rm full}(\beta)}
+\le C_{m,g,I,B}N^{47/24}\sqrt{\log(100N)}=o(N^2).
+\]
+This theorem alone concerns its prescribed canonical tube union. It does not assign the actual Gibbs state a weight there or establish coverage of an entire spectral region.
+
+The [two-weak-inertia theorem](../msg/two-weak-charge-heat33.md) then closes the growing-charge comparison on the entire fixed third-gap region \(\mathcal U_g=\{\lambda_3>g\}\), without a prescribed block type or matrix cap. Its final logarithmic heat allowance is \(C_{m,g,I,B}N^{71/36}\sqrt{\log(100N)}=o(N^2)\). The source remains an ordinary Dirichlet multiplicity trace of the complete original Hamiltonian, and the denominator is the original full-singlet trace at the same rank, mass, and final temperature.
+
+The new low-band split uses \(\varepsilon=N^{-2/3}\), \(K=N^{5/12}/256\), and the intrinsic concentration statistic \(\mu(X)=\min_{v\in S_X,\,\|v\|_{\rm HS}=1}\|v\|_{\rm op}\), where \(S_X\) is the actual two-dimensional lowest spectral plane. Its separation from the third eigenvalue gives a smooth plane even when its two internal eigenvalues coincide. A diffuse plane has \(\mu<2/\sqrt K\); in the other branch every unit direction has operator norm above \(1/\sqrt K\). This distinction includes the mixed case with one concentrated and one diffuse direction.
+
+On the unit-circle bundle of \(S_X\), retain the metric connection and normalized circle measure. In a local orthonormal frame \(V\), set \(H=V^*\mathcal I_XV\), \(Z_\alpha=(1-P)\partial_\alpha V\), \(C=\sum Z_\alpha^*Z_\alpha\), and \(D=\sum Z_\alpha^*\mathcal I_XZ_\alpha\). The exact horizontal identity and strong spectral contraction give
+\[
+\Delta^hH=36NI_2+\{C,H\}-2D,
+\qquad
+D\le\frac{256}{25}NI_2,
+\qquad C\le\frac{256N}{25g}I_2.
+\]
+The anticommutator need not be positive; its lower bound is \(-2\|C\|\|H\|I_2\). For the horizontal Rayleigh energy \(E(X,v)=\langle v,\mathcal I_Xv\rangle\), this gives \(\Delta^h E\ge356N/25\). The derivative bounds are \(|\nabla^h E|^2\le8E\) universally and \(|\nabla^h E|^2\le256E/K\) where \(\|v\|_{\rm op}\le4/\sqrt K\). Hence the regularized function \(\phi_\delta=(E+\delta)^{-5NK/256}\) has horizontal ground-state potential at least \(25N^2K/[256(E+\delta)]\) on that subset. In a local angular coordinate each horizontal field is \(\partial_\alpha-a_\alpha(X)\partial_\theta\), divergence free for the physical base measure times circle measure. Integration by parts requires no commutation of these fields, and orthogonal frame transitions preserve the fiber measure, including orientation reversal.
+
+Choose a circle cutoff equal to one below operator norm \(3/\sqrt K\) and zero above \(4/\sqrt K\). On the diffuse branch its squared fiber mass is at least \(1/(\pi\sqrt K)\). Normalize it to a function \(w\) of fiber norm one. The exact identity \(\int w\nabla^h w\,d\nu=0\) removes the cross term when lifting an arbitrary physical coefficient vector \(f(X)\) to \(w(X,v)f(X)\). The remaining Fisher row has physical cost at most \(512\pi K^{3/2}/(25g)\). The ground-state identity and \(E\le2\varepsilon\) therefore return the original, unlifted inequality
+\[
+T[f]\ge\left[
+\frac{25NK}{1024\varepsilon}
+-\frac{512\pi K^{3/2}}{25g}\right]\|f\|^2
+\ge c_gN^{25/12}\|f\|^2.
+\]
+The regularizer and ordinary Dirichlet closure retain all zero-energy and crossing points; the auxiliary circle introduces no heat multiplicity. The same parallel-transport argument gives the weak gradient bound \(|\nabla\mu|^2\le256N/(25g)\), so no minimizing direction is differentiated in the eventual physical cutoff.
+
+On the concentrated branch choose a unit \(t\in S_X\) maximizing \(\operatorname{Tr}t^3\). Its quadratic residual \(q=t^2-(\operatorname{Tr}t^3)t-I/N\) is orthogonal to the entire weak plane. Invariance of that plane gives the exact identity
+\[
+\mathcal E_X(q)
+=\mathcal E_X(t^2)-(\operatorname{Tr}t^3)^2\mathcal E_X(t)
+\le4\|t\|_{\rm op}^2\lambda_2.
+\]
+Thus the earlier rank-adapted two-root construction applies even though this cubic maximizer need not be an inertia eigenvector. Its total squared root-assignment error is \(O(\lambda_2/g)\), and the first two-block competitor is within squared distance \(64K\lambda_2\).
+
+Minimizing over the entire two-block reducible set supplies an actual normal displacement. The cross color spectrum at that nearest base is at least its third inertia eigenvalue: cross eigenvalues have even real multiplicity, while the block flag already supplies a zero mode. The exact normality estimate then transfers the original weak plane to the base's two-dimensional low plane with error \(O(\sqrt{\lambda_2/g})\), avoiding the larger \(O(\sqrt{K\lambda_2/g})\) displacement error. Every unit direction in the new plane consequently retains operator norm at least \(1/(2\sqrt K)\). If the base already has three blocks, this controls both smaller ranks. Otherwise its own central unit vector forces the smaller first block to have rank at most \(4K\), and the remaining weak direction lies in one child. A second rank-adapted cut gives a smaller child block of rank at most \(128K\).
+
+The two displacements are orthogonal. The resulting three-block competitor has squared distance at most \(576K\lambda_2\) and smaller total rank at most \(132K\). Minimizing again over the entire three-block locus gives true three-block normality. Both bases retain a third gap above \(g/2\); conditional expectation of their minimal projectors and rounding at \(1/2\) preserve the unordered ranks. At the chosen parameters, \(132K<N^{5/12}\) and \(576K(2\varepsilon)<(g/2)/1024^2\) for large rank. The complete concentrated branch therefore lies strictly inside the canonical tube already controlled by the growing-block theorem. Only the final unique smooth nearest base enters that theorem; no derivative or label for a cubic maximizer, intermediate flag, or block ordering is introduced.
+
+The upper branch requires a further concrete second-gap estimate. Retain the explicitly gap-uniform inequalities of the preceding shrinking-gap proof and choose
+\[
+g_1=N^{-2/3},\quad K_1=N^{2/9},\quad
+h_1=2^{-40}N^{-8/9},\quad a_1=N^{-13/36},\quad
+\eta_1=N^{-1/36},\quad
+\gamma_{\rm t}=N^{-17/18}/64.
+\]
+The high and transported frame Young parameters are respectively \(N^{-1/18}\sqrt{L_N}\) and \(N^{-1/36}\sqrt{L_N}\). The suppressed branch has kinetic floor \(N^{19/9}\), while its IMS allowance is \(O(N^{8/9})\). The geometric Young term is \(N^{23/12}\), the relative metric cost times \(N^2\) is \(N^{71/36}\), and the two carrier frame allowances are \(O(N^{35/18}\sqrt{L_N})\) and \(O(N^{71/36}\sqrt{L_N})\). Every inverse gap is a fixed power of rank, preserving the shell label estimate and heat sum. The same ordinary form construction and final temperature restoration thus prove
+\[
+\log\frac{Z_E^{\{\lambda_2>N^{-2/3}\}}(\beta)}{Z_s^{\rm full}(\beta)}
+\le C_{m,I,B}N^{71/36}\sqrt{L_N}.
+\]
+This uses the original pre-specialization inequalities, rather than substituting a shrinking value into an opaque constant.
+
+Three invariant angle cutoffs in \(\lambda_2/\varepsilon\) and \(\sqrt K\mu\) now cover \(\mathcal U_g\), with physical IMS allowance at most \(32/(N\varepsilon)+512K/(25g)=O_g(N^{5/12})\). The diffuse branch has logarithmic heat ratio at most \(-c_{g,I}N^{25/12}+C_{m,I,B}N^2\), obtained by splitting its kinetic floor and retaining the ambient scalar oscillator. The concentrated branch has the growing-tube allowance \(O(N^{47/24}\sqrt{L_N})\), and the upper branch has the just-proved allowance \(O(N^{71/36}\sqrt{L_N})\). Ordinary zero extension and isometric min--max assemble these three actual Dirichlet traces and prove the full \(\lambda_3>g\) theorem. There is no sum over circle directions, flags, or ranks.
+
+For any actual charge law with \(\sum_Ep_Eq_E^2\le C_qN^2\), the same theorem and the arbitrary-degree ambient estimate give
+\[
+\frac1{N^2}\sum_Ep_E
+\left[\log\frac{Z_E^{\mathcal U_g}}{Z_s}\right]_+
+\le C_{m,g,I,B}N^{-1/36}\sqrt{L_N}
++\frac{C_{m,I}C_q}{B^2}
++\frac{C_q\log(N^2-1)}{BN}.
+\]
+First taking rank to infinity at fixed \(B\), then \(B\to\infty\), proves the vanishing weighted local defect, including the existing fixed-color deletion law. It introduces no hard charge cutoff into the actual state. The boundary \(\lambda_3=g\) remains: neither this comparison nor the Gaussian bridge theorem supplies the actual Gibbs or conditional-corner weight of this fixed-gap region. The original leading rank defect and every prescribed limit remain unresolved.
+
+A bounded follow-up tested whether the Gaussian bridge could gain a linear spectral-index factor in its exceptional exponent. The uniform proposal \(\mathbb P\{\lambda_{k+1}(\mathcal I_{X+Y})<c\gamma\}\le e^{-aNk}\), with fixed \(a,c>0\), is false already at \(X=0\). For \(0<c\le1\), fix an \(r\)-dimensional color subspace and select, in each of the nine matrices, its traceless internal and cross-block coordinates. Their total real dimension is \(D=9[(r^2-1)+2r(N-r)]\le18Nr\); the complementary coordinates commute with every traceless matrix supported on this subspace. On \(|Y_{\rm sel}|^2<c\gamma/8\), every unit such matrix has inertia energy below \(c\gamma/2\), so \(\lambda_{r^2-1}<c\gamma\). Give only the selected coordinates the smaller variance \(\delta\gamma/N\), where \(\delta=c/(288r)\). Their mean squared norm is at most \(c\gamma/16\), and Markov's inequality gives probability at least \(1/2\) for the strict displayed event. The original Gaussian density divided by this narrower density is at least \(\delta^{D/2}\). Consequently
+\[
+\mathbb P\{\lambda_{r^2-1}(\mathcal I_Y)<c\gamma\}
+\ge\frac12\left(\frac{c}{288r}\right)^{9Nr}.
+\]
+For \(r=\lfloor\sqrt N\rfloor\) and \(k=r^2-2\), this lower bound is \(\exp[-O_c(N^{3/2}\log N)]\), contradicting the proposed \(e^{-aNk}\) upper bound at large rank. Root proposed this supported-block test and checked its coordinate count, commutator bound, and Gaussian density change; the same Gibbs-bridge collaborator separately verified the complete argument. No additional artifact was needed for this bounded calculation. This rules out the proposed exponent, not a different indexed Gaussian estimate, an actual Gibbs localization, or the prescribed BFSS limits.
+
+Root read every paragraph and all 74 numbered displays across the three final sources, and the complete sole [Gibbs-bridge review](../msg/gaussian-bridge-gibbs-localization-review33.md), [growing-block review](../msg/growing-three-block-charge-heat-review33.md), and [two-weak-region review](../msg/two-weak-charge-heat-review33.md). The mathematical checks passed without correction. Final changes clarified irreducibility, probability normalization, base and mass notation, provenance, and display formatting. The reviews disclose contributions during development and distinguish full verification from blind discovery. The indexed Gaussian obstruction was also checked independently, and its exact journal statement was read back by that collaborator. Final source hashes are checked against their accepted review hashes. Scoped document validation covers the six proof/review files and both canonical records; equation numbering, link, delimiter, and file-integrity checks do not prove the original conjecture. The completion audit still has no full-sequence rank-energy limit, mass-removal limit, or proof or strict disproof of the specified \(14/5\) law and exact coefficient. This continuation is progress, and the original goal remains active.
