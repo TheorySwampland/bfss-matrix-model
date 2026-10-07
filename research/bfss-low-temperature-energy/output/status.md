@@ -2,9 +2,15 @@
 
 截至 2026-10-07，**完整命题尚未解决**。目前没有针对题面全部假设的严格否定，也没有证明所要求的三个极限。以下结果保持 [题面](../input/problem.md) 的 Hamiltonian、完整 singlet 热迹、正标量质量、无能量减除和极限次序。
 
-Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交记录保留在 [上一轮交接](../work/continuation18-handoff.md)。按随后要求完整重读 ENTRY 并独立比较三层目标后，当前仍以固定正质量的完整秩序列为主线。本轮已在固定规范惯量间隙的 Dirichlet 区域建立保留原完整 singlet 分母的伴随热迹上界；小惯量及大算符范数区域的完整热贡献尚未控制。下一步需处理这些区域的物理局部化与完整动能，并保留[完整秩比较](../work/complete-defect-rank-comparison.md)中相互作用、带电热迹与熵的合并贡献。压力收敛之外，每个规定温度的能量收敛要求仍保留。方向调整及新结果的范围见[研究日志](../work/journal.md#local-charge-comparison)。
+Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交记录保留在 [上一轮交接](../work/continuation18-handoff.md)。按随后要求完整重读 ENTRY 并独立比较三层目标后，当前仍以固定正质量的完整秩序列为主线。本轮去掉了固定惯量间隙伴随热迹比较中的范数上限，并在规则两块管内控制了趋于零的相对惯量；有界区域内还得到一族更高外部表示的比较。这些结果均保留原完整 singlet 分母，但尚未覆盖全部小惯量区域，也没有完成各局部区域之间的物理拼接。下一步仍需控制该覆盖及其完整热贡献，并保留[完整秩比较](../work/complete-defect-rank-comparison.md)中相互作用、带电热迹与熵的合并贡献。压力收敛之外，每个规定温度的能量收敛要求仍保留。新结果的机制与范围见[研究日志](../work/journal.md#extended-local-heat-comparison)。
 
 ## 已得结果
+
+[无范数上限的伴随热迹比较](../msg/unbounded-radius-adjoint-heat24.md)把原局部定理扩展到整个 \(\Omega_g=\{\sum_I\operatorname{ad}_{X_I}^2>g\}\)。固定 \(m,g>0\) 时，\(\log[Z_{\rm adj}^{\Omega_g}(\beta)/Z_s^{\rm full}(\beta)]\le C_{m,g,I}N^{3/2}\log N=o(N^2)\)，在正逆温度紧区间上一致成立。径向分区的可数辅助标签配有对角能量，恰好支付增长的框架重数；原标量质量势控制标签能量与框架导数的径向增长。见[全文复核](../msg/unbounded-radius-adjoint-heat-review24.md)。这里不再假设任何矩阵范数上限，也不需要实际伴随 Gibbs 矩估计；固定正惯量条件及其 Dirichlet 边界仍保留。
+
+[两块完整热迹比较](../msg/two-block-adjoint-heat24.md)将先前垂直电荷估计推进到真实完整动能及热迹。在满足明确子块间隙、跨块间隙、范数上限和形状控制的有标号单射法向管内，法向半径可趋零，退化支被包括在 Dirichlet 形式域中。对 \(p+q=N\)，有 \(\log[Z_{\rm adj}^{\Omega}(\beta)/Z_s^{\rm full}(\beta)]\le C[N^2/\sqrt{pq}+N\log N]=o(N^2)\)，并对分拆一致。子块通道平均产生精确矩形框架，移动法向与轨道导数全部保留，高维加权 Hardy 界吸收剩余逆半径项；见[全文复核](../msg/two-block-adjoint-heat-review24.md)。该结果覆盖这一局部相对惯量退化，但不处理子块进一步分裂、全局标号、覆盖或拼接。
+
+[更高外部表示的热迹比较](../msg/unitary-word-charge-heat24.md)在原固定范数及惯量区域内，控制嵌入 \(M_N(\mathbb C)^{\otimes s}\) 且 \(s=O(N)\)、\(C_\lambda=O(N^2)\) 的不可约表示。逆向成对的酉词将 Berry 联络化为伴随 Lie 联络与显式小余项；张量导数的法向代价随 \(s\) 线性增长，切向代价由实际 Casimir 控制。对应外部表示的重数热迹与原完整 singlet 热迹之比，对数至多为 \(O(N^{3/2}\log N)\)；见[全文复核](../msg/unitary-word-charge-heat-review24.md)。物理重数对应外部表示的对偶，没有额外表示维数因子。此扩展保留范数上限，未证明任意表示混合或完整 Gibbs 定位。
 
 [酉矩阵乘积框架](../msg/unitary-word-adjoint-heat23.md)给出实际同秩伴随重数热迹的局部上界。令 \(\Omega\) 满足 \(\max_I\|X_I\|_{\rm op}<R\)，且 \(\sum_I\operatorname{ad}_{X_I}^2>g\) 在无迹矩阵上成立。固定 \(m,R,g>0\) 时，原 Hamiltonian 的 Dirichlet 热迹满足 \(\log[Z_{\rm adj}^{\Omega}(\beta)/Z_s^{\rm full}(\beta)]\le C_{m,I,R,g}N\log N=o(N^2)\)，在正逆温度紧区间上一致成立。证明由九个实际矩阵构造惰性随机酉通道，利用其 Choi 矩阵归一化得到精确物理等距映射；全部乘法势与费米态保持，框架及归一化的导数均被控制。若 \(R^2=K_0N\)，仍有 \(O(N^{3/2}\log N)\) 的对数代价。见[完整复核](../msg/unitary-word-adjoint-heat-review23.md)。该结果未证明原 Gibbs 态主要落在 \(\Omega\)，没有去掉 Dirichlet 限制，也未控制更高外部表示或质量去除。
 
