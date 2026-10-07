@@ -6,6 +6,10 @@ Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交�
 
 ## 已得结果
 
+[三块惯量舍入](../msg/three-block-inertia-rounding26.md)进一步给出实际低惯量构型的几何定位：若 \(\lambda_3(X)\ge g\)、\(\lambda_2(X)\le\varepsilon\le g/(2^{20}N)\)，则到完整三块可约集合的最近点 \(B_3\) 满足 \(\|X-B_3\|^2\le3N\varepsilon\)、\(\lambda_3(B_3)>g/2\)，且位移是真正的三块法向量。慢谱平面上的三次迹极值给出第一道二块切分；最近点的法向条件使混合交换子项配对，将第二个小惯量传到子块而不损失额外秩因子。见[全文复核](../msg/three-block-inertia-rounding-review26.md)。对任意 \(2\le k\le N\)，规则 \(k\) 块集合 \(\mathcal R_k\cap\{\lambda_k>G\}\) 还具有半径 \(\sqrt G/100\) 的全局唯一最近点法向管，常数不依赖块数或秩；这里 \(\mathcal R_k\) 明确要求存在 \(k\) 个非零正交约化投影，不能仅以交换代数维数替代。该几何结果本身尚未给出整个 \(\lambda_3>g\) 区域的热迹比较。
+
+[法向球面检验](../msg/normal-frame-sphere-obstruction26.md)排除了酉词框架的一种逐点改进。相邻维数的两个不可约 \(SU(2)\) 块具有固定第二惯量间隙，实际法向空间维数为 \(16pq\)。残余圆群电荷与球面 Poincaré 界迫使任意协变等距框架承受 \((16pq-1)/\rho^2\) 的平均总导数代价。对已控制 Berry 联络的完整及抽样酉词框架，法向导数平均仍至少为 \(2N^2/\rho^2\)，即 \(N/\lambda_1\) 量级；固定次数的对数不能消去这个秩因子。见[全文复核](../msg/normal-frame-sphere-obstruction-review26.md)。此结论不适用于联络未受控制的一般框架，也不是 Gibbs 热权重结论；实际高维 Hardy 形式吸收仍然可用。
+
 [单弱惯量区域定理](../msg/one-weak-inertia-heat25.md)给出无范数上限的实际 Dirichlet 比较：固定 \(m,g_0>0\) 时，在 \(\mathcal D_{g_0}=\{\lambda_2(\mathcal I_X)>g_0\}\) 上，\(\log[Z_{\rm adj}^{\mathcal D_{g_0}}(\beta)/Z_s^{\rm full}(\beta)]\le C_{m,g_0,I}N^{3/2}\log N=o(N^2)\)，对正逆温度紧区间一致。谱舍入证明 \(\lambda_1\le g_0/(65536N)\) 的构型落入全局唯一的规则两块法向管；使用完整基矩阵酉词的框架无需给两块排序。可数径向拼接与加权 Hardy 界控制这条无界管的完整动能，再通过实际 IMS 分区接到门槛为 \(a/N\) 的酉词区域。见[全文复核](../msg/one-weak-inertia-heat-review25.md)。证明包括管的全局单射性、退化支的形式域、全部费米空间和原同温度分母；没有假设 Gibbs 支撑。第二惯量的 Dirichlet 边界仍保留，故尚非无约束带电热迹比较。
 
 [多项式酉词框架](../msg/polynomial-word-charge-heat25.md)在整个固定正惯量区域 \(\Omega_g\) 上，给出无范数上限的更高外部表示热迹比较。对 \(s=O(N)\)、\(C_\lambda=O(N^2)\)，同温度对数比至多为 \(O(N^{3/2}\sqrt{\log N})=o(N^2)\)。抽样一次选定与位置无关的有限酉词列表，同时一致逼近 Gram、原始联络与规范旋转扣除后的导数协方差；其标签数为参数的多项式，故标签熵保持可控。精确极归一化与可数径向拼接保留完整费米空间及原 singlet 分母。见[全文复核](../msg/polynomial-word-charge-heat-review25.md)。相同估计还对 \(0<g_N\le G\)、\(s/g_N\le BN\)、\(C_\lambda/g_N\le BN^2\) 一致成立，特别覆盖伴随表示的 \(g_N=a/N\)。这里仍是规定区域上的 Dirichlet 热迹，未替换为完整或位置截断的 Gibbs 热迹。
