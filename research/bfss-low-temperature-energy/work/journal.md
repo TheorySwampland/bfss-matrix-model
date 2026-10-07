@@ -3821,3 +3821,167 @@ is rigorously nonconvex. A one-flavor tuple has a traceless Hermitian commutant 
 Root read every paragraph and all 83 numbered displays across the three complete proofs, followed by the complete sole [coarse-rounding review](../msg/fixed-weak-coarse-rounding-review37.md), [coarse geometry and physical-transfer review](../msg/coarse-block-normal-transfer-review37.md), and [actual Gibbs review](../msg/multiweak-centrifugal-gibbs-review37.md). All full-source audits passed. The final principal-logarithm, physical-cone, constant-dependence, and provenance clarifications were read back. Shared development and subsequent separate full-source verification are disclosed, without claiming blind independent discovery.
 
 The actual-Gibbs and coarse-geometry authors separately read this entire synthesis and the changed status overview, three result paragraphs, completion evidence, and next direction. Their checks passed; the wording describing the constant recurrences was corrected. The bounded-probe author separately checked the complete convexity obstruction and its canonical scope. Scoped document validation covers the eight changed proof, review, and canonical files: all 83 sequential source tags, mathematical delimiters, local links and heading anchors, the three frozen proof/review hash matches, control characters, and whitespace. These checks supplement the mathematical and domain audits. This is verified progress; no prescribed planar energy, mass-removal, or low-temperature limit, matching coefficient, or strict negation of the original claim is obtained by this batch. The research goal remains open, and every incomplete judgment in the completion audit is unchanged.
+
+
+### Uniform coarse rounding and actual tube suppression
+
+Continuation 38 separates a dimension-uniform geometric result, an actual Gibbs theorem on an all-rank tube union, and a physical obstruction to inferring fixed-index low-inertia suppression from the known first moments. The original Hamiltonian, positive scalar mass, full fermion space, gauge-singlet prescription, and order of limits remain fixed. None of the three required limits or the exact low-temperature coefficient is obtained by this batch.
+
+The [uniform coarse-rounding theorem](../msg/uniform-weak-coarse-rounding38.md) replaces the previous exponentially growing sufficient conditions by
+\[
+N\ge128K,\qquad K\varepsilon/g\le2^{-120},\qquad
+1\le\ell<N^2-1.
+\]
+Assume \(\lambda_\ell(\mathcal I_X)\le\varepsilon\), \(\lambda_{\ell+1}(\mathcal I_X)\ge g\), and \(\|u\|_{\rm op}\ge K^{-1/2}\) for every Hilbert--Schmidt unit vector in the entire low space. The endpoint is a genuine coarse split \(B=D_k\oplus A_{N-k}\), with
+\[
+\begin{gathered}
+\lceil\sqrt\ell\rceil\le k<2K,\qquad \ell<4K^2,\qquad
+\|X-B\|^2\le\frac{2k(N-k)}N\varepsilon,\\
+\lambda_\ell(\mathcal I_B)\le2\varepsilon,\qquad
+\lambda_{\ell+1}(\mathcal I_B)>g/2.
+\end{gathered}
+\]
+Both the large child's traceless inertia and the whole rectangular cross inertia are at least this next eigenvalue. All low directions lie in the small sector and its relative scalar. The small tuple may have any internal crossings or noncommutative commutant consistent with that low dimension.
+
+The new induction minimizes every refined fixed-rank flag against the original tuple \(X\). At each minimizer, \(Y=X-B\) is off-diagonal in the entire flag and \(\sum_J[B_J,Y_J]=0\). Any unit traceless central direction \(z\) then satisfies
+\[
+\mathcal I_Xz=\mathcal I_Yz,\qquad
+\langle z,\mathcal I_Xz\rangle
+\le\varepsilon+\frac{4\rho^2}{g}\langle z,\mathcal I_Xz\rangle,
+\qquad \rho=\|Y\|.
+\]
+For a small block of rank \(p_i\), its relative scalar has energy \(Nw_i/[p_i(N-p_i)]\), where \(w_i\) is the squared norm of all incident residual entries. When \(\rho^2\le g/8\), this gives \(w_i\le2p_i\varepsilon\). Summing over the small blocks counts every residual entry at least once, so \(\rho^2\le2k\varepsilon\), where \(k=\sum_i p_i\).
+
+A rank estimate is applied before this radius reset. The unit relative scalar for the union of the small blocks is an exact kernel vector of \(\mathcal I_B\). Projection onto the original low space and its concentration give
+\[
+k\le K(1+a)^2+a^2\le\frac{13}{8}K<2K,
+\qquad a=2\rho/\sqrt g,
+\]
+whenever the crude competitor distance satisfies \(\rho^2\le516K\varepsilon\) and \(k\le N/2\). This order prevents either estimate from assuming the other.
+
+For a multiblock flag, the diagonal-to-cross expansion includes an additional cross self-term. With \(d\) diagonal and \(c\) cross, the exact expansion is
+\[
+\mathcal E_X(d+c)=\mathcal E_B(d)+\mathcal E_B(c)
++\mathcal E_Y(d+c)+4\mathfrak m(d,c)+2\mathfrak n(c).
+\]
+Normality identifies the two mixed diagonal/cross sums. The term \(\mathfrak n(c)\) need not vanish, and the two parts of \(L_Y(d+c)\) are not treated as orthogonal. For the strong cross subspace, complete control gives
+\[
+\mathcal E_X(d+c)\ge\tfrac34\mathcal E_B(d)+\tfrac12\mathcal E_B(c).
+\]
+Restricted min--max transfers every diagonal low eigenvalue to at most \(2\varepsilon\), while direct comparison with the original low space transfers concentration with parameter \(4K\). Thus the current large child can be cut at cost at most \(512K\varepsilon\), with new small rank at most \(16K\). Its correction is orthogonal to the previous residual. The new flag has a competitor of distance squared at most \(516K\varepsilon\) and union rank below \(18K<N/4\); global minimization, the rank estimate, and the radius reset restore the original constants.
+
+The large child cannot have its entire traceless space low: a diagonal unit vector with operator norm at most \(1/\sqrt{q-1}\), for \(q\ge126K\), contradicts inherited concentration. Each refinement adds an exact block-scalar zero mode, and the number of these modes plus the remaining large-child low dimension is at most \(\ell\). Termination therefore occurs within \(\ell\) refinements. The rectangular square-root estimate then excludes all low cross directions involving the large block. A final constrained nearest coarse tuple has inactive large and cross gap constraints, giving a truly cross-block, orbit-normal residual. Applying the relative-scalar identity once more gives the sharp endpoint radius above. The number of refinements may grow with \(\ell\), but none of the hypotheses or final constants do. Endpoint uniqueness, smooth selection, and actual-state coverage are not conclusions of this existence theorem.
+
+The [actual coarse-tube Gibbs theorem](../msg/coarse-tube-gibbs-suppression38.md) uses the established canonical coarse normal geometry directly, without a low spectral projector or concentration cutoff. Fix \(m,B>0\) and \(I\Subset(0,\infty)\), and let \(\rho_E\) be the original unrestricted charged Gibbs state for \(E\subset\mathrm{ad}^{\otimes s}\), \(s\le BN\). Put
+\[
+G=F/(4N),\qquad \delta=2^{-10},\qquad
+R_k^2=\min\{ke/N,\delta^2G\},\qquad 1\le k<N/2.
+\]
+The core \(\mathcal T_{N,e,F}\) consists of canonical points \(X=B+Y\) with both base gaps at least \(4G\) and \(|Y|\le R_k\). Its small rank is locally constant, and its small block has no internal gap assumption. For absolute \(C_0\), the quantitative theorem is
+\[
+\begin{gathered}
+e\ge1,\qquad C_0e\le F\le4N,\\
+\sup_{\beta\in I,E}
+\operatorname{Tr}\rho_E\sqrt{k}\,\mathbf1_{\mathcal T_{N,e,F}}
+\le C_{m,I,B}\left[
+\frac{e^{3/2}}{\sqrt F}+\frac{e^{3/2}}{\sqrt N}
++\frac1{N^2}+\frac{e}{FN^2}+\frac e{N^2}\right].
+\end{gathered}
+\]
+Consequently the weighted expectation, and hence the whole core probability, tends to zero if \(e\to\infty\), \(F\le4N\), and \(e^3/\min(F,N)\to0\). This includes fixed \(0<G\le1\) as well as the earlier subpolynomial separated scales. The quantitative statement does not require a subpolynomial upper bound on \(F\).
+
+Let \(q(B)\) be the minimum of the square roots of the large and cross base gaps. Cross orbit variations leave both spectra unchanged, while block-diagonal coefficient variations change their commutator rows by at most twice their norm. Hence \(|\nabla_\Gamma q|\le2\). The nearest-base differential is controlled by \((I-S_Y)^{-1}\); in the deeper source, \(|\nabla(q\circ\pi)|\le4\). Also \(r=|Y|\) is distance to the fixed-rank reducible locus, with \(|\nabla r|\le1\). Gap and radial angle cutoffs produce \(\chi=1\) on the core, supported where \(r<2R_k\), at physical IMS cost
+\[
+w_N\le C_\delta(e^{-1}+F^{-1}).
+\]
+There is no weak-space angular derivative, weak-dimension factor, or base-norm factor in this cutoff. Internal eigenvalue crossings are handled by singular-value Lipschitz bounds.
+
+Translate the complete true cross normal radius by \(a_k=2R_k\). Source and image satisfy \(r<a_k\) and \(r+a_k<4\delta\sqrt G=\sqrt G/256\), inside the established physical cone. The full normal dimension is \(D_k^\perp=16(N-k)k\). The exact flat vertical identity retains the inverse-square decrease with coefficient one, and gives
+\[
+\mathcal G_k\ge\frac32\frac{Nk^2}{a_k^2}\|\psi\|^2
+\ge\frac38\frac{N^2k}{e}\|\psi\|^2.
+\]
+The cap ensures the physical-cone condition at every rank. The ratio of the geometric scalar errors to the first gain is at most \(C[e/F+\sqrt{e/F}]\), so \(F\ge C_0e\) absorbs half and leaves \(3N^2k/(16e)\). The original horizontal metric, normal connection, Jacobian, scalar mass, quartic interaction, and signed Yukawa multiplier are all retained. The bound \(F\le4N\) ensures \(a_k<1\), as required by the original interaction allowance.
+
+The canonical rank components and their translated images are disjoint. Their physical isometries assemble into one partial isometry \(U\), isometric on the source. Set
+\[
+w_k=k^{-1/2},\qquad f=\sqrt{w_k}\chi,\qquad b=\sqrt{1-f^2},\qquad
+\sigma=b\rho_Eb+Uf\rho_EfU^*.
+\]
+The angle representation controls the complete cutoff gradient even where \(k=1\) and \(\chi=1\). A two-slot isometry followed by slot pinching and entropy concavity gives \(S(\sigma)\ge S(\rho_E)-\log2\). There is no measurement of the rank label; coherence between distinct ranks survives within the transported output. Rankwise sums are used only to evaluate local quadratic forms on disjoint supports.
+
+The weighted positive coefficients obey
+\[
+w_ka_k/\sqrt G\le4\sqrt{e/F},\qquad
+w_ka_k\le2\sqrt{e/N},\qquad w_kk=\sqrt k.
+\]
+The weight must be retained inside the kinetic coefficient before taking its maximum. The auxiliary \(\chi\) partition gives \(\sum_kT[\chi_k\rho_E\chi_k]\le\operatorname{Tr}\rho_ET+w_N\), and the actual unconditioned positive moment is \(O_{m,I,B}(N^2)\). Exact IMS and Gibbs minimality then prove the quantitative bound. The entropy cost is constant instead of the earlier \(\log(2N)\), and the former concentration-cutoff error is absent.
+
+The ordinary source form domain includes the normal origin. Its codimension exceeds two; compact approximation, Hardy control, and closure justify the full radial isometry and zero extension at the translated boundary. The gap cutoff vanishes at its base boundary, internal small-block degenerations create no boundary, and locally constant rank creates no derivative. All maps act on the complete original fermion and external-carrier fiber and preserve gauge equivariance. Finite-energy entropy and form-trace limits are controlled by the original positive-mass oscillator bound.
+
+Coverage remains a separate problem. The core radius is smaller than the full canonical tube radius. Moreover, \(R_X<\tfrac12\sqrt{e/N}\) forces every inertia eigenvalue below \(e/N\), whereas a core point has \(R_X^2\ge G=F/(4N)\). This low-inertia ball is outside the core when \(F>e\). A fully commuting tuple lies in every fixed-rank reducible locus; the nearest-point property would force its tube residual to vanish, after which its large block has a nonzero traceless commuting direction and fails the positive minimum-gap condition. These are deterministic coverage failures, not estimates of their actual Gibbs weights. The all-low complement, unrestricted growing-charge comparison, and complete rank defect remain open.
+
+The [physical first-moment obstruction](../msg/low-inertia-moment-obstruction38.md) further identifies what that complement needs. For every fixed index \(j\), choose fixed \(r\ge2\) with \(k=r^2-1\ge j\). For \(f_N\to\infty\), \(f_N=N^{o(1)}\), put \(h=\sqrt{f_N}\). Relative to a fixed rank-\(r\) color projector, let \(W\) be the cross space plus the traceless small block, of real dimension \(w=2rN-r^2-1\). The Gaussian precision is
+\[
+A=NI+\left(\frac{N^2}{h}-N\right)Q_W.
+\]
+A positive Haar average of \(\exp[-\sum_I\langle X_I,AX_I\rangle/4]\), normalized and tensored with the invariant original fermion vacuum, defines one pure physical singlet \(\Psi_N\). Its bosonic factor is a positive Schwartz function at every fixed rank, and the state lies in the prescribed original form domain.
+
+The pointwise inequality \(-\Delta\psi\le(9/2)\operatorname{Tr}A\,\psi\) survives gauge averaging. Multiplication by the same positive averaged wavefunction proves
+\[
+\langle T\rangle\le\tfrac94(1+2r)N^2,
+\]
+without a lower bound on the norm of the gauge projection. Squaring the positive Haar integral gives an exact probability mixture of centered nine-flavor Gaussian products, with overlap weights and covariances
+\[
+C_{g,g'}=2(A_g+A_{g'})^{-1}\le N^{-1}I,\qquad
+C_{g,g'}\le2A_g^{-1}.
+\]
+No simultaneous diagonalization of the precisions is assumed. The original color completeness and quartic coefficient yield \(\langle NR_X^2\rangle\le9(N^2-1)\) and \(\langle V\rangle\le36(N^2-1)\). The full-fiber Yukawa estimate gives \(\langle|F|\rangle\le12\sqrt2(N^2-1)\); evenness makes the signed mean zero.
+
+In each mixture component, the transported small \(\mathfrak{su}(r)\) is a \(k\)-dimensional trial space whose unit commutator energy has mean at most \(36h/N\). Compression-trace min--max gives
+\[
+\langle\lambda_j\rangle\le\frac{36k}{k-j+1}\frac hN,
+\qquad
+\Pr_{\Psi_N}\{\lambda_j>f_N/N\}
+\le\frac{36k}{k-j+1}\,f_N^{-1/2}\longrightarrow0.
+\]
+For \(j=5,r=3\), the bound is \(72/\sqrt{f_N}\). Thus physical singlet support and all the known positive first-moment orders alone do not imply suppression of a fixed all-low event. These are trial states, not the actual interacting Gibbs states. The construction does not contradict the new variational tube estimate, exclude a further entropy or thermal identity, or disprove the original BFSS claim. Its constants are allowed to depend on the fixed index; no growing-index statement is asserted.
+
+
+A separate bounded probe considered a global spectral-power vector field as a possible input for the missing region. It did not produce a general theorem. On the strictly positive inertia locus, use a trace-orthonormal Hermitian eigenbasis \(t_a\), and write
+\[
+D_I=\operatorname{ad}_{X_I},\qquad
+\mathcal I=\sum_ID_I^2,\qquad
+\mathcal I t_a=\lambda_at_a,\qquad
+b_{ab}=\sum_{I,c}\left|\langle t_b,\{\operatorname{ad}_{t_c},D_I\}t_a\rangle\right|^2,
+\qquad C_a=\sum_b\frac{b_{ab}}{\lambda_a+\lambda_b}.
+\]
+The candidate row bound is \(C_a\le4N\). The existing collaborator and a separate bounded audit checked the physical adjoint normalization and the following exact reduction. Set \(A=\operatorname{ad}_{t_a}\), \(R=(\mathcal I+\lambda_a)^{-1}\), and
+\[
+J=\operatorname{Tr}(RA^2),\qquad
+Z=\operatorname{Tr}(RA\mathcal I A),\qquad
+E=\sum_I\operatorname{Tr}\bigl(R[D_I,A]^*[D_I,A]\bigr).
+\]
+Parseval and Jacobi give \(b_{ab}=\sum_I\|(D_IA-2AD_I)t_b\|^2\) and
+\(\sum_I[D_I,[D_I,A]]=\lambda_aA\). If \(S=\sum_I\operatorname{Tr}(RD_IA^2D_I)\), expansion of these squares, \(\operatorname{Tr}A^2=2N\), and \(R\mathcal I=1-\lambda_aR\) yield
+\[
+C_a=-Z-4N+4\lambda_aJ+4S,\qquad
+E=S-2N+2\lambda_aJ,
+\qquad
+C_a=4N-4\lambda_aJ-Z+4E.
+\]
+Thus the missing general inequality is precisely \(4E\le4\lambda_aJ+Z\); the identity itself supplies no sign for this remainder.
+
+There are two exact checks. At \(N=2\), take \(t_j=\sigma_j/\sqrt2\) and \(Q=\sum_Ix_Ix_I^{\mathsf T}\). Then \(\mathcal I=2(\operatorname{Tr}Q\,I_3-Q)\), so the inertia eigenvalues obey the triangle inequalities. Direct structure constants give \(b_{aa}=8\lambda_a\) and \(b_{ab}=2\lambda_c\) for distinct \(a,b,c\). Hence
+\[
+C_a=4+\frac{2\lambda_c}{\lambda_a+\lambda_b}
++\frac{2\lambda_b}{\lambda_a+\lambda_c}\le8.
+\]
+For the positive-inertia family \(X_1=t_1\), \(X_2=\epsilon t_2\), the eigenvalues are \((2\epsilon^2,2,2(1+\epsilon^2))\) and \(C_1=6+2/(1+2\epsilon^2)\to8\). At any physically realized isotropic point \(\mathcal I=\lambda I\), the adjoint Casimir and Jacobi give \(J=N/\lambda\), \(Z=E=N\), hence \(C_a=3N\). These special cases are not a proof for general rank or anisotropic inertia. The bounded probe found no general sign argument and is retained as an unresolved candidate, with no new Hardy, actual Gibbs, or limiting conclusion.
+
+
+Root freshly read every paragraph and all 66 numbered displays across the three complete proofs, then read the entire sole [uniform-rounding review](../msg/uniform-weak-coarse-rounding-review38.md), [actual-tube Gibbs review](../msg/coarse-tube-gibbs-suppression-review38.md), and [physical moment-obstruction review](../msg/low-inertia-moment-obstruction-review38.md). All full-source mathematical and domain audits passed. The completed provenance and the clarification that a commuting large tuple has zero minimum inertia were read back. The three frozen proof hashes agree with their sole reviews. Shared development followed by separate full-source verification is recorded explicitly.
+
+The three proof authors separately read this entire synthesis and the changed status overview, all three new result paragraphs, completion evidence, and next direction. Their checks passed. One precision edit identifies the positive Schwartz function as the trial state's bosonic factor; the overview and synthesis also make the fixed-index event in the first-moment obstruction explicit. Root read those final wording changes. The separate bounded-probe author checked its complete canonical derivation and scope, while the moment-obstruction author checked the same formulas independently. No general resolvent-row inequality is asserted.
+
+Scoped document validation passed for all eight changed proof, review, and canonical files: all 66 sequential source tags, mathematical delimiters, local links and heading anchors, the three proof/review hash matches, control characters, final newlines, and whitespace. These checks supplement the mathematical and domain audits. This continuation is verified progress; the original research goal remains active, every incomplete completion-audit judgment is unchanged, and no strict negation of the prescribed BFSS claim is obtained.
