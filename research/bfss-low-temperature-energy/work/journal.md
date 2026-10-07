@@ -3439,3 +3439,275 @@ For either new whole-region theorem, let \(p_E\) be any actual carrier law with 
 The new estimates do not cover the \(b=1\) endpoint and are not uniform as \(b\uparrow1\). Thus the actual Gaussian localization at \(\lambda_1>a/N\) still does not combine directly with them. More than three low directions permit simultaneous low child and cross modes that the present parity argument does not classify. These are remaining mechanisms to investigate, not evidence that the required full-sequence rank-energy, mass-removal, or exact low-temperature limits exist or fail. Every completion-audit judgment remains unchanged.
 
 Root read every paragraph and all 93 numbered displays across the three complete sources, followed by the complete sole [third-gap review](../msg/shrinking-third-gap-charge-heat-review35.md), [four-block review](../msg/four-block-charge-heat-review35.md), and [three-weak review](../msg/three-weak-charge-heat-review35.md). All mathematical and domain checks passed. The final source changes clarified branch and shell notation, general-inner scope, and completed provenance; they were read back. The four-block author also read this entire synthesis and the three new status paragraphs, confirmed the budgets and shrinking-gap application, and identified two radius conditions that are now explicit. Each review records participation during development and distinguishes the subsequent full audit from blind discovery. The final source hashes match their sole reviews. Scoped validation covers the six new proof/review files and both canonical records for equation numbering, links and anchors, delimiters, controls, whitespace, and file integrity. These document checks supplement the derivation and full audits; they do not prove the original conjecture. This continuation is progress, with the original goal active and no claim of a full-sequence rank-energy limit, mass-removal limit, or proof or strict disproof of the specified \(14/5\) law and exact coefficient.
+
+
+### Near-critical inertia comparison and nonabelian tube
+
+Continuation 36 reread the complete entry and prescribed problem and kept the original fixed-mass, full-singlet rank limit as the main task. The preceding continuation is verified progress: its three complete proofs and reviews were committed as `a7f4fb9`. The new work removes the restriction to a fixed exponent below the critical inertia scale and handles the first concentrated noncommutative commutant. None of the three prescribed limits or the exact low-temperature law is inferred from this local and Dirichlet progress.
+
+The [near-critical comparison](../msg/near-critical-inertia-charge-heat36.md) first proves the following uniform statement. Fix the original mass, a positive compact inverse-temperature interval, and an adjoint-degree budget \(s\le B_*N\). Put
+\[
+L=\log(100N),\qquad f=N^{o(1)},\qquad
+r=\frac f{L^8}\longrightarrow\infty,\qquad \nu=r^{-1/30}.
+\]
+For every allowed irreducible carrier, with the original complete fermion fiber and ordinary Dirichlet domain,
+\[
+\sup_{\beta\in I}
+\log\frac{Z_E^{\{\lambda_4>f/N\}}(\beta)}{Z_s(\beta)}
+\le C_{m,I,B_*}N^2\nu.
+\]
+The constant is independent of the sequence \(f\), while the eventual starting rank may depend on it. The numerator is the multiplicity trace, without multiplication or division by the carrier dimension. The denominator is the unrestricted original singlet trace at the same rank, mass, coupling, and inverse temperature.
+
+The explicit scales are
+\[
+F_0=Lr^{1/15},\quad F_1=L^2r^{1/5},\quad
+F_2=L^4r^{7/15},\quad F_3=L^8r=f.
+\]
+At level \(j=1,2,3\), use \(g=F_j/N\), \(\varepsilon=F_{j-1}/N\), \(K=AF_{j-1}\), base gap \(G=g/2\), and common frame gap \(\gamma=\varepsilon/4\). Here \(A\) is fixed sufficiently large in terms of \(m,I,B_*\). Every adjacent ratio satisfies
+\[
+\frac{F_j}{F_{j-1}^2}=r^{1/15},\qquad
+\frac{F_{j-1}}{\sqrt{F_j}}=\nu,\qquad
+\sqrt{\frac L{F_0}}=\nu,\qquad
+\frac{K\varepsilon}{g}=A\nu^2\longrightarrow0.
+\]
+These identities meet every fixed geometric margin and keep all ranks \(N^{o(1)}\). No uniformity is imported by substituting a varying exponent into an earlier fixed-exponent theorem.
+
+The spectral and direction cutoffs have physical IMS allowance \(C/(N\varepsilon)+CK/g\). In a diffuse branch, the exact one-direction or weak-sphere Hardy bound gives a positive floor \(cNK/\varepsilon=cAN^2\), with subtraction \(CKg^{-1}\log^2(8K)=o(N^2)\). Half that floor leaves the complete ambient oscillator heat comparison. One fixed sufficiently large \(A\) therefore suppresses the bad branch by \(e^{-N^2}\); a superquadratic floor and an additional diverging concentration parameter are unnecessary.
+
+In the concentrated one-weak branch, releasing the old specialized relation between cutoff and concentration permits \(a^2=64K\varepsilon\). Source radius and transferred radius remain fixed multiples of \(a\), while the actual target inertia is greater than \(a^2/(32K)=2\varepsilon\). At higher levels the already proved three-block and four-block maps use the actual rank of each component. The complete normal Jacobian, moving connection, full signed Yukawa difference, shell energy, and ordinary form-domain passage give the common normalized allowance
+\[
+\mathfrak e(E,F)=
+\frac E{\sqrt F}+\frac EF+\frac1{\sqrt F}
++\frac E{\sqrt N}+\frac EN
++\sqrt{\frac LE}+\frac LN,
+\qquad E=F_{j-1},\quad F=F_j.
+\]
+Every term is \(O_A(\nu)\). In particular the physical common-frame cost is \(CNL/\gamma\), so its optimized relative cost is \(C\sqrt{L/E}\). The word logarithm occurs once; neither the carrier dimension nor the shell labels introduce another one. Ordinary IMS and min–max combine at most four branches per level and restore the original temperature after paying its energy shift.
+
+The power \(L^8\) is a sufficient margin from these three successive squarings. Balancing a relative error \(\nu\) gives \(F_0=L\nu^{-2}\), then \(F_j=F_{j-1}^2\nu^{-2}\), hence \(F_3=L^8\nu^{-30}\). This is a derivation of the current budget, not an optimality theorem. The existing actual Gaussian-bridge bound still contains \(\exp(-6N+2\tau\Lambda)\). With a quadratic energy cutoff \(\Lambda\) and \(\tau\) of order \(f/N\), that particular estimate does not give localization for a growing \(f\). It is an obstruction to that estimate's use, not a counterexample to actual Gibbs localization.
+
+The next geometric input is [four-weak small-sector rounding](../msg/four-weak-small-sector-rounding36.md). Its two new structural estimates hold at any separated weak dimension \(\ell\). At a truly normal nearest two-block tuple, decompose the low spectrum into \(a\) diagonal directions and \(b\) cross directions, with \(a+b=\ell\). Normality identifies the two mixed commutator sums. Restricting first away from the low cross space leaves an \(a\)-dimensional intersection with the original weak space; restricting away from the noncentral diagonal low space leaves a \((b+1)\)-dimensional intersection. The respective strong parity summands pay the mixed term, and restricted min–max gives
+\[
+\lambda_\ell(\mathcal I_B)
+\le\frac{\varepsilon}{1-32\|X-B\|^2/G}
+\le2\varepsilon,
+\qquad G=\lambda_{\ell+1}(\mathcal I_B)>g/2.
+\]
+This does not assert \(\mathcal I_B\le2\mathcal I_X\) when both parity summands have weak noncentral directions.
+
+For a unit weak vector \(w\) of \(B\), write \(t=\|w\|_{\rm op}\). Keeping \(t\) in the perturbation bound \(\|L_{X-B}w\|\le2\|X-B\|t\) yields
+\[
+1\le[\sqrt K(1+a)+a]t+(\sqrt K+1)e,
+\qquad a=\frac{2\|X-B\|}{\sqrt g},\quad e=\sqrt{2\varepsilon/g}.
+\]
+Thus concentration transfers as \(t>1/(2\sqrt K)\) when \(K\varepsilon/g\) is small, without an extra factor of \(K\). Applied to the relative scalar it gives smaller rank \(p\le4K\). A direct kernel variant even gives \(p<2K\) under its stated numerical margin.
+
+The other general estimate uses the Hermitian dilation of a rectangular matrix \(T\). The scalar Lipschitz property of absolute value in Hilbert–Schmidt commutator norm gives
+\[
+\mathcal E_A(\sqrt{TT^*})+\mathcal E_C(\sqrt{T^*T})
+\le2\sum_J\|A_JT-TC_J\|^2.
+\]
+For \(\|T\|_{\rm HS}=1\), if the rank-\(q\) child has traceless gap \(h\) and \(p\le q\), then
+\[
+\sum_J\|A_JT-TC_J\|^2\ge\frac h2(1-p/q).
+\]
+There is no small-rank factor on the cross energy. This rules out a weak cross pair joining a small block to a much larger irreducible one.
+
+For four weak directions, the first two-block split has either zero or two real weak cross directions. In the former case refine only the large child's remaining one, two, or three weak directions. In the latter case the sole child weak direction must belong to the large child; cutting it and using the rectangular estimate removes every low pair connecting the surviving large block. The remaining weak pair between small blocks is retained. Orthogonal displacement bookkeeping gives a coarse competitor at squared distance at most \(37440K\varepsilon\), with total smaller rank at most \(2132K\).
+
+A separate constrained-nearest minimization fixes that coarse rank and requires the large and cross gaps to be at least \(g/16\). Perturbation from \(X\) puts the fourth eigenvalue below \(g/16\) and the fifth above \(g/2\), so both constraints are strictly inactive. Its first variations restore true cross normality. The now fully gapped cross summand gives the stronger global normality inequality and leaves exactly three small-child weak directions of energy at most \(2\varepsilon\).
+
+The small child is completed without concentration. For a rank-\(n\) tuple with \(\lambda_3\le u\), \(\lambda_4\ge h\), and \(nu/h\le2^{-40}\), the full weak-sphere cubic cut and nearest two-block normality give squared displacement at most \(nu\). If its cross summand is strong, ordinary child rounding produces four abelian blocks at total cost at most \(7nu\). If a weak cross pair remains, both children are strongly gapped. The squared-density estimate forces their ranks equal, and gives \(\sigma_{\min}(T)^2\ge1/(2d)\). The sign-function commutator bound for the Hermitian dilation controls the polar unitary:
+\[
+\sum_J\|A_JU-UC_J\|^2
+\le\sigma_{\min}(T)^{-2}\lambda_{\rm c}\le2d\lambda_{\rm c}.
+\]
+Averaging the matched children produces an exact multiplicity-two tuple at total cost at most \(2nu\). The positive fourth gap forces its entire commutant to be \(M_2\). Rank two is handled directly by the color trace identity, without invoking an undefined fourth child eigenvalue.
+
+Applying this completion inside the coarse small sector adds at most \(14k\varepsilon\). A final compact minimization over unitary conjugates of the actual coefficient algebra restores full first-variation normality. Under
+\[
+N\ge32768K,\quad K\varepsilon/g\le2^{-100},\quad
+\lambda_4(\mathcal I_X)\le\varepsilon,\quad
+\lambda_5(\mathcal I_X)\ge g,
+\]
+and concentration of every unit direction in the four-dimensional weak space, the endpoint satisfies
+\[
+\|X-\widehat B\|^2\le67288K\varepsilon,\qquad
+\lambda_5(\mathcal I_{\widehat B})>g/2,\qquad
+\operatorname{Comm}(\widehat B)=\mathbb C^5
+\ \text{or}\ \mathbb C\oplus M_2,
+\qquad k\le2132K.
+\]
+One irreducible block has rank \(N-k>N/2\). In the noncommutative case normality is zero partial trace over the multiplicity factor together with orbit normality. The geometric existence theorem alone does not claim a unique or smooth endpoint.
+
+The separate [nonabelian normal-tube proof](../msg/nonabelian-normal-tube36.md) supplies that canonical geometry. At a base with commutant \(\mathcal A=\mathbb C\oplus M_2\) and gap at least \(g\), conditional expectation of a nearby competitor's matrix units has error \(O(\|B'-B\|/\sqrt g)\). Sequential projection rounding gives errors \(2\delta,10\delta,12\delta\). The off-diagonal matrix-unit corner is nonzero; this identifies the two projections belonging to the matrix summand, rather than merely counting three minimal projections. Polar rounding supplies exact off-diagonal units with error \(28\delta\), preserving both represented ranks.
+
+The unscaled intertwiner
+\[
+M=P'P+\frac12\sum_{i,j=1}^2E'_{ij}E_{ji}
+\]
+has \(\|M-I\|\le50\delta\) and \(\|[B,M]\|\le5\|B'-B\|\). Its polar unitary and small logarithm give a tangent-plus-remainder decomposition of the chord, with remainder at most \(6000\|B'-B\|^2/\sqrt g\). Therefore every true normal \(Y\) obeys
+\[
+\|B+Y-B'\|^2\ge\|Y\|^2+
+\left(1-2^{14}\frac{\|Y\|}{\sqrt g}\right)\|B'-B\|^2
+\]
+for near competitors; the triangle inequality covers farther ones. At radius \(2^{-16}\sqrt g\), the base is uniquely nearest in the entire closed locus admitting the represented algebra, including other rank types and all degenerations.
+
+The regular associated-bundle chart uses the full normalizer Lie algebra \(\mathcal A_{\rm sa}+(\mathcal A^c)_{\rm sa}\). Its tangent splits orthogonally into fixed-algebra tuple variations and horizontal orbit directions. The true normal is exactly
+\[
+\mathbb E_{\mathcal A^c}(Y_I)=0\quad\text{for all }I,
+\qquad \sum_I[B_I,Y_I]=0.
+\]
+The chord estimate gives \(\|S_Y\|\le2^{14}\|Y\|/\sqrt g<1/4\), hence a smooth injective normal map and gauge-equivariant inverse. The whole-\(M_2\) case has the same constants, with its appropriate fourth gap; rank two is the singleton locus and uses no nonexistent inertia index.
+
+Finally, rounding four orthogonal commuting projections into \(\mathbb C\oplus M_2\) would give four nonzero orthogonal projections there. The sequential errors \((2,10,50,250)\delta\) prove this is impossible at distance below \(\sqrt g/250\). Consequently the new nonabelian tube and the five-block abelian tube are disjoint when both are restricted to radius \(2^{-16}\sqrt g\). This quantitative separation permits a common physical transfer on the two canonical type families without introducing a type label.
+
+
+The [matrix radial transfer](../msg/nonabelian-matrix-radial-transfer36.md) then supplies the nonabelian physical map. For a real \(v\times3\) matrix \(Y\) of full column rank, write \(G=Y^TY\) and set
+\[
+F_a(Y)=Y+aYG^{-1/2},\qquad
+\sigma_i(F_a(Y))=\sigma_i(Y)+a.
+\]
+Its inverse derivative contracts every Euclidean direction, but that fact alone does not control the half-density drift. The exact determinant is
+\[
+J_a=\prod_i\left(\frac{\sigma_i+a}{\sigma_i}\right)^{v-3}
+\prod_{i<j}\frac{\sigma_i+\sigma_j+2a}{\sigma_i+\sigma_j}.
+\]
+The radial density \(w=\prod_i\sigma_i^{v-3}\prod_{i<j}|\sigma_i^2-\sigma_j^2|\) has half-density potential
+\[
+V_w=\frac{(v-3)(v-5)}4\sum_i\sigma_i^{-2}
+-\frac12\sum_{i<j}\left[(\sigma_i-\sigma_j)^{-2}+(\sigma_i+\sigma_j)^{-2}\right].
+\]
+The negative real-root terms must be retained. On translating all three singular values, difference roots cancel and the complete potential change is
+\[
+C_a=-\frac{(v-3)(v-5)}4\sum_i f_a(\sigma_i)
++\frac12\sum_{i<j}f_{2a}(\sigma_i+\sigma_j),
+\quad f_a(x)=x^{-2}-(x+a)^{-2}.
+\]
+Convexity gives \(f_{2a}(x+y)\le[f_a(x)+f_a(y)]/8\), hence \(C_a\le0\) for \(v\ge6\). The exact half-density isometry therefore contracts the complete flat kinetic form, including every angular and coefficient direction. Positive singular-value collisions are regular in the Gram-matrix formula. The rank-deficient set has codimension \(v-2>2\) and zero local \(H^1\) capacity, so ordinary source form closure supplies zero trace at the translated boundary without deleting any physical source states.
+
+The matrix vector field \(YG^{-1}\) has divergence \((v-4)\operatorname{Tr}G^{-1}\) and squared norm \(\operatorname{Tr}G^{-1}\). Thus
+\[
+\int\operatorname{Tr}G^{-1}|u|^2
+\le\frac4{(v-4)^2}\int|\nabla u|^2,
+\qquad
+\int|\nabla\log J_a|^2|u|^2
+\le\frac{256}{25}\int|\nabla u|^2\quad(v\ge9).
+\]
+The actual embedded multiplicity-two normal fiber is the orthogonal product of a cross fiber of real dimension \(16(N-q)q\) and \(V_A\otimes\mathbb R^3\), with \(q=2d\) and \(\dim V_A=8d^2+1\ge9\). Apply scalar radial translation to the cross factor and the matrix shift to the internal factor. The total displacement is \(2a\). Their inverse derivatives fix their respective logarithmic-density gradients, so the full orbit connection, even when it mixes these factors, has an exact first-order and half-divergence conjugation formula. The complete generator-row bound \(g^{-1/2}\), followed by the matrix Hardy inequality, gives a physical correction at most
+\[
+53\frac{(R+2a)^2}{g}\,T_{\rm vert}.
+\]
+There is no separate sum over orbit generators or carrier dimensions.
+
+For a normalized internal \(\mathfrak{su}(2)\) generator the weak form is \(4(\operatorname{Tr}G\,I-G)/q\). Its shifted internal floor is strictly greater than \(8a^2/q\). The relative scalar can mix with these three generators; a reverse triangle estimate for the shifted cross factor controls that mixing and gives the full four-dimensional weak floor \(a^2/(2q)\). Actual true-normal Schur estimates then give
+\[
+\lambda_4(\mathcal I_{B+Y})\ge\frac{\rho^2}{8q},\qquad
+\lambda_1(\mathcal I_{B+F_a(Y)})>\frac{a^2}{4q}
+\]
+on the stated small cone. Only this weak normalization uses the child rank \(q\); the original physical kinetic coefficient remains \(1/(2N)\).
+
+The five-block companion shifts its ten true normal edges. Its flat form also contracts, and edge Hardy inequalities give the complete connection constant \(42\). The weak trace has the same lower bound \(\rho^2/q\); the four edges meeting the intrinsic largest block give the stronger actual target gap \(a^2/(2q)\). Both types are therefore treated together with maximum displacement \(\sqrt{10}a\).
+
+The canonical union uses base fifth gap greater than \(g\), total smaller rank \(q\le Q<N/2\), and source radius \(r_0=2^{-20}\sqrt g\), with an injective enlarged tube of radius \(2r_0\). The complete tangent splits into fixed-algebra variations and actual horizontal orbit directions. Its Gram inverse trace and normal dimension satisfy
+\[
+\mathcal R\le\frac{2Nq}{g},\qquad D\le16Nq.
+\]
+The full shape matrix retains the orbit-cycle block and has \(\operatorname{Tr}S_Z^2\le6N|Z|^2/g\). Both strata are minimal: their stabilizers have no fixed normal vector. With \(P_Y=\Gamma+C_Y-D_Y^*D_Y\), the exact normal Jacobian is \(J_{\rm geo}=\det P_Y/\det\Gamma\). Its unconstrained derivative bounds and actual moving-normal derivative give, without a base cap, horizontal row \(CN^2q/g\) and vertical potential \(CNq/g\). No base volume is flattened. For source radius \(R\le C_0a\), the full original kinetic comparison is
+\[
+T[U_a\psi]\le
+\left(1+C_{C_0}\frac a{\sqrt g}\right)T[\psi]
++C_{C_0}\left(1+\frac{\sqrt g}{a}\right)\frac{Nq}{g}\|\psi\|^2.
+\]
+This retains all horizontal drift, connection amplitude, ordinary boundary, and full-Fock contributions.
+
+Choose \(a_q=\sqrt{8q\gamma}\), \(a_*=\sqrt{8Q\gamma}\), \(R_q\le C_0a_q\), with \(\sqrt{10}a_*\le1\) and \((C_0+\sqrt{10})a_*<2r_0\). All actual target first gaps exceed \(2\gamma\). A single full-carrier frame and its paid shell labels work on both disjoint type families. For \(0<\xi\le1\), set \(\delta_*=a_*(1+g^{-1/2})\). The complete relative allowance is \(C(\delta_*+\xi+N^{-1})\), and the scalar and same-temperature heat allowances are bounded by a constant times
+\[
+\mathfrak B_N=(\delta_*+\xi)N^2
++\frac{NQ}{g}+\frac{N\sqrt Q}{\sqrt{8\gamma g}}
++(1+\xi^{-1})\frac{NL}{\gamma}
++N[L+\log(1+\gamma^{-1})]+a_*N^{3/2}.
+\]
+The size hypotheses and the stated small relative allowance are required. All dependence on the strong gap, rank cap, frame gap, and Young parameter is displayed. The original quartic and mass terms are controlled through the common nonnegative coercive shift; the final term pays the full signed Yukawa difference. Rank, flag, Pauli frame, and commutant type add no heat multiplicity.
+
+For the entire tube, set \(\gamma=\varepsilon/4\) and \(a_q=\sqrt{2q\varepsilon}\), and split at \(\rho=2a_q\). The inner support has \(\rho<4a_q\), the outer branch has actual \(\lambda_4>\varepsilon\), and physical IMS costs at most \(1/(8N\varepsilon)\). At fixed \(g\), take \(Q=N^{5/12}\), \(\varepsilon=N^{-2/3}\), and \(\xi=N^{-1/6}\sqrt L\). The inner cost is \(O_g(N^{15/8}+N^{11/6}\sqrt L)\); the preceding whole fourth-gap theorem bounds the outer branch by \(O(N^{2-1/324}\sqrt L)\). Thus the entire mixed canonical tube union has that latter same-temperature subquadratic growing-charge heat cost.
+
+
+The mixed geometry and transport close the [whole fifth-gap endpoint](../msg/near-critical-inertia-charge-heat36.md#fifth-gap-extension). Put \(r_5=f/L^{16}\to\infty\), \(\nu_5=r_5^{-1/62}\), and
+\[
+F_j=L^{2^j}\nu_5^{-(2^{j+2}-2)},\qquad 0\le j\le4.
+\]
+Then \(F_4=f\), \(F_j/F_{j-1}^2=\nu_5^{-2}\), and \(\sqrt{L/F_0}=\nu_5\). At the new fourth level choose \(g=F_4/N\), \(\varepsilon=F_3/N\), \(K=AF_3\), \(G=g/2\), \(Q=2132K\), and \(\gamma=\varepsilon/4\). The four-dimensional soft-sphere parameter is exactly \(s_{4,K}=\log(6\pi K^{3/2})\); its diffuse floor is
+\[
+\frac{NK}{10\varepsilon}-\frac{20K}{g}s_{4,K}^2
+=\left(\frac A{10}-o(1)\right)N^2.
+\]
+A fixed large \(A\) suppresses that branch. The concentrated branch uses four-weak rounding at weak energy \(2\varepsilon\), so its squared normal distance is at most \(134576K\varepsilon\) and it lies in the common canonical tube eventually. With \(a_q=\sqrt{2q\varepsilon}\), the maximum ratio is \(a_*/\sqrt G=\sqrt{8528A}\,\nu_5\). The mixed inner budget with \(\xi=\sqrt{L/F_3}\) is \(O_{m,I,B_*}(N^2\nu_5)\).
+
+The remaining high and tube-outer branches are both contained in \(\{\lambda_4>F_3/N\}\). Its normalized old parameter is exactly \(F_3/L^8=r_5^{15/31}\), so the preserved fourth-gap theorem gives the same allowance, because \((r_5^{15/31})^{-1/30}=\nu_5\). Ordinary IMS therefore proves
+\[
+\boxed{\displaystyle
+\sup_{\beta\in I}
+\log\frac{Z_E^{\{\lambda_5>f/N\}}(\beta)}{Z_s(\beta)}
+\le C_{m,I,B_*}N^2(f/L^{16})^{-1/62}=o(N^2).}
+\]
+Its constant is independent of the subpolynomial sequence \(f\); the eventual rank can depend on it. The sharper \(L^8\) fourth-gap theorem remains separately available. For either theorem, the actual fixed-color deletion charge law has \(\sum p_Eq_E^2\le C_qN^2\). A fixed head at \(q_E\le BN\), followed by the ambient arbitrary-degree tail, gives normalized residual at most \(C_{m,I}C_q/B^2+C_q\log(N^2-1)/(BN)\). Taking rank first, then \(B\to\infty\), makes the actual-law weighted positive heat defect vanish. This does not assign an actual position probability to either retained region.
+
+A separate bounded probe did obtain a new actual-state estimate. The [centrifugal Gibbs localization proof](../msg/centrifugal-gibbs-localization36.md) retains the negative term discarded when earlier radial maps were used only as kinetic contractions. For the actual unrestricted charged Gibbs state \(\rho_E\), uniformly at degree \(q\le BN\), assume
+\[
+e=e_N\to\infty,\qquad e,F=N^{o(1)},\qquad F/e^3\to\infty.
+\]
+Then
+\[
+\boxed{\displaystyle
+\sup_{\beta\in I,\ q\le BN}
+\Pr_{\rho_E}\{\lambda_1\le e/N,\ \lambda_2\ge F/N\}
+\longrightarrow0.}
+\]
+The probability uses the original full interacting trace, the full original fermion fiber, the same charge representation and mass, and no added carrier factor. It is not a probability asserted for a conditional corner state.
+
+Set \(\varepsilon=e/N\), \(g=F/(2N)\), and \(K=Ae\), with fixed \(A\ge1\). Four invariant cutoffs include both the lower first-eigenvalue and upper second-eigenvalue transitions, then divide the low/strong overlap by the lowest eigenvector's operator norm. Their physical IMS allowance is
+\[
+w_N\le C\left(e^{-1}+F^{-1}+N K/F\right).
+\]
+The diffuse branch's Hardy floor is \((81A/256)N^2\), so the actual \(O(N^2)\) kinetic mean bounds its cutoff probability by \(C_{m,I,B}/A+o(1)\). This is an actual-state use of the floor, not an ambient heat normalization argument.
+
+In a concentrated branch the final canonical nearest two-block base has smaller rank \(k\le32K\), true normal radius
+\[
+r^2\le\frac{4pq}{N}\lambda_1<8k e/N,
+\qquad D=16pq\ge8Nk.
+\]
+Use \(a_k^2=8ke/N\), so the entire selected source has \(r<a_k\). After flattening the normal Jacobian and radial density, the scalar centrifugal coefficient is \(c_D=(D-1)(D-3)/4\). Exact radial translation gives
+\[
+\begin{aligned}
+T_v[\mathcal U_k u]-T_v[u]
+&=-\frac1{2N}\int\left[r^{-2}-(r+a_k)^{-2}\right]
+\left(|\nabla_\omega v|^2+c_D|v|^2\right)\\
+&\le-\frac3{16}\frac{N^2k}{e}\|\psi\|^2.
+\end{aligned}
+\]
+The complete physical metric and Jacobian leave this decrease intact, adding relative kinetic cost \(C\sqrt{ke/F}\) and scalar cost \(CN^2[k/F+\sqrt{k}/\sqrt{eF}]\). The scalar terms consume at most half the gain, uniformly in \(k\), because their ratios to \(N^2k/e\) tend to zero. Original quartic, scalar-mass, and full signed Yukawa differences cost a constant times \(a_k\) against the actual positive moments and a smaller scalar remainder.
+
+The remaining rank dependence is removed by a trial density that performs the isometric radial intervention in rank component \(k\) only with probability \(k^{-1/2}\). Then
+\[
+k^{-1/2}\sqrt{ke/F}=\sqrt{e/F},\qquad
+k^{-1/2}a_k=\sqrt{8e/N},\qquad
+k^{-1/2}k=\sqrt k\ge1.
+\]
+Thus the positive errors are paid by the actual total \(O(N^2)\) kinetic and multiplication moments, while the negative term retains at least \(cN^2/e\) times the concentrated cutoff probability. No estimate of a position-dependent transverse kinetic projection is assumed.
+
+Cutoff pinching into at most \(2N\) branches loses at most \(\log(2N)\) entropy. Each randomized intervention is a mixture of the identity with an isometry, and mixture concavity needs no orthogonality of its image to the other branches. The trial remains in the same original charged Hilbert space. Gibbs minimality therefore gives the quantitative total event bound
+\[
+\frac{C_{m,I,B}}A+C_{m,I,B}\left[
+\frac{e^{3/2}}{\sqrt F}+\frac{e^{3/2}}{\sqrt N}
++\frac{Ae^2}{NF}+\frac{e\log(2N)}{N^2}+\frac1{N^2}
+\right].
+\]
+The constant is independent of \(A\); only the eventual geometric threshold can depend on fixed \(A\). First taking rank to infinity, then \(A\to\infty\), proves the actual probability theorem. Source origins, cutoff transition shells, ordinary domains, finite-energy entropy, and the unchanged external carrier are all retained.
+
+The complement \(\lambda_2<F/N\) is still open. The new actual probability theorem therefore does not localize the full charged Gibbs state into either near-critical fourth- or fifth-gap region. It supplies a distinct variational mechanism that could be tested on more weak directions, while the need to control their remaining complement stays explicit. The logarithmic endpoint powers are sufficient bounds of the present scheme, not universal obstructions. No unrestricted growing-charge comparison, full leading rank-defect estimate, complete-sequence planar energy, mass-removal limit, or prescribed \(14/5\) law and exact coefficient is proved or strictly disproved by this batch.
+
+
+Root read every paragraph and all 165 numbered displays across the five complete proofs, followed by the complete sole [four-weak rounding review](../msg/four-weak-small-sector-rounding-review36.md), [nonabelian geometry review](../msg/nonabelian-normal-tube-review36.md), [physical radial review](../msg/nonabelian-matrix-radial-transfer-review36.md), [combined near-critical review](../msg/near-critical-inertia-charge-heat-review36.md), and [actual Gibbs review](../msg/centrifugal-gibbs-localization-review36.md). Every full-source audit passed. Final changes clarified zero-energy inequalities, child-rank notation, ordinary branch domains, the second-eigenvalue cutoff, and completed provenance; they were read back, and each frozen proof hash matches its sole review. Shared development and subsequent complete verification are disclosed, without claiming blind independent discovery.
+
+The near-critical and actual-Gibbs authors separately read this entire synthesis and the changed status overview, five result paragraphs, completion row, and next direction. Their checks passed; one wording correction in the geometric derivative description was incorporated. Scoped document validation covers all twelve changed proof, review, and canonical files: all 165 sequential source tags, unescaped mathematical delimiters, local links and heading anchors, the five proof/review hash matches, control characters, and whitespace. These checks supplement the full mathematical and domain audits. This continuation is verified progress, the original goal remains active, and every incomplete judgment in the completion audit remains unchanged.
