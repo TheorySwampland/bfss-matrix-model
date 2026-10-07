@@ -3977,7 +3977,7 @@ There are two exact checks. At \(N=2\), take \(t_j=\sigma_j/\sqrt2\) and \(Q=\su
 C_a=4+\frac{2\lambda_c}{\lambda_a+\lambda_b}
 +\frac{2\lambda_b}{\lambda_a+\lambda_c}\le8.
 \]
-For the positive-inertia family \(X_1=t_1\), \(X_2=\epsilon t_2\), the eigenvalues are \((2\epsilon^2,2,2(1+\epsilon^2))\) and \(C_1=6+2/(1+2\epsilon^2)\to8\). At any physically realized isotropic point \(\mathcal I=\lambda I\), the adjoint Casimir and Jacobi give \(J=N/\lambda\), \(Z=E=N\), hence \(C_a=3N\). These special cases are not a proof for general rank or anisotropic inertia. The bounded probe found no general sign argument and is retained as an unresolved candidate, with no new Hardy, actual Gibbs, or limiting conclusion.
+For the positive-inertia family \(X_1=t_1\), \(X_2=\epsilon t_2\), the eigenvalues are \((2\epsilon^2,2,2(1+\epsilon^2))\) and \(C_1=6+2/(1+2\epsilon^2)\to8\). At any physically realized isotropic point \(\mathcal I=\lambda I\), the adjoint Casimir and Jacobi give \(J=N/\lambda\), \(Z=E=N\), hence \(C_a=3N\). These special cases are not a proof for general rank or anisotropic inertia. At the end of continuation 38, the bounded probe had found no general sign argument and the candidate remained unresolved, with no new Hardy, actual Gibbs, or limiting conclusion. The [continuation 39 counterexample](../msg/resolvent-row-star39.md) below subsequently disproves that candidate.
 
 
 Root freshly read every paragraph and all 66 numbered displays across the three complete proofs, then read the entire sole [uniform-rounding review](../msg/uniform-weak-coarse-rounding-review38.md), [actual-tube Gibbs review](../msg/coarse-tube-gibbs-suppression-review38.md), and [physical moment-obstruction review](../msg/low-inertia-moment-obstruction-review38.md). All full-source mathematical and domain audits passed. The completed provenance and the clarification that a commuting large tuple has zero minimum inertia were read back. The three frozen proof hashes agree with their sole reviews. Shared development followed by separate full-source verification is recorded explicitly.
@@ -3985,3 +3985,150 @@ Root freshly read every paragraph and all 66 numbered displays across the three 
 The three proof authors separately read this entire synthesis and the changed status overview, all three new result paragraphs, completion evidence, and next direction. Their checks passed. One precision edit identifies the positive Schwartz function as the trial state's bosonic factor; the overview and synthesis also make the fixed-index event in the first-moment obstruction explicit. Root read those final wording changes. The separate bounded-probe author checked its complete canonical derivation and scope, while the moment-obstruction author checked the same formulas independently. No general resolvent-row inequality is asserted.
 
 Scoped document validation passed for all eight changed proof, review, and canonical files: all 66 sequential source tags, mathematical delimiters, local links and heading anchors, the three proof/review hash matches, control characters, final newlines, and whitespace. These checks supplement the mathematical and domain audits. This continuation is verified progress; the original research goal remains active, every incomplete completion-audit judgment is unchanged, and no strict negation of the prescribed BFSS claim is obtained.
+
+
+### General commutant tube and global inertia count
+
+Continuation 39 supplies canonical normal geometry for every represented commutant type, actual Gibbs suppression on the resulting deep gapped tube union, and a global growing-count estimate that needs no tube hypothesis. It also disproves the candidate resolvent-row constant from the preceding bounded probe. The original Hamiltonian, complete physical coefficient space, positive mass, unrestricted Gibbs denominator, and order of limits remain fixed. The required full-sequence limits and exact low-temperature coefficient remain open.
+
+The [general commutant tube theorem](../msg/commutant-normal-tube39.md) treats
+\[
+\mathcal A=\bigoplus_{\alpha=1}^{r}(M_{n_\alpha}\otimes I_{m_\alpha}),
+\qquad
+\mathcal C=\mathcal A'=\bigoplus_{\alpha=1}^{r}(I_{n_\alpha}\otimes M_{m_\alpha}),
+\qquad N=\sum_\alpha n_\alpha m_\alpha.
+\]
+Write \(a=\sum n_\alpha^2\), \(c=\sum m_\alpha^2\). For a tuple \(B\) generating \(\mathcal A\), assume that every nonzero inertia eigenvalue is at least \(G>0\). The tangent and full normal dimension are
+\[
+H_B=\mathcal A_0^9\oplus L_B\mathfrak m,
+\qquad \mathfrak m=(\mathcal A_{\rm sa}+\mathcal C_{\rm sa})^\perp,
+\qquad D=8(N^2-a)+c-r.
+\]
+Removing the full normalizer avoids counting internal conjugations twice. The exact stratum is a smooth embedded associated bundle. For every normal \(Y\) with \(\rho=\|Y\|<2^{-24}\sqrt G\), \(B\) is the unique global nearest point to \(B+Y\) in the entire closed witness-type locus, including tuples with larger actual commutants. The shape satisfies
+\[
+\|S_Y\|\le4\rho/\sqrt G,\qquad
+\operatorname{Tr}S_Y=0,\qquad
+\operatorname{Tr}S_Y^2\le6N\rho^2/G.
+\]
+Minimality follows because the mean-curvature vector is stabilizer-fixed, whereas every ambient stabilizer-fixed tuple lies in the coefficient tangent. This includes arbitrary nonabelian multiplicity and retains the orbit–orbit cycle term.
+
+The global reach proof first aligns a competing witness commutant. If \(T\) is a distance \(d\le2^{-20}\sqrt G\) from \(B\), each unitary \(u\) in its witness commutant satisfies \(\|u-\mathbb E_{\mathcal C}u\|_{\rm HS}\le2d/\sqrt G\). This implies operator-norm near inclusion of the entire unitary ball. A complete finite-dimensional dilation, averaging, projection-rounding, and polar-intertwiner proof constructs an implementing unitary within \(36d/\sqrt G\) of the identity. The source acknowledges the corresponding Christensen method but imports no perturbation theorem. An explicit principal-logarithm iteration factors this unitary's adjoint modulo the normalizer with constants independent of every block dimension. Projecting the actual chord then gives
+\[
+T=e^{it}(B+h)e^{-it},\qquad
+\|L_Bt\|\le4d/3,\quad
+\|t\|_{\rm HS}\le4d/(3\sqrt G),\quad
+\|h\|\le7d/3,
+\]
+and therefore
+\[
+|\langle Y,T-B\rangle|\le8\rho d^2/\sqrt G,\qquad
+\|B+Y-T\|^2\ge\rho^2+(1-16\rho/\sqrt G)d^2.
+\]
+No upper bound on the base norm or positive gap for a degenerate competitor is used. Distinct strong types have disjoint tubes at a **common fixed** \(G\): singular-value continuity first identifies their commutant dimensions, and near inclusion then identifies their represented types. Radii proportional to each base's own gap cannot instead be united and declared disjoint across types. The scalar-origin type uses the same fixed radius, has \(D=9(N^2-1)\), and has Jacobian one. The principal type has zero normal dimension and is excluded from the subsequent radial theorem.
+
+The [actual commutant-tube Gibbs theorem](../msg/commutant-tube-gibbs-suppression39.md) uses this common atlas and sets
+\[
+G=F/(4N),\qquad \delta=2^{-30},\qquad
+\kappa=D/(8N)\ge1,\qquad
+R_\kappa^2=\min\{\kappa e/N,\delta^2G\}.
+\]
+Its core \(\mathcal T_{N,e,F}\) requires first positive base inertia at least \(4G\) and normal radius at most \(R_\kappa\). For the original actual Gibbs states with \(E\subset\mathrm{ad}^{\otimes s}\), \(s\le B_*N\), fixed positive mass, and a compact positive inverse-temperature interval,
+\[
+\begin{gathered}
+e\ge1,\qquad C_0e\le F\le4N,\\
+\sup_{\beta,E}\operatorname{Tr}\rho_E\sqrt\kappa\,
+\mathbf1_{\mathcal T_{N,e,F}}
+\le C_{m,I,B_*}\left[
+\frac{e^{3/2}}{\sqrt F}+\frac{e^{3/2}}{\sqrt N}
++\frac1{N^2}+\frac e{FN^2}+\frac e{N^2}\right].
+\end{gathered}
+\]
+Thus the whole selected union has vanishing actual probability if \(e\to\infty\) and \(e^3/\min(F,N)\to0\). Fixed \(0<G\le1\) is allowed. The constants do not depend on the number of blocks, irreducible dimensions, or multiplicities.
+
+The complete Schur Jacobian is \(J=\det(\Gamma+C_Y-M_Y^*M_Y)/\det\Gamma\); its cycle block is retained. With \(\mathcal R=\operatorname{Tr}\Gamma^{-1}\le D/(8G)\), the full covariance-row estimate and its one-color partial trace give
+\[
+|\nabla^h\log J|^2\le CND/G,\qquad |V_J|\le4D/G.
+\]
+There is no extra tangent-dimension or type-count factor. The derivative includes motion of the orbit-orthogonality constraint and the full normal connection. Only the normal density is flattened; the induced base measure and original Cartesian fermion/carrier frame remain. On non-scalar bases the intrinsic gap square root has tangential weak gradient at most two; the origin uses a constant gap cutoff. The normal radius is distance to the closed type locus. Direct invariant gap and radial cutoffs therefore cost \(O(e^{-1}+F^{-1})\) in physical IMS, including eigenvalue crossings.
+
+Translate the complete normal radius by \(a_\kappa=2R_\kappa\). The scalar radial map commutes with every orthogonal normal connection and preserves a centrifugal decrease at least \(3N^2\kappa/(8e)\). After the geometric scalar allowance, at least \(3N^2\kappa/(16e)\) remains. The original quartic, scalar mass, and signed Yukawa changes are paid by the actual positive \(O(N^2)\) moment. All disjoint type isometries assemble into one partial isometry \(U\). With \(w_\kappa=\kappa^{-1/2}\), \(f=\sqrt{w_\kappa}\chi\), and \(b=\sqrt{1-f^2}\), the channel \(\sigma=b\rho_Eb+Uf\rho_EfU^*\) loses at most \(\log2\) entropy. It retains coherence between types in the transported branch. Keeping the weight inside the kinetic coefficient gives the uniform positive costs \(w_\kappa a_\kappa/\sqrt G\le4\sqrt{e/F}\) and \(w_\kappa a_\kappa\le2\sqrt{e/N}\). Gibbs minimality then proves the displayed probability bound. Ordinary source closure, the normal origin, zero extension at the translated boundary, and all original gauge and coefficient conditions are included.
+
+The same geometry gives a corollary without thermality. Hardy on the \(D\)-dimensional normal fiber, the nonnegative horizontal form, and the explicit \(V_J\) allowance imply
+\[
+T[\psi]\ge\frac{N^2}{4}
+\left(\frac\kappa e+\frac{\kappa^2}{F}\right)\|\psi\|^2
+\]
+on each cutoff source. Hence any normalized density with \(\operatorname{Tr}\omega T\le C_TN^2\) satisfies
+\[
+\Pr_\omega\{\mathcal T_{N,e,F},\ \kappa\ge L\}
+\le4\left(C_T+\frac{w_N}{N^2}\right)
+\min\{e/L,F/L^2\},\qquad L\ge1,\qquad w_N=O(e^{-1}+F^{-1}).
+\]
+This is a geometric-core estimate. The new atlas includes balanced decompositions, nonabelian multiplicities, the origin, and separated commuting tuples. Its gap concerns every nonzero internal inertia eigenvalue. It therefore does **not** automatically subsume the earlier coarse union, which allows arbitrarily weak internal small-block modes and only requires strong large-block and cross inertia. Neither tube theorem covers every low-inertia configuration; the remaining annulus, unresolved collisions, and actual all-low coverage still need control.
+
+The [global Gaussian inertia-count theorem](../msg/gaussian-inertia-count39.md) supplies a different input for that complement. On the full \(N^2\)-dimensional complex matrix space, including the scalar mode, set
+\[
+Z_p=\operatorname{Tr}(1+t\mathcal I_X)^{-p},\qquad
+S_p=\sum_a(1+t\lambda_a)^{-p}b_a^2.
+\]
+Gaussian averaging of one-generator conjugations, finite-dimensional Trotter convergence, and the normalized Gamma integral express the resolvent channel as a probability mixture of unitary conjugations. Full matrix completeness then gives
+\[
+S_p=\mathbb E[U\overline{\operatorname{Tr}U}],\qquad
+Z_p=\mathbb E|\operatorname{Tr}U|^2,\qquad
+0\le S_p\le\sqrt{Z_p}\,I_N.
+\]
+For \(Q_w=\sum_a(1+t\lambda_a)^{-p-1}\operatorname{ad}_{b_a}^2\), this implies \(0\le Q_w\le4\sqrt{Z_{p+1}}I\) and
+\[
+\nabla_{X_I}Z_p=-2ptQ_wX_I,\qquad
+|\nabla Z_p^{1/4}|\le p\sqrt t.
+\]
+This global rank-independent Lipschitz estimate includes every eigenvalue crossing and every deterministic background norm.
+
+Use \(c_*=\exp(-80)/256\), \(p_N=\lceil4\log_2(2N)\rceil\), and \(t=(c_*\gamma)^{-1}\). The established uniform Gaussian gap controls the mean of \(Z_{p_N}^{1/4}\) by two. Gaussian concentration at original coordinate variance \(\gamma/N\) then gives, for \(J_*=\lceil256\exp(1)\rceil\le j\le N^2-1\),
+\[
+\sup_X\mathbb P_Y\{\lambda_j(X+Y)\le c_*\gamma/p_N\}
+\le\exp[-a_*N\sqrt j/p_N^2],\qquad
+a_*=c_*/(8\sqrt{\exp(1)}).
+\]
+The exceptional Gaussian gap probability pays for the mean estimate; it is not added back after concentration. A separate positive-part bound in the source applies to every index. The displayed range is simply empty at small ranks.
+
+For \(e_N>0\), the scalar free bridge at \(\tau=2p_Ne_N/(c_*N)\) has conditional midpoint covariance \(\tau/(2N)\). Its Schur bound and a low-kinetic spectral split prove, for any original density matrix of finite kinetic mean,
+\[
+\operatorname{Tr}\rho\,\mathbf1_{\{\lambda_j\le e_N/N\}}
+\le2\exp[-a_*N\sqrt j/(2p_N^2)]
++\frac{16e_Np_N^3}{a_*c_*\sqrt j}
+\frac{\operatorname{Tr}\rho T}{N^2}.
+\]
+Tensoring the scalar operators with the full original coefficient identity and restricting to the physical subspace introduces no dimension factor. No commutation of the density with the spectral cutoffs is assumed, and no interacting energy is assigned to a sharply projected piece. This is a probability statement, not a new Dirichlet heat-trace assertion. The actual growing-charge Gibbs moment consequently gives suppression whenever \(j_N\gg e_N^2(\log N)^6\). It has no geometric coverage hypothesis. It does not control a fixed index when \(e_N\to\infty\), and is consistent with the preceding physical first-moment obstruction. Removing the logarithmic loss, converting the resulting growing-index region into a charged-to-singlet comparison, and completing the rank defect remain open.
+
+Finally, the [exact physical star example](../msg/resolvent-row-star39.md) disproves the preceding candidate \(C_a\le4N\). At \(N=n+1\), \(2\le n\le9\), take \(X_l=E_{0l}+E_{l0}\) for \(1\le l\le n\), with other physical coordinates zero, and \(a=\operatorname{diag}(n,-1,\ldots,-1)/\sqrt{n(n+1)}\). The inertia sectors are the radial line, the leaf \(\mathfrak{su}(n)\), and real/imaginary cross spaces, with eigenvalues \(2(n+1),2,n-1,n+3\). The direct Parseval row yields
+\[
+\frac{C_a}{N}=\frac{14}{3}-\frac6{n+2}
++\frac{32}{3(3n+1)(3n+5)},\qquad
+N=8:\quad C_a=\frac{13792}{429}=4N+\frac{64}{429}>4N.
+\]
+The simple radial eigenvalue and positive inertia make the violation persist on an open physical neighborhood, including tuples with all nine coordinates nonzero. The exact \(J,Z,E\) values and direct rational superoperator calculation agree. The nine-flavor restriction prevents extending this star family beyond \(n=9\). A weaker uniform constant \(c<6\) remains unproved, and the candidate \(4N\)-based Hardy consequence cannot be used. This is a counterexample to an auxiliary inequality, not to the prescribed BFSS claim.
+
+A bounded strategic assessment identifies one concrete sufficient next estimate. Put \(L=\log(100N)\), and let \(\mathcal Q_{N,e}\) be the union of the two already controlled coarse and general-commutant cores at \(F=e^3L^4\). The missing estimate is an actual Gibbs bound
+\[
+\Pr_{\rho_E}\{\lambda_j\le e/N,\ \lambda_{8j}>2e/N,\quad
+X\notin\mathcal Q_{N,e}\}\le\eta_{N,e,j}.
+\]
+It is **unproved**. If its errors are summable on the following ladder, it would imply fixed-index suppression. For any \(f=N^{o(1)}\) with \(f\to\infty\), take \(e_r=f2^r\), \(j_r=5\cdot8^r\), and \(n=\lceil\log_2(f^2L^8)\rceil\). The event inclusion gives
+\[
+\Pr\{\lambda_5\le f/N\}
+\le\Pr\{\lambda_{j_n}\le e_n/N\}
++\sum_{r<n}\left[\eta_{N,e_r,j_r}+\Pr\{\mathcal Q_{N,e_r}\}\right].
+\]
+Here \(n=o(\log N)\), \(e_n\le2f^3L^8=N^{o(1)}\), \(j_n\le40f^6L^{24}=N^{o(1)}\), and
+\[
+\frac{j_n}{e_n^2L^6}
+=\frac{5\cdot2^n}{f^2L^6}\ge5L^2.
+\]
+The global count theorem makes the endpoint probability \(O(1/L)\). The already proved core bounds sum to \(O(n/L^2)+N^{-1/2+o(1)}\); every \(F=e_r^3L^4\) satisfies the tube parameter range eventually. Thus a uniform residual bound \(C/L\) along this ladder would suffice. Existing rounding does not provide it: a failure to find a sufficiently strong adjacent gap adds only one low index while the Gibbs scale requires a new threshold of order \(e^3\) or larger. That iteration cannot meet the count theorem's quadratic threshold cost. More generally, a ladder increasing thresholds by \(A\) and indices by \(M\) improves the ratio \(j/e^2\) only when \(M>A^2\). The strategy author, its existing peer, and root checked these scalar deductions. They establish a conditional target, not the missing residual probability or an unrestricted charged heat comparison.
+
+Root freshly read every paragraph and all 88 numbered displays across the four complete proofs, then read the entire sole [commutant geometry review](../msg/commutant-normal-tube-review39.md), [physical Gibbs review](../msg/commutant-tube-gibbs-suppression-review39.md), [Gaussian count review](../msg/gaussian-inertia-count-review39.md), and [star counterexample review](../msg/resolvent-row-star-review39.md). All full-source mathematical and domain audits passed. The Gaussian review's inline mathematical escaping was repaired and its complete corrected text reread; no mathematical formula changed. The completed provenance, non-scalar intrinsic-gap qualifier, and overlapping-region clarification were read back. Shared development followed by separate full-source verification is recorded explicitly.
+
+All four proof authors separately read the complete synthesis of the four results and the corresponding status overview, all four new result paragraphs, completion evidence, and next direction. Their scope checks passed. The later conditional-target paragraph and its added status sentence were checked separately by the strategy author and root. Final precision edits make the local chord range, aligning adjoint, scalar cutoff exception, positive bridge parameter, and eigenvalue index range explicit. The preceding continuation's unresolved candidate is now described in its historical tense and linked to the subsequent counterexample. Root read the complete canonical diff and these final changes. None alters a formula or enlarges a theorem's scope.
+
+Scoped document validation passed for all ten changed proof, review, and canonical files: all 88 sequential source tags, mathematical delimiter pairs, 1264 local links and 15 linked heading anchors, all four frozen proof/review hash matches, the three additional physical-dependency hashes, control characters, final newlines, and whitespace. Escaped delimiter examples in historical prose were excluded from delimiter counting. These checks supplement the mathematical and domain audits. This continuation is verified progress; every incomplete completion-audit judgment remains unchanged, the original research goal remains active, and no strict negation of the prescribed BFSS claim is obtained.
