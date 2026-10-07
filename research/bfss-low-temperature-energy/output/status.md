@@ -19,6 +19,8 @@ Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交�
 
 [谱秩压缩](../work/spectral-rank-compression.md)把整个实际低能谱子空间等距嵌入秩一致的有限 oscillator 窗口，保持其维数和任意源态熵，并控制能量增加。其有限 Gram 证书保留归一化平均能量 \(r^{-1}\operatorname{Tr}(G^{-1}D)\)，给出一个尚未实现的物理放大目标；见 [复核](../work/spectral-rank-compression-review.md)。同时，[完整截断范数](../work/extensive-cutoff-norm.md)在真正 singlet 态上证明固定 \(K>0\) 的窗口 \(Q_N\le KN^2\) 仍有 \(\|H_{N,m}^{(K)}\|\ge K^2N^3/16\)，排除将整个压缩 Hamiltonian 直接视作一致有界平均场密度的做法；见 [复核](../work/extensive-cutoff-norm-review.md)。这个高能试探态不反驳已得压力逼近，也不说明其 Gibbs 权重显著。
 
+[平衡势能 pin](../work/balanced-potential-pin.md)用固定分拆权重和实际测量标签决定的偏移，把势能 pin 加入完整 canonical 角块参考。已有 \(O_k(N^3)\) Haar 方差已足够：真实分拆代价为 \(O_k(\sqrt N)\)，参考的完整相对熵、源变化及角块修正除以秩平方后仍为可求和的 \(O_k(N^{-3/2})\)。偏移不随源改变；平方先在环境空间形成，再限制于完整物理空间，保留角块方差。新增角块势能平方需要更大的形式域，原态八阶半径矩和真实标签矩保证所有试探及热对数可积。见 [完整复核](../work/balanced-potential-pin-review.md)。因此势能 pin 传输这一步不再依赖未证的更强力矩界；但互补平方仍含混合相互作用，真实边界模项、带电热迹、carrier 与完整一阶缺陷的组合仍需控制。零源下完整三重 pin 的修正也是 \(O_k(N^{-3/2})\)，不能沿用旧 Gram–Yukawa-only 的 \(O_k(N^{-2})\) 界。
+
 [完整慢块电荷估计](../work/complete-block-slow-charge.md)在真实固定 Gram cap 上证明带轴向半径权重的指数表示界，并将其与系数为一、保留完整相互作用及费米子空间的慢块 Gibbs 算符配对。若 \(\rho=|B_1|\)、\(\mathcal D_s\) 是残余表示最高权的半个一范数，则实际投影快权重满足
 
 \[
