@@ -2870,3 +2870,66 @@ The separate bounded creation-polar probe obtained no actual interaction estimat
 The independent strategic synthesis verified the charge-tail argument and the retained-budget mismatch. It proposed one bounded next test: whether the actual relative Dirichlet localization \(\log[Z_E^{\rm full}/Z_E^{\{\lambda_2>N^{-1/2}\}}]=o_B(N^2)\) can hold uniformly for \(q\le BN\). This intermediate threshold lies inside the prospective necessary window, but a positive result would still require an explicit audit of all shrinking-gap geometry constants. The current kinetic-moment Markov estimate does not prove this localization. A genuinely multiweak transfer or another actual-state localization mechanism remains the alternative.
 
 The root read every paragraph and all 24 displays of the energy source, all 33 displays of the one-weak source, and their final corollaries. It checked the current and Jacobi normalization, physical trial, actual charge-moment application, rank-adapted rounding, growing-block geometry, complete carrier row, and Dirichlet min–max assembly. It also read the sole complete [energy review](../msg/growing-charge-gibbs-energy-review30.md) and [one-weak review](../msg/high-charge-one-weak-heat-review30.md) in full. Both passed without mathematical correction; shared development and final-delta checks are disclosed. An early energy-draft inline escaping error was repaired before full review. The final source hashes match those recorded in the reviews. Scoped validation covers both source/review pairs and the two canonical records, checking document integrity rather than the original thermal conjecture. No original completion-audit verdict changes.
+
+### Shrinking gap and localization probe
+
+The preceding continuation committed its two growing-charge results at e31b6ff. This continuation reread the complete entry and problem, verified the clean worktree, and separated the proposed intermediate-threshold test into geometric transport and actual-state localization. The first now has a complete proof. The second returned no estimate. A separate bounded Gaussian-displacement probe identified a possible global construction and its remaining kinetic and probability requirements.
+
+The [shrinking-gap theorem](../msg/shrinking-gap-charge-heat31.md) proves
+\[
+\log\frac{Z_E^{\{\lambda_2>N^{-1/2}\}}(\beta)}
+{Z_s^{\rm full}(\beta)}
+\le C_{m,I,B}N^{47/24}\sqrt{\log(100N)}
+=o(N^2)
+\]
+uniformly for \(E\subset\mathrm{ad}^{\otimes q}\), \(q\le BN\), at fixed positive mass and on compact positive inverse-temperature intervals. Its numerator is the ordinary Dirichlet charged multiplicity trace, and its denominator is the original same-rank, same-mass, same-temperature full-singlet trace. The actual charge-law second-moment corollary also holds at this threshold, without a hard charge cutoff.
+
+The proof explicitly audits every inverse-gap factor, instead of substituting a shrinking value into the preceding fixed-gap constants. On the canonical unordered two-block normal tube, with strong base gap \(G=g/2\), normal dimension \(D=16pq\), and \(pq/N\le16K\), the shape contraction gives \(|\Delta_Y\log J|\le4ND/[G(1-s_0)^2]\). Minimality gives \(|\nabla_Y\log J|^2\le16N^2|Y|^2/[G^2(1-s_0)^2]\). Since \(|Y|^2<G/128^2\), the physical Jacobian potential is \(O(NK/g)\). The free trace-gradient contraction and exact moving-normal drift give
+\[
+|\nabla^h\log J|
+\le\left(36+\frac{96|Y|^2}{G}\right)
+\sqrt{N\operatorname{Tr}\Gamma^{-1}}
+\le37\sqrt{N\operatorname{Tr}\Gamma^{-1}},
+\]
+so its squared row is \(O(N^2K/g)\). The potentially additional inverse gap is paired with the small normal radius. Comparing the two inverse tangent metrics directly gives relative cost \(O(a/\sqrt g)\). The complete radial kinetic inequality is therefore
+\[
+T[U_a\psi]\le[1+C(a/\sqrt g+\eta)]T[\psi]
++C(1+\eta^{-1})\frac{NK}{g}\|\psi\|^2.
+\]
+All original multiplication estimates have constants independent of \(g\).
+
+Take \(g=N^{-1/2}\), \(K=N^{1/3}\), \(a=N^{-7/24}\), and \(\eta=N^{-1/24}\). The radial shift fits the shrinking tube because \(a/\sqrt g=N^{-1/24}\to0\). The delocalized branch has kinetic floor \(cNK^2/g=cN^{13/6}\), which dominates the ambient \(O(N^2)\) heat exponent. The localized branch has actual target inertia above \(a^2/(32K)\). With frame threshold \(h_{\rm t}=a^2/(64K)=N^{-11/12}/64\), its physical frame row is \(O(N^{23/12}\log N)\). The frame Young parameter \(N^{-1/24}\sqrt{\log N}\) gives the claimed \(N^{47/24}\sqrt{\log N}\) allowance. The geometric Young term is \(N^{15/8}\), and the three-branch IMS cost is \(N^{5/6}\). Explicit polynomial thresholds keep the complete ancillary label cost at \(O(N\log N+R^2)\). Form closure at each fixed rank, the original singlet energy bound, and isometric min–max complete the same-temperature comparison. No uniform boundary-regularity assertion is needed.
+
+The actual-localization probe checked why the new positive energy bound does not supply the required Gibbs weight. An elementary physical packet makes this limitation precise. At \(N\ge4\), split a fixed color space into blocks \((N-2,1,1)\), and decompose the nine original matrices orthogonally as \(X=D+Y\), with \(D\) block diagonal and \(Y\) entirely cross block. The real cross dimension is \(d_Y=36N-54\). Every traceless block-scalar generator commutes with \(D\); the two-dimensional plane of these generators and \(\|\operatorname{ad}_t\|\le2\) give \(\lambda_2(\mathcal I_X)\le4|Y|^2\). Use a normalized amplitude \(e^{-N|D|^2/2}\) in the diagonal coordinates and \(c_r(1-|Y|^2/r^2)_+\) in the cross coordinates. Direct radial integration gives
+\[
+T_D=\frac94[(N-2)^2+1],\qquad
+T_Y=\frac{d_Y(d_Y+4)}{4Nr^2}.
+\]
+Set \(r^2=g/8\). The packet is supported in \(\lambda_2\le g/2\), while its kinetic mean is \(O(N^2+N/g)\). The diagonal Gaussian quartic mean is \(9(N-2)[(N-2)^2-1]/N=O(N^2)\). The bound \(V(D+Y)\le C V(D)+CN|D|^2|Y|^2+CN|Y|^4\), the mass form, and the original Yukawa norm estimate give positive multiplication means \(O_m(N^2)\) for \(g\le1\).
+
+This packet can be made an actual physical singlet without adding energy. If \(f\) is its normalized scalar amplitude, put \(\bar f(X)=[\int_{SU(N)}|f(UXU^*)|^2\,dU]^{1/2}\), and tensor with the original invariant fermion vacuum. Differentiation followed by Cauchy–Schwarz gives \(T[\bar f]\le T[f]\). Gauge-invariant scalar multiplication means and the invariant support are preserved; the absolute Yukawa mean is bounded by the same radius estimate. The strict spectral support margin permits invariant compact form approximation. At \(g=N^{-1/2}\), this is a physical singlet with all positive means \(O_m(N^2)\) and bad-event probability one. At \(g\le1/N\), the same family also shows that any universal inequality \(T\ge c_N/\lambda_2\) can have at most \(c_N=O(N)\). This limits energy-only reasoning; it does not bound the probability of the packet in the actual Gibbs state.
+
+The denominator-preserving binary entropy argument still yields
+\[
+(1-p)\log\frac{Z_E^{\rm full}}{Z_E^{\{\lambda_2>g\}}}
+\le h(p)+\beta\langle W_{\rm IMS}\rangle,
+\qquad
+\langle W_{\rm IMS}\rangle\le\frac C{Ng}.
+\]
+At \(g=N^{-1/2}\), the IMS allowance is small, but neither the existing moments nor this packet calculation supplies a lower bound on the actual good weight \(1-p\). The direct ambient upper trace and single physical trial only give an \(O(N^2)\) logarithmic quotient. The bounded probe therefore stopped without a Gibbs-localization claim.
+
+The independent Gaussian probe instead starts with nine centered traceless Gaussian matrices \(Y_I\), each original coordinate of variance \(\sigma^2=\gamma/N\). For a physical coefficient-valued wavefunction \(\psi\), the map \(\Phi(Z,Y)=p_\gamma(Y)^{1/2}\psi(Z-Y)\) is an exact Hilbert-space isometry into a space invariant under simultaneous gauge rotation of \(Z,Y\). Before making the noise label gauge trivial, its \(Z\)-kinetic form equals the input kinetic form. Direct expansion using \(\sum_{a,b}f_{abc}f_{abe}=2N\delta_{ce}\) gives
+\[
+\begin{aligned}
+\mathbb E_Y V(X+Y)&=V(X)+8N\gamma R_X^2+36(N^2-1)\gamma^2,\\
+\mathbb E_Y M_m(X+Y)&=M_m(X)+\frac92(N^2-1)m^2\gamma,\\
+\mathbb E_Y F(X+Y)&=F(X).
+\end{aligned}
+\]
+These identities keep the signed full-Fock Yukawa multiplier. For the Gaussian label annihilator \(b_i=Y_i/(2\sigma)+\sigma\partial_{Y_i}\), one has \(b_i\Phi=-\sigma p_\gamma^{1/2}\partial_i\psi(Z-Y)\), and hence \(\langle Q_{\rm label}\rangle=2\gamma\langle T\rangle\). They show that the raw multiplication and label-number costs are compatible with a subquadratic construction. Simultaneous gauge invariance is not yet original singlet support for each fixed label.
+
+A local gauge-section construction makes that distinction explicit. If \(h(Z)\) is a local target section, rotate a scalar noise label \(\xi\) to \(Y=h(Z)\xi h(Z)^*\), and multiply the external carrier by \(\rho_E(h(Z))^{-1}\). Its derivative contains the section connection \(\alpha_h\). Write \(L_Zt=([t,Z_I])_I\), \(\alpha_{\rm mech}=\mathcal I_Z^{-1}L_Z^*\), and \(\alpha_h=\alpha_{\rm mech}+b\), where \(b\) is horizontal. With a consistent anti-Hermitian generator convention, source Gauss law and \(L_Y=L_Z-L_X\) cancel the apparent separate noise-angular and external-charge terms. After factoring out the common Gaussian and unitary factors, the derivative becomes \(P_H^Z\nabla\psi+\alpha_{\rm mech}^*R_F\psi-b^*(L_Y^*\nabla\psi+R_E\psi)\). Its horizontal remainder cannot be dropped: a genuine section has a flat Maurer–Cartan connection, whereas the mechanical connection generally has curvature. This identity is local; a global construction must also account for chart transitions.
+
+The existing covariant word isometry provides a different global realization on positive-inertia regions: apply its external-carrier version and its bosonic second quantization to the noise Fock label. It preserves label number, but its orthogonal normal derivative retains an allowance proportional to \((\log N/\gamma)\langle Q_{\rm label}\rangle=2\log N\langle T\rangle\) if the target gap is only of order \(\gamma\). This upper bound does not close the comparison, even if that gap were available. Separately, no uniform conditional lower-gap probability for \(\mathcal I_{X+Y}\), over the required original configurations \(X\), was proved. The probe therefore leaves two specific questions: control the physical kinetic remainder on these Gaussian-entangled inputs, and establish an adequate conditional gap estimate. It supplies neither a comparison theorem nor a general impossibility result.
+
+The root read the complete shrinking-gap source, all 21 displays, its final provenance, and the sole [full-file review](../msg/shrinking-gap-charge-heat-review31.md). Both full mathematical checks passed without correction; the final hashes agree. The actual-localization packet received a focused independent calculation, and root also checked its dimensions, radial integral, potential normalization, and invariant averaging. Root independently checked the Gaussian multiplier and label-number identities and the signed mechanical-connection cancellation; the unresolved global steps remain explicit. Scoped validation covers the new theorem/review pair and the two canonical records. The prescribed rank-energy limit, mass-removal limit, and exact low-temperature law remain unproved.
