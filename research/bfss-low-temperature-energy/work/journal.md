@@ -3711,3 +3711,113 @@ The complement \(\lambda_2<F/N\) is still open. The new actual probability theor
 Root read every paragraph and all 165 numbered displays across the five complete proofs, followed by the complete sole [four-weak rounding review](../msg/four-weak-small-sector-rounding-review36.md), [nonabelian geometry review](../msg/nonabelian-normal-tube-review36.md), [physical radial review](../msg/nonabelian-matrix-radial-transfer-review36.md), [combined near-critical review](../msg/near-critical-inertia-charge-heat-review36.md), and [actual Gibbs review](../msg/centrifugal-gibbs-localization-review36.md). Every full-source audit passed. Final changes clarified zero-energy inequalities, child-rank notation, ordinary branch domains, the second-eigenvalue cutoff, and completed provenance; they were read back, and each frozen proof hash matches its sole review. Shared development and subsequent complete verification are disclosed, without claiming blind independent discovery.
 
 The near-critical and actual-Gibbs authors separately read this entire synthesis and the changed status overview, five result paragraphs, completion row, and next direction. Their checks passed; one wording correction in the geometric derivative description was incorporated. Scoped document validation covers all twelve changed proof, review, and canonical files: all 165 sequential source tags, unescaped mathematical delimiters, local links and heading anchors, the five proof/review hash matches, control characters, and whitespace. These checks supplement the full mathematical and domain audits. This continuation is verified progress, the original goal remains active, and every incomplete judgment in the completion audit remains unchanged.
+
+
+### Centrifugal Gibbs localization at fixed weak dimension
+
+Continuation 37 extends the actual-state centrifugal mechanism to every fixed weak inertia dimension. The [assembled Gibbs theorem](../msg/multiweak-centrifugal-gibbs37.md) keeps the original mass, full fermion fiber, signed interaction, external representation, and unrestricted interacting Gibbs denominator. For fixed \(\ell,m,B\) and a compact positive inverse-temperature interval \(I\), it proves
+\[
+e\to\infty,\qquad e,F=N^{o(1)},\qquad F/e^3\to\infty
+\quad\Longrightarrow\quad
+\sup_{\beta\in I,\ E\subset\mathrm{ad}^{\otimes s},\ s\le BN}
+\Pr_{\rho_E}\{\lambda_\ell\le e/N,\ \lambda_{\ell+1}\ge F/N\}
+\longrightarrow0.
+\]
+This is a probability under the actual charged Gibbs state. It is not an identification of a Dirichlet partition-function ratio with an ambient position probability, nor an estimate for an arbitrary conditioned corner state.
+
+The [general coarse-rounding proof](../msg/fixed-weak-coarse-rounding37.md) first removes the need to classify every small commutant. Its explicit constants are
+\[
+A_\ell=\frac{64(8^\ell-1)}7,\qquad
+B_\ell=\frac{4(4^\ell-1)}3,\qquad
+\delta_\ell=2^{-100-4(\ell-1)}.
+\]
+Assume \(N\ge4B_\ell K\), \(K\varepsilon/g\le\delta_\ell\), \(\lambda_\ell\le\varepsilon\), \(\lambda_{\ell+1}\ge g\), and operator norm at least \(K^{-1/2}\) for every Hilbert--Schmidt unit vector in the weak space. The nearest initial two-block cut has smaller rank at most \(4K\). Only its large child's weak count is recursively refined. That count is at most \(\ell-1\), with inherited parameters \((4K,2\varepsilon,G)\) and \(G>g/2\). Orthogonal squared displacements and complementary ranks yield the recurrences underlying the displayed constants.
+
+The rectangular square-root commutator estimate excludes weak cross directions connecting the final large block to the small sector, without a bound on the original weak cross multiplicity. All remaining weak directions can therefore be grouped into one small sector. Constrained nearest-point minimization at the resulting coarse rank has strictly inactive large and cross gap constraints, so its residual is truly cross-block and orbit normal. At the endpoint \(B=A_{N-k}\oplus D_k\), both those gaps exceed \(g/2\), \(\lambda_\ell(\mathcal I_B)\le2\varepsilon\), and the preliminary bound is \(\rho^2=\|X-B\|^2\le A_\ell K\varepsilon\). The small tuple retains arbitrary weak spectrum and noncommutative multiplicities.
+
+An exact identity improves this preliminary radius. Let \(t_0\) be the unit relative scalar of the coarse flag and \(Y=X-B\). Since \([B_J,t_0]=0\) and \(\sum_J[B_J,Y_J]=0\), Jacobi gives
+\[
+\mathcal I_Xt_0=\mathcal I_Yt_0,\qquad
+E_0=\langle t_0,\mathcal I_Xt_0\rangle
+=\frac{N\rho^2}{k(N-k)},\qquad
+\|\mathcal I_Yt_0\|^2\le4\rho^2E_0.
+\]
+Splitting by the actual low spectral projector of \(X\), rather than a putative exact small commutant, gives \(E_0\le\varepsilon+4\rho^2E_0/g\). The preliminary radius is far below \(g/8\), so
+\[
+\rho^2\le\frac{2k(N-k)}N\varepsilon\le2k\varepsilon.
+\]
+Furthermore \(\|(1-P_{S_X})t_0\|^2\le2\varepsilon/g\). Applying the original concentration to \(P_{S_X}t_0\) shows
+\[
+\|t_0\|_{\rm op}
+\ge\frac{\sqrt{1-2\varepsilon/g}-\sqrt{2K\varepsilon/g}}{\sqrt K}
+>\frac1{\sqrt{2K}}.
+\]
+Since its squared operator norm is \((N-k)/(Nk)\le1/k\), the same endpoint has \(k<2K\) and \(\ell\le k^2<4K^2\). These improved final bounds retain the original dimension-dependent existence assumptions; they do not justify dropping the earlier size or spectral-ratio thresholds.
+
+The [coarse normal-tube and transfer proof](../msg/coarse-block-normal-transfer37.md) makes this endpoint canonical. For a base with irreducible large block and both large traceless and rectangular cross gaps greater than \(G\), use the coarse algebra \(\mathbb CP_{\rm big}\oplus M_k\). Its orthogonal complement has gap \(G\), even when the small block is internally reducible. Conditional expectation and spectral rounding align any nearby commuting rank-\(k\) projection with the entire small projector. The two-projector polar unitary and its principal logarithm then give the chord estimate
+\[
+\|B+Y-B'\|^2\ge\rho^2+
+\left(1-84\rho/\sqrt G\right)\|B'-B\|^2
+\]
+for near competitors; the triangle inequality covers farther ones. Thus the base is uniquely nearest in the entire closed rank-\(k\) reducible locus at radius \(\sqrt G/100\), including singular competing tuples.
+
+For strong bases of different small ranks, round the other base's large projector in both directions. Each direction forces its large rank to be at least the other, so nearby strong bases must have equal ranks. Their distinct-rank distance is consequently at least \(\sqrt{G/2}\). The strong-base normal tubes form a smooth, gauge-equivariant, disjoint union with locally constant small rank. This does not assert nearest-point uniqueness in the unrestricted union of all reducible ranks: an internally split small block supplies other reducible loci that need not have a strongly irreducible large complement.
+
+The complete coarse normal fiber has dimension \(d_\perp=16(N-k)k\). All block-diagonal variations are tangent; the cross Gram is \(\Gamma\ge G\), and block parity eliminates the orbit-cycle shape term. The full shape and normal Jacobian are
+\[
+S_Y=\begin{pmatrix}0&-O_Y\Gamma^{-1/2}\\-\Gamma^{-1/2}O_Y^*&0\end{pmatrix},
+\qquad \|S_Y\|\le2\rho/\sqrt G,
+\qquad J=\frac{\det_{\mathbb R}(\Gamma-O_Y^*O_Y)}{\det_{\mathbb R}\Gamma}.
+\]
+Within the smaller physical cone \(\rho<\sqrt G/128\), the exact derivative rows give \(|V_J|\le C(N-k)k/G\) and \(|\nabla^h\log J|^2\le CN(N-k)k/G\), without an internal small-block gap or a norm cap. The induced base measure is retained.
+
+Radial half-density translation \(r\mapsto r+a\) on this single full fiber commutes with every orthogonal normal connection. Flattening only the normal Jacobian gives \(T=T_v+T_h+V_J\). The flat vertical identity loses the nonnegative amount
+\[
+\mathcal G_a=
+\frac{(d_\perp-1)(d_\perp-3)}{8N}
+\int\bigl[r^{-2}-(r+a)^{-2}\bigr]|u|^2,
+\]
+as well as a nonnegative angular term. Comparing the horizontal metrics and density drifts leaves \(-\mathcal G_a\) with coefficient one. The full original kinetic estimate is
+\[
+T[U_a\psi]-T[\psi]
+\le-\mathcal G_a
++C(a/\sqrt G+\eta)T[\psi]
++C(1+\eta^{-1})\frac{(N-k)k}{G}\|\psi\|^2.
+\]
+The ordinary source domain includes the normal origin: its codimension exceeds two, and Hardy control permits form closure and zero extension at the translated boundary. Every original coefficient and signed multiplication term is retained.
+
+For the Gibbs application, take \(\varepsilon=e/N\), \(g=F/(2N)\), \(G=g/2\), and \(K=Ae\). Four invariant cutoffs include the weak and strong eigenvalue transitions and the minimum operator norm on the whole weak sphere. Their physical IMS allowance is at most \(C[e^{-1}+F^{-1}+NK/F]\). The diffuse cutoff has kinetic floor \((A/20)N^2\) eventually, so its actual probability is \(O(A^{-1})\). The concentrated cutoff uses coarse rounding at weak energy \(2\varepsilon\), hence \(\rho^2\le4k\varepsilon\).
+
+Set \(a_k^2=8ke/N\); source and image eventually lie inside the physical cone, with \(\rho<a_k\). Retaining the centrifugal term gives \(-3N^2k/(16e)\); the geometric scalar errors consume at most half, leaving
+\[
+H_E[U_k\psi]-H_E[\psi]
+\le-\frac3{32}\frac{N^2k}{e}\|\psi\|^2
++C\sqrt{ke/F}\,T[\psi]
++C_m a_k\bigl[(V+NR_X^2)[\psi]+N^{3/2}\|\psi\|^2\bigr].
+\]
+The rank components require no extra IMS cost. Applying their isometries with probabilities \(k^{-1/2}\) cancels the positive square-root rank factors, while the negative factor becomes \(\sqrt k\ge1\). Cutoff pinching and mixture concavity lose at most \(\log(2N)\) entropy; no small-sector commutant or carrier label is introduced. The actual positive Gibbs moments and Gibbs minimality therefore give the total event bound
+\[
+\frac{C_{\ell,m,I,B}}A+
+C_{\ell,m,I,B}\left[
+\frac{e^{3/2}}{\sqrt F}+\frac{e^{3/2}}{\sqrt N}
++\frac{Ae^2}{NF}+\frac{e\log(2N)}{N^2}+\frac1{N^2}\right].
+\]
+Its constant is independent of fixed \(A\). Rank tends to infinity before \(A\) does. Neither an assumed position-dependent transverse kinetic moment nor an unphysical Gaussian denominator enters.
+
+For a fixed finite chain \(e_j=e_0^{4^j}\), \(e_0\to\infty\) subpolynomial, a first-crossing union bound also gives
+\[
+\Pr_{\rho_E}\{\lambda_1\le e_0/N,\lambda_{r+1}\ge e_r/N\}\longrightarrow0
+\qquad(r\text{ fixed}).
+\]
+This does not assign a weight to either event involving \(\lambda_1\) alone. The all-low complement and growing weak dimension remain unproved, and the new geometry is not a substitute for the target first-gap creation required by the earlier heat-transfer theorems.
+
+A separate bounded probe checked a possible convex gradient transport for that complement. For \(1\le\ell\le N-1\) and \(\epsilon>0\), the proposed weak detector
+\[
+\Phi_{\ell,\epsilon}(X)
+=\sum_{j=1}^{\ell}\left(\sqrt{\lambda_j(\mathcal I_X)+\epsilon}-\sqrt\epsilon\right)
+\]
+is rigorously nonconvex. A one-flavor tuple has a traceless Hermitian commutant of dimension at least \(N-1\), so this nonnegative detector vanishes there. Choose a traceless diagonal \(D\) with distinct entries and the Hermitian path adjacency matrix \(S=\sum_{a=1}^{N-1}(E_{a,a+1}+E_{a+1,a})\). Their common commutant is scalar. The tuples \((2D,0,\ldots)\) and \((0,2S,0,\ldots)\) have detector zero, whereas their midpoint \((D,S,0,\ldots)\) has strictly positive inertia and detector. This violates convexity. More generally, Jensen's inequality shows that a nonnegative convex functional vanishing on all nine one-flavor linear subspaces must vanish identically. The probe author, its existing peer, and root checked the complete argument and its scope. It rules out this direct weak-only convex substitution; it supplies no counterexample to actual Gibbs suppression or to the original BFSS claim.
+
+Root read every paragraph and all 83 numbered displays across the three complete proofs, followed by the complete sole [coarse-rounding review](../msg/fixed-weak-coarse-rounding-review37.md), [coarse geometry and physical-transfer review](../msg/coarse-block-normal-transfer-review37.md), and [actual Gibbs review](../msg/multiweak-centrifugal-gibbs-review37.md). All full-source audits passed. The final principal-logarithm, physical-cone, constant-dependence, and provenance clarifications were read back. Shared development and subsequent separate full-source verification are disclosed, without claiming blind independent discovery.
+
+The actual-Gibbs and coarse-geometry authors separately read this entire synthesis and the changed status overview, three result paragraphs, completion evidence, and next direction. Their checks passed; the wording describing the constant recurrences was corrected. The bounded-probe author separately checked the complete convexity obstruction and its canonical scope. Scoped document validation covers the eight changed proof, review, and canonical files: all 83 sequential source tags, mathematical delimiters, local links and heading anchors, the three frozen proof/review hash matches, control characters, and whitespace. These checks supplement the mathematical and domain audits. This is verified progress; no prescribed planar energy, mass-removal, or low-temperature limit, matching coefficient, or strict negation of the original claim is obtained by this batch. The research goal remains open, and every incomplete judgment in the completion audit is unchanged.
