@@ -1,0 +1,74 @@
+[
+  {
+    "u_power": 0,
+    "order": 8,
+    "degree": 148,
+    "negative_coefficients": 7,
+    "prefix_min": 1,
+    "at_one": 771008958720
+  },
+  {
+    "u_power": 1,
+    "order": 7,
+    "degree": 144,
+    "negative_coefficients": 5,
+    "prefix_min": 0,
+    "at_one": 1072708116480
+  },
+  {
+    "u_power": 2,
+    "order": 6,
+    "degree": 143,
+    "negative_coefficients": 0,
+    "prefix_min": 0,
+    "at_one": 715138744320
+  },
+  {
+    "u_power": 3,
+    "order": 5,
+    "degree": 142,
+    "negative_coefficients": 0,
+    "prefix_min": 0,
+    "at_one": 301111050240
+  },
+  {
+    "u_power": 4,
+    "order": 4,
+    "degree": 143,
+    "negative_coefficients": 0,
+    "prefix_min": 0,
+    "at_one": 88562073600
+  },
+  {
+    "u_power": 5,
+    "order": 3,
+    "degree": 144,
+    "negative_coefficients": 0,
+    "prefix_min": 0,
+    "at_one": 18893242368
+  },
+  {
+    "u_power": 6,
+    "order": 2,
+    "degree": 145,
+    "negative_coefficients": 0,
+    "prefix_min": 0,
+    "at_one": 2906652672
+  },
+  {
+    "u_power": 7,
+    "order": 1,
+    "degree": 143,
+    "negative_coefficients": 0,
+    "prefix_min": 0,
+    "at_one": 301989888
+  },
+  {
+    "u_power": 8,
+    "order": 0,
+    "degree": 144,
+    "negative_coefficients": 0,
+    "prefix_min": 0,
+    "at_one": 16777216
+  }
+]
