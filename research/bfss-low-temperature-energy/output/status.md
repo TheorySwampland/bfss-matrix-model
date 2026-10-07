@@ -21,6 +21,8 @@ Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交�
 
 [平衡势能 pin](../work/balanced-potential-pin.md)用固定分拆权重和实际测量标签决定的偏移，把势能 pin 加入完整 canonical 角块参考。已有 \(O_k(N^3)\) Haar 方差已足够：真实分拆代价为 \(O_k(\sqrt N)\)，参考的完整相对熵、源变化及角块修正除以秩平方后仍为可求和的 \(O_k(N^{-3/2})\)。偏移不随源改变；平方先在环境空间形成，再限制于完整物理空间，保留角块方差。新增角块势能平方需要更大的形式域，原态八阶半径矩和真实标签矩保证所有试探及热对数可积。见 [完整复核](../work/balanced-potential-pin-review.md)。因此势能 pin 传输这一步不再依赖未证的更强力矩界；但互补平方仍含混合相互作用，真实边界模项、带电热迹、carrier 与完整一阶缺陷的组合仍需控制。零源下完整三重 pin 的修正也是 \(O_k(N^{-3/2})\)，不能沿用旧 Gram–Yukawa-only 的 \(O_k(N^{-2})\) 界。
 
+[物理超荷能量传递](../work/physical-supercharge-transfer.md)证明真实 Gibbs 态中三次费米流的单侧下界。使用全部 81 个物理乘子 \(Y_{IJ}=x_J^a\partial_{Ia}F\)，普通热谱的双交换子正性与完整 Gauss 约束给出 \(\langle\mathcal C_G\rangle\ge-\eta\langle|\nabla V|^2\rangle-C_{\eta,m,I}N^3\)。这消除了一个独立的交叉项假设，并把力平方目标归结为原超荷的六阶能量传递矩 \(\mathcal P_6=O(N^2)\)；目前只证明零、二、四阶矩为 \(O(N^2)\)，六阶仍未控制。见 [完整复核](../work/physical-supercharge-transfer-review.md)。一个[实际普通 Gibbs 玩具模型](../msg/gibbs-transfer-diagnostic19.md)说明这些抽象低阶矩与质量交换子关系本身不足以控制六阶矩；它缺少 BFSS 的颜色及完整超荷结构，不是题面的反例。此分支没有得到更强力矩指数或任一所求极限。
+
 [完整慢块电荷估计](../work/complete-block-slow-charge.md)在真实固定 Gram cap 上证明带轴向半径权重的指数表示界，并将其与系数为一、保留完整相互作用及费米子空间的慢块 Gibbs 算符配对。若 \(\rho=|B_1|\)、\(\mathcal D_s\) 是残余表示最高权的半个一范数，则实际投影快权重满足
 
 \[
