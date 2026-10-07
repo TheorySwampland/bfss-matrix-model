@@ -2,9 +2,13 @@
 
 截至 2026-10-07，**完整命题尚未解决**。目前没有针对题面全部假设的严格否定，也没有证明所要求的三个极限。以下结果保持 [题面](../input/problem.md) 的 Hamiltonian、完整 singlet 热迹、正标量质量、无能量减除和极限次序。
 
-Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交记录保留在 [上一轮交接](../work/continuation18-handoff.md)。按随后要求完整重读 ENTRY 并独立比较三层目标后，当前仍以固定正质量的完整秩序列为主线。本轮去掉了固定惯量间隙伴随热迹比较中的范数上限，并在规则两块管内控制了趋于零的相对惯量；有界区域内还得到一族更高外部表示的比较。这些结果均保留原完整 singlet 分母，但尚未覆盖全部小惯量区域，也没有完成各局部区域之间的物理拼接。下一步仍需控制该覆盖及其完整热贡献，并保留[完整秩比较](../work/complete-defect-rank-comparison.md)中相互作用、带电热迹与熵的合并贡献。压力收敛之外，每个规定温度的能量收敛要求仍保留。新结果的机制与范围见[研究日志](../work/journal.md#extended-local-heat-comparison)。
+Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交记录保留在 [上一轮交接](../work/continuation18-handoff.md)。按随后要求完整重读 ENTRY 并独立比较三层目标后，当前仍以固定正质量的完整秩序列为主线。本轮通过酉词导数抵消与一致有限抽样，把无范数上限的比较推广到次数为 \(O(N)\)、Casimir 为 \(O(N^2)\) 的外部表示，并将伴随表示的惯量门槛降到 \(a/N\)。这些结果均保留原完整 singlet 分母；规则两块管也已有完整局部比较，但尚未覆盖全部小惯量区域或完成物理拼接。下一步仍需控制该覆盖及其完整热贡献，并保留[完整秩比较](../work/complete-defect-rank-comparison.md)中相互作用、带电热迹与熵的合并贡献。压力收敛之外，每个规定温度的能量收敛要求仍保留。新机制与范围见[研究日志](../work/journal.md#polynomial-charge-frame)。
 
 ## 已得结果
+
+[多项式酉词框架](../msg/polynomial-word-charge-heat25.md)在整个固定正惯量区域 \(\Omega_g\) 上，给出无范数上限的更高外部表示热迹比较。对 \(s=O(N)\)、\(C_\lambda=O(N^2)\)，同温度对数比至多为 \(O(N^{3/2}\sqrt{\log N})=o(N^2)\)。抽样一次选定与位置无关的有限酉词列表，同时一致逼近 Gram、原始联络与规范旋转扣除后的导数协方差；其标签数为参数的多项式，故标签熵保持可控。精确极归一化与可数径向拼接保留完整费米空间及原 singlet 分母。见[全文复核](../msg/polynomial-word-charge-heat-review25.md)。相同估计还对 \(0<g_N\le G\)、\(s/g_N\le BN\)、\(C_\lambda/g_N\le BN^2\) 一致成立，特别覆盖伴随表示的 \(g_N=a/N\)。这里仍是规定区域上的 Dirichlet 热迹，未替换为完整或位置截断的 Gibbs 热迹。
+
+其核心[酉词法向导数定理](../msg/unitary-word-normal-derivative25.md)把代价从词长平方降到词长一次方。将单字母导数正交投影到规范旋转的补空间后，两个均值分别为零，使不同插入位置的交叉项精确抵消。两半酉词的 Choi 混合给出 \(Q_{\rm normal}\le(38/9)NL/R^2+N^2dL^2r^M/R^2\)，同时 \(\mu\mu^*\le(I-\Phi)/(36R^2)\) 将 Lie 联络的 Casimir 代价改进为 \(C_\lambda/(\sin^2(1)g)\)。见[全文复核](../msg/unitary-word-normal-derivative-review25.md)。该导数定理本身仍有指数多个酉词标签；上述一致抽样单独解决这一标签熵问题。
 
 [无范数上限的伴随热迹比较](../msg/unbounded-radius-adjoint-heat24.md)把原局部定理扩展到整个 \(\Omega_g=\{\sum_I\operatorname{ad}_{X_I}^2>g\}\)。固定 \(m,g>0\) 时，\(\log[Z_{\rm adj}^{\Omega_g}(\beta)/Z_s^{\rm full}(\beta)]\le C_{m,g,I}N^{3/2}\log N=o(N^2)\)，在正逆温度紧区间上一致成立。径向分区的可数辅助标签配有对角能量，恰好支付增长的框架重数；原标量质量势控制标签能量与框架导数的径向增长。见[全文复核](../msg/unbounded-radius-adjoint-heat-review24.md)。这里不再假设任何矩阵范数上限，也不需要实际伴随 Gibbs 矩估计；固定正惯量条件及其 Dirichlet 边界仍保留。
 
