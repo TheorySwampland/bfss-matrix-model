@@ -1,10 +1,21 @@
 # 研究状态
 
-截至 2026-10-06，**完整命题尚未解决**。目前没有针对题面全部假设的严格否定，也没有证明所要求的三个极限。以下结果保持 [题面](../input/problem.md) 的 Hamiltonian、完整 singlet 热迹、正标量质量、无能量减除和极限次序。
+截至 2026-10-07，**完整命题尚未解决**。目前没有针对题面全部假设的严格否定，也没有证明所要求的三个极限。以下结果保持 [题面](../input/problem.md) 的 Hamiltonian、完整 singlet 热迹、正标量质量、无能量减除和极限次序。
 
-Owner 于 2026-10-06 恢复原目标，随后要求完成当前批次、保存提交、确认所有子智能体停止，再暂停目标。本轮完成结果、提交记录和剩余问题见 [暂停交接](../work/continuation18-handoff.md)，详细协调记录在 [msg/](../msg/continuation18.md)。全部 31 个子智能体已确认停止；实际 Gibbs 秩比较、完整热极限与低温系数仍未闭合。
+Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交记录保留在 [上一轮交接](../work/continuation18-handoff.md)。本轮继续研究真实慢块热权重、物理秩恢复、势能 pin 传输及 Gibbs 力矩，只有通过完整复核的结果列入下文。实际 Gibbs 秩比较、完整热极限与低温系数仍未闭合。
 
 ## 已得结果
+
+[完整慢块电荷估计](../work/complete-block-slow-charge.md)在真实固定 Gram cap 上证明带轴向半径权重的指数表示界，并将其与系数为一、保留完整相互作用及费米子空间的慢块 Gibbs 算符配对。若 \(\rho=|B_1|\)、\(\mathcal D_s\) 是残余表示最高权的半个一范数，则实际投影快权重满足
+
+\[
+Q_\beta\le\mathfrak C_{\beta,s}e^{-s\mathcal D_s}
+\exp\{\beta E_0(B)+2\beta\eta(s)N\tau^2\rho^2\},
+\qquad
+\eta(s)=2(\cosh s-1)+2(\cosh2s-1).
+\]
+
+证明先作匹配共轭表示的正压缩，再使用快势能在表示次数上的宽度二与加权 Trotter 公式；没有假设冻结快振子单独对称。在原质量 \(m>0\) 下，任取 \(0<\varepsilon<1\)、\(\omega=m\sqrt{1-\varepsilon}\)，条件 \(2\beta\eta(s)\tau^2<\omega\tanh(\beta\omega/2)\) 保证完整慢块加权电荷矩有限，并有与秩无关的正 \(s\) 选择。绝对尾界的前因子对数为 \(O(N^2)\)；归一化界保留同一个真实慢块配分函数，另有直接使用其 Gibbs 半径尾概率的界。见 [完整复核](../work/complete-block-slow-charge-review.md)。这不推出典型电荷规模、统一低质量控制或全空间定位递推，也不与无半径权重的固定-cap 不可能定理冲突。
 
 [实际 Gibbs 介观恢复](../work/gibbs-mesoscopic-recovery.md)现已将完整物理恢复用于题面的真实热态，保留所有角块电荷。固定 \(m>0\) 和紧正逆温度区间，令 \(n=N-k\)、\(k=o(n^{1/4})\)、\(q=\lceil\sqrt n\rceil\)、\(M=n+q\)，并记 \(\theta_N=((1+k)^4/n)^{1/14}\)。存在同一个完整 \(SU(M)\)-singlet 态 \(\sigma\)，满足
 
