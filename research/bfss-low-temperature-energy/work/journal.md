@@ -2811,3 +2811,62 @@ The scalar CCR derivative shortcut fails within this actual construction class. 
 The root read every paragraph and all 28 displays of the radial source and all 14 displays of the creation source. It independently checked the cap-free trace-gradient adaptation, direct metric comparison, weak/strong inertia cancellation, complete tensor-frame row, shell energies, and the changed-temperature min–max step. It also checked the tree witness, number-block polar domain, exact carrier cancellation against the complete rank comparison, and physical CCR normalization. The sole consolidated [radial review](../msg/radial-charge-transfer-review29.md) and [creation review](../msg/creation-polar-screen-review29.md) were both read in full and passed without mathematical correction. Each discloses its shared development before complete verification. Final source provenance and reviewed hashes were checked. Scoped mechanical validation covers the four source/review files and the two canonical records; it checks document integrity, not the original thermal conjecture.
 
 The original objectives remain unresolved. The radial theorem still needs actual-state localization, an adequate global cover or another treatment of further weak child directions, and control of the relevant representation mixture. The global creation map instead needs the original signed interaction transport. Neither construction presently closes the leading rank defect, proves every-temperature planar energy convergence, removes the prescribed scalar regulator, or establishes the exact \(14/5\) law.
+
+### Growing charge energy and one weak heat
+
+The preceding continuation committed the radial and creation constructions at deb7917. This continuation reread the full entry and problem and checked the clean tracked worktree. It developed two complementary results for growing external charge: actual interacting Gibbs energy control and a full-Hamiltonian heat comparison on the entire fixed-threshold one-weak-inertia region. The original rank, mass-removal, and low-temperature objectives remain open.
+
+The [Gibbs energy source](../msg/growing-charge-gibbs-energy30.md) improves the original quartic oscillator estimate on the full bosonic Fock space, with arbitrary original fermion and external coefficients. In trace-orthonormal convention, the current of one canonical flavor mode has Casimir at most \(2Q(n-1+Q)\). Complex flavor polarization bounds the mixed number-preserving row \(B_c=a_I^\dagger T_ca_J\). The pair annihilator \(A_c=f_{abc}a_{Ia}a_{Jb}\) satisfies the exact identity
+\[
+\sum_cA_c^\dagger A_c
+=\sum_cB_c^\dagger B_c-2nQ_J-\sum_cJ_{I,c}J_{J,c}.
+\]
+Normal ordering and Jacobi fix every sign. Positivity of the sum of the two commuting currents controls the last term. The pair commutator contributes \(2n(Q_I+Q_J+n^2-1)\). Summing all 72 ordered spatial pairs yields the form bound
+\[
+V\le1000\omega^{-2}(n^2+Q^2/n)
+\quad\text{on }D(Q).
+\]
+Finite-number approximation extends it by closedness; the quartic multiplier is not assumed to preserve number cutoffs.
+
+The previously proved binary-tree word construction supplies a nonzero physical covariant of degree \(\ell\le q s_n\), where \(s_n=2\lfloor\log_2n\rfloor+1\), for every \(E^*\subset\mathrm{ad}^{\otimes q}\). Pair its oscillator copy of \(E^*\) with the external \(E\), and retain the original invariant fermion vacuum. Its Yukawa mean vanishes by parity. The new quartic bound gives one normalized physical trial of mean \(C_m(n^2+qs_n+q^2s_n^2/n)\); no Gram conditioning or carrier dimension enters that energy. The type-A occurrence theorem of Berenstein and Zelevinsky, independently checked in their original Theorem 6, also puts every charge with \(q\le8(n-1)\) into the eight original exterior fermion species. This gives the separate Gaussian trial mean \(9(n^2-1)(\omega+m^2/\omega)/4+9(n^2-1)/\omega^2\), without bosonic excitation.
+
+The actual original Yukawa bound gives \(|F|\le M/2+32(n^2-1)/m^2\) and \(H+32(n^2-1)/m^2\ge T+V+M/2\). An ambient oscillator upper heat bound pays \(\log\dim E\le q\log(n^2-1)\); spectral Jensen in the single physical trial gives the lower bound. Convex secants on nearby positive temperatures then prove
+\[
+\operatorname{Tr}\rho_E(T+V+M+|F|)
+\le C_{m,I}(n^2+qs_n+q^2s_n^2/n).
+\]
+In particular, the bound is \(O_{B,m,I}(n^2)\) for all \(q\le Bn\), and even for \(qs_n\le Cn^{3/2}\). It concerns the actual full interacting charged multiplicity Gibbs trace, with no carrier factor in its definition.
+
+The quantitative formula also treats a representation law with \(\sum_Ep_Eq_E^2\le Kn^2\). Cauchy–Schwarz and \(ns_n^2=O(n^2)\) give an averaged positive energy \(O_{K,m,I}(n^2)\). The established actual fixed-\(k\) color-deletion law has precisely the required second moment: its integral length \(\ell(\lambda)\) bounds an adjoint occurrence degree, and \(\sum p_\lambda\ell(\lambda)^2=O(k^2(n+k)^2)\). Thus the unpinned canonical rank-\(n\) sector Gibbs references, weighted by that actual law at the original mass and temperature, obey the averaged bound without a charge cutoff. These references are not the actual conditional corner states. The complete-inertia Hardy inequality further yields actual charged localization at \(g_{n,j}=a_{B,m,I}(j+1)/n^2\), with logarithmic full-to-Dirichlet trace cost \(O_{B,m,I}(1+n/(j+1))\).
+
+The [one-weak heat source](../msg/high-charge-one-weak-heat30.md) removes the prescribed rank-one-tube restriction from the previous growing-charge radial theorem. Work on the whole region \(\mathcal D_g=\{\lambda_2>g\}\), with \(g>0\) fixed. Take \(K=N^{2/3}\), \(h=2^{-40}g/K\), and radial displacement \(a=N^{-1/12}\). Where \(\lambda_1<2h\), the lowest inertia eigenspace is a smooth real line. For a unit Hermitian representative \(t\), its sign-independent operator norm \(M=\|t\|_{\rm op}\) has squared gradient \(O(N/g)\). Three invariant cutoffs separate \(\lambda_1>h\), the low branch with \(M<2/\sqrt K\), and the low branch with \(M>1/\sqrt K\). Their complete physical IMS cost is \(O_g(K)\).
+
+In the delocalized branch, retaining \(M\) in \(|\nabla\lambda_1|^2\le16M^2\lambda_1\) strengthens the low-logarithm Hardy argument. It gives \(T\ge81NK/(128\lambda_1)\), hence a Dirichlet floor \(cNK^2/g\). The ambient oscillator comparison makes this branch exponentially small relative to the original singlet heat trace: its logarithmic ratio is at most \(-c_{g,I}N^{7/3}+C_{m,I,B}N^2\). This uses no charged-Gibbs mean assumption.
+
+In the localized branch, the residual \(t^2-(\operatorname{Tr}t^3)t-I/N\) has squared norm at most \(4M^2\lambda_1/g\). The total squared error when rounding all eigenvalues to its two roots is at most \(64\lambda_1/g\), without an extra factor \(N\). The resulting two blocks satisfy \(pq/N\le16K\). Their cross gap produces a nearby reducible tuple, and projector rounding proves that the globally nearest two-block tuple has the same unordered ranks. The existing global tube theorem therefore supplies a canonical true normal representation \(X=B+Y\), with a fixed larger injective tube, no ordered block choice, and all noncentral base inertias at least \(g/2\).
+
+Keeping \(D=16pq\) and the cross-resolvent trace explicit extends the complete radial calculation to those ranks. The vertical Jacobian potential is \(O_g(NK)\), and the squared horizontal logarithmic derivative is \(O_g(N^2K)\), with all moving-normal terms retained. Translation \(r\mapsto r+a\) contracts the vertical kinetic form and changes the complete kinetic form by relative \(O_g(a+\eta)\) plus scalar \(O_g((1+\eta^{-1})NK)\). Normality cancels the linear mixed inertia term exactly, so the target has actual inertia above \(a^2/(32K)\). The original quartic, mass, and signed Yukawa changes remain controlled by the same Hilbert–Schmidt displacement bounds as before.
+
+The complete degree-\(BN\) carrier frame has derivative row \(O_B(N^2\log N/\gamma)\) on an actual inertia gap \(\gamma\). On the translated tube choose \(\gamma=a^2/(64K)\), \(\eta=a\), and the frame Young parameter \(a\sqrt{\log N}\). All kinetic, original-interaction, and countable-label allowances fit relative \(O(N^{-1/12}\sqrt{\log N})\) and scalar \(O(N^{23/12}\sqrt{\log N})\). Ordinary Dirichlet closure, zero capacity of the normal origin, and the larger injective tube justify the maps on the complete source form domain. The label Hamiltonian retains every label multiplicity and has heat trace at most one. Variational eigenvalue comparison followed by the original singlet energy bound restores the exact inverse temperature. Applying IMS first into the three original Dirichlet spaces proves
+\[
+\log\frac{Z_E^{\{\lambda_2>g\}}(\beta)}{Z_s^{\rm full}(\beta)}
+\le C_{m,g,I,B}N^{23/12}\sqrt{\log(100N)}
+=o(N^2).
+\]
+The external carrier is not divided out; all original fermions, physical coefficients, and multiplication terms remain.
+
+The fixed-\(g\) comparison also controls the actual representation mixture without a hard charge cutoff. For any law with \(\sum p_Eq_E^2\le CN^2\), apply the theorem on \(q_E\le BN\). On the complementary charge tail, the ambient oscillator upper bound and physical singlet trial give \([\log(Z_E^{\mathcal D_g}/Z_s)]_+\le C_{m,I}N^2+q_E\log(N^2-1)\). The weighted normalized cost is consequently at most
+\[
+C_{B,m,g,I}N^{-1/12}\sqrt{\log N}
++\frac{C_{m,I}}{B^2}
++\frac{C\log N}{BN}.
+\]
+Taking \(N\to\infty\) and then \(B\to\infty\) makes it vanish. This applies to the exact fixed-color-deletion law through the same occurrence-degree moment. The Dirichlet boundary remains; no conditional corner state is replaced by a Gibbs reference.
+
+The available localization and transport scales still do not match. Setting the localization index to one only gives \(g\asymp N^{-2}\), whereas the current tube must have \(a^2\ll g\), and its retained physical frame allowance contains \(NK\log N/a^2\). At that threshold even \(K\ge1\) prevents this allowance from being subquadratic. Keeping the existing bounds explicit more generally requires both \(K^2/g\gtrsim N\) for bad-branch suppression and \(K\log N\ll Na^2\ll Ng\) for tube screening. This budget therefore needs \(Ng\gg(\log N)^2\). This is a limitation of these retained upper bounds, not a lower bound on actual heat cost. Increasing the localization index introduces multiple weak directions and does not make the present theorem applicable.
+
+The separate bounded creation-polar probe obtained no actual interaction estimate. Its exact coordinate compressions retain inverse-Gram factors, and compressed coordinate squares include leakage through the complement of the image. A scalar fixed-color number shift has a useful subquadratic interaction diagnostic on invariant inputs, but does not remove the carrier or produce singlet support. No full-map conclusion or new obstruction was inferred from that diagnostic.
+
+The independent strategic synthesis verified the charge-tail argument and the retained-budget mismatch. It proposed one bounded next test: whether the actual relative Dirichlet localization \(\log[Z_E^{\rm full}/Z_E^{\{\lambda_2>N^{-1/2}\}}]=o_B(N^2)\) can hold uniformly for \(q\le BN\). This intermediate threshold lies inside the prospective necessary window, but a positive result would still require an explicit audit of all shrinking-gap geometry constants. The current kinetic-moment Markov estimate does not prove this localization. A genuinely multiweak transfer or another actual-state localization mechanism remains the alternative.
+
+The root read every paragraph and all 24 displays of the energy source, all 33 displays of the one-weak source, and their final corollaries. It checked the current and Jacobi normalization, physical trial, actual charge-moment application, rank-adapted rounding, growing-block geometry, complete carrier row, and Dirichlet min–max assembly. It also read the sole complete [energy review](../msg/growing-charge-gibbs-energy-review30.md) and [one-weak review](../msg/high-charge-one-weak-heat-review30.md) in full. Both passed without mathematical correction; shared development and final-delta checks are disclosed. An early energy-draft inline escaping error was repaired before full review. The final source hashes match those recorded in the reviews. Scoped validation covers both source/review pairs and the two canonical records, checking document integrity rather than the original thermal conjecture. No original completion-audit verdict changes.
