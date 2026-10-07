@@ -6,6 +6,14 @@ Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交�
 
 ## 已得结果
 
+[标量–BMN 压力桥梁](../work/scalar-bmn-pressure-bridge.md)给出同温度、完整普通 singlet 热迹的严格比较
+
+\[
+p_{N,m}(\beta)\le b_N(\beta,\sqrt{18}\,m).
+\]
+
+证明利用 Spin(9) 平均：BMN 的 Myers 项及费米质量项平均为零，非各向同性质量平均恰为标量质量。反向比较由超荷三角不等式给出，误差只含完整 BMN Gibbs 能量及标量质量能 \(R_N=\mu^2\langle W\rangle_B/N^2\)。若完整 BMN 压力具有所需的有限秩极限与去质量极限，且 \(\lim_{\mu\downarrow0}\limsup_NR_N=0\)，则标量压力的嵌套上下极限相等；在极限压力可微处，能量上下极限也相等。这没有证明任何固定标量质量下的内层秩极限。见 [完整复核](../work/scalar-bmn-pressure-bridge-review.md)。所查原始 BMN 谱定理的常数随秩发散，扰动谱只覆盖大质量区间，引力热力学只计算指定相；不可把它们代入完整热迹的上界。不可约模糊球还排除了以秩平方加性误差修复原点全局二次势比较的做法。桥梁成立，但其 BMN 热假设及原题低温系数仍未证明，因此不据此整体切换主线。
+
 [物理 singlet 秩连续性](../work/singlet-rank-continuity.md)给出真实完整 Gibbs 压力的直接前向比较。固定 \(m>0\) 和紧正逆温度区间，令 \(p_n=n^{-2}\log Z^s_{n,m}\)，则
 
 \[
