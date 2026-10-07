@@ -6,6 +6,19 @@ Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交�
 
 ## 已得结果
 
+[物理 singlet 秩连续性](../work/singlet-rank-continuity.md)给出真实完整 Gibbs 压力的直接前向比较。固定 \(m>0\) 和紧正逆温度区间，令 \(p_n=n^{-2}\log Z^s_{n,m}\)，则
+
+\[
+(p_n-p_{n+q})_+
+\le C_{m,I}(q/n)^{1/7}
++\frac{\log(256n/q)}{(n+q)^2},
+\qquad 1\le9q\le n.
+\]
+
+证明将已有物理恢复用于实际 singlet 源，使用平凡屏蔽表示而保留原角块全部费米子；以真实 Gibbs 的独立动能、势能和半径矩估计消去径向截断常数。每个试探态仍在有限支撑的物理形式域内，最后只在标量变分不等式中去除截断。见 [完整复核](../work/singlet-rank-continuity-review.md)。这证明相对秩增量趋零时的单侧连续性，并允许把 cofinal 秩放大任务缩至整数倍目标；固定倍数放大的可累积误差仍未控制，故尚无完整秩极限。
+
+[谱秩压缩](../work/spectral-rank-compression.md)把整个实际低能谱子空间等距嵌入秩一致的有限 oscillator 窗口，保持其维数和任意源态熵，并控制能量增加。其有限 Gram 证书保留归一化平均能量 \(r^{-1}\operatorname{Tr}(G^{-1}D)\)，给出一个尚未实现的物理放大目标；见 [复核](../work/spectral-rank-compression-review.md)。同时，[完整截断范数](../work/extensive-cutoff-norm.md)在真正 singlet 态上证明固定 \(K>0\) 的窗口 \(Q_N\le KN^2\) 仍有 \(\|H_{N,m}^{(K)}\|\ge K^2N^3/16\)，排除将整个压缩 Hamiltonian 直接视作一致有界平均场密度的做法；见 [复核](../work/extensive-cutoff-norm-review.md)。这个高能试探态不反驳已得压力逼近，也不说明其 Gibbs 权重显著。
+
 [完整慢块电荷估计](../work/complete-block-slow-charge.md)在真实固定 Gram cap 上证明带轴向半径权重的指数表示界，并将其与系数为一、保留完整相互作用及费米子空间的慢块 Gibbs 算符配对。若 \(\rho=|B_1|\)、\(\mathcal D_s\) 是残余表示最高权的半个一范数，则实际投影快权重满足
 
 \[
