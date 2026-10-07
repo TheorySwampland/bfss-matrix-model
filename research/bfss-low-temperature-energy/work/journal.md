@@ -2933,3 +2933,78 @@ A local gauge-section construction makes that distinction explicit. If \(h(Z)\) 
 The existing covariant word isometry provides a different global realization on positive-inertia regions: apply its external-carrier version and its bosonic second quantization to the noise Fock label. It preserves label number, but its orthogonal normal derivative retains an allowance proportional to \((\log N/\gamma)\langle Q_{\rm label}\rangle=2\log N\langle T\rangle\) if the target gap is only of order \(\gamma\). This upper bound does not close the comparison, even if that gap were available. Separately, no uniform conditional lower-gap probability for \(\mathcal I_{X+Y}\), over the required original configurations \(X\), was proved. The probe therefore leaves two specific questions: control the physical kinetic remainder on these Gaussian-entangled inputs, and establish an adequate conditional gap estimate. It supplies neither a comparison theorem nor a general impossibility result.
 
 The root read the complete shrinking-gap source, all 21 displays, its final provenance, and the sole [full-file review](../msg/shrinking-gap-charge-heat-review31.md). Both full mathematical checks passed without correction; the final hashes agree. The actual-localization packet received a focused independent calculation, and root also checked its dimensions, radial integral, potential normalization, and invariant averaging. Root independently checked the Gaussian multiplier and label-number identities and the signed mechanical-connection cancellation; the unresolved global steps remain explicit. Scoped validation covers the new theorem/review pair and the two canonical records. The prescribed rank-energy limit, mass-removal limit, and exact low-temperature law remain unproved.
+
+### Gaussian gap and multiweak transport
+
+The preceding continuation committed the shrinking-gap theorem at 4e20743. This continuation reread the complete entry and prescribed problem and verified the clean worktree. Three bounded probes addressed the two requirements of Gaussian displacement and a three-block extension of normal transport. The Gaussian probability requirement now has a uniform theorem. The specified word-frame physicalization has an actual bounded-energy counterexample, rather than merely an unusable retained upper bound.
+
+The [uniform Gaussian inertia theorem](../msg/uniform-gaussian-inertia-gap32.md) proves, for every deterministic original nine-tuple \(X\), every \(N\ge2\), and every \(\gamma>0\),
+\[
+\mathbb P_Y\{\lambda_{\min}(\mathcal I_{X+Y})\ge c_*\gamma\mid X\}
+\ge1-2e^{-6N},\qquad c_*=e^{-80}/256,
+\]
+where the nine independent traceless Gaussian matrices have coordinate covariance \((\gamma/N)I\). There is no upper bound on the original background norm. The small explicit constant is sufficient for the conditional probability question; it is not presented as an optimized estimate.
+
+The proof first reduces an arbitrary unit traceless almost-commuting generator to a useful spectral shape with constant energy loss. Subtract a median and choose a positive part \(h\) of rank at most \(N/2\) and squared norm at least \(1/2\). At geometric thresholds \(s_j=\beta^j\), \(\beta^2=3/2\), use the disjoint ramps \(f_j(x)=\min\{(x-s_j)_+,(\beta-1)s_j\}\). Their scalar increments satisfy \(\sum_j|f_j(x)-f_j(y)|^2\le|x-y|^2\), hence their commutator energies sum to at most the original one. If \(n_j\) counts the eigenvalues at least \(s_j\), call a scale good when \(n_j\le2n_{j+1}\). The bad scales satisfy \(s_{j+1}^2n_{j+1}<(3/4)s_j^2n_j\), so the good plateau weights retain at least a quarter of the total. After subtracting the scalar trace, the sum of squared norms on good scales exceeds \(1/256\). One normalized filter therefore has energy at most 256 times the original energy, support rank \(r\le N/2\) before centering, and at least \(r/2\) equal maximal eigenvalues. This weighted choice removes the logarithmic loss of selecting only a single largest scale.
+
+The covering argument keeps the arbitrary background in the metric \(\|u\|_{*,X}^2=\|u\|_{\rm HS}^2+\|L_Xu\|_{\rm HS}^2\). The rank-\(r\) complex determinantal cone has dimension \(2Nr-r^2\) and degree at most \(2^{2Nr}\). Projection to traceless matrices is finite on its projectivization because the scalar projection center misses the rank-constrained variety. The subsequent complex graph embedding preserves dimension and degree. The cone-volume identity and complex-volume monotonicity give an internal covering number at most
+\[
+2^{2Nr}(1+2R/\delta)^{4Nr-2r^2},
+\]
+with no background-norm factor. Centers can retain the exact Hermitian, positive-preimage, normalization, and plateau constraints. Nine Gaussian matrices then give at least \(9r(N-r)\) independent real coordinates between plateau and zero eigenspaces. Their small-ball exponent exceeds the covering exponent by at least \((3/2)Nr\). The noise operator-norm event, a graph radius of 62, mesh \(e^{-40}/61\), and the noncentral Gaussian density bound complete the theorem, including \(N=2\). Root checked the cited determinantal formulas and Lelong's original monotonicity statement in addition to the full new derivation. The resulting inverse-inertia trace bound is confined to the good event; no untruncated inverse moment is inferred.
+
+The separate [Gaussian word-frame obstruction](../msg/gaussian-word-frame-obstruction32.md) concerns precisely the raw displacement \((\mathsf C_\gamma\psi)(Z,Y)=\phi_\gamma(Y)\psi(Z-Y)\), followed by the existing external-carrier word frame and its bosonic second quantization on the noise label. This is a Hilbert-space isometry with actual original singlet support for every output label. It preserves the exact original multiplication identities from the preceding entry, but need not preserve a finite kinetic form.
+
+For a fixed cap, the real raw letter derivative has \(9(N^2-1)\) squared singular values bounded below by \(\sin^2(1)/(18R^2)\). Orthogonal removal of the at most \(N^2-1\) gauge directions leaves a letter-innovation trace of at least \(4\sin^2(1)(N^2-1)/(9R^2)\). Centering makes distinct insertion positions in a word orthogonal in expectation, so the total trace grows exactly linearly with word length. In the deterministic finite sample, the positive Schur residual retains this lower bound; the covariance and mixed-Gram approximation errors are uniformly negligible, and removing the single scalar input column costs only \(O(NL/R^2)\). A dyadic assembly in radius and inertia therefore has actual adjoint normal row \(A(Z)\) satisfying
+\[
+\operatorname{Tr}_{\rm ad}A(Z)
+\ge c\frac{N^3\log(100N)}{\lambda_{\min}(\mathcal I_Z)}
+\ge c\frac{N^4\log(100N)}{r_Z^2}
+\]
+on the full regular set. Componentwise normal projections remove the partition derivatives and cannot cancel each other. This is a lower bound for the realized finite frame with the full color matrix retained.
+
+Let \(\psi_a=\phi_a\zeta_E\), where the squared Gaussian density has coordinate variance \(a/N\) and \(\zeta_E\in(\mathcal F_N\otimes E)^{SU(N)}\) is a fixed unit vector; the adjoint carrier already suffices. In the compressed component \(a=\gamma\), conditioning the two independent equal-variance Gaussians on \(Z=X+Y\) gives \(\mathbb E[X\mid Z]=Z/2\) and covariance \(\gamma I/(2N)\). The exact noise one-body density has the isotropic term \(I/8\) per flavor. The derivative of the second-quantized frame that puts one noise particle outside its range is orthogonal to every input, carrier, and connection derivative. Its physical kinetic contribution is at least \((9/(16N))\mathbb E_Z\operatorname{Tr}A(Z)\). Since \(\mathbb E_Z r_Z^{-2}=N/[2\gamma(9(N^2-1)-2)]\), the target kinetic mean of this component is at least \(cN^2\log(100N)/\gamma\).
+
+The compressed component alone has large source kinetic energy. The actual density matrix
+\[
+\rho_\gamma=(1-\gamma)|\psi_1\rangle\langle\psi_1|
++\gamma|\psi_\gamma\rangle\langle\psi_\gamma|,
+\qquad 0<\gamma\le1/2,
+\]
+repairs that issue without changing the map: all its original positive means \(T,V,M,|F|\) are \(O_m(N^2)\), while its target kinetic mean is at least \(cN^2\log(100N)\). The source Gaussians need not be orthogonal. Original coercivity gives the same full-Hamiltonian growth up to \(O_m(N^2)\); finite multiplication means make the extended-form statement valid even if the target kinetic form is infinite. For \(\gamma_N=N^{-1/2}\), the raw displacement multiplication cost is subquadratic and its mean noise occupation is \(O(\gamma_NN^2)\), so those two favorable facts do not repair this frame. The mixture has not been assigned any actual Gibbs or conditional-corner weight. Other frames, recovery channels, and actual-state comparisons remain open.
+
+The [three-block charge theorem](../msg/three-block-charge-heat32.md) gives a positive extension in a different direction. Let the regular base have exactly three irreducible blocks of ranks \((N-2,1,1)\), strong base inertia \(\lambda_3(\mathcal I_B)>g\), and canonical normal radius \(r_0=\sqrt g/1024\), with \(g>0\) fixed. The two one-dimensional blocks are unordered. The established global nearest-point theorem makes the normal map injective on the larger radius \(2r_0\), so the source \(\Omega_-\) is an actual open subset of the original configuration space. For every \(E\subset\mathrm{ad}^{\otimes q}\), \(q\le BN\), the new result is
+\[
+\log\frac{Z_E^{\Omega_-}(\beta)}{Z_s^{\rm full}(\beta)}
+\le C_{m,g,I,B}N^{47/24}\sqrt{\log(100N)}=o(N^2).
+\]
+Both traces have the original rank, mass, final temperature, and complete fermion fiber. The numerator is the ordinary charged multiplicity trace with Dirichlet boundary, without a carrier division.
+
+Write \(\rho=|Y|\) and let \(Q\) be the weak inertia on the two-dimensional block-scalar space. True normality gives \(\mathcal I_{B+Y}t=\mathcal I_Yt\) on this space. The weak--strong Schur estimate yields \(\mathcal I_{B+Y}\ge\operatorname{diag}(Q/2,g/4)\). Its weak trace is \(\sum_{i<j}r_{ij}^2(1/n_i+1/n_j)\ge\rho^2\), hence \(\lambda_2(\mathcal I_{B+Y})\ge\rho^2/4\) throughout the specified tube. With \(a=N^{-1/4}\), a smooth inner/outer partition at radii \(2a,4a\) costs only \(O(N^{-1/2})\) in physical IMS energy. The outer branch lies inside \(\lambda_2>N^{-1/2}\), so the preceding shrinking-gap theorem already controls it.
+
+The inner branch uses the product radial map \(F_a(Y)_{ij}=(r_{ij}+a)Y_{ij}/r_{ij}\) in all three true normal edge fibers, of dimensions \(16n_in_j\ge16\). Its product half-density makes an exact isometry and contracts flat vertical kinetic energy. Permuting the two rank-one blocks commutes with this map, so there is no extra block label. Unlike a common radial shift, it gives every edge a positive radius; the weak block-center form is then at least \(a^2\) times the center norm, and the actual target inertia is above \(a^2/2\).
+
+The new analytic step retains the moving connection \(A_K=\Pi\operatorname{ad}_K\Pi\), which mixes different edges along cross-orbit directions. For an orthonormal orbit basis, the exact pulled-back derivative difference is
+\[
+-\left(v_l\cdot\nabla_Y+\tfrac12\operatorname{div}v_l\right),
+\qquad
+v_l=(DF_a)^{-1}A_lF_a-A_lY.
+\]
+Whole-row duality bounds its first-order part by \(C_g(\rho+a)^2|\nabla_Yu|^2\), without multiplying by the number of orbit directions. The amplitude derivative obeys the same row bound with \(\sum_e(D_e-1)^2/r_e^2\) in place of the gradient. Fiber Hardy gives \(4(D_e-1)^2/(D_e-2)^2\le225/49\), so this entire error has physical squared norm at most \(C_ga^2T_{\rm vert}\) on the inner branch. Young's inequality with parameter \(a\) turns it into a vanishing relative kinetic cost. The potentially singular small edge radii are retained in this calculation and absorbed through Hardy.
+
+The Jacobian also includes a term absent from the two-block case. On cross generators write \(\Gamma=O_B^*O_B\), \(C_Y=O_B^*O_Y\), and \(D_Y=P_{\rm diag}O_Y\). Normality makes \(C_Y\) self-adjoint, and the full shape determinant is
+\[
+J=\frac{\det(\Gamma+C_Y-D_Y^*D_Y)}{\det\Gamma}.
+\]
+The cycle term has the displayed plus sign. Minimality and color completeness control the vertical Jacobian potential by \(C_gN\). Free trace-gradient contraction and the exact normal-parallel derivative control the full horizontal logarithmic-gradient row by \(C_gN^2\), with no cap on the base matrices. Combining this with the metric comparison and the connection estimate proves
+\[
+T[U_a\psi]\le(1+C_ga)T[\psi]+C_g(1+a^{-1})N\|\psi\|^2.
+\]
+At every fixed rank, each omitted edge origin has codimension greater than two and zero local \(H^1\) capacity. Compact Dirichlet approximation, the radial identity, and the form estimate extend the map over the full source domain and its translated boundaries.
+
+The displacement has norm \(\sqrt3a\), so the original quartic, mass, and full signed Yukawa changes are bounded by the same general displacement inequalities used in the two-block proof. Coercivity reduces their total allowance to \(O_{m,g}(N^{7/4})\). The target gap permits the complete carrier word frame at threshold \(h=a^2/4\). Its physical row is \(O(N^{3/2}\log N)\); with Young parameter \(a\sqrt{\log(100N)}\), its scalar cost is \(O(N^{7/4}\sqrt{\log N})\) and its relative coefficient tends to zero. Countable shell labels still have energy bounded by \(O(N\log N+R_X^2)\). Isometric min--max and the original singlet energy bound restore the final temperature. This gives the stated inner heat cost; the outer \(N^{47/24}\sqrt{\log N}\) cost dominates after the two-branch IMS comparison. No exponential operator-monotonicity step is used.
+
+The theorem covers the whole specified three-block tube, including its normal edge origins. It does not yet cover other block ranks, all configurations with \(\lambda_3>g\), or an actual Gibbs localization into this tube. The new small-radius connection mechanism is worth testing on more general weak-block configurations; the existing energy-only packet from the preceding continuation still does not establish their Gibbs weights. The Gaussian route now has its uniform probability input, while any useful physical recovery must address the genuine kinetic problem exhibited by the specified word map. These are distinct remaining requirements, and none of the three prescribed limit claims is proved by the present batch.
+
+
+Root read every paragraph and all 76 numbered displays across the three final sources, then read the complete sole [Gaussian-gap review](../msg/uniform-gaussian-inertia-gap-review32.md), [word-frame review](../msg/gaussian-word-frame-obstruction-review32.md), and [three-block review](../msg/three-block-charge-heat-review32.md). All complete checks passed without a mathematical correction. The three-block source added two precision statements requested by root: the shell range is \(j\ge0\), and the temperature-restoration energy bound uses \([\beta_-/2,\beta_+]\). The reviews disclose their authors' contributions during development and distinguish full verification from blind discovery. Final source hashes match the accepted hashes in the reviews. Scoped validation covers the three proof/review pairs and both canonical records; its link, delimiter, and file-integrity checks do not verify the original thermal conjecture. The full rank-energy limit, mass-removal limit, and specified low-temperature law remain unproved.
