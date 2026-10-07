@@ -4132,3 +4132,135 @@ Root freshly read every paragraph and all 88 numbered displays across the four c
 All four proof authors separately read the complete synthesis of the four results and the corresponding status overview, all four new result paragraphs, completion evidence, and next direction. Their scope checks passed. The later conditional-target paragraph and its added status sentence were checked separately by the strategy author and root. Final precision edits make the local chord range, aligning adjoint, scalar cutoff exception, positive bridge parameter, and eigenvalue index range explicit. The preceding continuation's unresolved candidate is now described in its historical tense and linked to the subsequent counterexample. Root read the complete canonical diff and these final changes. None alters a formula or enlarges a theorem's scope.
 
 Scoped document validation passed for all ten changed proof, review, and canonical files: all 88 sequential source tags, mathematical delimiter pairs, 1264 local links and 15 linked heading anchors, all four frozen proof/review hash matches, the three additional physical-dependency hashes, control characters, final newlines, and whitespace. Escaped delimiter examples in historical prose were excluded from delimiter counting. These checks supplement the mathematical and domain audits. This continuation is verified progress; every incomplete completion-audit judgment remains unchanged, the original research goal remains active, and no strict negation of the prescribed BFSS claim is obtained.
+
+## Signed dilation and thermal test boundary
+
+Owner requested on 2026-10-08 that the current batch be finished, saved, and committed, that every subagent be confirmed stopped, and that the goal then be paused. This section records continuation 40 and the remaining mathematical boundary. The original full-sequence rank limit, mass-removal limit, and exact low-temperature law remain unresolved. The work before this requested pause is progress, not completion or a strict negation of the prescribed problem.
+
+The [signed-dilation theorem](../msg/signed-dilation-gibbs-suppression40.md) improves the actual Gibbs estimate on the same general commutant core from continuation 39. Keep the original charged physical space with irreducible \(E\subset\mathrm{ad}^{\otimes s}\), \(s\le B_*N\), fixed \(m>0\), and \(\beta\) in a compact positive interval \(I\). The common-gap atlas, full normal dimension, and capped core radius are
+\[
+G=\frac F{4N},\qquad D=8(N^2-a)+c-r_0,\qquad
+\kappa=\frac D{8N}\ge1,\qquad
+R_\kappa^2=\min\{\kappa e/N,2^{-60}G\}.
+\]
+The core requires every nonzero base inertia eigenvalue to be at least \(4G\) and the normal radius to be at most \(R_\kappa\). The principal type is excluded; the origin uses the same fixed radius. The new conclusion is unweighted:
+\[
+\begin{gathered}
+e\ge1,\qquad 2^{20}e\le F\le4N,\\
+\sup_{\beta,E}\Pr_{\rho_E}(\mathcal T_{N,e,F})
+\le C_{m,I,B_*}\left[
+\frac{e^2}{F}+\frac{e^2}{N}+\frac1{N^2}
++\frac e{FN^2}+\frac e{N^2}\right].
+\end{gathered}
+\]
+Thus \(e\to\infty\) and \(e^2/\min(F,N)\to0\) suffice. The earlier \(\sqrt\kappa\)-weighted theorem has a distinct conclusion. Neither general-core theorem automatically includes the coarse core allowing arbitrarily weak internal small-block inertia.
+
+The mechanism uses probabilities \(3/4,1/4\) on the complete scalar normal maps \(Y\mapsto2Y,-2Y\). They preserve the entire physical coefficient fiber, commute with every orthogonal normal connection, are smooth at the origin, and decrease the flat vertical kinetic form by a factor four. The complete horizontal logarithmic-density row now satisfies
+\[
+|\nabla^h\log J|\le80\frac{|Y|}{\sqrt G}\sqrt{N\mathcal R},
+\qquad \mathcal R=\operatorname{Tr}\Gamma^{-1}\le D/(8G).
+\]
+This refinement subtracts the inverse-Gram terms before applying the one-color covariance row bound and includes the moving orbit-orthogonality constraint. The averaged inverse-shape metric cancels to first order; for a scalar shape eigenvalue \(x\),
+\[
+(1-x)^2\left[\frac{3}{4(1-2x)^2}
++\frac{1}{4(1+2x)^2}\right]
+=1+\frac{x^2(9-6x-12x^2)}{(1-4x^2)^2}.
+\]
+Its quadratic remainder, the refined density row, and the full normal Hardy inequality retain a decrease \(3N^2\kappa/(8e)\), with positive kinetic allowance \(3104(\kappa e/F)T\), after absorbing the explicit scalar cost \(64320N^2\kappa/F\).
+
+The simultaneous multiplication cancellation is essential. Relative to the source \(X=B+Y\), the two displacements are \(hY\), with \(h=1,-3\). Their moments are \(\mathbb Eh=0\), \(\mathbb Eh^2=3\), \(\mathbb Eh^3=-6\), and \(\mathbb Eh^4=21\). The original ordered quartic expansion gives
+\[
+\mathbb E[V(X+hY)-V(X)]\le30N|Y|^2R_X^2+33N|Y|^4.
+\]
+The mass difference is exactly \(3Nm^2|Y|^2/2\), and the complete signed Yukawa difference is zero as an operator. With \(f=\kappa^{-1/2}\chi\) and \(b=\sqrt{1-f^2}\), the coherent three-branch channel is
+\[
+\sigma=b\rho_Eb+\tfrac34U_+f\rho_EfU_+^*
++\tfrac14U_-f\rho_EfU_-^*.
+\]
+Each sign joins all disjoint type charts coherently; overlapping images of the two signs are allowed. The entropy loss is at most \(\log3\). Weighting before maximizing coefficients makes the kinetic cost \(O(N^2e/F)\) and multiplication cost \(O_m(eN)\), using actual \(\langle T\rangle=O(N^2)\) and \(\langle R_X^2\rangle=O(N)\). The negative weight becomes one. Original form-domain closure, weak cutoffs, normal-origin Hardy capacity, and ordinary outer-image zero extension justify Gibbs minimality. No first-order absolute Yukawa cost is paid in this signed average.
+
+A finite positive probability mixture of nonzero real dilation scales cannot remove the next metric coefficient while retaining strict flat kinetic contraction: \(\mathbb Ez=1\) and \(\alpha=\mathbb Ez^{-2}<1\) imply \(\mathbb Ez^2\ge1/\alpha>1\). The quadratic metric coefficient is \(3(\mathbb Ez^2-1)>0\). This limits that scalar-dilation family only. The new theorem still supplies neither coverage nor actual probability control of the factor-two residual event outside the known cores.
+
+The [thermal-test obstruction](../msg/thermal-test-low-inertia-obstruction40.md) strengthens the earlier first-moment inference obstruction. For each fixed positive integer \(j\), mass \(m>0\), and \(f_N\to\infty\), \(f_N=N^{o(1)}\), there are original singlet pure states \(\Psi_N=\varphi_N\Omega_F\), with real positive even Schwartz \(\varphi_N\), satisfying
+\[
+\langle T+V+M_m+|F|\rangle\le C_{j,m}N^2,
+\qquad \Pr\{\lambda_j>f_N/N\}\le C_{j,m}/\sqrt{f_N}.
+\]
+Here \(F\) denotes the Yukawa multiplier, not the preceding tube scale. Start with the positive Haar-projected Gaussian seed and put \(r=\max\{2,\lceil\sqrt{j+1}\rceil\}\). Its kinetic, quartic, and mass means have positive upper and lower multiples of \(N^2\): the pairwise covariance is \(N^{-1}I\) on an intersection of codimension at most \(2(2rN-r^2-1)\), the bracket partial traces are \(2NI\), and ordinary uncertainty controls the kinetic lower bound. A unique dilation solves \(T_0=2a^6V_0+a^4M_0\), with
+\[
+(64+4m^2)^{-1/4}\le a\le
+\max\{1,[(1+2r)/12]^{1/6}\}.
+\]
+It preserves the moment orders and low-inertia concentration. For \(j=5\), the explicit probability constant remains 72.
+
+These states satisfy all 81 linear flavor virials, scalar position-multiplier stationarity, and the nonnegative double-commutator form for every physical Hermitian multiplier of either definite inversion parity in the stated weak first-derivative polynomial-growth class. In fact,
+\[
+\mathfrak C_H(Y;\Psi_N)
+=\frac1N\int\varphi_N^2\sum_\mu
+\|\partial_\mu Y\,\Omega_F\|^2\,dX\ge0.
+\]
+The full matrix kinetic cross terms cancel by \(\partial(Y^2)=\{Y,\partial Y\}\); the Yukawa double commutator is odd in \(X\). Bosonic \(O(9)\) invariance suffices for the flavor identities; no Spin(9) invariance of the chosen fermion vacuum is asserted. The class includes crossed Yukawa currents times admissible even inertia cutoffs. It does not include arbitrary mixed-parity multipliers, full stationarity, unrestricted passivity, KMS, or Gibbs minimality. The result therefore does not contradict actual Gibbs suppression or the original BFSS claim.
+
+A bounded complementary check makes this parity boundary concrete. Let \(n\) be the fermion number in the fixed polarization, so \(n\Omega_F=0\), and decompose \(F=F_0+F_++F_-\), with \([n,F_\pm]=\pm2F_\pm\), \(F_-=F_+^*\). The original color antisymmetry eliminates a vacuum scalar term, so \(F\Omega_F\) is purely two-particle. For the preceding \(\Phi=\varphi\Omega_F\), put
+\[
+S=\int\varphi^2\|F(X)\Omega_F\|^2\,dX,
+\qquad K=\frac1N\sum_\mu\|\partial_\mu F\,\Omega_F\|^2.
+\]
+Since \(n\Phi=0\) and \(nF\Phi=2F\Phi\), expanding the original form gives
+\[
+\mathfrak C_H(n+\varepsilon F;\Phi)=-4\varepsilon S+\varepsilon^2K.
+\]
+For \(N\ge2\), \(S,K>0\). Otherwise every \(\Gamma^I\otimes\operatorname{ad}_{t_a}\) would preserve the chosen fermion number, forcing the real spin complex structure to commute with all \(\Gamma^I\). The 256 products of the first eight Clifford generators span \(M_{16}(\mathbb R)\), whose scalar commutant contains no complex structure. Positivity of \(\varphi\) then proves \(S>0\). Thus sufficiently small positive \(\varepsilon\) detects these particular trial states. All products are polynomial multipliers on a Schwartz vector in the original physical form domain.
+
+For actual Gibbs states, write \(F_{\rm pair}=F_++F_-\) and \(R=[F,[F,n]]\). Stationarity and positivity of the polarized double-commutator form instead give
+\[
+|\langle R\rangle_\rho|^2
+\le-4\langle F_{\rm pair}\rangle_\rho\,
+\langle[F,[H,F]]\rangle_\rho.
+\]
+This particular cross expectation is zero by the complete system's Spin(9) symmetry: the average of \(n-4(N^2-1)I\) is zero, while \(F\) is invariant, hence the average of \(R\) is zero. It gives no low-inertia coercivity. An attempted numerical upper bound on the last factor also omitted the generally nonzero cubic terms \(\sum_I\langle[Y_{II},[F,Y_{II}]]\rangle\), where \(Y_{II}=\sum_a x_I^a\partial_{I,a}F\). The kinetic contribution alone cannot close it. The current author, existing peer, and root checked the mixed-parity calculation; the final symmetry conclusion was checked by the author and root.
+
+The [heavy-star row theorem](../msg/heavy-star-resolvent-row40.md) strengthens the previous auxiliary counterexample using exactly nine coordinates at \(N=9\). Let \(a=\operatorname{diag}(8,-1,\ldots,-1)/\sqrt{72}\), take \(X_l=E_{0l}+E_{l0}\) for \(1\le l\le8\), and \(X_9=Ma\). With \(t=9M^2/8\), the inertia sectors have eigenvalues \(18,2,7+t,11+t\), dimensions \(1,63,8,8\), and original Parseval rows \(81,9,(9/8)(11+t),(9/8)(7+t)\). Therefore
+\[
+\frac{C_a}{N}=\frac{27}{5}-\frac{14}{25+t}-\frac{22}{29+t}
+\nearrow\frac{27}{5}.
+\]
+Every uniform bound \(C_a\le cN\) must have \(c\ge27/5\). At \(M=8\), \(C_a/N=5+1854/48985>5\); positive inertia and the simple radial eigenvalue give an open violation with all nine coordinates nonzero. No extra flavor or growing-rank star is used. A hypothetical upper constant \(c<6\) would give a positive spectral-power coefficient only for \(q<18/c-1\) in \(S_q=\operatorname{Tr}(\mathcal I+\varepsilon)^{-q}\). The earlier gradient power is \(p_{\rm old}=q+1\), so the remaining intended interval could only be \(3<p_{\rm old}<10/3\). Such an upper theorem and every dependent Hardy conclusion remain unproved.
+
+Two other bounded checks explain current method limitations. First, the completely monotone filter certificate for the Gaussian-count bridge retains a logarithmic cost. Let \(f(0)=1\), \(h=-f'/f\), \(s=h(0)<\infty\), and \(M=\sup_{x>0}xh(x)<\infty\). The filter may depend on rank and chosen scales, but not on the configuration. With \(Z=\operatorname{Tr}f(\mathcal I)\) on the full matrix space, the unitary-mixture row proof gives
+\[
+|\nabla Z^{1/4}|^2\le sM.
+\]
+Indeed \(w=-f'\) is completely monotone with mixture mass \(s\), \(W=\sum_a w(\lambda_a)\le sZ\), \(\sum_a\lambda_aw(\lambda_a)\le MZ\), and \(\|Q_w\|\le4\sqrt{sW}\). These inequalities give the displayed derivative certificate, including the scalar mode.
+
+Fix \(\kappa\in(0,1)\) and \(C>0\), independently of \(N\). If positive \(u,v\) satisfy \(f(u)\ge\kappa\), \(f(v)\le C/N^2\), and \(N^2>C/\kappa\), then \(v>u\). The decreasing logarithmic slope implies, with \(L_f=-\log f(v)\),
+\[
+\frac vu\ge\frac{L_f}{-\log\kappa},\qquad
+L_f\le\int_0^v\min(s,M/x)\,dx\le2\sqrt{sMv},\qquad
+\frac{v^2sM}{u}\ge\frac{L_f^3}{4(-\log\kappa)}.
+\]
+Use \(v=c_*\gamma\), original Gaussian variance \(\gamma/N\), physical threshold \(u=e/N\), and the established uniform Gaussian gap. The mean of \(Z^{1/4}\) is at most \(B=(1+C)^{1/4}+1\) eventually. For \(16B^4/\kappa\le j\le N^2-1\), concentration and the free bridge at \(\tau=2v/c_*\), split at \(\Lambda=c_*^2\sqrt\kappa N\sqrt j/(64v^2sM)\), give
+\[
+\Pr_\rho\{\lambda_j\le e/N\}
+\le2\exp\!\left[-\frac{c_*\sqrt\kappa N\sqrt j}{16vsM}\right]
++\frac{128C_TNv^2sM}{c_*^2\sqrt\kappa\sqrt j},
+\qquad \operatorname{Tr}\rho T\le C_TN^2.
+\]
+Since \(Nv^2sM=e(v^2sM/u)\) and \(L_f\ge2\log N-\log C\), this particular certified kinetic allowance cannot improve past order \(e(\log N)^3/\sqrt j\). This is a lower bound on a sufficient error allowance, not on the true probability or the actual gradient. Heat filters with \(M=\infty\), a sharper gradient theorem, an improved mean mechanism, and extra Gibbs information remain outside it. The stronger heat-gradient estimate was not proved. The filter author, existing peer, and root checked the argument and constants.
+
+Second, one concentrated low direction does give a gap-free reducing approximation, but not the needed strong remainder. If \(u\) is traceless Hermitian, \(\|u\|_{\rm HS}=1\), \(\beta=\|u\|_{\rm op}\ge K^{-1/2}\), and \(\mathcal E_X(u)=\sum_I\|[X_I,u]\|^2\le\varepsilon\), then some proper spectral projection \(P\) has
+\[
+1\le\operatorname{rank}P\le4/\beta^2\le4K,
+\qquad
+\|X-[PXP+(1-P)X(1-P)]\|^2
+=\mathcal E_X(P)\le16\varepsilon/\beta^4\le16K^2\varepsilon.
+\]
+Choose the sign so the largest eigenvalue is \(\beta\). The at most \(4/\beta^2\) distinct levels in \((\beta/2,\beta]\) partition an interval of length \(\beta/2\) into gaps \(\Delta_l\), with \(\sum_l\Delta_l^2\ge\beta^4/16\). For each eigenpair its squared difference dominates the sum of squared crossed gaps, so \(\mathcal E_X(u)\ge\sum_l\Delta_l^2\mathcal E_X(P_l)\). This proves the cut estimate. If \(N\ge2K^2\), the centered square \(u^2-I_N/N\) has norm squared at least \(\beta^4/2\) and energy at most \(4\beta^2\varepsilon\); after normalization its inertia is at most \(8K\varepsilon\). The geometry author, same peer, and root checked these statements. The selected spectral cut is not asserted to be an orbit-normal nearest point; no strong complementary gap, fixed factor-two/eight spectral propagation, or actual Gibbs probability is established. Deterministic examples outside the strong cores were also tested, but their separated diffuse cluster is already covered by existing Hardy estimates; they provide no new physical obstruction.
+
+The remaining sufficient target from continuation 39 is unchanged: control the actual event \(\{\lambda_j\le e/N,\lambda_{8j}>2e/N\}\) outside the two known cores with errors summable on its specified threshold/index ladder. The signed theorem improves the general-core cost but supplies no missing residual bound. The coarse core retains its earlier cubic scale until an independent improvement there is proved. The thermal-test obstruction rules out deducing global fixed-index suppression from the listed tests alone. It does not itself rule out using those tests to control the smaller residual event after removing known cores, because its trial states have not been shown to concentrate in that residual. The mixed-parity detector illustrates a distinction but supplies no quantitative replacement. Unrestricted charged-to-singlet comparison, the complete rank defect, pressure uniqueness, and the requested energy limits all remain open.
+
+Root freshly read every paragraph and all 56 numbered displays across the three complete proofs, every surrounding domain and scope argument, and the entire sole [signed-dilation review](../msg/signed-dilation-gibbs-suppression-review40.md), [thermal-test review](../msg/thermal-test-low-inertia-obstruction-review40.md), and [heavy-star review](../msg/heavy-star-resolvent-row-review40.md). The final source-provenance changes and accepted hashes were checked separately. Every mathematical and domain audit passed. The records distinguish shared development followed by separate complete verification from blind independent discovery.
+
+All three proof authors read the entire new journal section and the status overview, all three new result paragraphs, completion table, and first next-direction paragraph. The bounded-probe authors also read the complete section and the relevant status scope. Root and the signed and thermal authors identified an overstatement in the synthesis: the trial-state obstruction does not itself refute the residual estimate outside known cores. All three affected passages were narrowed to global fixed-index inference, with that distinction explicit; root and the signed author read back the corrections. The filter author requested fixed rank-independent filter thresholds and the full eigenvalue-index range; these were added and read back by root and that author. The cut statement was clarified to concern the selected spectral projection, and its centered square was made explicit. No proof formula changed.
+
+Scoped document validation passed for the eight changed files: all 56 sequential source tags, mathematical delimiter pairs, local links and linked heading anchors, three frozen proof/review pairs and three physical-dependency hashes, control characters, final newlines, and whitespace. Historical backticked delimiter examples were excluded from mathematical counting. These checks supplement the full mathematical audits. The completion table retains every unresolved judgment. This batch is the stopping point explicitly requested by Owner; the subsequent operational step is to commit it, confirm that all subagents are stopped, and pause the original goal without marking it complete.
