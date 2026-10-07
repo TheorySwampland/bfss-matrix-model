@@ -2,9 +2,13 @@
 
 截至 2026-10-07，**完整命题尚未解决**。目前没有针对题面全部假设的严格否定，也没有证明所要求的三个极限。以下结果保持 [题面](../input/problem.md) 的 Hamiltonian、完整 singlet 热迹、正标量质量、无能量减除和极限次序。
 
-Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交记录保留在 [上一轮交接](../work/continuation18-handoff.md)。按随后要求完整重读 ENTRY 并独立比较三层目标后，当前仍以固定正质量的完整秩序列为主线。条件 Green 核的随机酉提升未保留原 singlet 分母，动能预条件化也未消去既有加权动能项；这两项有限检验已结束，没有新增热矩界。后续需直接控制[完整秩比较](../work/complete-defect-rank-comparison.md)中的实际相互作用、带电热迹与熵的合并贡献；进一步局部协方差改进本身不足以闭合它。压力收敛之外，每个规定温度的能量收敛要求仍保留。调整依据见[研究日志](../work/journal.md#full-objective-reassessment)。
+Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交记录保留在 [上一轮交接](../work/continuation18-handoff.md)。按随后要求完整重读 ENTRY 并独立比较三层目标后，当前仍以固定正质量的完整秩序列为主线。本轮已在固定规范惯量间隙的 Dirichlet 区域建立保留原完整 singlet 分母的伴随热迹上界；小惯量及大算符范数区域的完整热贡献尚未控制。下一步需处理这些区域的物理局部化与完整动能，并保留[完整秩比较](../work/complete-defect-rank-comparison.md)中相互作用、带电热迹与熵的合并贡献。压力收敛之外，每个规定温度的能量收敛要求仍保留。方向调整及新结果的范围见[研究日志](../work/journal.md#local-charge-comparison)。
 
 ## 已得结果
+
+[酉矩阵乘积框架](../msg/unitary-word-adjoint-heat23.md)给出实际同秩伴随重数热迹的局部上界。令 \(\Omega\) 满足 \(\max_I\|X_I\|_{\rm op}<R\)，且 \(\sum_I\operatorname{ad}_{X_I}^2>g\) 在无迹矩阵上成立。固定 \(m,R,g>0\) 时，原 Hamiltonian 的 Dirichlet 热迹满足 \(\log[Z_{\rm adj}^{\Omega}(\beta)/Z_s^{\rm full}(\beta)]\le C_{m,I,R,g}N\log N=o(N^2)\)，在正逆温度紧区间上一致成立。证明由九个实际矩阵构造惰性随机酉通道，利用其 Choi 矩阵归一化得到精确物理等距映射；全部乘法势与费米态保持，框架及归一化的导数均被控制。若 \(R^2=K_0N\)，仍有 \(O(N^{3/2}\log N)\) 的对数代价。见[完整复核](../msg/unitary-word-adjoint-heat-review23.md)。该结果未证明原 Gibbs 态主要落在 \(\Omega\)，没有去掉 Dirichlet 限制，也未控制更高外部表示或质量去除。
+
+[两块电荷 Hardy 界](../msg/two-block-charge-hardy23.md)控制真实两块法向管内的垂直 Gauss 电荷差。保持完整费米空间、实际 Jacobian 与完整惯量的 Schur 混合项后，法向动能的系数为 \(128pq/(16pq-2)^2=O((pq)^{-1})\)，另有明确的惯量间隙余项。固定强间隙、跨块间隙及管形状控制时，对动能为 \(O(N^2)\) 的归一化局部输入，该垂直代价为 \(O(N)\)。见[完整复核](../msg/two-block-charge-hardy-review23.md)。这里的强间隙包括子块内部方向；结果没有提供全局覆盖、实际 Gibbs 局部化或吸收电荷映射的水平动能界，不能单独推出完整热迹比较。
 
 [条件颜色 Green 核](../msg/conditional-color-green22.md)进一步控制原 BFSS 的实际单矩阵条件协方差：保留任意固定的八条矩阵路径与规范 holonomy，时间热核和双交换子半群给出完全正的 Green 核，其迹与单位矩阵响应恰等于标量周期核。对秩一方向 \(v=P-I/N\)，条件 Cameron–Martin 移位诱导的完整费米源满足尖锐界 \(\int_0^\beta\|F_9(C(\tau,0)v)\|d\tau\le8(N-1)/(Nm^2)\)，同时保留原有 \(O(N^{-1})\) Gaussian 方差。见 [完整核查](../msg/conditional-color-green-review22.md)。因此该条件源传输不产生额外秩损失；但它依赖全部冻结路径，尚未表示为保持原配分函数分母的有界时间局部扰动，故没有推出真实 singlet Gibbs 尾界或所求极限。
 
