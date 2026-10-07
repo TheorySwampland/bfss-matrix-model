@@ -6,6 +6,8 @@ Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交�
 
 ## 已得结果
 
+[一般非中央 curl 检验](../msg/zero-defect-curl-probe20.md)证明中间费米比较 \(\tfrac12\operatorname{Tr}|\mathscr D|\le\operatorname{Tr}\sqrt{K_0+DD^*}\)，允许正的第一差分与全部横向差分任意不对易。证明先对 \(\Gamma^1\) 作 pinching，再分别平均两个手征块，保留相同的交换子符号。两个明确的 \(2\times2\) 例子分别排除了更强的标量惯性行列式路线及直接丢去横向 curl 的迹范数路线；见 [解析复核](../msg/zero-defect-curl-review20.md)。它们没有否定原始零点能比较。有限数值搜索也未解决其符号，故停止扩大搜索；一般 boson 比较和真实移动 Hamiltonian 的热界仍未闭合。
+
 [单本征值压缩检验](../msg/single-eigenvalue-probe20.md)给出保持完整 singlet 与熵的同秩局部酉传输。固定移动一个孤立的最大本征值时，Vandermonde 比值的调和性使标量 Jacobian 动能项精确抵消；剩余角向动能为正，不能因规范不变性而删去。原物理空间中的紧支撑相位态保持所有乘法项期望不变，却让这一动能代价无界增长，因此四次势下降不能作统一形式吸收。完整单色快模热参考在 boson 次数二已包含带电 adjoint 子块迹，也不能直接换成 singlet 子块配分函数。见 [完整复核](../msg/single-eigenvalue-probe20-review.md)。该有界检验没有改进真实 Gibbs 算符范数尾界；它区分了尚需的热角向应力估计与已经排除的逐态吸收做法。
 
 [秩二扭曲热迹正性](../work/twisted-character-positivity.md)证明：对每个固定 \(\beta>0\)，存在有限阈值 \(M_\beta\)，使实际标量调节 Hamiltonian 的完整普通环境热迹 \(\operatorname{Tr}(U(g)e^{-\beta H_{2,m}})\) 在 \(m\ge M_\beta\) 时对所有 \(g\in SU(2)\) 严格为正。因此带电 multiplicity 热迹满足 \(Z_j/(2j+1)\le Z_{\rm singlet}\)。在自由费米特征标的零点，除去精确 oscillator 热迹后的首项为 \(771008958720\,\beta^8m^{-16}\)，余项为 \(O_\beta(m^{-18})\)。证明使用 Clifford 次数消失与对扭角一致的 Gaussian 积分 Dyson 界，不要求逐路径费米权重正性。另一个独立整数证书证明完整首阶有效费米特征标 \(\operatorname{Tr}(U(g)e^{aC})\) 对全部 \(a>0\) 为正，其中 \(C=720-6\mathbf J^2-8\mathbf K^2\)。见 [完整复核及计算记录](../work/twisted-character-positivity-review.md)。该结果排除了秩二大质量的负特征标机制；阈值未对秩或温度一致，也没有得到题面小质量区间的比较。此特例分支到此收束，主要投入回到物理秩映射的实际相互作用与 Gibbs 权重代价。
