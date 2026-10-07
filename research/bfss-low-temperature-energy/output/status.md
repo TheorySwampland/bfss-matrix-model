@@ -6,6 +6,8 @@ Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交�
 
 ## 已得结果
 
+[算符曲率热检验](../msg/operator-curvature-gibbs-probe21.md)证明一条保留不对易内部演化的有限比较：固定标量振子曲率与有界线性内部源下，真实未投影 Gibbs 方向矩母函数至多为 \(\exp\{s^2c_\beta|v|^2/2+|s|\|J(v)\|/(Mm^2)\}\)，且分母保持原配分函数。Cameron–Martin 移位与 Dyson–Schatten 界不要求逐路径内部迹正性。与此同时，三维振子加正矩阵势 \(\kappa(|x|^2I-xx^{\mathsf T})\) 虽保持每个实方向的算符曲率下界，却在 \(\beta m>\log4\)、充分大有限 \(\kappa\) 时使真实热协方差超过该无源 Gaussian 界。见 [完整核查](../msg/operator-curvature-gibbs-review21.md)。反例来自跟随旋转核的动能，不适用于实际 BFSS 的可交换二次系数；正定 Hessian 全块条件与方向正性也已区分。未获得实际 singlet 热尾界。
+
 [超荷平方耦合检验](../msg/supercharge-curvature-probe21.md)排除了一个无条件热曲率原则。保持完整物理空间的稳定族 \(T+M+gF+g^2V\)，其真实秩二完整 singlet 对数热迹满足 \(m^2f_2''(0)/\beta\sim-171/(\beta m)^2\) 当 \(\beta m\downarrow0\)，而在 \(\beta m\to\infty\) 时趋于 \(306/5\)。两端均保留所有 boson 占据和完整费米 singlet 模块；见 [逐式核查](../msg/supercharge-curvature-review21.md)。小固定 \(\beta m\) 下，整个正耦合轴上的凹性也与实际 Gaussian 压力下界矛盾，但没有证明其失效点在 \(g\le1\)。所以该检验不排除小质量物理区间或大秩专属的进一步比较，也没有提供秩极限。
 
 [实际 Gibbs 四次势损失检验](../msg/quartic-loss-gibbs19.md)证明：固定正质量下，原完整 singlet 压力对损失比例 \(u\) 有与秩无关的 Lipschitz 界；但固定 \(u>0\) 后按规定先取秩再去质量，压力增量确为 \(u^2/m^2\) 量级。下界来自已有完整物理多块试探态，保留真实 Jacobian、轨道动能和费米 dressing；精确轴向四次势期望使人工负能井达到秩平方尺度。见 [完整独立复核](../msg/quartic-loss-gibbs-review19.md)。损失的基态临界尺度为 \(u\sim m\)：\(u=o(m)\) 时基态密度仍对所有秩一致趋零，\(u/m\to c>0\) 时平面基态上包络至多为 \(-8c^2/3\)。后者不是该尺度下的热压力差结论。完整残余 Gauss 比较仍保留所有带电子块，只能直接得到时间缩放的比较；未将它们替换为 singlet 子块。该结果允许修复固定质量的微小损失，却排除以固定损失比例穿过质量去除，未否定原题。
