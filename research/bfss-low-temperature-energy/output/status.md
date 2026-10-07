@@ -6,6 +6,8 @@ Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交�
 
 ## 已得结果
 
+[单本征值压缩检验](../msg/single-eigenvalue-probe20.md)给出保持完整 singlet 与熵的同秩局部酉传输。固定移动一个孤立的最大本征值时，Vandermonde 比值的调和性使标量 Jacobian 动能项精确抵消；剩余角向动能为正，不能因规范不变性而删去。原物理空间中的紧支撑相位态保持所有乘法项期望不变，却让这一动能代价无界增长，因此四次势下降不能作统一形式吸收。完整单色快模热参考在 boson 次数二已包含带电 adjoint 子块迹，也不能直接换成 singlet 子块配分函数。见 [完整复核](../msg/single-eigenvalue-probe20-review.md)。该有界检验没有改进真实 Gibbs 算符范数尾界；它区分了尚需的热角向应力估计与已经排除的逐态吸收做法。
+
 [秩二扭曲热迹正性](../work/twisted-character-positivity.md)证明：对每个固定 \(\beta>0\)，存在有限阈值 \(M_\beta\)，使实际标量调节 Hamiltonian 的完整普通环境热迹 \(\operatorname{Tr}(U(g)e^{-\beta H_{2,m}})\) 在 \(m\ge M_\beta\) 时对所有 \(g\in SU(2)\) 严格为正。因此带电 multiplicity 热迹满足 \(Z_j/(2j+1)\le Z_{\rm singlet}\)。在自由费米特征标的零点，除去精确 oscillator 热迹后的首项为 \(771008958720\,\beta^8m^{-16}\)，余项为 \(O_\beta(m^{-18})\)。证明使用 Clifford 次数消失与对扭角一致的 Gaussian 积分 Dyson 界，不要求逐路径费米权重正性。另一个独立整数证书证明完整首阶有效费米特征标 \(\operatorname{Tr}(U(g)e^{aC})\) 对全部 \(a>0\) 为正，其中 \(C=720-6\mathbf J^2-8\mathbf K^2\)。见 [完整复核及计算记录](../work/twisted-character-positivity-review.md)。该结果排除了秩二大质量的负特征标机制；阈值未对秩或温度一致，也没有得到题面小质量区间的比较。此特例分支到此收束，主要投入回到物理秩映射的实际相互作用与 Gibbs 权重代价。
 
 [非局部 singlet 投影](../work/nonlocal-singlet-projection.md)构造了具体的物理秩映射：将 \(k^2\) 个秩 \(n\) singlet 源嵌入完整秩 \(M=kn\) 颜色空间，作目标 singlet 投影，再取其极分解。映射在初始支撑上等距，精确传输动能与规定标量质量项之和，仅增加 \(9m(k^2-1)/2\) 的辅助真空能；除以 \(M^2\) 后为一致的 \(O(m/n^2)\)。它也能恢复完整目标 Yukawa 三次方向，因此先前保持精确源边缘分布的衰减结论不排除这个映射。实际两态压缩的收益却只有 \(O(M)\)，熵至多 \(\log2\)，尚无压力密度收益。对有限占据窗口内的真实源 Gibbs 压缩态，完整自由熵恒等式保留投影相对熵与极分解后相互作用差的合计代价；这一代价未控制，源核的存活概率本身也不足以控制它。见 [完整复核](../work/nonlocal-singlet-projection-review.md)。后续检验转向 \(M^2\) 级占据数的像空间及相互作用，不再扩大固定低次数的测试。
