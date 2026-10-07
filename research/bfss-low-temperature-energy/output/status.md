@@ -6,6 +6,8 @@ Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交�
 
 ## 已得结果
 
+[Pauli 极分解选择](../work/pauli-polar-selection.md)首次定量控制已有物理倍秩映射的源选择代价。辅助 boson 取真空时，两个离散目标规范约束强迫三个 Pauli 源副本的 Yukawa 压缩为零。对初始支撑上的任意有限能量态，真实乘积 Gibbs 参考有精确恒等式 \(D(\sigma\Vert\rho_H^{\otimes4})=D(\sigma\Vert\tau_\Pi)+3(\log Z_H-\log Z_B)+\log4\)，在已知小质量低温区间给出严格广延下界；加入全部辅助费米态仍成立。必要离散投影的实际存活概率至少为 \(1/4\)，但其条件 Gibbs 态上的交换子平方为 \(\Omega(n^4)\)，故常数存活概率并不代表小热扰动。见 [完整复核](../work/pauli-polar-selection-review.md)。目标端相互作用仍可能补偿这一代价；完整代价只在抹去相邻 boson 占据相干性的精确壳层上已证为正。这个障碍还依赖辅助 boson 真空：四个两量子辅助态的等叠加能使离散子群 Gram 恰为 \(I/4\)，只增加 \(2m\) 二次能量。因此下一步检验该廉价辅助改变后的完整规范投影，而不把真空版本的选择代价误作一般秩恢复不可能定理。
+
 [一般非中央 curl 检验](../msg/zero-defect-curl-probe20.md)证明中间费米比较 \(\tfrac12\operatorname{Tr}|\mathscr D|\le\operatorname{Tr}\sqrt{K_0+DD^*}\)，允许正的第一差分与全部横向差分任意不对易。证明先对 \(\Gamma^1\) 作 pinching，再分别平均两个手征块，保留相同的交换子符号。两个明确的 \(2\times2\) 例子分别排除了更强的标量惯性行列式路线及直接丢去横向 curl 的迹范数路线；见 [解析复核](../msg/zero-defect-curl-review20.md)。它们没有否定原始零点能比较。有限数值搜索也未解决其符号，故停止扩大搜索；一般 boson 比较和真实移动 Hamiltonian 的热界仍未闭合。
 
 [单本征值压缩检验](../msg/single-eigenvalue-probe20.md)给出保持完整 singlet 与熵的同秩局部酉传输。固定移动一个孤立的最大本征值时，Vandermonde 比值的调和性使标量 Jacobian 动能项精确抵消；剩余角向动能为正，不能因规范不变性而删去。原物理空间中的紧支撑相位态保持所有乘法项期望不变，却让这一动能代价无界增长，因此四次势下降不能作统一形式吸收。完整单色快模热参考在 boson 次数二已包含带电 adjoint 子块迹，也不能直接换成 singlet 子块配分函数。见 [完整复核](../msg/single-eigenvalue-probe20-review.md)。该有界检验没有改进真实 Gibbs 算符范数尾界；它区分了尚需的热角向应力估计与已经排除的逐态吸收做法。
