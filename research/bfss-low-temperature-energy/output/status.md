@@ -6,6 +6,8 @@ Owner 于 2026-10-07 恢复原目标；此前按要求完成的暂停及提交�
 
 ## 已得结果
 
+[条件颜色 Green 核](../msg/conditional-color-green22.md)进一步控制原 BFSS 的实际单矩阵条件协方差：保留任意固定的八条矩阵路径与规范 holonomy，时间热核和双交换子半群给出完全正的 Green 核，其迹与单位矩阵响应恰等于标量周期核。对秩一方向 \(v=P-I/N\)，条件 Cameron–Martin 移位诱导的完整费米源满足尖锐界 \(\int_0^\beta\|F_9(C(\tau,0)v)\|d\tau\le8(N-1)/(Nm^2)\)，同时保留原有 \(O(N^{-1})\) Gaussian 方差。见 [完整核查](../msg/conditional-color-green-review22.md)。因此该条件源传输不产生额外秩损失；但它依赖全部冻结路径，尚未表示为保持原配分函数分母的有界时间局部扰动，故没有推出真实 singlet Gibbs 尾界或所求极限。
+
 [颜色反射检验](../msg/color-reflection-positivity22.md)完整保留两个颜色半空间、相对中心与全部费米子，构造了保持实际 Hamiltonian 的反线性反射。但其四次势在一个四坐标子空间中恰为 \(2(xw-yz)^2\)，对应的偶扇区跨反射系数矩阵具有负本征值。自然有限乘积截断的普通迹还给出明确见证 \(-\beta/4+O(\beta^2)<0\)；完整 singlet 投影也不在这三个因子上分解。见 [完整核查](../msg/color-reflection-positivity-review22.md)。这关闭了所检验的具体反射路线；截断并非规范不变，故没有推断连续 singlet 热态的反射正性失效、广延缺陷或秩极限不存在。
 
 [算符曲率热检验](../msg/operator-curvature-gibbs-probe21.md)证明一条保留不对易内部演化的有限比较：固定标量振子曲率与有界线性内部源下，真实未投影 Gibbs 方向矩母函数至多为 \(\exp\{s^2c_\beta|v|^2/2+|s|\|J(v)\|/(Mm^2)\}\)，且分母保持原配分函数。Cameron–Martin 移位与 Dyson–Schatten 界不要求逐路径内部迹正性。与此同时，三维振子加正矩阵势 \(\kappa(|x|^2I-xx^{\mathsf T})\) 虽保持每个实方向的算符曲率下界，却在 \(\beta m>\log4\)、充分大有限 \(\kappa\) 时使真实热协方差超过该无源 Gaussian 界。见 [完整核查](../msg/operator-curvature-gibbs-review21.md)。反例来自跟随旋转核的动能，不适用于实际 BFSS 的可交换二次系数；正定 Hessian 全块条件与方向正性也已区分。未获得实际 singlet 热尾界。
