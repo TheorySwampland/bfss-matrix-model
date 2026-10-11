@@ -1,7 +1,7 @@
-"""Exact Gaussian moments for the SU(2) degree-eight Krylov seed.
+"""Exact Gaussian moments for an SU(2) two-row determinant Krylov seed.
 
 Run with ``uv run python <this-file>``.  No numerical quadrature is used.
-The first two rows of Z (3 x 3) carry |det(Z_2 Z_2^t)^2|^2; the third
+The first two rows of Z (3 x 3) carry |det(Z_2 Z_2^t)^n|^2; the third
 row is an ordinary complex Gaussian with E[z conjugate(z)] = 1.
 The last three real rows are integrated by real Wishart identities.
 """
@@ -109,7 +109,17 @@ def expectation(polynomial):
     return sum(value * monomial_moment(exponent) for exponent, value in polynomial.items())
 
 
-def compute():
+def compute(determinant_power=2):
+    global SEED, SEED_COEFFICIENT, SEED_NORM
+    if not isinstance(determinant_power, int) or determinant_power < 0:
+        raise ValueError("The determinant power must be a nonnegative integer.")
+    SEED = power(GRAM_DETERMINANT, determinant_power)
+    SEED_COEFFICIENT = {exponent[:9]: value for exponent, value in SEED.items()}
+    SEED_NORM = sum(
+        value * value * factorial_product(exponent)
+        for exponent, value in SEED_COEFFICIENT.items()
+    )
+    monomial_moment.cache_clear()
     t = add(*(dot(row, barrow) for row, barrow in zip(Z, ZBAR)))
     a = add(*(
         multiply(dot(Z[i], ZBAR[j]), dot(Z[j], ZBAR[i]))
@@ -159,11 +169,13 @@ def compute():
     }
     values = {name: str(expectation(polynomial)) for name, polynomial in quantities.items()}
     assert values["one"] == "1"
-    assert values["V"] == "134"
-    assert values["B2"] == "136"
-    assert values["V_B2"] == "19888"
+    if determinant_power == 2:
+        assert values["V"] == "134"
+        assert values["B2"] == "136"
+        assert values["V_B2"] == "19888"
     return {
-        "normalization": "E[z conjugate(z)]=1; E[y^2]=1/2; P=det(Z_2 Z_2^t)^2",
+        "normalization": "E[z conjugate(z)]=1; E[y^2]=1/2; P=det(Z_2 Z_2^t)^n",
+        "determinant_power": determinant_power,
         "seed_monomial_count": len(SEED_COEFFICIENT),
         "seed_norm": str(SEED_NORM),
         "B4_formula": "184 t^2 - 24 a + 16 t u + 48 c",
@@ -173,4 +185,7 @@ def compute():
 
 
 if __name__ == "__main__":
-    print(json.dumps(compute(), indent=2))
+    import sys
+
+    determinant_power = int(sys.argv[1]) if len(sys.argv) > 1 else 2
+    print(json.dumps(compute(determinant_power), indent=2))

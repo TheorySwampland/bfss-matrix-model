@@ -1,0 +1,76 @@
+{
+  "sector": [
+    9,
+    9,
+    3,
+    0
+  ],
+  "determinant_power": 3,
+  "polynomial_degree": 12,
+  "basis": [
+    "f",
+    "B f",
+    "B^2 f"
+  ],
+  "width": "3",
+  "coefficient": [
+    "37",
+    "-16",
+    "1"
+  ],
+  "norm": "86923/3",
+  "kinetic": "4528465/4",
+  "potential": "5919506/9",
+  "yukawa": "-1074944/3",
+  "form": "51534881/36",
+  "energy_upper": "51534881/1043076",
+  "energy_upper_decimal": 49.40664055159931,
+  "overlap_matrix": [
+    [
+      "1",
+      "0",
+      "56"
+    ],
+    [
+      "0",
+      "56",
+      "0"
+    ],
+    [
+      "56",
+      "0",
+      "27376/3"
+    ]
+  ],
+  "form_matrix": [
+    [
+      "707/12",
+      "56",
+      "29738/9"
+    ],
+    [
+      "56",
+      "31250/9",
+      "27376/3"
+    ],
+    [
+      "29738/9",
+      "27376/3",
+      "5182028/9"
+    ]
+  ],
+  "compression": "Exact; the kinetic entry T22 uses Delta(P B^2 s) = 672 P s.",
+  "scope": "Rigorous channel upper bound; not a bound-state certificate.",
+  "channel": {
+    "superspin": [
+      9,
+      9,
+      9,
+      0
+    ],
+    "relative_harmonic_degree": 6,
+    "color_conjugation": "+",
+    "convention": "Canonical exterior lift fixed in superspin-exterior-threshold.md",
+    "inequality": "tau^W_((9,9,9,0),+) <= e2(9,9,3,0) <= 51534881/1043076"
+  }
+}

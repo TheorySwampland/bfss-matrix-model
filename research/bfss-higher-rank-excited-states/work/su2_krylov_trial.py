@@ -1,7 +1,7 @@
-"""Rational three-state certificate for the SU(2) (7,7,3,0) sector.
+"""Rational three-state certificate for an SU(2) determinant seed.
 
 Run with: uv run python <this-file>
-Every entry is exact. The identity Delta(P B^2 s) = 544 P s fixes the last
+Every entry is exact. The identity Delta(P B^2 s) = (288+32p) P s fixes the last
 kinetic diagonal, also obtained as an upper bound by Fischer projection.
 """
 
@@ -18,11 +18,12 @@ def quadratic(matrix, coefficient):
     )
 
 
-def certificate(width=F(3), coefficient=(F(1), -F(7, 15), F(1, 30))):
-    moments = {key: F(value) for key, value in compute()["moment"].items()}
+def certificate(width=F(3), coefficient=(F(1), -F(7, 15), F(1, 30)), determinant_power=2):
+    moments = {key: F(value) for key, value in compute(determinant_power)["moment"].items()}
     m2, m4 = moments["B2"], moments["B4"]
     v0, v2, v4 = moments["V"], moments["V_B2"], moments["V_B4"]
-    s = F(43, 2)
+    degree = 4 * determinant_power
+    s = degree + F(27, 2)
 
     overlap = [
         [F(1), F(0), m2 / width],
@@ -52,9 +53,12 @@ def certificate(width=F(3), coefficient=(F(1), -F(7, 15), F(1, 30))):
     q = quadratic(form, coefficient)
     energy = q / norm
     assert norm > 0
-    assert energy < F(19251, 500)  # 38.502, an exact rational comparison.
+    if determinant_power == 2:
+        assert energy < F(19251, 500)  # 38.502, an exact rational comparison.
     return {
-        "sector": [7, 7, 3, 0],
+        "sector": [2 * determinant_power + 3, 2 * determinant_power + 3, 3, 0],
+        "determinant_power": determinant_power,
+        "polynomial_degree": degree,
         "basis": ["f", "B f", "B^2 f"],
         "width": str(width),
         "coefficient": [str(value) for value in coefficient],
@@ -67,7 +71,7 @@ def certificate(width=F(3), coefficient=(F(1), -F(7, 15), F(1, 30))):
         "energy_upper_decimal": float(energy),
         "overlap_matrix": [[str(value) for value in row] for row in overlap],
         "form_matrix": [[str(value) for value in row] for row in form],
-        "compression": "Exact; the kinetic entry T22 uses Delta(P B^2 s) = 544 P s.",
+        "compression": f"Exact; the kinetic entry T22 uses Delta(P B^2 s) = {288 + 32 * degree} P s.",
         "scope": "Rigorous channel upper bound; not a bound-state certificate.",
     }
 

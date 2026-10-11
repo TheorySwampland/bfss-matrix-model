@@ -1,0 +1,12 @@
+{
+  "width": "3",
+  "kinetic_casimir": "860/3",
+  "potential_casimir": "938/3",
+  "potential_variance_coefficient": "5670",
+  "potential_square_coefficient": "52326",
+  "energy": "78",
+  "h_superspin_casimir": "22984",
+  "h_squared": "6187",
+  "charge_image_energy": "6187/78",
+  "scope": "Exact scalar contractions conditional on the analytic identities in the note; no binding claim."
+}
