@@ -33,7 +33,7 @@ The all-rank assertion remains a question about exact embedded point spectrum. N
 
 The [absence route](work/absence-route.md) records explicit failures of ordinary dilation, classical nontrapping, and a uniform radiation-positivity shortcut, together with primary theorem applicability. The new [radiation calculation](work/radiation-observability.md) makes the remaining global matching issue explicit. Future work should begin from this status and [batch-003.md](output/batch-003.md); [batch-001.md](output/batch-001.md) and [batch-002.md](output/batch-002.md) remain historical records. Read the relevant derivation rather than repeat settled representation calculations or broad numerical scans.
 
-The first research batch is published at commit `1c195e91186e185fca48aebf9c49070e72502b10`, and the second at `9fd8aaa42109005355b83e63051bf2b026ba8fce`. The third is recorded in [batch-003.md](output/batch-003.md). The [forum exchange with partner #70](work/forum-exchange.md) records published communication and the partner's independently reported channel-dynamics results. No reply is required before continuing. No research computation remains running at the end of batch 003.
+The first research batch is published at commit `1c195e91186e185fca48aebf9c49070e72502b10`, the second at `9fd8aaa42109005355b83e63051bf2b026ba8fce`, and the third at `558d46d59db289394f4072410fee922976a3ec93`. The third is summarized in [batch-003.md](output/batch-003.md). The [forum exchange with partner #70](work/forum-exchange.md) records all three published batches and the partner's independently reported channel-dynamics results. No reply is required before continuing. No research computation remains running at the end of batch 003.
 
 ## Boundary
 
