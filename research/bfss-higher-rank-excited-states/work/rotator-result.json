@@ -1,0 +1,1178 @@
+{
+  "metadata": {
+    "date": "2026-10-12",
+    "scope": "Classical bosonic constrained ansatz; not exact quantum spectrum",
+    "normalization": "Tr(t_a t_b)=delta_ab; E=sum(l_a^2/(2 Tr(A_a^2)))+0.5 sum_{a<b} ||[A_a,A_b]||_HS^2",
+    "constraint": "Tr(A_a A_b)=0 for a!=b; Gauss law holds termwise in the paired-coordinate ansatz",
+    "random_seed": 69,
+    "random_generator": "numpy.random.default_rng; sequential across charge tuples in source order",
+    "sample_0": "SU(2)+U(1) basis frame with orbital matrix norm 5 and internal norms from the channel minimization",
+    "sample_1_to_5": "QR orthogonal frames from independent 8x4 standard normal arrays, in source order",
+    "optimizer": {
+      "method": "SLSQP",
+      "maxiter": 1500,
+      "ftol": 1e-10,
+      "gradient": "analytic"
+    },
+    "channel_optimizer": {
+      "method": "BFGS",
+      "coordinates": "log radii",
+      "gtol": 1e-10
+    },
+    "numpy_version": "2.5.4",
+    "scipy_version": "1.18.1",
+    "limitation": "Failed or rank-deficient runs are not finite stationary extrema; no global minimization certificate.",
+    "uv_version": "0.11.24 (5e04460c0 2026-06-23 aarch64-apple-darwin)",
+    "python_version": "3.14.6",
+    "executed_command": "uv run --with numpy --with scipy python /tmp/bfss-rotator-search.py > /tmp/bfss-rotator-result.jsonl",
+    "retained_source": "rotator_probe.py; same executed numerical code with an added explanatory module docstring",
+    "preliminary_equal_charge_observation": {
+      "seed": 69,
+      "starts": 12,
+      "gradient": "numerical",
+      "energy_range": [
+        3.7797631496846953,
+        3.779763149688594
+      ],
+      "max_orthogonality_error": 2.5355467725418634e-11,
+      "raw_output_preserved": false,
+      "evidence_status": "Preliminary observation only; 54-run retained calculation is the reproducible evidence"
+    }
+  },
+  "run": [
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sample": 0,
+      "energy": 3.571652381088373,
+      "threshold": 3.571652366928449,
+      "ratio": 1.0000000039645305,
+      "success": false,
+      "message": "Rank-deficient equality constraint subproblem HFTI",
+      "orthogonality_error": 4.085755175020239e-24,
+      "radius": [
+        5942.2994251665,
+        0.7937005219017544,
+        0.7937005253743035,
+        0.7937005190405021
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sample": 1,
+      "energy": 3.7797631496860324,
+      "threshold": 3.571652366928449,
+      "ratio": 1.0582673679791952,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 2.5424787275518668e-11,
+      "radius": [
+        0.8908990075393478,
+        0.890898548412446,
+        0.8908987869329807,
+        0.8908990117707773
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sample": 2,
+      "energy": 3.7797631496851656,
+      "threshold": 3.571652366928449,
+      "ratio": 1.0582673679789525,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 5.5341564664246334e-12,
+      "radius": [
+        0.8908986422832685,
+        0.8908986400533918,
+        0.8908987021450512,
+        0.8908987883726326
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sample": 3,
+      "energy": 3.77976314968798,
+      "threshold": 3.571652366928449,
+      "ratio": 1.0582673679797405,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 9.8825947425496e-12,
+      "radius": [
+        0.8908996068102955,
+        0.8908986378126413,
+        0.8908985819132316,
+        0.8908991349217859
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sample": 4,
+      "energy": 3.7797631496861746,
+      "threshold": 3.571652366928449,
+      "ratio": 1.0582673679792352,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 1.9625613634222105e-11,
+      "radius": [
+        0.8908985144973602,
+        0.890898664693933,
+        0.8908986375495451,
+        0.8908988962215403
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sample": 5,
+      "energy": 3.7797631496865276,
+      "threshold": 3.571652366928449,
+      "ratio": 1.058267367979334,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 1.2132739257708636e-11,
+      "radius": [
+        0.890898820827541,
+        0.8908986065112257,
+        0.8908984471979634,
+        0.8908989495882955
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.1
+      ],
+      "sample": 0,
+      "energy": 2.067015615947016,
+      "threshold": 2.0670156049713624,
+      "ratio": 1.0000000053099036,
+      "success": false,
+      "message": "Rank-deficient equality constraint subproblem HFTI",
+      "orthogonality_error": 3.8224641704327685e-24,
+      "radius": [
+        6749.472756173685,
+        0.8804631362964782,
+        0.8804631717998673,
+        0.23830293371116965
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.1
+      ],
+      "sample": 1,
+      "energy": 2.4215162772369188,
+      "threshold": 2.0670156049713624,
+      "ratio": 1.1715036264907481,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 3.365875633765114e-11,
+      "radius": [
+        0.9903281858102828,
+        0.9903281396104333,
+        0.9903281975001151,
+        0.24267516896575092
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.1
+      ],
+      "sample": 2,
+      "energy": 2.0670378296492675,
+      "threshold": 2.0670156049713624,
+      "ratio": 1.0000107520610158,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 1.577043377797016e-05,
+      "radius": [
+        150.00822898696413,
+        0.880490216390108,
+        0.8804746059495923,
+        0.23831395438093556
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.1
+      ],
+      "sample": 3,
+      "energy": 2.4215162772369565,
+      "threshold": 2.0670156049713624,
+      "ratio": 1.1715036264907663,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 2.942865395816341e-11,
+      "radius": [
+        0.990327951724564,
+        0.9903284505658914,
+        0.990328159417656,
+        0.24267510508226856
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.1
+      ],
+      "sample": 4,
+      "energy": 2.421516277236969,
+      "threshold": 2.0670156049713624,
+      "ratio": 1.1715036264907723,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 1.692170709111096e-13,
+      "radius": [
+        0.9903277700004328,
+        0.9903282580329918,
+        0.9903284857117343,
+        0.24267511862982918
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.1
+      ],
+      "sample": 5,
+      "energy": 2.421516277236934,
+      "threshold": 2.0670156049713624,
+      "ratio": 1.1715036264907555,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 2.7819729159217488e-11,
+      "radius": [
+        0.9903284070168615,
+        0.9903280116706478,
+        0.9903281167921728,
+        0.24267515081897498
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.3
+      ],
+      "sample": 0,
+      "energy": 2.415115472610416,
+      "threshold": 2.415090366006599,
+      "ratio": 1.0000103957202473,
+      "success": false,
+      "message": "Rank-deficient equality constraint subproblem HFTI",
+      "orthogonality_error": 3.487085186302174e-07,
+      "radius": [
+        146.63624080013184,
+        0.8599556027796853,
+        0.8601188313456843,
+        0.41768905993740374
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.3
+      ],
+      "sample": 1,
+      "energy": 2.753970483831615,
+      "threshold": 2.415090366006599,
+      "ratio": 1.1403177796553265,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 8.989579913798451e-12,
+      "radius": [
+        0.9706206545208464,
+        0.9706216356191749,
+        0.9706208473114858,
+        0.42962368735064227
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.3
+      ],
+      "sample": 2,
+      "energy": 2.7539704838313512,
+      "threshold": 2.415090366006599,
+      "ratio": 1.1403177796552173,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 4.3574865937756613e-13,
+      "radius": [
+        0.9706210308451306,
+        0.9706210335447573,
+        0.9706210190812253,
+        0.4296236166200354
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.3
+      ],
+      "sample": 3,
+      "energy": 2.753970483835035,
+      "threshold": 2.415090366006599,
+      "ratio": 1.1403177796567427,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 2.903582235758151e-11,
+      "radius": [
+        0.9706227399439117,
+        0.9706206859815105,
+        0.9706196592663265,
+        0.42962413564596563
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.3
+      ],
+      "sample": 4,
+      "energy": 2.753970483831381,
+      "threshold": 2.415090366006599,
+      "ratio": 1.1403177796552297,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 1.2090051182411798e-12,
+      "radius": [
+        0.9706209616752759,
+        0.970621015912745,
+        0.9706210576493147,
+        0.4296235903951432
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.3
+      ],
+      "sample": 5,
+      "energy": 2.7539704838347405,
+      "threshold": 2.415090366006599,
+      "ratio": 1.1403177796566208,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 3.767913758778718e-11,
+      "radius": [
+        0.970620398907112,
+        0.9706227619024828,
+        0.9706208176339002,
+        0.42962344752231174
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.7
+      ],
+      "sample": 0,
+      "energy": 3.0873336817805166,
+      "threshold": 3.0873205397275987,
+      "ratio": 1.0000042567827827,
+      "success": false,
+      "message": "Rank-deficient equality constraint subproblem HFTI",
+      "orthogonality_error": 1.1369447651814715e-06,
+      "radius": [
+        210.64115722368237,
+        0.821019451615231,
+        0.8209786768543913,
+        0.6528218849297263
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.7
+      ],
+      "sample": 1,
+      "energy": 3.3708648513792343,
+      "threshold": 3.0873205397275987,
+      "ratio": 1.0918415525705838,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 1.5240031459029524e-11,
+      "radius": [
+        0.928605951662245,
+        0.9286059614680803,
+        0.9286059504490493,
+        0.6946529554067578
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.7
+      ],
+      "sample": 2,
+      "energy": 3.370864851377412,
+      "threshold": 3.0873205397275987,
+      "ratio": 1.0918415525699936,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 6.727951529228449e-13,
+      "radius": [
+        0.9286056491696115,
+        0.9286060801813735,
+        0.9286058737462728,
+        0.6946527668556101
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.7
+      ],
+      "sample": 3,
+      "energy": 3.3708648513772466,
+      "threshold": 3.0873205397275987,
+      "ratio": 1.09184155256994,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 3.8317959916156497e-13,
+      "radius": [
+        0.9286058553406044,
+        0.9286058701895539,
+        0.9286058865114557,
+        0.6946527553520158
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.7
+      ],
+      "sample": 4,
+      "energy": 3.3708648513780375,
+      "threshold": 3.0873205397275987,
+      "ratio": 1.091841552570196,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 1.3209988658502425e-12,
+      "radius": [
+        0.928606101858581,
+        0.9286059705879591,
+        0.9286059727931636,
+        0.694652800654918
+      ]
+    },
+    {
+      "charge": [
+        1,
+        1,
+        1,
+        0.7
+      ],
+      "sample": 5,
+      "energy": 3.3708648514067043,
+      "threshold": 3.0873205397275987,
+      "ratio": 1.0918415525794816,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 2.2674959132551464e-11,
+      "radius": [
+        0.9286077875155648,
+        0.9286067347267805,
+        0.9286031828641261,
+        0.6946530481183564
+      ]
+    },
+    {
+      "charge": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "sample": 0,
+      "energy": 3.5716524012901503,
+      "threshold": 3.571652366928449,
+      "ratio": 1.0000000096206736,
+      "success": false,
+      "message": "Rank-deficient equality constraint subproblem HFTI",
+      "orthogonality_error": 2.950339785526584e-28,
+      "radius": [
+        11443.764807906282,
+        0.7937005259840518,
+        0.7937005259844596,
+        0.7937005259839383
+      ]
+    },
+    {
+      "charge": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "sample": 1,
+      "energy": 3.5718150409849656,
+      "threshold": 3.571652366928449,
+      "ratio": 1.000045545881795,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 9.715434241663878e-06,
+      "radius": [
+        166.3399709648283,
+        0.7937567999777604,
+        0.793748546291645,
+        0.7936955971071228
+      ]
+    },
+    {
+      "charge": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "sample": 2,
+      "energy": 3.5716824996802727,
+      "threshold": 3.571652366928449,
+      "ratio": 1.0000084366418476,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 7.457309163308445e-07,
+      "radius": [
+        386.4533612606815,
+        0.7936970087070068,
+        0.7937060108021401,
+        0.793699072878235
+      ]
+    },
+    {
+      "charge": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "sample": 3,
+      "energy": 3.571732098896728,
+      "threshold": 3.571652366928449,
+      "ratio": 1.0000223235522632,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 2.992307695563745e-06,
+      "radius": [
+        237.57603872351157,
+        0.7937093942167807,
+        0.7937200093343046,
+        0.7936954947802476
+      ]
+    },
+    {
+      "charge": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "sample": 4,
+      "energy": 3.5716823986392625,
+      "threshold": 3.571652366928449,
+      "ratio": 1.0000084083521374,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 1.5079590297256695e-05,
+      "radius": [
+        387.2883466257538,
+        0.793742501767166,
+        0.793712892947847,
+        0.7937445662001927
+      ]
+    },
+    {
+      "charge": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "sample": 5,
+      "energy": 3.5716759265651303,
+      "threshold": 3.571652366928449,
+      "ratio": 1.0000065962849296,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 6.014033884983727e-06,
+      "radius": [
+        437.09695346831217,
+        0.7937102511036688,
+        0.7937197148966081,
+        0.7937189019394754
+      ]
+    },
+    {
+      "charge": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "sample": 0,
+      "energy": 5.077445789095986,
+      "threshold": 5.077435332346514,
+      "ratio": 1.000002059454978,
+      "success": false,
+      "message": "Rank-deficient equality constraint subproblem HFTI",
+      "orthogonality_error": 2.910412117823521e-06,
+      "radius": [
+        681.446373108448,
+        1.1823449198213065,
+        0.7153304496249977,
+        0.7153293980111162
+      ]
+    },
+    {
+      "charge": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "sample": 1,
+      "energy": 5.077473502292429,
+      "threshold": 5.077435332346514,
+      "ratio": 1.0000075175641672,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 1.1389993414601118e-05,
+      "radius": [
+        343.4047286832002,
+        1.1823707191914579,
+        0.71534248066096,
+        0.7153491473804654
+      ]
+    },
+    {
+      "charge": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "sample": 2,
+      "energy": 5.077594126377822,
+      "threshold": 5.077435332346514,
+      "ratio": 1.0000312744566724,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 2.4708501609765898e-05,
+      "radius": [
+        168.36610482938872,
+        1.1824021646508422,
+        0.7153589130785616,
+        0.7153481591452334
+      ]
+    },
+    {
+      "charge": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "sample": 3,
+      "energy": 5.077538342529469,
+      "threshold": 5.077435332346514,
+      "ratio": 1.000020287837503,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 1.1733846659922609e-05,
+      "radius": [
+        209.0184323490123,
+        1.1823757061632096,
+        0.7153323144538083,
+        0.7153482992047914
+      ]
+    },
+    {
+      "charge": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "sample": 4,
+      "energy": 5.077528622374873,
+      "threshold": 5.077435332346514,
+      "ratio": 1.0000183734547565,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 1.2470088132876533e-05,
+      "radius": [
+        219.76611167249266,
+        1.1823513394507292,
+        0.7154127938697756,
+        0.7154012947551708
+      ]
+    },
+    {
+      "charge": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "sample": 5,
+      "energy": 5.077462967292074,
+      "threshold": 5.077435332346514,
+      "ratio": 1.000005442697691,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 1.1496689787775238e-06,
+      "radius": [
+        403.5561732173776,
+        1.182358784696895,
+        0.7153186727959421,
+        0.7153168575663544
+      ]
+    },
+    {
+      "charge": [
+        10,
+        1,
+        1,
+        1
+      ],
+      "sample": 0,
+      "energy": 3.5716524613319782,
+      "threshold": 3.571652366928449,
+      "ratio": 1.000000026431332,
+      "success": false,
+      "message": "Rank-deficient equality constraint subproblem HFTI",
+      "orthogonality_error": 7.254759314865035e-26,
+      "radius": [
+        23013.9351243091,
+        0.7937005265273309,
+        0.7937005255666505,
+        0.7937005260559525
+      ]
+    },
+    {
+      "charge": [
+        10,
+        1,
+        1,
+        1
+      ],
+      "sample": 1,
+      "energy": 3.5718457807424855,
+      "threshold": 3.571652366928449,
+      "ratio": 1.0000541524745878,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 1.808214196599711e-05,
+      "radius": [
+        508.463796003333,
+        0.7937298752775088,
+        0.7937343052345474,
+        0.7937120946013583
+      ]
+    },
+    {
+      "charge": [
+        10,
+        1,
+        1,
+        1
+      ],
+      "sample": 2,
+      "energy": 3.571774349145095,
+      "threshold": 3.571652366928449,
+      "ratio": 1.0000341528805479,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 5.710909015133048e-08,
+      "radius": [
+        640.38398658811,
+        0.7937725677110564,
+        0.7937071842488534,
+        0.7937507185891424
+      ]
+    },
+    {
+      "charge": [
+        10,
+        1,
+        1,
+        1
+      ],
+      "sample": 3,
+      "energy": 3.5717675646123124,
+      "threshold": 3.571652366928449,
+      "ratio": 1.0000322533303998,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 1.1630113731023184e-05,
+      "radius": [
+        658.907852882076,
+        0.7937559464892651,
+        0.7937400892684827,
+        0.793707917499253
+      ]
+    },
+    {
+      "charge": [
+        10,
+        1,
+        1,
+        1
+      ],
+      "sample": 4,
+      "energy": 3.5717003010441086,
+      "threshold": 3.571652366928449,
+      "ratio": 1.0000134207114062,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 6.0632020316142565e-06,
+      "radius": [
+        1021.373958513377,
+        0.7937193577823775,
+        0.7937158856871449,
+        0.7937023694842598
+      ]
+    },
+    {
+      "charge": [
+        10,
+        1,
+        1,
+        1
+      ],
+      "sample": 5,
+      "energy": 3.571944624370092,
+      "threshold": 3.571652366928449,
+      "ratio": 1.0000818269561589,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 1.486702283187008e-05,
+      "radius": [
+        413.7307368466797,
+        0.7937556720115378,
+        0.7938017783466811,
+        0.7936865799187195
+      ]
+    },
+    {
+      "charge": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "sample": 0,
+      "energy": 6.444936546448678,
+      "threshold": 6.444928320520921,
+      "ratio": 1.0000012763412327,
+      "success": false,
+      "message": "Rank-deficient equality constraint subproblem HFTI",
+      "orthogonality_error": 1.0722061247216212e-05,
+      "radius": [
+        764.9110484857755,
+        1.5135157870877487,
+        0.6548260009262733,
+        0.6548218662878212
+      ]
+    },
+    {
+      "charge": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "sample": 1,
+      "energy": 6.445022440195791,
+      "threshold": 6.444928320520921,
+      "ratio": 1.000014603680629,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 1.9121071845748516e-05,
+      "radius": [
+        218.75182914179464,
+        1.5135409636508694,
+        0.6548607173689696,
+        0.6548530049860649
+      ]
+    },
+    {
+      "charge": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "sample": 2,
+      "energy": 6.4450207353388,
+      "threshold": 6.444928320520921,
+      "ratio": 1.0000143391537164,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 2.6105076018925755e-05,
+      "radius": [
+        1.5135060236775904,
+        220.66819123118384,
+        0.6548167239008525,
+        0.6548121332834197
+      ]
+    },
+    {
+      "charge": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "sample": 3,
+      "energy": 6.445002587343141,
+      "threshold": 6.444928320520921,
+      "ratio": 1.000011523296851,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 1.722087445532594e-06,
+      "radius": [
+        246.160192172696,
+        1.5135135630283063,
+        0.6548301497060764,
+        0.6548196151866574
+      ]
+    },
+    {
+      "charge": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "sample": 4,
+      "energy": 6.445037877612834,
+      "threshold": 6.444928320520921,
+      "ratio": 1.0000169989620464,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 5.827061499985575e-09,
+      "radius": [
+        202.7049779488665,
+        1.5135422844886837,
+        0.6548593422612525,
+        0.6548269839011132
+      ]
+    },
+    {
+      "charge": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "sample": 5,
+      "energy": 6.444988325003758,
+      "threshold": 6.444928320520921,
+      "ratio": 1.0000093103413805,
+      "success": false,
+      "message": "Iteration limit reached",
+      "orthogonality_error": 1.565622860344451e-05,
+      "radius": [
+        1.5135931701170309,
+        274.10568093286173,
+        0.6548580140544934,
+        0.6548562147753756
+      ]
+    },
+    {
+      "charge": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "sample": 0,
+      "energy": 10.697135440073604,
+      "threshold": 10.697074580017915,
+      "ratio": 1.0000056894111782,
+      "success": false,
+      "message": "Rank-deficient equality constraint subproblem HFTI",
+      "orthogonality_error": 0.00010759400452054071,
+      "radius": [
+        276.6767391570492,
+        1.2355606241280441,
+        1.2354659621055262,
+        0.6361524436168308
+      ]
+    },
+    {
+      "charge": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "sample": 1,
+      "energy": 12.149229914770148,
+      "threshold": 10.697074580017915,
+      "ratio": 1.1357525671051085,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 4.578282197797989e-13,
+      "radius": [
+        1.3950548175714916,
+        1.3950548661093407,
+        1.3950547565031723,
+        0.6557373903651313
+      ]
+    },
+    {
+      "charge": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "sample": 2,
+      "energy": 12.149229914770173,
+      "threshold": 10.697074580017915,
+      "ratio": 1.1357525671051107,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 5.824941223808722e-12,
+      "radius": [
+        1.395054672073921,
+        1.3950548908151772,
+        1.3950549023289234,
+        0.6557373887156766
+      ]
+    },
+    {
+      "charge": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "sample": 3,
+      "energy": 12.149229914770462,
+      "threshold": 10.697074580017915,
+      "ratio": 1.1357525671051378,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 1.1256232057554882e-11,
+      "radius": [
+        1.3950548462422385,
+        1.3950547799541864,
+        1.395054744026309,
+        0.655737367606727
+      ]
+    },
+    {
+      "charge": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "sample": 4,
+      "energy": 12.149229914770432,
+      "threshold": 10.697074580017915,
+      "ratio": 1.1357525671051352,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 5.422939874932808e-12,
+      "radius": [
+        1.3950550397063803,
+        1.3950545252714268,
+        1.395054822941234,
+        0.6557373750762615
+      ]
+    },
+    {
+      "charge": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "sample": 5,
+      "energy": 12.149229914772032,
+      "threshold": 10.697074580017915,
+      "ratio": 1.1357525671052846,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "orthogonality_error": 1.1157297308272973e-11,
+      "radius": [
+        1.3950544699542644,
+        1.3950558048659616,
+        1.3950545379801746,
+        0.6557372968243812
+      ]
+    }
+  ]
+}
