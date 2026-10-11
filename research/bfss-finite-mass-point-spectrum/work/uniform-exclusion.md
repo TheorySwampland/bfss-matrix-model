@@ -104,15 +104,13 @@ In the target energy window $\varepsilon\le b/(2N)$, the right side becomes
 \tag{4}
 \]
 
-Even the favorable additional estimate $R_{N,c}=o(\sqrt N)$ would not itself settle #70. It would allow $L_N\to\infty$ slowly enough that
+The later [exterior-radius deduction](exterior-radius.md) proves that the seemingly favorable premise $R_{N,c}=o(\sqrt N)$ is impossible for a fixed positive coefficient. In fact, with $s_N=\sqrt{N^2-1}\,N^{-1/6}$,
 
 \[
-M_N=e^{2L_N}R_{N,c},\qquad
-\rho_N=e^{-2L_N}\sqrt N,\qquad
-M_N<\rho_N,
+\liminf_{N\to\infty}R_{N,c}/s_N\ge3/8.
 \]
 
-and (4) would show that the norm in $M_N<r<\rho_N$ tends to zero. The norm could still remain in the inner core, or escape to $r\gtrsim\sqrt N$. No rank estimate for $R_{N,c}$ is presently extracted from the source.
+The proof combines the accepted normalized zero state with the moment-free interior probability estimate. Thus the exterior estimate cannot begin below the $N^{5/6}$ scale. Its intermediate-annulus bound (4) cannot bridge directly to the sub-$\sqrt N$ wavelength region with a rank-independent coefficient. This is an obstruction to that analytic method, not a positive-eigenvalue exclusion theorem.
 
 The exact scalar IMS identity also illustrates the limitation:
 
@@ -231,4 +229,4 @@ A candidate finite-mass sequence is therefore a changing-rank sequence at coupli
 
 Even with it, one must still distinguish exact point spectrum from scattering profiles. An exterior Hardy estimate does not make that distinction. A proof of the negative answer needs additional control of an exact eigenstate's inner component and far tail, or a strict positive-commutator estimate on the full window with an error smaller than order $N^{-1}$. The accepted SU(2) positive-eigenvalue theorem shows why any proposed all-energy, all-rank exclusion from supersymmetry alone would have the wrong scope.
 
-The [Interior escape bound](interior-escape.md) now supplies a stronger test of a candidate construction's full radius distribution without invoking (9)'s moment assumptions. The remaining task is to analyze candidates whose norm lies farther out. An attempt to infer exclusion from the zero-mode uniqueness theorem, from a common exterior Hardy coefficient, or from small supercharge norm by itself does not supply the missing step.
+The [Interior escape bound](interior-escape.md) now supplies a stronger test of a candidate construction's full radius distribution without invoking (9)'s moment assumptions. The remaining task is to analyze candidates whose norm lies farther out. The subsequent [corrected-channel calculation](window-exclusion.md) identifies the exact leading cancellation and a sufficient charge-remainder estimate for massive-window exclusion. Its global and rank-uniform premises remain unproved. An attempt to infer exclusion from the zero-mode uniqueness theorem, from a common exterior Hardy coefficient, or from small supercharge norm by itself does not supply the missing step.
