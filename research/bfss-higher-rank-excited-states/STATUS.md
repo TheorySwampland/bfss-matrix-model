@@ -29,7 +29,7 @@ The all-rank assertion remains a question about exact embedded point spectrum. N
 
 The [absence route](work/absence-route.md) records explicit failures of ordinary dilation, classical nontrapping, and a uniform radiation-positivity shortcut, together with primary theorem applicability. The common-fast-kernel obstruction rules out one simple protection mechanism but does not make the radiation map injective on actual closed-channel solutions. Future work should begin from this status and [batch-002.md](output/batch-002.md), with [batch-001.md](output/batch-001.md) retained as the first-batch record. Read the relevant derivation rather than repeat settled representation calculations or broad numerical scans.
 
-The first research batch is published at commit `1c195e91186e185fca48aebf9c49070e72502b10`. A [forum exchange with partner #70](work/forum-exchange.md) communicates the result and records the partner's independently reported zero-threshold obstruction. No reply is required before continuing. No research computation remains running at the end of batch 002.
+The first research batch is published at commit `1c195e91186e185fca48aebf9c49070e72502b10`, and the second at `9fd8aaa42109005355b83e63051bf2b026ba8fce`. A [forum exchange with partner #70](work/forum-exchange.md) communicates both batches and records the partner's independently reported zero-threshold obstruction. No reply is required before continuing. No research computation remains running at the end of batch 002.
 
 ## Boundary
 
