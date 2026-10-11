@@ -1,0 +1,62 @@
+{
+  "sector": [
+    7,
+    7,
+    3,
+    0
+  ],
+  "basis": [
+    "f",
+    "B f",
+    "B^2 f"
+  ],
+  "width": "3",
+  "coefficient": [
+    "1",
+    "-7/15",
+    "1/30"
+  ],
+  "norm": "13943/675",
+  "kinetic": "1844167/2700",
+  "potential": "6267676/18225",
+  "yukawa": "-156352/675",
+  "form": "57977197/72900",
+  "energy_upper": "57977197/1505844",
+  "energy_upper_decimal": 38.501462966947436,
+  "overlap_matrix": [
+    [
+      "1",
+      "0",
+      "136/3"
+    ],
+    [
+      "0",
+      "136/3",
+      "0"
+    ],
+    [
+      "136/3",
+      "0",
+      "18256/3"
+    ]
+  ],
+  "form_matrix": [
+    [
+      "1697/36",
+      "136/3",
+      "57526/27"
+    ],
+    [
+      "136/3",
+      "61198/27",
+      "18256/3"
+    ],
+    [
+      "57526/27",
+      "18256/3",
+      "25087684/81"
+    ]
+  ],
+  "compression": "Exact; the kinetic entry T22 uses Delta(P B^2 s) = 544 P s.",
+  "scope": "Rigorous channel upper bound; not a bound-state certificate."
+}

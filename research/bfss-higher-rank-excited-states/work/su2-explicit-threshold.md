@@ -403,3 +403,5 @@ $$
 $$
 
 Thus this particular Gaussian two-state SU(3) family cannot establish binding below the target's essential threshold. This is a finite-label coefficient comparison, independent of the lower-bound method's failure at $m=6$. It does not rule out a better SU(3) trial or a genuine bound state in the same sector. Equations (17)–(20) concern the ordinary sector without an additional prescribed conjugation sign.
+
+The subsequent [three-state internal certificate](su2-krylov-trial.md) strengthens the threshold upper bound to $\tau_{(8,8,8,0)}\le57977197/1505844=38.501462966947\ldots$. It uses the same admitted internal type $(7,7,3,0)$, adds $B^2f$ to the trial, and controls its nonharmonic kinetic term by Fischer decomposition. This improvement does not change the lower-bound formula $L(m)$ or supply a useful numerical lower bound at $m=6$.
