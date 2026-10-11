@@ -33,6 +33,7 @@ Last updated 2026-10-12. This record distinguishes stipulated inputs from extern
 | [Nicolai–Plefka, hep-th/0001106v2, equations (5)–(8)](https://arxiv.org/html/hep-th/0001106v2) | Constant-velocity and constant-fermion supersymmetric completion of the order-four interaction, with the stated field-redefinition and off-shell limitations. Its term degrees support finite-order matrix-symbol estimates, not a uniform exact Feshbach bound. |
 | [Sethi–Stern, hep-th/9903049v2](https://arxiv.org/abs/hep-th/9903049v2) | Constraints on the eight-fermion completion of the order-four interaction. Nonrenormalization of that invariant does not control the full effective expansion or point spectrum. |
 | [Plefka–Serone–Waldron, hep-th/9806081, equations (2)–(11)](https://arxiv.org/html/hep-th/9806081) | One-loop elastic eikonal scattering between asymptotic supergraviton states. It supplies no transition form factor from an unknown localized positive-energy core state. |
+| [Aronszajn, *A unique continuation theorem for solutions of elliptic partial differential equations or inequalities of second order* (1957), Remark 3, original page 248](https://sites.math.washington.edu/~blwilson/Nodal/Aronszajn.pdf) | Unique continuation extends to finite systems with a common scalar principal operator. Used in [rank-intertwiner.md](rank-intertwiner.md) only to exclude a compact collective support for a hypothetical Cartesian product eigenvector. It is not an embedded-eigenvalue absence theorem. |
 
 ## Search scope
 

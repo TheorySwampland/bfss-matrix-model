@@ -2,6 +2,8 @@
 
 ## Result
 
+The later [radial barrier](radial-barrier.md) strengthens the spectral-window conclusion to exponential suppression: probability inside $cs_N$ is at most $\exp[-\kappa_cN^2+O(N^{1/3}+\log N)]$ for every fixed $c<3/4$, and probability inside $L\sqrt N$ is at most $\exp[-3N^2\log N+O(N^2)]$. The elementary form-energy, residual, and local coercivity bounds below remain useful independently.
+
 Low-energy states of the canonical relative SU($N$) BFSS operator must leave small balls in the full matrix coordinate space. This conclusion does not require a finite global radius moment, separate finite kinetic or potential expectations, or a virial identity. It applies to all rotation types and both fermion parities.
 
 Set

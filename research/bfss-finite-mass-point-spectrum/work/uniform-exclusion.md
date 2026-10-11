@@ -107,10 +107,10 @@ In the target energy window $\varepsilon\le b/(2N)$, the right side becomes
 The later [exterior-radius deduction](exterior-radius.md) proves that the seemingly favorable premise $R_{N,c}=o(\sqrt N)$ is impossible for a fixed positive coefficient. In fact, with $s_N=\sqrt{N^2-1}\,N^{-1/6}$,
 
 \[
-\liminf_{N\to\infty}R_{N,c}/s_N\ge3/8.
+\liminf_{N\to\infty}R_{N,c}/s_N\ge3/4.
 \]
 
-The proof combines the accepted normalized zero state with the moment-free interior probability estimate. Thus the exterior estimate cannot begin below the $N^{5/6}$ scale. Its intermediate-annulus bound (4) cannot bridge directly to the sub-$\sqrt N$ wavelength region with a rank-independent coefficient. This is an obstruction to that analytic method, not a positive-eigenvalue exclusion theorem.
+The proof combines the accepted normalized zero state with the moment-free [radial barrier](radial-barrier.md), which improves the original constant $3/8$ to $3/4$. Thus the exterior estimate cannot begin below the $N^{5/6}$ scale. Its intermediate-annulus bound (4) cannot bridge directly to the sub-$\sqrt N$ wavelength region with a rank-independent coefficient. This is an obstruction to that analytic method, not a positive-eigenvalue exclusion theorem.
 
 The exact scalar IMS identity also illustrates the limitation:
 

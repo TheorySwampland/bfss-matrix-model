@@ -22,14 +22,14 @@ Then necessarily
 
 \[
  \boxed{\qquad
- \liminf_{N\to\infty}\frac{R_{N,c}}{s_N}\ge\frac38.
+ \liminf_{N\to\infty}\frac{R_{N,c}}{s_N}\ge\frac34.
  \qquad}
  \tag{2}
 \]
 
 The accepted threshold manuscript supplies (1) with \(c=1/\sqrt2\) and some finite rank-dependent radius. Its proof also supplies any fixed \(c<5/(2\sqrt2)\) at a possibly larger radius, as extracted in [uniform-exclusion.md](uniform-exclusion.md). Thus the missing rank dependence of that starting radius cannot be replaced by \(o(N^{5/6})\), and in particular cannot be replaced by \(o(\sqrt N)\).
 
-The constant \(3/8\) comes from our conservative interior coercivity bound; it is not asserted to be the optimal asymptotic radius of a BFSS ground state or the optimal exterior threshold.
+The constant \(3/4\) comes from the [radial comparison bound](radial-barrier.md), which strengthens the initial value \(3/8\). It is not asserted to be the optimal asymptotic radius of a BFSS ground state or the optimal exterior threshold.
 
 ## Quantile implication of an exterior estimate
 
@@ -83,15 +83,14 @@ For the source choice \(c=1/\sqrt2\), taking \(t=2\) gives \(p_N(2R)\ge1/5\). Th
 
 ## Combination with interior escape
 
-The [interior estimate](interior-escape.md), applied at exact energy zero, proves that for every fixed \(0<a<3/8\),
+The [radial barrier](radial-barrier.md), applied at exact energy zero, proves that for every fixed \(0<a<3/4\), there is \(\kappa_a>0\) such that
 
 \[
- p_N(as_N)\le
- \frac{1}{2d^2(81/32-48a^3)}\longrightarrow0.
+ p_N(as_N)\le\exp\{-\kappa_aN^2+O_a(\log N)\}\longrightarrow0.
  \tag{5}
 \]
 
-Suppose (2) failed. There would be a number \(\beta<3/8\) and infinitely many ranks with \(R_{N,c}<\beta s_N\). Choose fixed \(t>1\) sufficiently near one and \(a<3/8\) so that \(t\beta<a\). At those ranks choose
+Suppose (2) failed. There would be a number \(\beta<3/4\) and infinitely many ranks with \(R_{N,c}<\beta s_N\). Choose fixed \(t>1\) sufficiently near one and \(a<3/4\) so that \(t\beta<a\). At those ranks choose
 
 \[
  R_{N,c}<R<\frac{a}{t}s_N.
@@ -108,7 +107,7 @@ One can also reverse (3) to constrain a rank-dependent coefficient at a proposed
  \tag{6}
 \]
 
-For example, the dyadic zero-state estimate in [interior-escape.md](interior-escape.md#iteration) forces such a coefficient to tend to zero faster than any inverse power of rank when \(R=O(\sqrt N)\). A small-radius version of the exterior estimate is possible only at the cost of losing its useful uniform coefficient.
+For example, [radial-barrier.md](radial-barrier.md) gives \(c_N\le\exp\{-\tfrac32N^2\log N+O(N^2)\}\) when \(R=O(\sqrt N)\) and \(\delta>0\) is fixed. A small-radius version of the exterior estimate is possible only at the cost of losing its useful uniform coefficient.
 
 ## Method consequence
 
