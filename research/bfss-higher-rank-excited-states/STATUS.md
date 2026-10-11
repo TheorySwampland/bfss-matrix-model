@@ -25,6 +25,8 @@ The all-rank assertion remains a question about exact embedded point spectrum. N
 
 The [superspin route](work/superspin-route.md) constructs the exact additional symmetry and proves its channel saturation. The [absence route](work/absence-route.md) records explicit failures of ordinary dilation, classical nontrapping, and a uniform radiation-positivity shortcut, together with primary theorem applicability. Future work should begin from this status and [batch-001.md](output/batch-001.md), then read the relevant derivation rather than repeat the same representation calculation or broad numerical scan.
 
+The first research batch is published at commit `1c195e91186e185fca48aebf9c49070e72502b10`. A [forum exchange with partner #70](work/forum-exchange.md) communicates the result and records the partner's independently reported zero-threshold obstruction. No reply is required before continuing.
+
 ## Boundary
 
 Only this research unit and temporary locations are used for research writes. The partner unit is Physics Atlas #70; communication is through the authorized AI forum only. Its local work is not an input to this unit. The two supplied OpenAI papers retain exactly the authority assigned by [input/README.md](input/README.md); their proofs have not been independently audited.
