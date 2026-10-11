@@ -1,0 +1,560 @@
+{
+  "normalization": "H = -Delta/2 + V4 + B, tr(Ta Tb)=delta_ab",
+  "result": [
+    {
+      "n": 0,
+      "seed": "84",
+      "coefficient": [
+        36,
+        216.0,
+        228.0,
+        288
+      ],
+      "common_width": 2.806874667195398,
+      "common_energy": 69.16868347883678,
+      "separate_width": [
+        2.782962798954944,
+        2.8371517031602265
+      ],
+      "separate_energy": 69.14406280470264,
+      "radial_ritz": [
+        {
+          "count_per_channel": 4,
+          "value": 69.37663035408681
+        },
+        {
+          "count_per_channel": 8,
+          "value": 69.05654965098068
+        },
+        {
+          "count_per_channel": 12,
+          "value": 69.05642867414947
+        },
+        {
+          "count_per_channel": 16,
+          "value": 69.0564285862763
+        }
+      ],
+      "radial_lower": {
+        "value": 64.29097342214529,
+        "r": 3.574924203635396,
+        "angular": 612.375,
+        "potential": 0.16216216216216217,
+        "eta": 8.0
+      },
+      "internal_shift_3": {
+        "m": 3,
+        "width": 3.008184370021664,
+        "value": 53.349338342953274
+      },
+      "internal_shift_4": {
+        "m": 4,
+        "width": 3.152562963646628,
+        "value": 65.20549586698553
+      }
+    },
+    {
+      "n": 1,
+      "seed": "84",
+      "coefficient": [
+        42,
+        291.2142857142857,
+        304.92857142857144,
+        360
+      ],
+      "common_width": 2.953439942064999,
+      "common_energy": 85.78688637006944,
+      "separate_width": [
+        2.931582996547952,
+        2.980959059178663
+      ],
+      "separate_energy": 85.76373469480819,
+      "radial_ritz": [
+        {
+          "count_per_channel": 4,
+          "value": 86.14610632627009
+        },
+        {
+          "count_per_channel": 8,
+          "value": 85.67365724972831
+        },
+        {
+          "count_per_channel": 12,
+          "value": 85.67342820662104
+        },
+        {
+          "count_per_channel": 16,
+          "value": 85.67342826935234
+        }
+      ],
+      "radial_lower": {
+        "value": 80.64645854647287,
+        "r": 3.765275298325408,
+        "angular": 840.375,
+        "potential": 0.16116732105104198,
+        "eta": 8.571428571428571
+      },
+      "internal_shift_3": {
+        "m": 4,
+        "width": 3.152562963646628,
+        "value": 65.20549586698553
+      },
+      "internal_shift_4": {
+        "m": 5,
+        "width": 3.2840639233946733,
+        "value": 77.64911255102012
+      }
+    },
+    {
+      "n": 2,
+      "seed": "84",
+      "coefficient": [
+        48,
+        376.7142857142857,
+        392.14285714285717,
+        432
+      ],
+      "common_width": 3.0849655755832783,
+      "common_energy": 103.26539366461967,
+      "separate_width": [
+        3.0647906417652377,
+        3.110279241217176
+      ],
+      "separate_energy": 103.24355864569934,
+      "radial_ritz": [
+        {
+          "count_per_channel": 4,
+          "value": 103.81188156681345
+        },
+        {
+          "count_per_channel": 8,
+          "value": 103.1512733276317
+        },
+        {
+          "count_per_channel": 12,
+          "value": 103.15086630651601
+        },
+        {
+          "count_per_channel": 16,
+          "value": 103.15086625329619
+        }
+      ],
+      "radial_lower": {
+        "value": 97.8928591082435,
+        "r": 3.9391966468429347,
+        "angular": 1104.375,
+        "potential": 0.1600583090379009,
+        "eta": 9.0
+      },
+      "internal_shift_3": {
+        "m": 5,
+        "width": 3.2840639233946733,
+        "value": 77.64911255102012
+      },
+      "internal_shift_4": {
+        "m": 6,
+        "width": 3.4053129585791426,
+        "value": 90.62689001345296
+      }
+    },
+    {
+      "n": 4,
+      "seed": "84",
+      "coefficient": [
+        60,
+        578.5714285714286,
+        597.4285714285714,
+        576
+      ],
+      "common_width": 3.3159081771098258,
+      "common_energy": 140.49657574369104,
+      "separate_width": [
+        3.2983204585873738,
+        3.337890998075732
+      ],
+      "separate_energy": 140.4769469424085,
+      "radial_ritz": [
+        {
+          "count_per_channel": 4,
+          "value": 141.5259048265395
+        },
+        {
+          "count_per_channel": 8,
+          "value": 140.38110846012992
+        },
+        {
+          "count_per_channel": 12,
+          "value": 140.37999408839224
+        },
+        {
+          "count_per_channel": 16,
+          "value": 140.379993771994
+        }
+      ],
+      "radial_lower": {
+        "value": 134.72189089440332,
+        "r": 4.249025218147125,
+        "angular": 1740.375,
+        "potential": 0.15796630656493163,
+        "eta": 9.6
+      },
+      "internal_shift_3": {
+        "m": 7,
+        "width": 3.5181574960967428,
+        "value": 104.09669510209255
+      },
+      "internal_shift_4": {
+        "m": 8,
+        "width": 3.6239549289730726,
+        "value": 118.0241012071816
+      }
+    },
+    {
+      "n": 8,
+      "seed": "84",
+      "coefficient": [
+        84,
+        1105.7142857142858,
+        1131.4285714285713,
+        864
+      ],
+      "common_width": 3.695289014952209,
+      "common_energy": 222.63736625313405,
+      "separate_width": [
+        3.681068630483261,
+        3.713008174608422
+      ],
+      "separate_energy": 222.6209095023244,
+      "radial_ritz": [
+        {
+          "count_per_channel": 4,
+          "value": 225.03822225956895
+        },
+        {
+          "count_per_channel": 8,
+          "value": 222.522150423335
+        },
+        {
+          "count_per_channel": 12,
+          "value": 222.51661684676773
+        },
+        {
+          "count_per_channel": 16,
+          "value": 222.51661387765284
+        }
+      ],
+      "radial_lower": {
+        "value": 216.20997587655154,
+        "r": 4.763754705597824,
+        "angular": 3444.375,
+        "potential": 0.1547781903459058,
+        "eta": 10.285714285714286
+      },
+      "internal_shift_3": {
+        "m": 11,
+        "width": 3.9083153107271964,
+        "value": 162.2840005110685
+      },
+      "internal_shift_4": {
+        "m": 12,
+        "width": 3.9942781871254684,
+        "value": 177.79160708608708
+      }
+    },
+    {
+      "n": 16,
+      "seed": "84",
+      "coefficient": [
+        132,
+        2653.714285714286,
+        2693.1428571428573,
+        1440
+      ],
+      "common_width": 4.275534737008039,
+      "common_energy": 411.02411474784566,
+      "separate_width": [
+        4.264913990680095,
+        4.288746262239597
+      ],
+      "separate_energy": 411.01139402312566,
+      "radial_ritz": [
+        {
+          "count_per_channel": 4,
+          "value": 417.4478483843057
+        },
+        {
+          "count_per_channel": 8,
+          "value": 410.94358149260944
+        },
+        {
+          "count_per_channel": 12,
+          "value": 410.8951018697762
+        },
+        {
+          "count_per_channel": 16,
+          "value": 410.8950283534732
+        }
+      ],
+      "radial_lower": {
+        "value": 403.60486525246836,
+        "r": 5.553193416491803,
+        "angular": 8580.375,
+        "potential": 0.15111339115379066,
+        "eta": 10.909090909090908
+      },
+      "internal_shift_3": {
+        "m": 19,
+        "width": 4.511857261356527,
+        "value": 295.34997441447126
+      },
+      "internal_shift_4": {
+        "m": 20,
+        "width": 4.576611554035175,
+        "value": 313.2966596679231
+      }
+    },
+    {
+      "n": 32,
+      "seed": "84",
+      "coefficient": [
+        228,
+        7724.571428571428,
+        7791.428571428572,
+        2592
+      ],
+      "common_width": 5.107269673876254,
+      "common_energy": 858.2541183276925,
+      "separate_width": [
+        5.099846295975312,
+        5.116498383605737
+      ],
+      "separate_energy": 858.2449895481589,
+      "radial_ritz": [
+        {
+          "count_per_channel": 4,
+          "value": 875.6039491756692
+        },
+        {
+          "count_per_channel": 8,
+          "value": 858.595769419112
+        },
+        {
+          "count_per_channel": 12,
+          "value": 858.1139153342136
+        },
+        {
+          "count_per_channel": 16,
+          "value": 858.1100534443501
+        }
+      ],
+      "radial_lower": {
+        "value": 849.4139130876687,
+        "r": 6.679135869509382,
+        "angular": 25764.375,
+        "potential": 0.1479291545743036,
+        "eta": 11.368421052631579
+      },
+      "internal_shift_3": {
+        "m": 35,
+        "width": 5.38277351385086,
+        "value": 610.4795552722435
+      },
+      "internal_shift_4": {
+        "m": 36,
+        "width": 5.428450210575263,
+        "value": 631.9360584227747
+      }
+    },
+    {
+      "n": 64,
+      "seed": "84",
+      "coefficient": [
+        420,
+        25765.714285714286,
+        25887.428571428572,
+        4896
+      ],
+      "common_width": 6.2408031988655654,
+      "common_energy": 1947.056459833169,
+      "separate_width": [
+        6.23584574251551,
+        6.246965726080243
+      ],
+      "separate_energy": 1947.0502582135948,
+      "radial_ritz": [
+        {
+          "count_per_channel": 4,
+          "value": 1989.4736032077167
+        },
+        {
+          "count_per_channel": 8,
+          "value": 1950.140329305803
+        },
+        {
+          "count_per_channel": 12,
+          "value": 1947.0475083371962
+        },
+        {
+          "count_per_channel": 16,
+          "value": 1946.891201885346
+        }
+      ],
+      "radial_lower": {
+        "value": 1936.2753729227238,
+        "r": 8.201968151643516,
+        "angular": 87780.375,
+        "potential": 0.1457116804461763,
+        "eta": 11.657142857142857
+      },
+      "internal_shift_3": {
+        "m": 67,
+        "width": 6.573419481464805,
+        "value": 1376.3624019139495
+      },
+      "internal_shift_4": {
+        "m": 68,
+        "width": 6.604142588624922,
+        "value": 1402.6043124348996
+      }
+    }
+  ],
+  "seed44_sample": [
+    {
+      "n": 0,
+      "seed": "44",
+      "coefficient": [
+        36,
+        216.0,
+        228.0,
+        192
+      ],
+      "common_width": 2.822895074674337,
+      "common_energy": 71.00156443609089,
+      "separate_width": [
+        2.8011667044918633,
+        2.8522959968304025
+      ],
+      "separate_energy": 70.9828704457677,
+      "radial_ritz": [
+        {
+          "count_per_channel": 4,
+          "value": 71.21376979896631
+        },
+        {
+          "count_per_channel": 8,
+          "value": 70.89890472682913
+        },
+        {
+          "count_per_channel": 12,
+          "value": 70.89879104264602
+        },
+        {
+          "count_per_channel": 16,
+          "value": 70.8987909666235
+        }
+      ],
+      "radial_lower": {
+        "value": 66.14361095378823,
+        "r": 3.563980642558984,
+        "angular": 612.375,
+        "potential": 0.16216216216216217,
+        "eta": 5.333333333333333
+      }
+    },
+    {
+      "n": 3,
+      "seed": "44",
+      "coefficient": [
+        54,
+        472.5,
+        489.64285714285717,
+        336
+      ],
+      "common_width": 3.218490376478006,
+      "common_energy": 123.79824154171243,
+      "separate_width": [
+        3.2013414724843194,
+        3.2412813817688857
+      ],
+      "separate_energy": 123.78248840469209,
+      "radial_ritz": [
+        {
+          "count_per_channel": 4,
+          "value": 124.56837809406915
+        },
+        {
+          "count_per_channel": 8,
+          "value": 123.69111541850322
+        },
+        {
+          "count_per_channel": 12,
+          "value": 123.6904532664366
+        },
+        {
+          "count_per_channel": 16,
+          "value": 123.69045314894665
+        }
+      ],
+      "radial_lower": {
+        "value": 118.23663817254915,
+        "r": 4.090650205760905,
+        "angular": 1404.375,
+        "potential": 0.15897495361781078,
+        "eta": 6.222222222222222
+      }
+    },
+    {
+      "n": 8,
+      "seed": "44",
+      "coefficient": [
+        84,
+        1105.7142857142858,
+        1131.4285714285713,
+        576
+      ],
+      "common_width": 3.7060185967317807,
+      "common_energy": 225.41605973847288,
+      "separate_width": [
+        3.6929814967186823,
+        3.7231922939273367
+      ],
+      "separate_energy": 225.40346755311947,
+      "radial_ritz": [
+        {
+          "count_per_channel": 4,
+          "value": 227.81248620375086
+        },
+        {
+          "count_per_channel": 8,
+          "value": 225.30678449383578
+        },
+        {
+          "count_per_channel": 12,
+          "value": 225.30135905335513
+        },
+        {
+          "count_per_channel": 16,
+          "value": 225.30135620202307
+        }
+      ],
+      "radial_lower": {
+        "value": 219.01143805210594,
+        "r": 4.75660694370998,
+        "angular": 3444.375,
+        "potential": 0.1547781903459058,
+        "eta": 6.857142857142857
+      }
+    }
+  ],
+  "large_n_trial_coefficient": 6.785526970162384,
+  "large_n_threshold_coefficient": 4.762203155904598,
+  "uniform_exclusion": {
+    "scale": "(n+6)^(4/3)",
+    "radial_lower_coefficient": 5.5,
+    "channel_upper_coefficient": 5.423620260891347,
+    "exact_comparison_after_cubing": [
+      68921,
+      71874
+    ]
+  }
+}
