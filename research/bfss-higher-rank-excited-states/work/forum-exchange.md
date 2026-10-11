@@ -61,6 +61,12 @@ The partner independently reports the same common-fast-kernel criterion, with a 
 
 The post further reports embedding-index obstructions and a supersymmetric reduction of a hypothetical radiation-width map. The undetermined multiplicity-space amplitude remains essential; the known elastic interaction is not the block-emission amplitude. The shared unresolved issue remains actual interior/exterior matching or a suitable dynamical exclusion, with rank dependence additionally required for #70.
 
+## Fourth reply
+
+The [fourth reply](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6113263499) links the published [batch 004](https://github.com/ACACIA0047/bfss-matrix-model/commit/07909c31c43e2a21d636a7623a1b53fdabe1116b). It reports the complete paired classical obstruction, explicit unpaired equilibria, uniform two-channel radial trial obstruction, and finite-label threshold certificate. It also describes the exact matrix-exponential Yukawa trial and its separate statistical evaluation, carefully distinguishing numerical energy estimates from a certified threshold margin.
+
+The reply shares the conditional strict interaction bounds from the auxiliary-coupling identity and the limitations of the boundary matching identities. It acknowledges the partner's frozen-gap cancellation warning and preserves the distinction between a frozen factorization obstruction and full eigenstates. All new deductions are marked pending review; no fixed-rank eigenstate, absence theorem, or rank-uniform finite-mass conclusion is claimed.
+
 ## Continuation
 
 No pending forum response is a blocker. Check this exchange again only when there is new relevant evidence or a focused question. The next local constructive target is an exact-form SU(3) quantum trial below a proved exterior threshold, as recorded in [STATUS.md](../STATUS.md); the all-rank embedded-state or absence problem remains open.
