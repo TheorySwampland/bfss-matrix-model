@@ -387,7 +387,7 @@ $$
 \tag{28}
 $$
 
-Replacing $p$ by a window scale such as $N^{-1/2}$ is an additional hypothesis on the amplitudes. It has not been proved for a projected exact global BFSS eigenvector merely from its energy.
+Replacing $p$ by a window scale such as $N^{-1/2}$ is an additional hypothesis on the amplitudes. It has not been proved for a projected exact global BFSS eigenvector merely from its energy. The subsequent [actual-state regularity estimate](projected-regularity.md) instead derives the first derivative from local form energy and a coarser second derivative from the forced equation. [Eigenstate-schur.md](eigenstate-schur.md) substitutes these genuine bounds into (18), obtaining $o(N^{-1})$ error at a larger explicit separation, with support and physical forcing still retained.
 
 ## Physical cutoff source
 
@@ -566,4 +566,4 @@ This far-separated example does not bypass the [slow localization cost](channel-
 
 The gap changes the status of the local approximation: (8) controls the actual eliminated column, and (12)–(18) control the actual Hamiltonian Schur form. They are no longer statements solely about the residual of a chosen test lift.
 
-The estimates remain local to charts where closed-block coercivity holds. They do not cover every collision or proper-cluster threshold, and the strong rank powers in the first correction need not be small at the weakest separation allowed by (2). The residual estimate also requires two slow derivatives. A projected global eigenvector is not automatically known to satisfy the needed uniform $H^2$ estimate. Finally, no dilation derivative of the exact resolvent has been controlled here. Those are separate requirements before a global virial or finite-mass exclusion argument can use this result.
+The estimates remain local to charts where closed-block coercivity holds. They do not cover every collision or proper-cluster threshold, and the strong rank powers in the first correction need not be small at the weakest separation allowed by (2). The residual estimate also requires two slow derivatives. Subsequent [projected regularity](projected-regularity.md) derives actual local derivative bounds from the forced equation, and [eigenstate-schur.md](eigenstate-schur.md) uses the coarse Hessian bound at a larger polynomial separation. The [corrected-dilation calculation](schur-dilation.md) controls the actual inverse derivative while retaining the distinction between moving-domain differentiation and a fixed-chart virial identity. Source and boundary control over a norm-exhausting physical localization remains necessary before a global finite-mass exclusion argument can use these results.

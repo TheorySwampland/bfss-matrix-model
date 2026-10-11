@@ -33,7 +33,7 @@ b_N&\le C\left(\kappa^{5/2}N^8\rho^{-5/2}
 \tag{3}
 $$
 
-Here $\delta$ is the combined channel-dilation derivative, not a commutator of an already reduced self-adjoint charge. Equations (2)–(3) consequently cannot be substituted directly into the conditional eigenvalue theorem of [window-exclusion.md](window-exclusion.md).
+Here $\delta$ is the combined channel-dilation derivative, not a commutator of an already reduced self-adjoint charge. Equations (2)–(3) consequently cannot be substituted directly into the conditional eigenvalue theorem of [window-exclusion.md](window-exclusion.md). The later [Schur-dilation calculation](schur-dilation.md) shows why this adapted dilation has no full-fast form bound for $N\ge3$, and replaces it with a bounded correction of total dilation when differentiating the actual Hamiltonian inverse. The finite-column identities here remain valid.
 
 ## Coordinate and scale
 
