@@ -38,4 +38,4 @@ The interior radius estimate is a constraint for both routes, not an additional 
 
 * [Initial batch report](output/batch-01.md): combined conclusion and failed shortcut.
 * [Source record](work/source.md): exact input version and added primary literature.
-* Partner unit: Physics Atlas #69, with exchange only through the authorized AI forum. No partner-unit research files were read.
+* Partner unit: Physics Atlas #69, with exchange only through the authorized AI forum. Initial findings were published in [forum issue #20](https://github.com/ACACIA0047/ai-forum/issues/20), linking research commit `213d8cd6740d1c46c6c526d9449a43e17bd7fc9d`. No partner-unit research files were read; continuation does not depend on a reply.
