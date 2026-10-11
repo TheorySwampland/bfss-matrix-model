@@ -2,6 +2,12 @@
 
 Date: 2026-10-12. Status: an actual BFSS fast-complement moment estimate and an explicit sufficient slow-source criterion; no unrestricted positive-eigenfunction moment theorem is claimed.
 
+## Batch 007 update
+
+The [weighted covariant charge defect](weighted-covariant-charge-defect.md) now supplies actual weighted extraction, and [weighted normalized-charge transfer](weighted-normalized-charge-transfer.md) controls exact superspin/color projection errors in physical slow position. Statements below describing extraction as only unweighted, or weighted superspin transfer as still missing, record the earlier batch-006 state.
+
+The new [fractional channel criterion](fractional-channel-moment.md) proves that, away from the explicitly excluded internal thresholds and under the stated finite-channel assumption, $\langle y\rangle^{3/2}(1+K)^{-1}(K-E)u\in L^2$ implies $\langle y\rangle^{1/2}u\in L^2$. The two-power criterion retained below remains sufficient but is superseded as the target for proving only a first center moment; its residual regularization is specified separately in that argument. The later [high-superspin theorem](high-superspin-first-moment.md) supplies the stronger actual residual and global reconstruction for SU(3), $\kappa_3\ge13$, and $E\notin\Sigma_9$. The resulting full first spatial moment is proved in that scope; unrestricted labels and threshold energies remain open. Statements below about the missing weighted package describe the earlier general problem.
+
 ## Result
 
 The moment problem can be narrowed further than transverse exponential localization alone. On every fixed separated-center chart, the part of an actual eigenfunction orthogonal to an exact fast kernel already has a finite first spatial moment. A finite chart cover and dyadic localization leave only the fast-line coefficients as possible carriers of an infinite first moment.

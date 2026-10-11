@@ -35,7 +35,9 @@ The constants and starting index may depend on $R,M$ and the limiting angular da
 
 The [sharp ordinary exterior asymptotic](su2-semiclassical-trial.md) gives $k^{-4/3}\inf\sigma_{\mathrm{ess}}(H_{\lambda^{(k)}})\to F_\Lambda$. Consequently (2) applies to every sequence of ordinary-sector eigenstates below its sector's essential threshold, and also to eigenstates whose excess above that threshold is $o(k^{4/3})$. Thus a possible high-spin bound-state family cannot remain at the usual coordinate scale $k^{1/3}$: its entire probability leaves every fixed multiple of that scale, faster than any fixed inverse power of $k$.
 
-The result is conditional on the existence of those eigenvectors. It does not establish their existence, their absence, a sharp asymptotic for the global spectral bottom, or their radial decay at infinity. It gives a necessary spatial regime for a putative high-spin subthreshold family.
+The [sharp exact superspin threshold asymptotic](superspin-threshold-asymptotic.md) now gives the same conclusion for every positive-superspin subthreshold sequence with $\kappa^{(k)}/k\to\Lambda$, $\Lambda_3>0$, in either prescribed canonical color-conjugation sign, including a sign varying with $k$. Its energy satisfies (1) automatically. The representation transfer is detailed below.
+
+The result is conditional on the existence of those eigenvectors. It establishes neither their existence nor their absence, and it does not describe their radial decay at infinity. The separate [global spectral-bottom theorem](global-high-spin-bottom.md) now shows that their leading energy coefficient equals $F_\Lambda$ and that any subthreshold binding gap is $o(k^{4/3})$. The present argument gives the additional necessary spatial regime.
 
 ## Exact scaling
 
@@ -211,11 +213,18 @@ Every ordinary type occurring in $V_{256}\otimes V_{\kappa^{(k)}}$ differs from 
 
 This argument does not require radial localization to commute with the nonlocal normalized charges or with superspin itself. It uses the exact representation decomposition on the positive-energy eigenspace. A prescribed color-conjugation sign can be retained throughout, since it changes none of the equations or estimates.
 
-The available threshold asymptotic has a matching upper coefficient for ordinary sectors only. Therefore the superspin conclusion is stated with (1) as an explicit hypothesis; a merely subthreshold superspin eigenvector has not yet been shown to satisfy that hypothesis.
+The [exact superspin threshold theorem](superspin-threshold-asymptotic.md) proves
+
+$$
+k^{-4/3}\tau^W_{\kappa^{(k)},\chi_k}\longrightarrow F_\Lambda
+\qquad(\chi_k\in\{\pm1\})
+$$
+
+for arbitrary integral or half-integral weight sequences with the stated limit. Hence (1) is automatic for every exact superspin/conjugation subthreshold eigenvector sequence. It is also automatic when its excess above the exact threshold is $o(k^{4/3})$. No independent energy assumption is needed in either of those cases.
 
 ## Consequence and limit
 
-For every such ordinary subthreshold eigenstate sequence, the random variables $|X|/k^{1/3}$ tend to infinity in probability. If any positive radial moment happens to be finite, the same conclusion forces
+For every such ordinary or exact superspin/conjugation subthreshold eigenstate sequence, the random variables $|X|/k^{1/3}$ tend to infinity in probability. If any positive radial moment happens to be finite, the same conclusion forces
 
 $$
 k^{-s/3}\langle|X|^s\rangle_{\Psi_k}\longrightarrow\infty
@@ -224,6 +233,6 @@ $$
 
 with $+\infty$ permitted; no finite-moment assumption was used to establish the escape itself.
 
-The result identifies the necessary regime for further binding work: separation grows relative to the internal high-spin scale. It does not show that probability lies in a particular $2+1$ tube at a quantitative growing radius, determine the first adiabatic correction, or control the sign of a possible small threshold gap. A global sharp lower bound still needs uniform treatment of fast excitation and fermionic cancellation in that escaping region. Neither classical strictness nor the compact elliptic estimate supplies that missing comparison.
+The result identifies the necessary regime for further binding work: separation grows relative to the internal high-spin scale. It does not show that probability lies in a particular $2+1$ tube at a quantitative growing radius, determine the first adiabatic correction, or control the sign of a possible small threshold gap. Neither classical strictness nor the compact elliptic estimate alone controls the escaping region.
 
-The companion [coherent-state bound](localized-coherent-bound.md) gives an explicit form remainder on growing coordinate cores. The [channel gap note](semiclassical-channel-gap.md) records the precise exterior estimate still required, including the role of color-charged internal coefficients. These are complementary results; none replaces the energy hypothesis of the present theorem by an unproved global spectral-bottom asymptotic.
+The companion [coherent-state bound](localized-coherent-bound.md) gives an explicit form remainder on growing coordinate cores. The new [global lower comparison](global-high-spin-bottom.md) combines that core estimate with an occupation-uniform treatment of the actual exterior form and proves the sharp spectral-bottom asymptotic. It resolves the earlier exterior gap recorded in [semiclassical-channel-gap.md](semiclassical-channel-gap.md), while leaving the existence and sign of a subleading binding correction open.

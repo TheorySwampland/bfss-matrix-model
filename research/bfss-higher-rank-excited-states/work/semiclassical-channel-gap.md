@@ -1,8 +1,10 @@
 # Semiclassical channel gap
 
-Date: 2026-10-12. The unit [ENTRY.md](../ENTRY.md) and [STATUS.md](../STATUS.md) were read in full. This note separates the completed quantum consequences of the classical SU(3) inequality from the operator comparison still needed for a global spectral-bottom asymptotic. It records a concrete obstruction and a proposed route, not a completed global lower bound.
+Date: 2026-10-12. The unit [ENTRY.md](../ENTRY.md) and [STATUS.md](../STATUS.md) were read in full. This note separates the completed quantum consequences of the classical SU(3) inequality from the operator comparison still needed for a global spectral-bottom asymptotic. The discussion below records the gap as it stood in batch 006.
 
-## Completed comparison
+Batch-007 update: [global-high-spin-bottom.md](global-high-spin-bottom.md) now closes this gap for ordinary sectors and exact positive superspin sectors with either conjugation sign. The proof estimates the unprojected principal charge squares first and applies the occupation projection only inside the nonnegative ungauged internal form. It avoids the full-charge projection commutator described below. The new theorem remains pending independent review; the unresolved issue is now the subleading binding sign and eigenstate existence.
+
+## Prior comparison
 
 For ordinary weights $\lambda^{(k)}/k\to\Lambda$ with $\Lambda_3>0$, the actual essential threshold satisfies
 
@@ -113,7 +115,7 @@ $$
 
 This exact ungauged identity supplies the appropriate slow form for an occupation-resolved comparison. It cannot be replaced by a physical single-charge square identity on a color-charged coefficient.
 
-## Remaining estimate
+## Former missing estimate
 
 To turn these pieces into (2), a proof still needs a uniform comparison of the actual physical form with the slow charged form on the retained occupation bundle. It must include the covariant fast projection, its derivative and cutoff terms, the exact slice density and longitudinal gauge substitution, and control in the regular three-singleton region. The scalar vacuum proof establishes none of these bounds uniformly over a number of oscillator levels growing like (5).
 

@@ -213,11 +213,11 @@ $$
 \tag{7}
 $$
 
-which sharpens the general necessary condition $\mu_2\geq9$ to equality for this rectangular superspin. It does not by itself improve the operator lower estimate. The existing [explicit confinement bound](su2-explicit-threshold.md) still supplies $L(9)=1.3127\ldots$ for either conjugation sign. Thus the currently certified positive-sign interval is
+which sharpens the general necessary condition $\mu_2\geq9$ to equality for this rectangular superspin. This branching fact does not by itself improve the operator lower estimate. The subsequent [global occupation bound](su2-global-occupation-bound.md) improves the older $L(9)=1.3127\ldots$ estimate to $4$ for either conjugation sign. Thus the currently certified positive-sign interval is
 
 $$
-L(9)\leq\tau^W_{(9,9,9,0),+}
+4\leq\tau^W_{(9,9,9,0),+}
 \leq\frac{51534881}{1043076}.
 $$
 
-No stronger lower estimate is obtained here. A SU(3) trial in this superspin sector requires comparison with a justified lower bound, or another determination of the actual channel minimum, before a binding conclusion can follow.
+The trial calculation in this note supplies the upper endpoint; the lower endpoint uses the separate operator argument. A SU(3) trial in this superspin sector requires comparison with a justified lower bound, or another determination of the actual channel minimum, before a binding conclusion can follow.

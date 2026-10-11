@@ -42,7 +42,7 @@ The scalar Gaussian normalization is explicit: $\|e^{-|Y|^2/2}s\|^2=\pi^{36}$ fo
 
 ## Positive kernel
 
-Fourier transformation sends the six free charges to six linear Clifford factors. Define
+Fourier transformation sends the six free charges to six linear Clifford factors. The resulting Fourier polynomial is homogeneous of degree nine. The position-space polynomial generally also has lower-degree terms, because kinetic derivatives hit $W$ and other coefficients. No harmonicity of that position-space polynomial is used or claimed. Define
 
 $$
 \ell_j(P)=\sum_{I,A,\alpha}P_I^A(\gamma^Iv_j)_\alpha\theta_\alpha^A,
