@@ -2,6 +2,8 @@
 
 Status: a new consequence of the stipulated zero-state theorem and the moment-free interior estimate. It constrains an existing analytic method; it does not exclude finite-mass positive eigenstates. Written 2026-10-12.
 
+Seventh-batch refinement: the [improved fermion bound](core-separation.md#improved-fermion-bound-and-radial-barrier) strengthens the necessary constant in (2) to $(81/(32\sqrt2))^{1/3}\approx1.21415$ by the same quantile argument. The earlier sufficient lower bound $3/4$ below is retained with its derivation.
+
 ## Result
 
 Let \(D_{N,u}\) be an undeformed unit-spinor supercharge, so \(D_{N,u}^2=h_N\) on the physical space. Fix a constant \(c>0\), independent of rank. Suppose that a sequence of radii \(R_{N,c}\) has the exterior property

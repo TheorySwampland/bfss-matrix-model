@@ -1,5 +1,7 @@
 # Radial barrier for the low spectral window
 
+Seventh-batch refinement: [core-separation.md](core-separation.md#improved-fermion-bound-and-radial-barrier) proves the sharper coefficient $C_N=4\sqrt{2N(N^2-1)}$. Substitution in the comparison below extends (2) to every $c<(81/(32\sqrt2))^{1/3}\approx1.21415$. The original constants and proof remain valid as written.
+
 ## Result
 
 The interior estimate can be strengthened from a polynomial probability bound to an exponential one, uniformly on the entire low spectral window. Write
