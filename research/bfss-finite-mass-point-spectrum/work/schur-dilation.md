@@ -435,7 +435,7 @@ $$
 
 The term $g[A_sa]$ needs the corresponding dilation-weighted control; a small unweighted $g[a]$ does not supply it. For amplitudes with only the proved $H^2$ regularity, use of $A_sa$ additionally requires a valid regularization or test-domain argument. No such extension is silently assumed in (41).
 
-Consequently the proved defect estimate excludes a fixed window $\varepsilon\in[\alpha/(2N),\beta/(2N)]$, $\alpha>0$, only if one also obtains $\|Z_\varepsilon a\|\ge c>0$ and bounds the entire right side of (41) by $o(N^{-1})$. These boundary, forcing, and global chart-exhaustion conditions are the remaining steps.
+Consequently the proved defect estimate excludes a fixed window $\varepsilon\in[\alpha/(2N),\beta/(2N)]$, $\alpha>0$, only if one also obtains $\|Z_\varepsilon a\|\ge c>0$ and bounds the entire right side of (41) by $o(N^{-1})$. The subsequent [boundary proof](boundary-flux.md) and [variational test/source calculation](dilation-localization.md) close the boundary and test-domain interfaces and give a concrete sufficient physical-source bound. The [combined local exclusion theorem](local-mass-exclusion.md) records their consequence using improved actual regularity. Global chart exhaustion and source control on a norm-retaining physical localization remain unproved.
 
 ## Why the adapted generator is insufficient
 
