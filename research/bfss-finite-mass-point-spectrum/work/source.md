@@ -1,0 +1,28 @@
+# Source record
+
+Last updated 2026-10-12. This record distinguishes stipulated inputs from external literature used to develop a route. It is not a comprehensive open-status audit.
+
+## Stipulated input
+
+| Source | Version and use |
+| --- | --- |
+| [Physics Atlas #70](../input/70-bfss-finite-mass-point-spectrum.md) | Atlas commit `56822bf8fe13e9d92d914d7c75507fa7cf489705`; highest authority. Fixes the canonical operator and the exact positive point-spectrum accumulation target. |
+| [SU(2) positive-eigenvalue manuscript](../input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex) | OpenAI, 2026-10-05; source commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`. Theorem 1.1 and `prop:confinement` supply exact positive levels and their angular confinement mechanism at rank two. Adopted at stipulated secondary authority. |
+| [All-rank threshold manuscript](../input/openai/threshold-bound-state/main.tex) | OpenAI, 2026-09-24; the same source commit. Theorem 1.1 supplies the unique singlet zero state; `prop:square`, `lem:domains`, `alg:rotation-exact`, `lem:fast-line`, `prop:test-lifts`, and `prop:exterior-estimate` supply the indicated algebra and fixed-rank channel estimates. Adopted at stipulated secondary authority. No rank-uniform error estimates are inferred from fixed-rank assertions. |
+
+## Added primary literature
+
+| Source | Inspected result and limitation |
+| --- | --- |
+| [Lin, *Bootstrap bounds on D0-brane quantum mechanics*, arXiv:2302.04416v2](https://arxiv.org/html/2302.04416v2) | §2.3, equations (16)–(20), and Appendix C, equations (40)–(43), motivate the finite-rank virial/Gram bound. The local Clifford estimate is derived explicitly in [virial-radius.md](virial-radius.md) and reused without a stationarity premise in [interior-escape.md](interior-escape.md). The source's physical spectral expectations are not taken as a positive-eigenvalue exclusion theorem. |
+| [Kabat–Taylor, *Spherical membranes in Matrix theory*, hep-th/9711078v3](https://arxiv.org/html/hep-th/9711078v3) | §2.1 gives the map between spherical coordinates and \(2J_a/N\), and its classical matrix dynamics. It connects the principal-embedding scale with membrane regularization. It does not provide the exact finite-rank eigenvectors sought in #70. |
+| [Savvidy, *The Discrete Bound State Spectrum of the Rotating D0-brane System*, hep-th/0004113v2](https://arxiv.org/abs/hep-th/0004113v2) | Introductory equation (3), §3 equation (18), and §4–5 discuss the irreducible SU(2) ansatz and collective quantization. The \(1/N\) energy scale is a close precedent. Its collective levels/resonance interpretation do not establish full BFSS point spectrum. |
+| [Savvidy–Savvidy, *Stability of the Rotating Ellipsoidal D0-brane System*, hep-th/0009029](https://arxiv.org/abs/hep-th/0009029) | Full-algebra infinitesimal classical stability is relevant background. No exact quantum binding statement is imported. |
+| [Banks–Fischler–Shenker–Susskind, hep-th/9610043v3](https://arxiv.org/html/hep-th/9610043v3) | The 256 center-fermion polarizations and their Spin(9) content are used in [rank-geometry.md](rank-geometry.md). The original particle-content expectation is not an absence theorem. |
+| [Khare, arXiv:1208.0416, §3.1](https://arxiv.org/html/1208.0416#S3.SS1) | Tensor-product necessary condition used only for the subsidiary low-rank channel bounds in [rank-geometry.md](rank-geometry.md). The rank-five saturation argument itself is given by explicit highest-weight polynomials and finite permutation localization. |
+
+## Search scope
+
+A bounded search considered positive BFSS eigenvalues, higher-rank angular channels, embedded-eigenvalue exclusion, and rotating spherical membrane quantization. No theorem answering #70 was identified in the inspected material. Some search results use “BFSS” as a bibliography abbreviation for unrelated spectral-theory authors; those are not evidence about this matrix model. No comprehensive literature-certification claim is made.
+
+The private AI forum README was read through its authenticated repository interface. No existing BFSS issue was returned by the initial issue search. Partner research was not read through the local shared filesystem.
