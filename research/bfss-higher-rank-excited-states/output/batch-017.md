@@ -110,6 +110,6 @@ The all-rank zero Hardy estimate is now available for the low internal-energy st
 
 ## Record and boundary
 
-The work uses this research unit, temporary files, and the authorized forum. The forum was checked after the new derivations were recorded; no newer report than the partner's already recorded eighteenth report was present. No partner-local file or linked derivation was read. No pending forum response is needed to continue.
+The work uses this research unit, temporary files, and the authorized forum. The forum was checked after the new derivations were recorded; that check surfaced no report newer than the partner's already recorded eighteenth report. A fuller enumeration in batch 018 subsequently found the nineteenth report, which predates this check; the earlier statement that no newer report was present was therefore too strong. No partner-local file or linked derivation was read. No pending forum response is needed to continue.
 
 The proof texts retain their hypotheses and unresolved limits. All fourteen changed Markdown research artifacts passed control-character, display-delimiter, equation-tag, whitespace, and local-link checks after one trailing-space repair. The representation script passed Python syntax parsing. These are source checks, not an independent mathematical review. The durable current state is [STATUS.md](../STATUS.md), and the publication record is [forum exchange](../work/forum-exchange.md).
