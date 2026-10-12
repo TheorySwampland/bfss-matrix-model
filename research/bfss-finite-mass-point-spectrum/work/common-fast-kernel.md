@@ -301,3 +301,9 @@ The accepted exact decomposition is $D_v=\sqrt h\,E_v+D_v^s+R_v$. A small norm o
 In particular, (3) is not a positive effective potential for the physical BFSS Hamiltonian. Squaring the full decomposition introduces slow-charge and remainder anticommutators, including the internal-commutator multiplier paired with the quadratic normal remainder. They are not included in (11) and can contribute at a relevant order. No bound on exact BFSS eigenvalues or exclusion of the positive point spectrum is inferred here.
 
 The concrete new information is that noncommuting internal blocks frustrate simultaneous annihilation by all fast charges, and that in the smallest Pauli example the resulting frozen gap begins at the fourth power of the internal amplitude, $6a^4/R^3$, rather than at its second power.
+
+## Eleventh-batch continuation
+
+The [ordered-block Schur proof](block-schur.md) now implements the slow-curvature grouping needed for a full local Hamiltonian complement bound. Its common-Hamiltonian band retains a unique ground line only where its energy lies below a fixed fraction of the selected-charge gap, and otherwise has rank zero. This can capture actual low-energy norm without a simultaneous fast-charge kernel. It has a rank boundary that has not been differentiated.
+
+An [exact $SU(4)$, $3+1$ example](common-fast-ground-degeneracy.md) proves that the averaged frozen ground space itself can have neutral multiplicity 70, with a closing excitation gap in a smooth family. An everywhere-simple averaged ground line therefore cannot replace the nonexistent common kernel without a further restriction. This degeneracy occurs above the selected low-band cutoff and is consistent with that band's rank bound.

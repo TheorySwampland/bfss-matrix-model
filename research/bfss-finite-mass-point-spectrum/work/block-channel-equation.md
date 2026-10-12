@@ -467,3 +467,9 @@ $$
 For a mass window bounded above and below by positive multiples of $N^{-1}$, $R\gg N^{29/2}$ makes this bound $o(\nu_0(R)+\nu_1(R))$. It is an additive spectral-window estimate. Normalizing it requires a lower bound for the retained coefficient norm relative to those tails.
 
 The slow Hamiltonian includes free relative centers and continuous internal low-energy spectra. Equations (35)--(36) therefore do not produce a spectral atom. The source is explicit and generally nonzero, the retained norm may vanish, and a sequence may escape spatially. The projected equation strengthens the earlier energy transfer while leaving exterior norm, localization-source control at stronger weights, and an eigenstate-versus-continuum argument as distinct remaining issues.
+
+## Eleventh-batch continuation
+
+[Physical reconstruction](block-reconstruction.md) proves a first-radius-moment bound for the difference between the actual state and its synthesized coefficients. The [frame equation](block-frame-connection.md) consequently writes the angular source as $K\eta$ plus a three-halves-weighted residual. This retains a nonlocal cross-chart operator whose symmetry and compatibility with the selected charges remain to be proved; it is not a zero-source equation. The [dilation identity](block-dilation-frame.md) separately controls the compression error by the discarded fast component.
+
+The [ordered-block Schur construction](block-schur.md) supplies a local Hamiltonian complement inverse with the entire internal energy and diagonal retained. The [threshold-division analysis](threshold-division.md) shows why a three-halves source weight and the paired equation alone cannot give a first center moment at an internal threshold, even for continuous internal spectra. The actual BFSS support and source correlations remain possible additional input.
