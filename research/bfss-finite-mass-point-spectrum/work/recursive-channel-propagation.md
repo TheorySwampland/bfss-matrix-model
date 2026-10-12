@@ -1,5 +1,7 @@
 # Propagation in an actual child sector
 
+Sixteenth-batch continuation: [Uniform charge division](threshold-uniform-charge.md) removes the canonical resonance exception under a stronger complete source weight $5/2$. The [actual two-core comparison](two-core-overlap.md) supplies the physical $SU(3)$ nonresonant point-child row. Its [quadratic refinement](two-core-second-jet.md), combined with the [complete eigenstate root source](eigenstate-fast-source.md), now proves that physical point-child moment also at resonance. These refinements do not identify the general adaptive forest with one product charge.
+
 ## Result
 
 Three concrete first-moment statements are available for canonical channels with actual interacting children.

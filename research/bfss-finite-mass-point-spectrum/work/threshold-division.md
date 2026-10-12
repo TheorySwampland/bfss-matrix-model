@@ -1,5 +1,7 @@
 # Internal threshold division
 
+Sixteenth-batch continuation: [Uniform division through an internal threshold](threshold-uniform-charge.md) extends the stronger-source estimate to both sides of the shell and to the undifferentiated canonical charge equation, uniformly over arbitrary internal spectra. Its complete source weight is $5/2$; the $3/2$ obstructions proved below remain valid.
+
 Twelfth-batch continuation: [Root threshold propagation](root-threshold-propagation.md) encodes the internal-position restriction. It proves a uniform first-order moment estimate for the completely free channel, constructs a cone-supported descendant-threshold counterexample with continuous child spectrum, and states the remaining physical propagation premise.
 
 ## Result

@@ -1,5 +1,7 @@
 # Rank-two channel propagation
 
+Sixteenth-batch continuation: [Rank-two continuum propagation](child-continuum-propagation.md) localizes these actual maps, proves Schwartz regularity of every positive eigenvector, and establishes reduced limiting absorption and $CR$ local smoothing through every compact positive-energy interval. Its child uncertainty estimate retains the finite point component and the exact projection-induced support loss.
+
 ## Result
 
 The actual $SU(2)$ frame admits a free comparison that proves a finite first physical-radius moment for every positive-energy eigenstate. The comparison uses the explicit change between its nine axial slices. It does not invert the Gram matrix, discard the retained core, or assume a moment of the coefficient being estimated.

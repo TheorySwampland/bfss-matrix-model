@@ -1,5 +1,7 @@
 # Adaptive physical forest frame
 
+Sixteenth-batch continuation: [Ground overlap between forest trees](forest-ground-overlap.md) derives terminal-center separation from the stopping rule and proves the actual fully broken cross-tree comparison, including nested fast dependence and phase. Its free reference retains virtual stopped labels; the fully broken part alone is not a complete Parseval frame, and coupling between different terminal groupings remains.
+
 ## Result
 
 The ancestor-adapted child map can be iterated through a finite stopping forest while preserving the complete weighted source and the physical first-moment reconstruction estimate. Process one active child in each coefficient component at a time, and include every other canonical bosonic coordinate in its spectator radius.
