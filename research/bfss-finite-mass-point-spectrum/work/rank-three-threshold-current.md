@@ -2,6 +2,8 @@
 
 ## Result
 
+The subsequent [critical threshold note](rank-three-critical-threshold.md) extends this argument to $s=1$ and improves the child-ball smoothing cost to exactly $CL^2$. It also separates critical boundedness from boundary continuity and records the remaining rank dependence. The argument below is retained as the original physical current construction.
+
 Fix a positive actual child point level $\nu\in\sigma_{\mathrm{pp}}(H_2)$. The weighted forced-root estimate and projected equation of [Rank-three threshold resolvent](rank-three-threshold-resolvent.md) combine with a bounded, radially saturated Graf current to give a uniform physical reduced resolvent bound through $\nu$. If $P$ is the true finite parent point projection in a sufficiently small fixed positive buffer of $\nu$, $\Pi=1-P$, and $1<s<5/4$, there are $a_s,C_s>0$ such that
 
 $$

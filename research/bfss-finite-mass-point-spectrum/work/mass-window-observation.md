@@ -2,6 +2,8 @@
 
 ## Result
 
+The twenty-fourth-batch [relative binary gate](binary-relative-gate.md) improves the fixed-gate geometry below, but identifies an exact nonlinear first-dressing obstruction. Its narrow full complement theorem has a separate [low-energy child-capture restriction](binary-child-capture.md). The [reduced Hardy form](reduced-hardy-form.md) now proves positivity of the fixed-rank coefficient whose upper bound is derived here. These improvements do not supply the rank criterion in the following observation estimate.
+
 The fixed-rank observation theorem has a useful quantitative refinement at low child energy. For an exact canonical charge equation, testing the bounded child escape observable on each spectator annulus gives an explicit factor of the parent charge $|q|$. If the child smoothing constant has the expected velocity scaling $S_{n,q}(L)\le\gamma_NL/|q|$, the observed continuous component in the far adaptive region is bounded by
 
 $$

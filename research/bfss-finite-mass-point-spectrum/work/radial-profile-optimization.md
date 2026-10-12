@@ -2,6 +2,8 @@
 
 ## Result
 
+The subsequent [actual radial charge profile](radial-charge-profile.md) expresses the remaining BFSS profile term as $-\langle M_\xi'\rangle$ for every real charge label and retains all 135 polarized angular constraints. Their common principal-symbol vacuum prevents an immediate elliptic angular bound. That new structure has not yet improved the rank estimate; the scalar limitation established here remains in force for these scalar inputs.
+
 Optimizing the radial multiplier does not evade the scalar limitation in [Radial energy from negative weight](radial-negative-weight.md). In that exact comparison, even the infimum over all nonzero compactly supported smooth radial multipliers has the same leading energy:
 
 $$
