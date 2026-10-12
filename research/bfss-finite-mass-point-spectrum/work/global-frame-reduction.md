@@ -6,6 +6,8 @@ The physical Hamiltonian admits an exact global reduction to the range of the fi
 
 This construction does not assume symmetry of the local cross-chart operator from [Block frame connection](block-frame-connection.md). It does not require a sharp spectral projection of $T^*T$ to preserve the Hamiltonian form domain. Its cost is explicit: the coefficient metric and form domain retain the global range constraints, the core remains present, and the reduced form is not yet identified with a direct sum of canonical slow Hamiltonians.
 
+The subsequent [common frame connection](common-frame-connection.md) constructs ordinary self-adjoint coefficient charges and both strong form-domain intertwiners. The [bounded compatibility comparison](compatible-form-comparison.md) then replaces the inverse range metric by an explicit Gram penalty and proves two-sided mass-scale resolvent comparison. That approximate ordinary-domain comparison complements the exact kernel correspondence here; it does not transfer embedded atoms automatically.
+
 The new input is an estimate on **all physical form vectors**, not just eigenvectors. For the analysis map $F_R$ defined below,
 
 $$

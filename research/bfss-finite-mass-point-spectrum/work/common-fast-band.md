@@ -4,6 +4,8 @@
 
 The low-energy fast ground band admits a smooth reduction shared by all sixteen physical charges. A scalar cutoff inside a larger simple-eigenvalue region removes the rank jump. Its transition source has a three-halves radial weight on actual localized states. The new fast-charge columns and feedback rows are controlled by a quadratic internal-curvature bound for the frozen ground energy.
 
+The subsequent [common frame connection](common-frame-connection.md) assembles this band into sixteen self-adjoint global coefficient charges, proves analysis and synthesis estimates on their actual form domains, and controls the complete three-halves weighted source, including the original scalar partition. Its [bounded compatibility comparison](compatible-form-comparison.md) retains the core and nonlocal Gram kernel on an ordinary closed form domain. The local band by itself does not imply free propagation or exact coefficient supersymmetry.
+
 The construction uses the exact binary ordered slice of [Ordered block Schur form](block-schur.md). Write
 
 $$

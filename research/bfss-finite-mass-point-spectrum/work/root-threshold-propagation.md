@@ -2,6 +2,8 @@
 
 ## Result
 
+The later [frame propagation stability theorem](frame-propagation-stability.md) uses the same free division operator below on two weighted spaces. It proves a moment gain for small retained remainders without presupposing that moment, and transfers the estimate through exact isometric frame geometry. Its coupled comparison still requires actual child dynamics. The [common frame connection](common-frame-connection.md) separately supplies the complete weighted BFSS source; descendant thresholds are not removed by that source estimate.
+
 The ordered-root support restriction changes the threshold question in an essential way. The abstract internal spectral variable in [Internal threshold division](threshold-division.md) did not retain the relation between internal position and center radius. On the physical root support,
 
 $$

@@ -2,6 +2,8 @@
 
 Status: an explicit finite-dimensional family of physical Dirichlet trial vectors, with its exact common Rayleigh quotient and a sufficient truncated-moment criterion for energy $O(1/N)$ at the natural radius. The criterion has not been established for the actual rank-dependent ground-state measure. No uniform ground-state moment or tail estimate is assumed. Written 2026-10-12. The derivation has not received a separate independent review.
 
+The later [actual ground anisotropy bound](ground-anisotropy-bound.md) supplies a quantitative local lower bound from compact quadrupole response moments. With additional local probability-ratio bounds, it would give relative anisotropy of order $N^{-1}$ at natural radius, weaker than the sufficient $N^{-1/3}$ scale below. It does not control the weighted boundary cost. A separate [radial Clifford trial](radial-clifford-trial.md) now protects its norm independently of spatial Gram anisotropy; its remaining sufficient input is a truncated radial spinor derivative and cutoff estimate.
+
 ## Result
 
 Let $\Omega_N$ be the accepted normalized BFSS zero state, and write
