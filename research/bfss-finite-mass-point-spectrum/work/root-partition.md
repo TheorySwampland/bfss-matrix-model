@@ -217,3 +217,5 @@ M\ge\Pr_\Psi\{r\ge2R\}-o(1).
 $$
 
 The leading connection error is $CN^{19/4}/\sqrt R$; the leading added cutoff error is $CN^{15/2}/R$. These give (18) from (15)--(17). The ordered fast-square gap on every branch is at least $cr/N^{9/2}$ by [the selected-charge theorem](block-fast-line.md). Establishing concentration onto that moving line and passing its coefficient to the physical internal domain are subsequent operator steps. The present partition alone supplies neither a positive exterior norm nor a point-spectrum conclusion.
+
+The fifteenth batch supplies two alternative scalar partitions compatible with the same selected-gap estimates. [Saturated factors](saturated-root-frame.md) remove unnecessary large-gap dyadic dependence on a two-core tube; [smooth spectral cuts](spectral-cut-frame.md) give a continuous-label Parseval cover with derivative budget $CN^3/r^2$ and zero first internal derivative at every block-scalar configuration. These are new frame choices. The original dyadic choice retains the actual critical ground-to-excited block proved in [Ground-row geometry](ground-row-geometry.md).
