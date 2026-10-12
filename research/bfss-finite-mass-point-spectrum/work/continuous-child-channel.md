@@ -4,6 +4,8 @@
 
 The actual $SU(3)$ root coefficient has a first center moment after any fixed compact spatial observation of its $SU(2)$ child, with no child-energy filter. The observation radius is independent of the center radius. No restriction on center momentum is needed.
 
+The subsequent [Coupled channel propagation](coupled-channel-propagation.md) treats the linearly growing neck using the actual near/free relation and proves a full SU(3) physical first moment on every compact positive parent-energy interval. Its additional geometric input is not supplied by the source norms alone; the beam limitation proved below is preserved.
+
 The mechanism is a bounded child escape observable constructed from the reduced local smoothing theorem. Its commutator controls the observed continuous component. Testing the actual global product equation with a truncated center weight needs only one center power on the undifferentiated charge source. The critical physical connection and diagonal already supply that source power, including their far-region coupling between different cluster groupings.
 
 Fix $E<\infty$ and one actual $SU(3)$ spectral-cut root frame $F$, with radius $R_0$ above the established exterior scales and $C_3(1+E)$. Identify all exterior canonical products with the fixed $SU(2)$ child and relative center, and use the full scalar synthesis $\mathsf V^*$ of [Quadratic two-core comparison](two-core-second-jet.md#full-scalar-product-frame). Put

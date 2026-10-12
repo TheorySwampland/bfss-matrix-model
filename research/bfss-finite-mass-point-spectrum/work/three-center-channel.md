@@ -8,6 +8,8 @@ There is also a stronger comparison for coefficients extracted from the same phy
 
 The resulting free equation retains one explicit interface term on the genuine $2+1$ neck. It is expressed using the actual nested coefficient there. A first-moment estimate for that neck would imply the first moment throughout the three-center region. The present argument does not supply the neck estimate: its child radius grows proportionally to the total radius, so a fixed-child-radius propagation theorem is insufficient. Written 2026-10-12, seventeenth batch.
 
+The eighteenth-batch [Coupled channel propagation](coupled-channel-propagation.md) proves that actual neck estimate through a common convex Graf field, the weighted direct/nested graph comparison, and normalized local-current matching. Together with the physical reconstruction here, it gives the full SU(3) first moment and finite total point multiplicity on compact positive energy intervals. No zero-energy or rank uniformity is asserted.
+
 The local charge calculation below was developed with the `three_center_normal` subagent. The analytic multiplier input is [Eigenstate fast source](eigenstate-fast-source.md); the commuting vacuum and exact slice-transition input are [Forest ground overlap](forest-ground-overlap.md).
 
 ## Regular cone
