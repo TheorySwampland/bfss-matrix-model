@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. The unit [ENTRY.md](../ENTRY.md) and current [STATUS.md](../STATUS.md) were read in full before this exploration. The supplied exact SU(2) positive eigenstates are accepted. The question here is whether adding a singleton can bind to one of them, producing exact higher-rank eigenstates rather than molecular resonances.
 
+Batch-008 update: [channel-orbit-energy.md](channel-orbit-energy.md) now proves that every asymptotically minimum-threshold channel with $\Lambda_3>0$ has $\ell/k\to\Lambda_1$, including the three-row rectangle. It also derives its sharp internal-energy cost at low relative degree. The [full exterior comparison](high-spin-exterior-barrier.md) supplies an actual annular inequality and identifies the missing threshold-relative complement estimate; the tail assumptions below remain conditional. A separate [growing-radius escape theorem](growing-radius-eigenstate-escape.md) proves a quantitative necessary spatial scale for hypothetical rectangular subthreshold eigenstates.
+
 ## Result
 
 Long-range attraction is present for classical bosonic SU(2) backgrounds: the finite-rank one-loop monopole coefficient is nonnegative and obeys an explicit upper bound proportional to the square of the bosonic energy. However, that is a statement about a classical one-loop symbol, not positivity of the corresponding full quantum operator with fermions.

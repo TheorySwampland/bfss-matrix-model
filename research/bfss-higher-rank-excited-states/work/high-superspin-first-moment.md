@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: a new first-spatial-moment theorem for actual SU(3) eigenfunctions at sufficiently high fixed superspin, away from a specified discrete set of internal thresholds. It uses the accepted fast-slice identities and the unit's preceding projection and Fourier deductions. The combined derivation has not been independently reviewed. It is not an absence theorem or a positive-eigenvalue construction.
 
+Batch-008 update: [high-superspin-polynomial-moment.md](high-superspin-polynomial-moment.md) iterates the weighted argument to all finite polynomial moments and then proves ambient Schwartz regularity, with the same angular cutoff and exceptional energy set. The [uniform first-moment consequence](high-superspin-point-spectrum.md) gives locally finite point spectrum in each fixed sector away from that set. The first-step proof below remains the basis of both extensions.
+
 ## Result
 
 Let $\Pi_9$ be the original physical internal SU(2) projection onto the full reducing sum of ordinary types $\mu_2\ge9$, and let

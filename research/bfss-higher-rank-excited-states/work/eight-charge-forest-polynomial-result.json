@@ -1,0 +1,127 @@
+[
+  {
+    "kind": "deterministic_coupling_polynomial",
+    "seed": 690821,
+    "coefficient": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -1313.2355310176144,
+        -2060.85475086405
+      ],
+      [
+        24295.6847906567,
+        13429.96506816119
+      ],
+      [
+        124000.5344252558,
+        170457.61460878828
+      ],
+      [
+        -1588529.203025644,
+        -380307.74102803424
+      ],
+      [
+        -3303885.5711613293,
+        -1714186.8864875291
+      ],
+      [
+        12441024.989638226,
+        5278436.165605485
+      ],
+      [
+        18678623.14584886,
+        4913103.978967867
+      ],
+      [
+        463885.1886901998,
+        -63600.00194264924
+      ]
+    ],
+    "fixed_coupling_comparison": [
+      {
+        "coupling": 0.1,
+        "fixed_seconds": 2.06221712497063,
+        "polynomial_amplitude": [
+          58.055579371993694,
+          49.268257799799315
+        ],
+        "fixed_amplitude": [
+          58.05557937199378,
+          49.2682577997993
+        ],
+        "absolute_difference": 8.644125458514252e-14,
+        "relative_difference": 1.13524347646134e-15
+      },
+      {
+        "coupling": 0.2,
+        "fixed_seconds": 1.949801875045523,
+        "polynomial_amplitude": [
+          -861.2060251011058,
+          732.2012096276462
+        ],
+        "fixed_amplitude": [
+          -861.2060251011062,
+          732.2012096276466
+        ],
+        "absolute_difference": 5.684341886080801e-13,
+        "relative_difference": 5.028630157805275e-16
+      },
+      {
+        "coupling": 0.35,
+        "fixed_seconds": 1.9702835420612246,
+        "polynomial_amplitude": [
+          1634.6835535314408,
+          6371.920191596573
+        ],
+        "fixed_amplitude": [
+          1634.6835535314374,
+          6371.920191596582
+        ],
+        "absolute_difference": 9.713407672867937e-12,
+        "relative_difference": 1.4765913428645862e-15
+      }
+    ],
+    "completed": true,
+    "factorized_triple": true,
+    "charge_count": 8,
+    "degree": 0,
+    "diagrams_visited": 35209,
+    "zero_diagrams": 28765,
+    "structurally_pruned_diagrams": 34923,
+    "component_evaluations": 28412,
+    "component_cache_hits": 17939,
+    "block_cache_count": 75,
+    "block_cache_bytes": 6645760,
+    "component_cache_count": 28412,
+    "contraction_seconds": 3.3529839194379747,
+    "elapsed_seconds": 5.102306625107303,
+    "absolute_diagram_sum_before_normalization": null,
+    "cancellation_ratio": null,
+    "coupling_polynomial": true,
+    "coefficient_absolute_diagram_sum_before_normalization": [
+      0.0,
+      187555.2009860985,
+      4679011.500189588,
+      42126869.67784906,
+      353148760.4779646,
+      1378556109.7727842,
+      4739690672.123689,
+      7754010354.190907,
+      4575620722.095743
+    ],
+    "coefficient_cancellation_ratio": [
+      0.0,
+      4.7968902204016395,
+      10.534335739461762,
+      12.49083906863584,
+      13.512633214990919,
+      23.148100529035204,
+      21.919512388465357,
+      25.091970820804832,
+      610.7671311499529
+    ]
+  }
+]

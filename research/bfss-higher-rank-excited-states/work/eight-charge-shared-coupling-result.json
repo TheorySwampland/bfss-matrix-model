@@ -1,0 +1,35 @@
+{
+  "kind": "bounded_shared_quadratic_jet_width_comparison",
+  "seed": 691111,
+  "widths": [
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5
+  ],
+  "frames_per_width": 2,
+  "maximum_error": {
+    "norm_relative": 4.3294177024038314e-16,
+    "amplitude_relative": 2.7626684733845614e-15
+  },
+  "source_hessian_cache_setup_seconds": 0.27078829193487763,
+  "shared_setup_seconds": 0.39815116696991026,
+  "shared_evaluation_seconds": 0.3473407500423491,
+  "shared_total_seconds": 0.7454919170122594,
+  "direct_setup_seconds": 0.618850207189098,
+  "direct_evaluation_seconds": 0.33131995890289545,
+  "direct_total_seconds": 0.9501701660919935,
+  "speedup": 1.274554618781156,
+  "process_peak_rss_bytes": 680263680,
+  "first_norm_six_eight_adjoint_nine": [
+    1845292351.8701358,
+    3420297351.225235,
+    330973086207.052
+  ],
+  "first_amplitude": [
+    -2.886212332995981,
+    11.358119623735668
+  ],
+  "warning": "Only exact norms F6/F8/G9 and deterministic G7 scalar amplitudes; no complete energy or integrated width curve."
+}

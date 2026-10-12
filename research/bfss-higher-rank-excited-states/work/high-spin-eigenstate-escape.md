@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: a new analytic consequence for the actual quantum operator, pending independent review. The unit [ENTRY.md](../ENTRY.md) and [STATUS.md](../STATUS.md) were read in full. This note uses the strict finite-configuration inequality in [full-classical-obstruction.md](full-classical-obstruction.md); it does not repeat the classical minimization or assume a global quantum quantization of that inequality.
 
+Batch-008 update: for the four-row rectangular superspin family and either conjugation sign, [growing-radius-eigenstate-escape.md](growing-radius-eigenstate-escape.md) strengthens the subthreshold conclusion to $O(k^{-\infty})$ norm in one ball $|X|\le c_*k^{8/15}$. It uses the new quantitative classical/quantum radius gap and an explicit threshold upper remainder. The general fixed-scaled-radius result below retains its broader angular scope.
+
 ## Result
 
 Let $H=h_3$ be the specified physical SU(3) BFSS Hamiltonian. Suppose $k\to\infty$, $\Psi_k$ are normalized eigenvectors in ordinary Spin(9) isotypic subspaces with highest weights $\lambda^{(k)}$, and

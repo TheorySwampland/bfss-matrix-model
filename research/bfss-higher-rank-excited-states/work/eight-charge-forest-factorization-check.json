@@ -1,0 +1,112 @@
+[
+  {
+    "word": "norm",
+    "degree": 8,
+    "absolute_difference": 0.0,
+    "relative_difference": 0.0,
+    "dense_seconds": 0.005636333953589201,
+    "factorized_seconds": 0.00562091707251966,
+    "dense_block_cache_bytes": 1024,
+    "factorized_block_cache_bytes": 1024,
+    "cancellation_ratio": 1.0
+  },
+  {
+    "word": "norm",
+    "degree": 6,
+    "absolute_difference": 0.0,
+    "relative_difference": 0.0,
+    "dense_seconds": 0.03907291707582772,
+    "factorized_seconds": 0.038377457996830344,
+    "dense_block_cache_bytes": 310016,
+    "factorized_block_cache_bytes": 310016,
+    "cancellation_ratio": 2.9678541505214038
+  },
+  {
+    "word": "norm",
+    "degree": 4,
+    "absolute_difference": 0.0,
+    "relative_difference": 0.0,
+    "dense_seconds": 0.3047097499947995,
+    "factorized_seconds": 0.31946208281442523,
+    "dense_block_cache_bytes": 31472128,
+    "factorized_block_cache_bytes": 4209152,
+    "cancellation_ratio": 45.2945780845727
+  },
+  {
+    "word": "norm",
+    "degree": 2,
+    "absolute_difference": 0.0,
+    "relative_difference": 0.0,
+    "dense_seconds": 3.666139709064737,
+    "factorized_seconds": 1.9740218750666827,
+    "dense_block_cache_bytes": 487504128,
+    "factorized_block_cache_bytes": 4110592,
+    "cancellation_ratio": 35.18648033025628
+  },
+  {
+    "word": "norm",
+    "degree": 0,
+    "absolute_difference": 2.842170943040401e-14,
+    "relative_difference": 4.116597708313649e-17,
+    "dense_seconds": 7.442865291843191,
+    "factorized_seconds": 2.0595910830888897,
+    "dense_block_cache_bytes": 473774080,
+    "factorized_block_cache_bytes": 4012032,
+    "cancellation_ratio": 16.490081837510534
+  },
+  {
+    "word": "energy",
+    "degree": 9,
+    "absolute_difference": 0.0,
+    "relative_difference": 0.0,
+    "dense_seconds": 0.011970957973971963,
+    "factorized_seconds": 0.01075145904906094,
+    "dense_block_cache_bytes": 11664,
+    "factorized_block_cache_bytes": 11664,
+    "cancellation_ratio": 2.1832434885117085
+  },
+  {
+    "word": "energy",
+    "degree": 7,
+    "absolute_difference": 8.881784197001252e-16,
+    "relative_difference": 2.71521126252335e-17,
+    "dense_seconds": 0.11088608298450708,
+    "factorized_seconds": 0.10613050009123981,
+    "dense_block_cache_bytes": 2876528,
+    "factorized_block_cache_bytes": 468080,
+    "cancellation_ratio": 13.304153933631428
+  },
+  {
+    "word": "energy",
+    "degree": 5,
+    "absolute_difference": 0.0,
+    "relative_difference": 0.0,
+    "dense_seconds": 1.7698868750594556,
+    "factorized_seconds": 1.6934123749379069,
+    "dense_block_cache_bytes": 59107152,
+    "factorized_block_cache_bytes": 4794192,
+    "cancellation_ratio": 28.99355923756098
+  },
+  {
+    "word": "energy",
+    "degree": 3,
+    "absolute_difference": 0.0,
+    "relative_difference": 0.0,
+    "dense_seconds": 17.542193125002086,
+    "factorized_seconds": 11.94747137511149,
+    "dense_block_cache_bytes": 582217264,
+    "factorized_block_cache_bytes": 4664880,
+    "cancellation_ratio": 56.47515282733684
+  },
+  {
+    "word": "energy",
+    "degree": 1,
+    "absolute_difference": 0.0,
+    "relative_difference": 0.0,
+    "dense_seconds": 32.59251724998467,
+    "factorized_seconds": 14.620334333041683,
+    "dense_block_cache_bytes": 560412816,
+    "factorized_block_cache_bytes": 4536464,
+    "cancellation_ratio": 176.3713498013325
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "exact_high_grade_norm_amplitude_reconstruction_check",
+    "seed": 690810,
+    "coupling": 0.19245008972987526,
+    "maximum_error": {
+      "grade_six_amplitude_relative": 7.447602459741819e-16,
+      "grade_nine_amplitude_relative": 2.4912465244908755e-16,
+      "basis_orthogonality": 1.1102230246251565e-15,
+      "outside_orthogonality_relative": 2.2242818184077466e-16,
+      "adjugate_identity_relative": 9.538186204443628e-17
+    },
+    "case": [
+      {
+        "creator_rank": 8,
+        "norm_six": 3900914.8009327985,
+        "norm_eight": 6646214.764945712,
+        "adjoint_norm_nine": 389779237.8219129
+      },
+      {
+        "creator_rank": 7,
+        "norm_six": 8653886.88328961,
+        "norm_eight": 5.539827645637338e-24,
+        "adjoint_norm_nine": 354815110.72535115
+      }
+    ]
+  },
+  {
+    "kind": "exact_high_grade_fermion_norm_benchmark",
+    "seed": 690811,
+    "coupling": 0.19245008972987526,
+    "width": 3.0,
+    "bosonic_points": 10,
+    "elapsed_seconds": 0.09644195809960365,
+    "seconds_per_three_norms": 0.009644195809960366,
+    "first_norm_six_eight_adjoint_nine": [
+      491064.8427082918,
+      589577.9438609593,
+      35426408.014929384
+    ],
+    "finite_count": 30,
+    "process_peak_rss_bytes": 124633088,
+    "warning": "Exact high-grade fermion norms only; no bosonic integration or complete energy."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "kind": "deterministic_forest_amplitude",
+    "coupling": 0.2,
+    "seed": 690808,
+    "amplitude": [
+      -1.2510569001882452,
+      -10.211902606918537
+    ],
+    "completed": true,
+    "charge_count": 9,
+    "degree": 9,
+    "diagrams_visited": 9,
+    "zero_diagrams": 0,
+    "structurally_pruned_diagrams": 0,
+    "component_evaluations": 17,
+    "component_cache_hits": 56,
+    "block_cache_count": 17,
+    "block_cache_bytes": 11664,
+    "component_cache_count": 17,
+    "contraction_seconds": 9.128591045737267e-06,
+    "elapsed_seconds": 0.011970957973971963
+  },
+  {
+    "kind": "deterministic_forest_amplitude",
+    "coupling": 0.2,
+    "seed": 690808,
+    "amplitude": [
+      -31.905038470346014,
+      7.2174571367260505
+    ],
+    "completed": true,
+    "charge_count": 9,
+    "degree": 7,
+    "diagrams_visited": 1604,
+    "zero_diagrams": 412,
+    "structurally_pruned_diagrams": 216,
+    "component_evaluations": 613,
+    "component_cache_hits": 8098,
+    "block_cache_count": 143,
+    "block_cache_bytes": 2876528,
+    "component_cache_count": 613,
+    "contraction_seconds": 0.009196249768137932,
+    "elapsed_seconds": 0.11088608298450708
+  },
+  {
+    "kind": "deterministic_forest_amplitude",
+    "coupling": 0.2,
+    "seed": 690808,
+    "amplitude": [
+      444.8942531858395,
+      183.57434692640388
+    ],
+    "completed": true,
+    "charge_count": 9,
+    "degree": 5,
+    "diagrams_visited": 57023,
+    "zero_diagrams": 28637,
+    "structurally_pruned_diagrams": 18303,
+    "component_evaluations": 12930,
+    "component_cache_hits": 184061,
+    "block_cache_count": 373,
+    "block_cache_bytes": 59107152,
+    "component_cache_count": 12930,
+    "contraction_seconds": 0.4763570996001363,
+    "elapsed_seconds": 1.7698868750594556
+  },
+  {
+    "kind": "deterministic_forest_amplitude",
+    "coupling": 0.2,
+    "seed": 690808,
+    "amplitude": [
+      -326.48265244715355,
+      836.8484767036094
+    ],
+    "completed": true,
+    "charge_count": 9,
+    "degree": 3,
+    "diagrams_visited": 394172,
+    "zero_diagrams": 270430,
+    "structurally_pruned_diagrams": 222664,
+    "component_evaluations": 108702,
+    "component_cache_hits": 788145,
+    "block_cache_count": 503,
+    "block_cache_bytes": 582217264,
+    "component_cache_count": 108702,
+    "contraction_seconds": 10.670381393050775,
+    "elapsed_seconds": 17.542193125002086
+  },
+  {
+    "kind": "deterministic_forest_amplitude",
+    "coupling": 0.2,
+    "seed": 690808,
+    "amplitude": [
+      -462.1104936049515,
+      286.52992576050207
+    ],
+    "completed": true,
+    "charge_count": 9,
+    "degree": 1,
+    "diagrams_visited": 314441,
+    "zero_diagrams": 248966,
+    "structurally_pruned_diagrams": 250444,
+    "component_evaluations": 159860,
+    "component_cache_hits": 378870,
+    "block_cache_count": 447,
+    "block_cache_bytes": 560412816,
+    "component_cache_count": 159860,
+    "contraction_seconds": 26.774232654366642,
+    "elapsed_seconds": 32.59251724998467
+  }
+]

@@ -1,5 +1,7 @@
 # Positive eight-charge evaluation
 
+**Batch 008 update (2026-10-12).** Deterministic amplitudes for every eight-charge and ninth-charge exterior grade are now implemented. The [complete calculation](eight-charge-full-energy.md) gives $E(3)=94.7047\pm5.1227$ (statistical standard error); neither this result nor the [partial width scan](eight-charge-width-curve.md) supplies a binding candidate. The Gaussian family remains unresolved. The status and body below preserve the historical batch-007 record, including its then-open amplitude implementation.
+
 Date: 2026-10-12. Status: exact reductions for the full finite-coupling trial; its norm and energy have not yet been evaluated. This is the entry for the work following the earlier [ordered-Wick pilot](eight-charge-evaluation.md).
 
 ## Result

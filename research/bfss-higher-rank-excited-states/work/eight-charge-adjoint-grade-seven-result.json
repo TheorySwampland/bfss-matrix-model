@@ -1,0 +1,36 @@
+[
+  {
+    "kind": "complete_grade_seven_analytic_jet_and_cofactor_check",
+    "seed": 690808,
+    "coupling": 0.19245008972987526,
+    "maximum_error": {
+      "scalar_directional_jacobian": 7.019130413677885e-11,
+      "replacement_directional_jacobian": 4.212316568530855e-11,
+      "cofactor_against_direct_determinant_relative": 1.6392246515987586e-15,
+      "adjoint_annihilator_derivative": 0.0
+    },
+    "amplitude": [
+      -0.7269922518945845,
+      0.5969992404926108
+    ],
+    "decomposable_grade_six_term_count": 196,
+    "cofactor_determinants_per_amplitude": 24696
+  },
+  {
+    "kind": "complete_finite_coupling_adjoint_grade_seven_benchmark",
+    "seed": 690809,
+    "coupling": 0.19245008972987526,
+    "width": 3.0,
+    "samples": 10,
+    "setup_seconds": 0.20350637496449053,
+    "elapsed_seconds": 0.31161824986338615,
+    "seconds_per_amplitude": 0.031161824986338616,
+    "finite_count": 10,
+    "first_amplitude": [
+      -0.3101733130169706,
+      -1.4071425620813869
+    ],
+    "process_peak_rss_bytes": 246841344,
+    "warning": "Complete grade7 only; no full norm, energy, integration, or binding claim."
+  }
+]

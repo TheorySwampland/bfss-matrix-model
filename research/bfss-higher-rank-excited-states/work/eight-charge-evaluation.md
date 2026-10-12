@@ -1,5 +1,7 @@
 # Eight-charge energy evaluation
 
+**Batch 008 update (2026-10-12).** Deterministic amplitudes for every eight-charge and ninth-charge exterior grade are now implemented. The [complete calculation](eight-charge-full-energy.md) gives $E(3)=94.7047\pm5.1227$ (statistical standard error); neither this result nor the [partial width scan](eight-charge-width-curve.md) supplies a binding candidate. The Gaussian family remains unresolved. The status and body below preserve the historical batch-006 record.
+
 Date: 2026-10-12. Status: constructive algorithms and bounded numerical pilots. The full eight-charge norm and energy now have an implemented finite-matrix stochastic evaluation, but the pilots do **not** resolve a usable energy ratio. Positive calculations determine the first and last norm coefficients, and an exact complex-charge reduction determines the large-width kinetic coefficient. No binding inequality or eigenvalue is claimed.
 
 ## Target

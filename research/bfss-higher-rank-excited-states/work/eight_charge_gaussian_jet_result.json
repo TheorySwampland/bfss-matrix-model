@@ -1,0 +1,97 @@
+{
+  "kind": "deterministic_coherent_gaussian_jet",
+  "seed": 690808,
+  "coupling": 0.2,
+  "gaussian_conjugation": "A=exp(-|X|^2/2); reported polynomial amplitudes divide by A",
+  "four_charge_order_rightmost_first": [
+    "top1",
+    "top0",
+    "0010",
+    "0011"
+  ],
+  "fifth_parameter_bits": "0100",
+  "word_count": 5,
+  "stored_word_jet_bytes": 606480,
+  "construction_seconds": 0.03630745806731284,
+  "closure_error": {
+    "omega_vacuum": 0.0,
+    "omega_creation_pair": 0.0
+  },
+  "directional_gradient_relative_error": 3.130366450754917e-11,
+  "second_jet_stored_bytes": 43239696,
+  "second_jet_construction_seconds": 0.049084708793088794,
+  "directional_hessian_relative_error": 4.43036893100746e-11,
+  "six_charge_anticommutator_relative_error": 1.3569080236794897e-16,
+  "witness": {
+    "four_charge_scalar": [
+      -11.999999999999993,
+      0.0
+    ],
+    "gaussian_defect": [
+      17.999999999999964,
+      -0.0
+    ],
+    "maximum_closure_error": 0.0
+  },
+  "five_charge_amplitude": [
+    {
+      "exterior_degree": 1,
+      "amplitude": [
+        -10.412543523357884,
+        -3.5459394376053694
+      ],
+      "seconds": 0.0174303341191262
+    },
+    {
+      "exterior_degree": 3,
+      "amplitude": [
+        2.7313272640923554,
+        1.3419058215251716
+      ],
+      "seconds": 0.028119958005845547
+    },
+    {
+      "exterior_degree": 5,
+      "amplitude": [
+        0.7885373369178258,
+        0.09049534593499481
+      ],
+      "seconds": 0.03695162502117455
+    }
+  ],
+  "six_charge_amplitude": [
+    {
+      "exterior_degree": 0,
+      "amplitude": [
+        58.19557879835479,
+        87.07227518142005
+      ],
+      "seconds": 0.17687104200012982
+    },
+    {
+      "exterior_degree": 2,
+      "amplitude": [
+        3.9708182871673423,
+        -13.978785862662662
+      ],
+      "seconds": 0.261602875078097
+    },
+    {
+      "exterior_degree": 4,
+      "amplitude": [
+        -3.7272112284015217,
+        -0.22788303655268843
+      ],
+      "seconds": 0.40151525009423494
+    },
+    {
+      "exterior_degree": 6,
+      "amplitude": [
+        -0.08485610138242879,
+        0.35336534283685994
+      ],
+      "seconds": 0.6040415000170469
+    }
+  ],
+  "scope": "Exact finite-g five/six-charge amplitude functionals in every allowed exterior grade; selected deterministic Slater frames evaluated. No full norm or energy estimate."
+}

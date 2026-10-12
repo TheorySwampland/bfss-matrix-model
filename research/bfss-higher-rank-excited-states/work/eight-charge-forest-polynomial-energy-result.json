@@ -1,0 +1,105 @@
+[
+  {
+    "kind": "deterministic_coupling_polynomial",
+    "seed": 690821,
+    "coefficient": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -994.3163389882748,
+        -554.9758717437812
+      ],
+      [
+        1952.8636211441212,
+        -20855.667564413627
+      ],
+      [
+        195939.29597200706,
+        -33802.769224545256
+      ],
+      [
+        335048.61436484015,
+        1694558.852427029
+      ],
+      [
+        -3191763.044956659,
+        5906214.707413585
+      ],
+      [
+        14582912.079286145,
+        -60498279.43409539
+      ],
+      [
+        33812341.441473864,
+        -102163047.5513334
+      ],
+      [
+        -226182645.14650595,
+        246431877.57776403
+      ],
+      [
+        -156767748.21043354,
+        320830673.8375675
+      ]
+    ],
+    "fixed_coupling_comparison": [
+      {
+        "coupling": 0.2,
+        "fixed_seconds": 13.52424812503159,
+        "polynomial_amplitude": [
+          1668.2909382881612,
+          -998.8071413013324
+        ],
+        "fixed_amplitude": [
+          1668.2909382881612,
+          -998.8071413013328
+        ],
+        "absolute_difference": 3.410605131648481e-13,
+        "relative_difference": 1.7540379845460485e-16
+      }
+    ],
+    "completed": true,
+    "factorized_triple": true,
+    "charge_count": 9,
+    "degree": 1,
+    "diagrams_visited": 314441,
+    "zero_diagrams": 248911,
+    "structurally_pruned_diagrams": 250444,
+    "component_evaluations": 159860,
+    "component_cache_hits": 378913,
+    "block_cache_count": 155,
+    "block_cache_bytes": 7470336,
+    "component_cache_count": 159860,
+    "contraction_seconds": 20.157541833119467,
+    "elapsed_seconds": 34.62376429094002,
+    "absolute_diagram_sum_before_normalization": null,
+    "cancellation_ratio": null,
+    "coupling_polynomial": true,
+    "coefficient_absolute_diagram_sum_before_normalization": [
+      0.0,
+      317055.7426397552,
+      8792976.183107503,
+      124853734.4023085,
+      1345665347.682494,
+      8965156854.359549,
+      46801525909.110916,
+      153612878090.954,
+      315917688822.7519,
+      233335793183.66925
+    ],
+    "coefficient_cancellation_ratio": [
+      0.0,
+      17.402115558887044,
+      26.235913553672283,
+      39.2456556780237,
+      48.68925813512177,
+      83.46235694686868,
+      47.00379532950246,
+      89.21601320388984,
+      59.02875766754297,
+      40.840579984097346
+    ]
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "four_charge_grade_two_exact_witness",
+    "nonzero_components": 18,
+    "maximum_absolute_error": 7.105427357601002e-15,
+    "effective_su2_coupling": 1
+  },
+  {
+    "kind": "complete_finite_coupling_component_benchmark",
+    "seed": 690802,
+    "coupling": 0.19245008972987526,
+    "width": 3.0,
+    "setup_seconds": 0.003560124896466732,
+    "component": [
+      {
+        "degree": 8,
+        "samples": 100,
+        "elapsed_seconds": 0.000626416178420186,
+        "seconds_per_amplitude": 6.26416178420186e-06,
+        "first_amplitude": [
+          0.0003128471158078158,
+          -0.002469673373912358
+        ],
+        "finite_count": 100
+      },
+      {
+        "degree": 6,
+        "samples": 100,
+        "elapsed_seconds": 0.03260391694493592,
+        "seconds_per_amplitude": 0.0003260391694493592,
+        "first_amplitude": [
+          -0.0061338376676363816,
+          0.011168009703919804
+        ],
+        "finite_count": 100
+      },
+      {
+        "degree": 9,
+        "samples": 100,
+        "elapsed_seconds": 0.17502845800481737,
+        "seconds_per_amplitude": 0.0017502845800481737,
+        "first_amplitude": [
+          -0.004470915860763311,
+          0.008393571505919397
+        ],
+        "finite_count": 100
+      }
+    ],
+    "grade_six_determinants": 196,
+    "warning": "Only grades8/6 of the norm state and grade9 of its adjoint-charge state are computed; no full norm, energy, or binding claim."
+  }
+]

@@ -1,0 +1,521 @@
+{
+  "status": "bounded_exact_recurrence_in_floating_point",
+  "seed": 800817,
+  "coupling": 0.75,
+  "threads": 2,
+  "normalization": "unscaled charge word, Gaussian removed",
+  "limitation": "full eight-charge lower amplitudes and ninth-charge energy are not evaluated",
+  "four_charge_witness": {
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "expected": -12,
+    "actual": [
+      -11.999999999999995,
+      0.0
+    ],
+    "absolute_error": 5.329070518200751e-15,
+    "diagnostic": {
+      "seconds": 0.6118255408946425,
+      "length": 4,
+      "grade": [
+        0
+      ],
+      "array_peak_bytes": 3125200,
+      "step": [
+        {
+          "step": 1,
+          "seconds": 0.571155124809593,
+          "state_bytes": 124800,
+          "fermion_count": {
+            "1": 24
+          },
+          "jet_count": {
+            "1": 325
+          },
+          "scalar_mode_actions": 201
+        },
+        {
+          "step": 2,
+          "seconds": 0.010511582950130105,
+          "state_bytes": 3000400,
+          "fermion_count": {
+            "2": 576,
+            "0": 1
+          },
+          "jet_count": {
+            "2": 325,
+            "0": 325
+          },
+          "scalar_mode_actions": 4062
+        },
+        {
+          "step": 3,
+          "seconds": 0.005598083138465881,
+          "state_bytes": 65408,
+          "fermion_count": {
+            "1": 56
+          },
+          "jet_count": {
+            "1": 73
+          },
+          "scalar_mode_actions": 524
+        },
+        {
+          "step": 4,
+          "seconds": 0.0018322078976780176,
+          "state_bytes": 16,
+          "fermion_count": {
+            "0": 1
+          },
+          "jet_count": {
+            "0": 1
+          },
+          "scalar_mode_actions": 35
+        }
+      ]
+    }
+  },
+  "five_charge": {
+    "order": [
+      5,
+      8,
+      9,
+      0,
+      1
+    ],
+    "grade_three_amplitude": [
+      2.337669258631316,
+      -3.422121636188094
+    ],
+    "closed_formula_amplitude": [
+      2.337669258631316,
+      -3.4221216361880598
+    ],
+    "absolute_error": 3.419486915845482e-14,
+    "grade_one_norm_squared": 152465.5411614017,
+    "diagnostic": {
+      "seconds": 4.175279750023037,
+      "length": 5,
+      "grade": [
+        1,
+        3
+      ],
+      "array_peak_bytes": 532398864,
+      "step": [
+        {
+          "step": 1,
+          "seconds": 0.0027461249846965075,
+          "state_bytes": 124800,
+          "fermion_count": {
+            "1": 24
+          },
+          "jet_count": {
+            "1": 325
+          },
+          "scalar_mode_actions": 486
+        },
+        {
+          "step": 2,
+          "seconds": 0.17115358309820294,
+          "state_bytes": 27003600,
+          "fermion_count": {
+            "2": 576,
+            "0": 1
+          },
+          "jet_count": {
+            "2": 2925,
+            "0": 2925
+          },
+          "scalar_mode_actions": 284200
+        },
+        {
+          "step": 3,
+          "seconds": 0.15170349995605648,
+          "state_bytes": 246528896,
+          "fermion_count": {
+            "3": 16512,
+            "1": 56
+          },
+          "jet_count": {
+            "3": 925,
+            "1": 2401
+          },
+          "scalar_mode_actions": 102150
+        },
+        {
+          "step": 4,
+          "seconds": 0.5827254999894649,
+          "state_bytes": 285869968,
+          "fermion_count": {
+            "4": 361792,
+            "2": 1904,
+            "0": 1
+          },
+          "jet_count": {
+            "4": 49,
+            "2": 73,
+            "0": 73
+          },
+          "scalar_mode_actions": 18144
+        },
+        {
+          "step": 5,
+          "seconds": 1.8103963749017566,
+          "state_bytes": 638976,
+          "fermion_count": {
+            "3": 39872,
+            "1": 64
+          },
+          "jet_count": {
+            "3": 1,
+            "1": 1
+          },
+          "scalar_mode_actions": 272
+        }
+      ]
+    }
+  },
+  "nilpotent_positive_charge": {
+    "order": [
+      1,
+      8,
+      9,
+      0,
+      1
+    ],
+    "expected": "zero in all evaluated grades",
+    "grade": [
+      1,
+      3
+    ],
+    "maximum_component_absolute_error": 7.10063139702605e-14,
+    "diagnostic": {
+      "seconds": 4.457626124843955,
+      "length": 5,
+      "grade": [
+        1,
+        3
+      ],
+      "array_peak_bytes": 532398864,
+      "step": [
+        {
+          "step": 1,
+          "seconds": 0.0026857920456677675,
+          "state_bytes": 124800,
+          "fermion_count": {
+            "1": 24
+          },
+          "jet_count": {
+            "1": 325
+          },
+          "scalar_mode_actions": 486
+        },
+        {
+          "step": 2,
+          "seconds": 0.1702195410616696,
+          "state_bytes": 27003600,
+          "fermion_count": {
+            "2": 576,
+            "0": 1
+          },
+          "jet_count": {
+            "2": 2925,
+            "0": 2925
+          },
+          "scalar_mode_actions": 284200
+        },
+        {
+          "step": 3,
+          "seconds": 0.13112866622395813,
+          "state_bytes": 246528896,
+          "fermion_count": {
+            "3": 16512,
+            "1": 56
+          },
+          "jet_count": {
+            "3": 925,
+            "1": 2401
+          },
+          "scalar_mode_actions": 102150
+        },
+        {
+          "step": 4,
+          "seconds": 0.5507082908879966,
+          "state_bytes": 285869968,
+          "fermion_count": {
+            "4": 361792,
+            "2": 1904,
+            "0": 1
+          },
+          "jet_count": {
+            "4": 49,
+            "2": 73,
+            "0": 73
+          },
+          "scalar_mode_actions": 18144
+        },
+        {
+          "step": 5,
+          "seconds": 1.7894017919898033,
+          "state_bytes": 588800,
+          "fermion_count": {
+            "3": 36736,
+            "1": 64
+          },
+          "jet_count": {
+            "3": 1,
+            "1": 1
+          },
+          "scalar_mode_actions": 248
+        }
+      ]
+    }
+  },
+  "six_charge": {
+    "order": [
+      4,
+      5,
+      8,
+      9,
+      0,
+      1
+    ],
+    "grade": 0,
+    "amplitude": [
+      221.01309894662498,
+      256.2654768638926
+    ],
+    "absolute_square": 114518.78453826894,
+    "diagnostic": {
+      "seconds": 3.644380083074793,
+      "length": 6,
+      "grade": [
+        0
+      ],
+      "array_peak_bytes": 3058424400,
+      "step": [
+        {
+          "step": 1,
+          "seconds": 0.0027860000263899565,
+          "state_bytes": 124800,
+          "fermion_count": {
+            "1": 24
+          },
+          "jet_count": {
+            "1": 325
+          },
+          "scalar_mode_actions": 486
+        },
+        {
+          "step": 2,
+          "seconds": 0.3140379579272121,
+          "state_bytes": 188744400,
+          "fermion_count": {
+            "2": 576,
+            "0": 1
+          },
+          "jet_count": {
+            "2": 20475,
+            "0": 2925
+          },
+          "scalar_mode_actions": 332800
+        },
+        {
+          "step": 3,
+          "seconds": 1.7726692089345306,
+          "state_bytes": 2869680000,
+          "fermion_count": {
+            "3": 16512,
+            "1": 56
+          },
+          "jet_count": {
+            "3": 10725,
+            "1": 40425
+          },
+          "scalar_mode_actions": 1167350
+        },
+        {
+          "step": 4,
+          "seconds": 1.4388314171228558,
+          "state_bytes": 73187280,
+          "fermion_count": {
+            "2": 1904,
+            "0": 1
+          },
+          "jet_count": {
+            "2": 2401,
+            "0": 2701
+          },
+          "scalar_mode_actions": 513934
+        },
+        {
+          "step": 5,
+          "seconds": 0.021045583998784423,
+          "state_bytes": 74752,
+          "fermion_count": {
+            "1": 64
+          },
+          "jet_count": {
+            "1": 73
+          },
+          "scalar_mode_actions": 11576
+        },
+        {
+          "step": 6,
+          "seconds": 0.002367249922826886,
+          "state_bytes": 16,
+          "fermion_count": {
+            "0": 1
+          },
+          "jet_count": {
+            "0": 1
+          },
+          "scalar_mode_actions": 80
+        }
+      ]
+    }
+  },
+  "adjoint_five_charge": {
+    "order": "q_1^* q_8 q_9 q_0 q_1",
+    "grade": 1,
+    "norm_squared": 989085.6683878662,
+    "diagnostic": {
+      "seconds": 0.5775215828325599,
+      "length": 5,
+      "grade": [
+        1
+      ],
+      "array_peak_bytes": 273532496,
+      "step": [
+        {
+          "step": 1,
+          "seconds": 0.002609875053167343,
+          "state_bytes": 124800,
+          "fermion_count": {
+            "1": 24
+          },
+          "jet_count": {
+            "1": 325
+          },
+          "scalar_mode_actions": 486
+        },
+        {
+          "step": 2,
+          "seconds": 0.1849490839522332,
+          "state_bytes": 27003600,
+          "fermion_count": {
+            "2": 576,
+            "0": 1
+          },
+          "jet_count": {
+            "2": 2925,
+            "0": 2925
+          },
+          "scalar_mode_actions": 284200
+        },
+        {
+          "step": 3,
+          "seconds": 0.18658020813018084,
+          "state_bytes": 246528896,
+          "fermion_count": {
+            "3": 16512,
+            "1": 56
+          },
+          "jet_count": {
+            "3": 925,
+            "1": 2401
+          },
+          "scalar_mode_actions": 102150
+        },
+        {
+          "step": 4,
+          "seconds": 0.10763966594822705,
+          "state_bytes": 2225040,
+          "fermion_count": {
+            "2": 1904,
+            "0": 1
+          },
+          "jet_count": {
+            "2": 73,
+            "0": 73
+          },
+          "scalar_mode_actions": 15568
+        },
+        {
+          "step": 5,
+          "seconds": 0.009474791819229722,
+          "state_bytes": 1024,
+          "fermion_count": {
+            "1": 64
+          },
+          "jet_count": {
+            "1": 1
+          },
+          "scalar_mode_actions": 136
+        }
+      ]
+    }
+  },
+  "eight_charge_grade_0_memory_limit": {
+    "array_peak_bytes": 164669628240,
+    "cap_bytes": 3221225472,
+    "fermion_count": {
+      "1": 56,
+      "3": 16512
+    },
+    "jet_count": {
+      "1": 3663855,
+      "3": 610155
+    },
+    "length": 8,
+    "previous_state_bytes": 188744400,
+    "requested_grades": [
+      0
+    ],
+    "state_bytes": 164480883840,
+    "step": 3
+  },
+  "eight_charge_grade_2_memory_limit": {
+    "array_peak_bytes": 164669628240,
+    "cap_bytes": 3221225472,
+    "fermion_count": {
+      "1": 56,
+      "3": 16512
+    },
+    "jet_count": {
+      "1": 3663855,
+      "3": 610155
+    },
+    "length": 8,
+    "previous_state_bytes": 188744400,
+    "requested_grades": [
+      2
+    ],
+    "state_bytes": 164480883840,
+    "step": 3
+  },
+  "eight_charge_grade_4_memory_limit": {
+    "array_peak_bytes": 164669628240,
+    "cap_bytes": 3221225472,
+    "fermion_count": {
+      "1": 56,
+      "3": 16512
+    },
+    "jet_count": {
+      "1": 3663855,
+      "3": 610155
+    },
+    "length": 8,
+    "previous_state_bytes": 188744400,
+    "requested_grades": [
+      4
+    ],
+    "state_bytes": 164480883840,
+    "step": 3
+  },
+  "process_peak_resident_bytes": 3141402624
+}
