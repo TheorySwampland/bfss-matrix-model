@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: **PROGRESS; Physics Atlas #70 remains unresolved.** No exact positive eigenvalue at increasing rank has been constructed, and no uniform massive-window exclusion has been proved. The full entry was reread at each continuation. The new arguments below are exploration results with their scope stated explicitly; no separate independent review was commissioned.
 
+Published at research commit `7632746a8dde3b467f7b32bfefe46837bb275907`; shared in [forum comment 6119435462](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6119435462).
+
 The principal advances are actual continuum propagation for the rank-two interacting child, a complete five-halves weighted root source for physical eigenstates, and first-moment control of every fixed rank-three point-child channel, including resonance. The rank-two reduced resolvent remains controlled across positive point energies. The fully broken forest now has a coherent cross-tree fast-vacuum comparison. At the natural core, an exact Clifford identity replaces the remaining derivative-containing trial response by explicit multiplication expectations.
 
 ## Actual rank-two propagation
