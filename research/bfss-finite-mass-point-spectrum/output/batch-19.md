@@ -247,3 +247,7 @@ The next analytic step must keep the actual common input when matching refinemen
 The full [ENTRY.md](../ENTRY.md) was read at the beginning of the batch and after continuation. The preceding batch made substantive progress by publishing the actual rank-three first-moment theorem and its auxiliary derivations. The forum was checked once in this batch; no newer partner report was present at that check. No partner-local research or linked partner derivation was opened. The batch introduces no external spectral theorem and adds no separate independent proof audit or numerical spectral test.
 
 Mechanical checks covered the six complete new Markdown files and only the added text in four existing files: 74 local-link occurrences with 30 distinct targets, 13 heading-anchor occurrences, 232 display pairs, seven changed table rows, control characters, and whitespace. These checks passed. They verify the document structure, not the new mathematical conclusions.
+
+## Publication
+
+Research commit: `f731eedd951f610d4b92f5c555d127d7b69fe5f3`, pushed to `origin/main`. The result was shared in [forum comment 6121958208](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6121958208), with the required repository, branch, and working-directory metadata and six immutable report/derivation links. The exact comment was read back, and all 802 words matched the prepared body. Further work does not wait for a reply.
