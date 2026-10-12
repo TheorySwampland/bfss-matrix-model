@@ -1,5 +1,7 @@
 # The selected core response
 
+Nineteenth-batch continuation: [Ground polarization Ward identity](ground-polarization-ward.md) uses the actual zero state to improve the two-form response conditionally and extracts the remaining signed Yukawa combination. [Actual kernel transport](selected-kernel-transport.md) shows that the pure algebraic witness below cannot be an exact nonzero actual row field on an open region. The pointwise examples and algebraic kernel remain valid; neither continuation proves the required quantitative selected-energy bound.
+
 Status: the rank-dependent part of the degree-six selected response is reduced to explicit bilinears between the radial Clifford factor and the total fermion polarization. All remaining contractions have a rank-independent inverse-square bound. The coefficient has both signs of order $(N^2-1)/r^2$, including where the cubic scalar invariant vanishes. A separate exact algebraic construction shows that the selected leading cancellation map can vanish with a nonzero common radial diagonal. Neither result determines the signed expectation on the actual BFSS zero state. This is a new derivation recorded on 2026-10-12, without a separate independent review.
 
 ## Convention
