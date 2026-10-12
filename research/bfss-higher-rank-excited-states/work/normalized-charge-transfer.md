@@ -213,7 +213,7 @@ $$
 \tag{14}
 $$
 
-If the local extraction and cutoff also intertwine color conjugation, its projector is transmitted exactly and can be included in (14). A constant fast-line sign is absorbed in the fixed channel convention. No uniform estimate in growing $\lambda$ is asserted or needed when computing the threshold of each fixed sector.
+If the local extraction and cutoff also intertwine color conjugation, its projector is transmitted exactly and can be included in (14). A constant fast-line sign is absorbed in the fixed channel convention. The character-integral argument above only treats fixed $\lambda$. The subsequent [uniform Clifford transfer](uniform-clifford-transfer.md) replaces it with an exact finite Clifford average: the operator mismatch in (14) is at most $32f_R/\sqrt a$, uniformly over all labels, and exact-sector leakage is at most $16f_R/\sqrt a$. On a complete exact-eigenstate charge orbit it also gives a squared-defect bound without a source-band hypothesis.
 
 ## Form Weyl transfer
 

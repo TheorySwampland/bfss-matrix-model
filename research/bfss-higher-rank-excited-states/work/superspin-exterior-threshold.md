@@ -2,6 +2,8 @@
 
 Research date: 2026-10-12. This third-batch derivation uses the authorized source and the already derived ordinary exterior comparison. It does not review those unchanged inputs.
 
+Subsequent result: for sufficiently large superspin weights within any fixed bounded displacement from a four-row rectangle, [superspin-threshold-gluing.md](superspin-threshold-gluing.md) proves that this exact essential threshold is the full spectral bottom and is not an eigenvalue, for either sign. It uses a label-uniform finite Clifford transfer; it does not exclude eigenvalues above the threshold or in arbitrary angular families.
+
 ## Result
 
 Let \(W\) denote the exact normalized-charge superspin action on the positive spectral space of \(h_3\). Fix the color-conjugation lift \(C\) by its natural exterior action in the supplied manuscript's polarization; its empty vector is fixed. Define

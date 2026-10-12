@@ -1,0 +1,53 @@
+Spin(9), F = 44 + 84 + 128; k > 2, integral or half-integral.
+Each constituent is (k,k,k,k) plus the indicated offset.
+The table comes from WeylCharacterRing("B4", style="coroots") at k=5.
+It is stable for all k>=2: in Weyl straightening, adding k to all
+four entries changes neither ordering nor cancellations; every shifted
+coordinate before straightening is positive when k>3/2.
+
+Offset                         Multiplicity
+(-1/2,-1/2,-1/2,-3/2)          1
+(-1/2,-1/2,-1/2,-1/2)          1
+(0,-1,-1,-1)                  1
+(0,0,-1,-1)                   1
+(0,0,0,-2)                    1
+(0,0,0,-1)                    2
+(0,0,0,0)                     2
+(1/2,-1/2,-1/2,-3/2)          1
+(1/2,-1/2,-1/2,-1/2)          2
+(1/2,1/2,-1/2,-3/2)           1
+(1/2,1/2,-1/2,-1/2)           2
+(1/2,1/2,1/2,-3/2)            1
+(1/2,1/2,1/2,-1/2)            2
+(1/2,1/2,1/2,1/2)             1
+(1,0,-1,-1)                   1
+(1,0,0,-1)                    2
+(1,0,0,0)                     2
+(1,1,0,-1)                    1
+(1,1,0,0)                     1
+(1,1,1,0)                     1
+(3/2,-1/2,-1/2,-1/2)          1
+(3/2,1/2,-1/2,-1/2)           1
+(3/2,1/2,1/2,-1/2)            1
+(3/2,1/2,1/2,1/2)             1
+(2,0,0,0)                     1
+
+Consequences:
+* There are 25 distinct ordinary constituents.
+* Their first coordinate is at least k-1/2.
+* Their fourth coordinate is at most k+1/2.
+* The shifted rectangle (k+1/2)^4 occurs once.
+* The endpoint (k+2,k,k,k) occurs once and has 54 inverse F-neighbors,
+  including (k+4,k,k,k) once.
+
+No threshold-energy ordering follows from this table. The parent note
+records a low-fourth-row complete-F-multiplet channel countermodel.
+
+Reproduction from repository root:
+sage research/bfss-higher-rank-excited-states/work/rectangular-clifford-branching.sage
+
+Recorded environment: Sage 10.9, /usr/local/bin/sage, Python 3.14.
+The completed calculation at k=5 returned 25 constituents and
+Dimension identity: True. The endpoint count 54 was also evaluated
+directly with the same WeylCharacterRing expression. No BFSS energy
+or spectrum is numerically estimated by this calculation.

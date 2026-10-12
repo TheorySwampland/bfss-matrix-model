@@ -304,7 +304,7 @@ Ordinary target rotations preserve $\rho$ and the spectator index. Equation (17)
 P_\lambda^{W_s}L_R\zeta-L_RP_\lambda^W\zeta
 \]
 
-at every fixed label $\lambda$. No uniform bound in growing $\lambda$ is claimed. If $L_R$ also exactly intertwines color conjugation, its projector transfers exactly and can be included without an additional defect. Color conjugation preserves the physical slow radius.
+at every fixed label $\lambda$. The character-integral argument alone gives no uniform bound in growing $\lambda$. The subsequent [uniform Clifford transfer](uniform-clifford-transfer.md) makes the unweighted and spectator-weighted estimates uniform over all labels, with complete-charge-orbit squared error at most $E^{-1}\sum_\alpha\|F_{\alpha,R}\|_{\mathrm{orbit}}^2$. The actual-position estimate proved here remains a fixed-label statement; unweighted projector contractivity is not substituted for a weighted bound. If $L_R$ also exactly intertwines color conjugation, its projector transfers exactly and can be included without an additional defect. Color conjugation preserves the physical slow radius.
 
 In particular, for a source vector in the exact joint sector, the error
 
