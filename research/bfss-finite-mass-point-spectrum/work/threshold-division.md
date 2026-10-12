@@ -1,5 +1,7 @@
 # Internal threshold division
 
+Twelfth-batch continuation: [Root threshold propagation](root-threshold-propagation.md) encodes the internal-position restriction. It proves a uniform first-order moment estimate for the completely free channel, constructs a cone-supported descendant-threshold counterexample with continuous child spectrum, and states the remaining physical propagation premise.
+
 ## Result
 
 The center dimension nine and positivity of the internal Hamiltonian do **not** make the three-halves source weight sufficient at an internal threshold. This fails for the exact paired slow-charge equation, including when the internal spectrum is purely continuous and the total coefficient belongs to the charge domain. There are explicit solutions with both sources in the stated weighted space and with no first center-radius moment.

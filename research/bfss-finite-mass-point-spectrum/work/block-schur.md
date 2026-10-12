@@ -1,5 +1,7 @@
 # Ordered block Schur form
 
+Twelfth-batch continuation: [Smooth common fast band](common-fast-band.md) replaces the rank-jumping extraction in the final section by a smooth cutoff inside a simple collar, proves the quadratic frozen-energy curvature bound, and derives sixteen simultaneous physical equations. [Global physical frame reduction](global-frame-reduction.md) uses the all-charge tube estimate to construct an exact global quotient form with the core retained.
+
 ## Result
 
 The exact Hamiltonian on a fixed fast-coordinate tube has a complement gap above the selected ordered-block fast line, after an arbitrarily small compact truncation of that line. The proof keeps the entire internal block curvature. It gives an exact Hamiltonian Schur form at energy of order $N^{-1}$ and a threshold-relative comparison with the square of the compressed slow charge. A selfadjoint compressed-charge inverse is not required.

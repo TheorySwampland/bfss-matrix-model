@@ -4,6 +4,8 @@ A lower bound on the 256th outer Dirichlet level suppresses the entire global ma
 
 Written 2026-10-12, eleventh batch. This is a conditional core-separation theorem; it does not prove its local count premise.
 
+The twelfth-batch [450-dimensional ground-state trial](core-trial.md) gives an opposing upper count from explicit truncated anisotropy and boundary ratios. Those rank-dependent ratios remain unproved, so neither result decides whether the lower-count premise below holds beyond the turning region.
+
 ## Result
 
 Fix $0<a<b<B<\infty$. Write $H_N$ for the canonical global physical BFSS Hamiltonian, and $\lambda_i(R)$ for its ordered physical Dirichlet eigenvalues on $B_R$. Suppose

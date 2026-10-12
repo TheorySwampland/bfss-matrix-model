@@ -1,5 +1,7 @@
 # Block frame connection
 
+Twelfth-batch continuation: [Global physical frame reduction](global-frame-reduction.md) constructs a closed self-adjoint pencil in the exact analysis-range metric, with the core retained. It does not assert symmetry of the local operator below or identify the global pencil with a canonical slow direct sum. [Smooth common fast band](common-fast-band.md) supplies one local extraction for all sixteen charge directions, retaining its normal-column algebra defect.
+
 ## Result
 
 The angular localization source in the [projected block equation](block-channel-equation.md) is an exact operator on the family of retained coefficients, up to a defect controlled by the first radius moment of physical reconstruction. This removes the need to estimate that source directly by a first radius moment of the retained state. The resulting operator mixes charts and integrates fast variables. Its symmetry, and compatibility with the chart-dependent choice of supercharge, remain separate conditions.
