@@ -2,6 +2,8 @@
 
 Status: a quantitative alternative for the actual physical Dirichlet spectrum, and an explicit obstruction to a regular boundary realization preserving the full sixteen-charge algebra. The result does not settle the local low count or Physics Atlas #70. Written 2026-10-12, ninth batch. The derivation has not received a separate independent review.
 
+The tenth-batch [radius-persistence theorem](core-radius-flow.md) controls the intermediate transfer under a persistent spectral-gap hypothesis by a nested-domain collar argument. It works already at natural radii and yields a gap-free 256-level count from one positive persistent level. A [global charge propagation construction](core-propagation-count.md) gives the same total-count conclusion by a different mechanism. Neither establishes the persistence premise or the lower local count needed for core exclusion.
+
 ## Result
 
 The complete charge algebra gives more than a perturbative approximate-multiplet test. The [finite-compression theorem](core-clifford-compression.md) says that every finite $H_D$-invariant subspace whose dimension is not divisible by 256 loses an entire normalized superpartner in some real charge direction. Combining this with the actual common-radius pressure estimate gives a quantitative alternative:

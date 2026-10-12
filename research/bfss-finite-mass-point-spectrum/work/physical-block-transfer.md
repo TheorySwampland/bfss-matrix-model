@@ -1,5 +1,7 @@
 # Physical block transfer
 
+The tenth-batch [projected equation](block-channel-equation.md) continues this form and Gauss transfer to an actual coupled charge equation. Its entire localization source is retained. The [weighted complement calculation](block-complement-moment.md) additionally controls intrinsic feedback without a radius moment of the retained coefficient.
+
 ## Result
 
 The ordered binary fast line converts the first-root decomposition of an actual physical eigenvector into physical internal block states, with a controlled energy error. This closes the Gauss-constraint gap for that one-level decomposition. It does not identify internal eigenvalues or prove escape from the natural-scale core.

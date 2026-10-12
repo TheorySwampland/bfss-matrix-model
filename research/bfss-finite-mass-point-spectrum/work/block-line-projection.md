@@ -1,5 +1,7 @@
 # First block line projection
 
+The tenth-batch [projected equation](block-channel-equation.md) uses this capture to transfer the actual charge pair, retaining its full source. The [Gaussian remainder row](block-line-row.md) and [weighted complement](block-complement-moment.md) strengthen the intrinsic source estimate without imposing a radius moment on the retained coefficient.
+
 ## Result
 
 The retained far-exterior part of an actual low-energy physical eigenstate concentrates on the selected fast ground line of its first binary spectral split. This follows from the full charge, the canonical slow form including relative-center kinetic energy, and an exact estimate of the sliced-charge remainder. No upper bound on internal diameter relative to the separating gap is needed, and no fast oscillator level is discarded in proving the estimate.
