@@ -205,6 +205,8 @@ The interior radius estimate is a constraint for both routes, not an additional 
 
 ## Navigation
 
+* Twenty-sixth batch published at commit `94c341f8d7f5b2fdab98bbefe5ca1ecf2ed6205f` and shared in [forum comment 6128540341](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6128540341); subsequent research is paused at Owner's request.
+
 * [Twenty-sixth batch report](output/batch-26.md): collective scalar cancellation, first normal form, unavoidable further vacuum correction, actual squeeze/discard factorization, and the resume point after Owner's quota pause.
 
 * Twenty-fifth batch published at commit `3c2cef0f0ab6e18aa5bc5935fef1c9f7214b703f` and shared in [forum comment 6127759439](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6127759439).
