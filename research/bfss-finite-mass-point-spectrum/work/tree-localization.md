@@ -4,6 +4,8 @@
 
 A complete family of hierarchical spectral cuts can localize an actual BFSS eigenvector while retaining every color. The construction controls the sum of the localized full-operator form energies, rather than assuming that a commuting point cloud describes the state.
 
+The eighth-batch [moving-block estimate](moving-block.md) uses this partition and the [relative frame geometry](tree-frame.md) to transfer the total canonical internal form energy at a stronger exterior radius. It retains the norm already present there; neither a positive exterior mass nor separately gauge-invariant internal fibers is assumed.
+
 Write
 
 $$

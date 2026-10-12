@@ -4,6 +4,8 @@
 
 The actual supercharges give a quantitative way to convert a local spectral-count bound into escape from the natural radius. This avoids inferring a spectral gap from uniqueness of the zero state. It also improves the pointwise fermion bound, and hence the previously established radial barrier's constant.
 
+The subsequent [boundary-domain calculation](core-count.md) proves an infinite gauge-invariant defect in the canonical supersymmetric partner of the ordinary Dirichlet operator. It identifies the boundary trace that a charge-based count must control; the conditional spectral criterion below remains unchanged.
+
 Put
 
 $$

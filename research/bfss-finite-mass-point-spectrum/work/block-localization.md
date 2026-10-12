@@ -4,6 +4,8 @@
 
 An exact positive-square decomposition of the full BFSS operator controls compression of a fixed rank-$n$ color block. The estimate retains the cross-block interaction and applies to actual full-operator eigenstates. It does not replace the operator by a decoupled channel Hamiltonian.
 
+The subsequent [moving-block comparison](moving-block.md) treats all leaves of an actual spectral tree together. A different curvature allocation retains their full internal quartic forms, while weighted physical estimates control the moving connection. The fixed-projector compression estimate below remains useful independently.
+
 Let $2\le n<N$, $d_n=n^2-1$, and fix a rank-$n$ orthogonal color projector. Write $Y_i$ for the traceless compression of $X_i$ to this block, $T_i$ for the off-block part, and
 
 $$

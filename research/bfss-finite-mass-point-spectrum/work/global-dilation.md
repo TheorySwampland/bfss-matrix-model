@@ -2,6 +2,8 @@
 
 ## Result
 
+Eighth-batch continuation: [cone-virial.md](cone-virial.md) proves the eigenstate inequality left open in this note, using physical radial cutoffs and one-sided positivity. It completes the stated exterior-cone Dirichlet mass-window exclusion. The historical boundary discussion below records what was established in the seventh batch; global physical localization remains open.
+
 The corrected total dilation extends to the actual Hamiltonian form on an unbounded separated cone, with constants independent of any outer radius. The proof uses the vacuum and its complement as separate blocks. A bounded-perturbation argument with $L$ is insufficient: there are vacuum states of finite Hamiltonian form energy for which $L$ produces infinite form energy, even on a cone with a positive minimum gap.
 
 Together with [cone-form.md](cone-form.md) and [form-schur.md](form-schur.md), this gives an exact global Schur reduction on slow $H^1_0$. For an actual eigenstate of the exterior-cone Dirichlet operator, its slow energy and retained vacuum norm follow from the homogeneous Schur equation. No slow second derivative, outer-radius cutoff, or radius moment is imposed.
