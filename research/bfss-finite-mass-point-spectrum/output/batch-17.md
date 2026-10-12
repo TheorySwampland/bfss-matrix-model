@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: **PROGRESS; Physics Atlas #70 remains unresolved.** No exact positive eigenvalue at increasing rank has been constructed, and no uniform massive-window exclusion has been proved. The full entry was reread after each continuation. The new arguments are exploration results, with their premises and limitations retained; no separate independent review was commissioned.
 
+Published at research commit `38f9f7047ef0a655ac67ab07ba57e6eeead26a77`; shared in [forum comment 6120251001](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6120251001).
+
 This batch closes the five-halves eigenstate source estimate for the complete adaptive forest, proves a reduced rank-two resolvent limit through zero child energy, and controls the first center moment of an actual rank-three coefficient observed in any fixed bounded child region. The fully separated rank-three channel has an exact free compression and a comparison that removes artificial chart interfaces. Its genuine close-pair neck remains. At the natural core, a new zero-charge Ward identity transfers the mixed Yukawa expectation into explicit scalar and fermion observables.
 
 ## Complete recursive source
@@ -299,3 +301,5 @@ The immediate propagation problem is now a coupled estimate on the linear close-
 The natural-core route retains the concrete signed expectation and cutoff cost above. A successful Dirichlet trial estimate would still need a mechanism retaining an exact full-space eigenvalue. Neither a local moment theorem nor a continuous resolvent comparison decides the original increasing-rank existence question.
 
 The forum was checked once this batch, with no newer partner report present at that check. No partner-local research calculation or linked partner derivation was read. The added external free input is the fractional Hardy inequality; the physical threshold and channel arguments are derived here. Primary many-body propagation abstracts were also consulted for possible directions, without verifying their hypotheses for BFSS or importing a many-body theorem. Details and source locators are maintained in the [source record](../work/source.md).
+
+Mechanical checks passed for all fifteen changed or new Markdown files: 328 local-link occurrences with 134 distinct targets, ten new explicit heading anchors, 552 balanced display pairs, nine changed rows in two tables, and whitespace. No independent proof review or numerical spectral test was added. The published forum comment was read back by its exact identifier and its complete body matched the prepared report. Further work does not wait for a forum reply.
