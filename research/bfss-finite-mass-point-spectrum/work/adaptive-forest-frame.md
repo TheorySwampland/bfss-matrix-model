@@ -1,5 +1,7 @@
 # Adaptive physical forest frame
 
+Seventeenth-batch continuation: [Recursive eigenstate source](recursive-eigenstate-source.md) upgrades the complete actual eigenstate source to radius weight $5/2$ and the final physical reconstruction error to weight $3/2$. Its forced-child recurrence keeps every inherited correction and discarded-vector feedback. This stronger source does not identify different terminal products or prove their global moment propagation.
+
 Sixteenth-batch continuation: [Ground overlap between forest trees](forest-ground-overlap.md) derives terminal-center separation from the stopping rule and proves the actual fully broken cross-tree comparison, including nested fast dependence and phase. Its free reference retains virtual stopped labels; the fully broken part alone is not a complete Parseval frame, and coupling between different terminal groupings remains.
 
 ## Result

@@ -1,5 +1,7 @@
 # Eigenstate fast source
 
+Seventeenth-batch continuation: [Forced child fast source](forced-child-fast-source.md) extends the local gain to a canonical product with one-power weighted forcing. [Recursive eigenstate source](recursive-eigenstate-source.md) uses that lemma to propagate the complete $5/2$ source and $3/2$ physical reconstruction through the adaptive forest, retaining each compressed diagonal, connection and contraction-defect feedback.
+
 ## Result
 
 An actual physical eigenstate supplies one additional radial power for the complete first-root discarded vector. The local argument uses the positive Hamiltonian complement as a restricted form, with a compact fast line. It does not invert a compressed charge or assume that a vector in the compressed operator domain belongs to the ambient Hamiltonian domain.

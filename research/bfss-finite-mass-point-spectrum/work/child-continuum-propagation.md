@@ -1,5 +1,7 @@
 # Rank-two continuum propagation
 
+Seventeenth-batch continuation: [Child resolvent regularity](child-resolvent-regularity.md) proves one operator-norm energy derivative on positive intervals. [Child zero resolvent](child-zero-resolvent.md) supplies the actual reduced Hamiltonian limit through zero using the stipulated ground state and its finite moments, with a separate critical inverse bound exactly at zero. [Local continuous-child propagation](continuous-child-channel.md) applies these results to unfiltered fixed-child observations of actual $SU(3)$ coefficients. The linear-radius smoothing cost of the positive-energy theorem below is not claimed uniformly near zero.
+
 ## Result
 
 The actual nine-axis $SU(2)$ comparison gives a reduced limiting absorption principle on every compact positive-energy interval, including intervals through actual point energies. Its unreduced version holds away from the point energies. The argument treats non-$L^2$ radiation solutions and keeps the compact physical core. It uses neither a Gram inverse nor an inference from finiteness of point multiplicity.

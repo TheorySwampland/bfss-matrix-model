@@ -1,5 +1,7 @@
 # An exact selected charge cancellation
 
+Seventeenth-batch continuation: [A selected response transfer](selected-response-transfer.md) evaluates the finite Cartan response, including its second 128-branch polarization, and derives two central Clifford Ward identities. A further projected-potential Ward identity removes the mixed Yukawa expectation from a positive weighted sum of the selected trial energies. Its explicit signed scalar/fermion response and cutoff source still need an $N^{-1}$ upper bound.
+
 Status: an actual BFSS polynomial identity removes every derivative of the zero state from the energy of the selected Cartan trial in dimension 450, 1980, or 3900. Each selected multiplier is purely Clifford degree eight. Multiplying it by $r^8$, using the common zero-charge equation, and using the rotation-singlet equation produces explicit polynomial responses of degrees nine and six. Their compactly supported expectation gives an exact energy formula with the original selected Gram norm. The degree-nine response is a signed component of the Yukawa interaction; for the 450-dimensional trial its within-44 matrix element vanishes. Direct coefficient bounds still reach only $N^{1/3}$ at the natural radius. The signed-response cancellation at $N^{-1}$, and Physics Atlas #70, remain unresolved. Written 2026-10-12; this is a new derivation without a separate independent review.
 
 ## Selected identity
