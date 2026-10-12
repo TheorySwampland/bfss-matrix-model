@@ -205,7 +205,7 @@ $$
 \tag{18}
 $$
 
-There are 135 independent traceless symmetric entries. In a real gamma basis,
+There are 135 traceless symmetric tensor components. They are not 135 independent differential constraints: the subsequent [compatibility calculation](radial-compatibility-curvature.md#dependence-of-the-polarized-constraint) expresses them through fifteen basis differences with variable Clifford coefficients. In a real gamma basis,
 $\operatorname{Sym}^2(\mathbb R^{16})=\mathbf1\oplus\mathbf9\oplus\mathbf{126}$:
 the traceless equations are equivalently the nine contractions with $\gamma^i$ and the 126 contractions with $\gamma^{ijkl}$. Singlet invariance alone does not make these operator equations automatic; a nontrivial tensor operator can map a singlet vector into its tensor type. The equations retain the full charge condition.
 

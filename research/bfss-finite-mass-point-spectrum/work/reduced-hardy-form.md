@@ -388,6 +388,8 @@ The last expression is the value at that choice of $k$. It applies to an observa
 
 ## Rank limitation
 
+The later [massive-band inequality](mass-window-hardy-weight.md#actual-band-inequality) gives a coefficient of order $N^{2/3}$ after restriction to $[a/(2N),b/(2N)]$ with $a>0$. Its Euler-current criteria use this actual band restriction; the full-complement counterexample above does not prohibit them. The [actual homogeneous-current calculation](homogeneous-current-rank.md) separately identifies the diagonal cancellation and the remaining connection squeeze term.
+
 The actual new conclusion is positivity of the fixed-rank reduced Hardy coefficient, together with its critical zero Green consequence. The available upper bound $a_N\le49/8$ supplies no growing Hardy coefficient which could automatically offset a growing current numerator in (21).
 
 To reach $C_N=o(\sqrt N)$ by that estimate, the actual inverse-square or charge-factorized remainder and the rank dependence of $a_N$ still have to be controlled together. A surviving inverse-radius Euler defect is a definite obstruction to this route; an exact cancellation can remove it. The starting radius alone forces a linear cost only for the uncorrected interior-vanishing construction in (28), not for an arbitrary physical conjugate operator. No positive spectral atom or massive-window exclusion follows from the present result.

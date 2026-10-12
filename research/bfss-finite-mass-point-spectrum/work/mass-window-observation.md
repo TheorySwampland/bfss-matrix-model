@@ -501,6 +501,8 @@ This upper bound concerns the lower-bound expression supplied by this particular
 
 ## Remaining requirement
 
+The twenty-fifth-batch [threshold residence calculation](mass-window-hardy-weight.md#threshold-residence-obstruction) shows that a filter containing the entire low continuum cannot satisfy the velocity-scaled hypothesis uniformly: even a free packet requires cost $cL^2$, forcing $\gamma_N\ge c|q|L$. Point removal does not repair this at zero continuum energy or at a proper positive threshold. The conditional estimates above therefore require relative-energy selection or an additional recursive escape mechanism.
+
 The new quantitative target (18) concerns a far-region continuous observation, while (39) concerns physical low-energy child conditioning inside a genuinely smaller child radius. Neither currently covers the adaptive floor region, all child point sectors, and every interpartition current at once. The accepted critical source bounds also do not have the small rank exponent required in (18).
 
 Accordingly this calculation supplies no actual numerical lower bound for the general positive point gap and no positive point-spectrum sequence. It separates three missing inputs relevant to the original $N^{-1}$ question: velocity-scaled reduced child propagation with rank control, sharper complete critical-row constants or cancellations, and a rank-dependent geometric treatment through the natural-radius region which retains the actual child core. The fixed-rank endpoint and a qualitative point gap alone do not provide those inputs.

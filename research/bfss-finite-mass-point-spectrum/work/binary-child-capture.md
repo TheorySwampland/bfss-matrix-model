@@ -8,6 +8,8 @@ This is a necessary scale for nonnegligible **tensor child observation** in that
 
 ## Geometric inclusion
 
+The twenty-fifth-batch [absolute-width complement theorem](binary-background-band.md#absolute-width-complement) replaces this particular narrow tube by a fixed small operator ratio. Its permitted balanced internal operator radius is of order $N$ at center radius $N^{3/2}$, so the $N^{17/6}$ consequence below does not apply to that new theorem. The calculation here remains valid for the original tube (1).
+
 Write $N=n+m$, $M=nm$, and $\kappa=\sqrt{N/M}$. In the ordered slice, the mass-normalized scalar center is $c$, its axis separation is $d=\kappa c_e$, and the internal matrices are $u_i=u_i^{(n)}\oplus u_i^{(m)}$. The complement theorem assumes
 
 $$
