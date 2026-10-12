@@ -6,6 +6,8 @@ The cubic convex Graf construction used in [Coupled channel propagation](coupled
 
 This is a geometric construction on the relative commuting center space. It does not identify physical fast bands, compare different cluster trees, control a child continuous spectrum, or prove a higher-rank eigenstate moment. Those analytic tasks retain the actual compressed connection and forcing described in [Forest conjugate form](forest-conjugate-form.md). The constants below deteriorate rapidly with rank; the construction supplies no uniform estimate in the shrinking energy window of #70. This is a new nineteenth-batch derivation, pending independent review.
 
+The twentieth-batch [partition-angle estimate](partition-angle.md) improves the intersection constant below from $N^3$ to $N^2+1/2$, or the corresponding bound using the largest common-coarsening block. An explicit pair of binary-block partitions proves that the quadratic rank power is necessary. The improved coefficients still have a superpolynomially small smoothing width; no optimality of that repeated hierarchy is asserted.
+
 ## Projection lattice
 
 Let

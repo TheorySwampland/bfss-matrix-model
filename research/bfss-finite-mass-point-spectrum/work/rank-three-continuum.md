@@ -1,5 +1,7 @@
 # Rank-three continuum
 
+The twentieth-batch [point-decay theorem](rank-three-point-decay.md) supplies every physical norm weight below $5/2$ for actual positive SU(3) eigenvectors, including internal thresholds. The separate [conjugate construction](rank-three-conjugate.md) gives ordinary energy-filtered compatibility graphs, actual product-filter comparison, and a self-adjoint physical candidate. Its principal commutator regularity and strict estimate remain open, so neither continuation asserts a physical SU(3) LAP.
+
 ## Status
 
 The actual physical $SU(3)$ reduced limiting-absorption principle through a positive $SU(2)$ point threshold is not proved in this note. In particular, the first eigenstate moment and finite point multiplicity from [Coupled channel propagation](coupled-channel-propagation.md) are not used as a substitute for a resolvent estimate. This nineteenth-batch derivation establishes the following inputs and identifies the remaining coupled radiation problem.

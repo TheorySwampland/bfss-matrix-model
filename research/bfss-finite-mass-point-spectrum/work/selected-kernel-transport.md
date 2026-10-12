@@ -1,5 +1,7 @@
 # Actual transport of the selected kernel witness
 
+The twentieth-batch [complete radial form](selected-radial-form.md) supersedes this note's restriction to the pure $K_8$ witness for exact-kernel exclusion. It gives the complete derivative Gram, Hermitian connection, normal cubic lower bound, and a finite matrix-polynomial argument for all actual selected rows. Its quantitative derivative estimate still retains a rank-dependent fermion norm; the mass-scale coercivity problem remains open.
+
 Status: the specific pure degree-eight row witness in [the selected core bound, equations (30)--(33)](selected-core-bound.md) cannot agree with the actual BFSS commutant rows of a nonzero rotation-singlet zero state on an open configuration region. Its two-form rows force an exact radial matrix evolution, whereas its three-form rows require a fixed finite matrix spectrum to follow a scalar cubic in the radius. The first prolongation is given below with an explicit residual. This excludes that particular exact witness, not the complete joint kernel of the selected maps. No quantitative selected-energy bound at order $N^{-1}$ follows. Written 2026-10-12; this is a new derivation without a separate independent review.
 
 ## Actual commutant row

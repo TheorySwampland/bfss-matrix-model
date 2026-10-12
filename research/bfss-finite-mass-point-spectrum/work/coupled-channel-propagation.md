@@ -1,5 +1,7 @@
 # Coupled channel propagation
 
+The twentieth-batch [point-decay renewal](rank-three-point-decay.md) extends this actual first-moment argument to every physical norm weight below $5/2$ on compact positive SU(3) point windows. It renews the complete source and both physical channel currents, including the continuous-child neck, and treats the positive child threshold with an explicit bounded weighted Hardy multiplier. It does not turn the eigenstate theorem into a reduced LAP.
+
 Nineteenth-batch continuation: [Partition Graf geometry](partition-graf-geometry.md) extends the convex center construction to the full partition lattice at fixed rank. Its locally active partitions form a chain, and both cubic truncation and a degree-two version preserve the exact internal flatness. [Shared child current](shared-child-current.md) proves local actual SU(4) current matching with one interacting SU(2) child, while retaining the genuine child face and deep-region gap. [Rank-three continuum](rank-three-continuum.md) constructs weighted forced inputs and a threshold point-row improvement, without inferring a physical LAP from the eigenstate theorem below. None of these continuations gives rank-uniform constants or a full higher-rank moment.
 
 ## Result
