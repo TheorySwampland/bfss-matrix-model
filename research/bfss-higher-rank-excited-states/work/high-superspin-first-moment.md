@@ -4,6 +4,8 @@ Date: 2026-10-12. Status: a new first-spatial-moment theorem for actual SU(3) ei
 
 Batch-008 update: [high-superspin-polynomial-moment.md](high-superspin-polynomial-moment.md) iterates the weighted argument to all finite polynomial moments and then proves ambient Schwartz regularity, with the same angular cutoff and exceptional energy set. The [uniform first-moment consequence](high-superspin-point-spectrum.md) gives locally finite point spectrum in each fixed sector away from that set. The first-step proof below remains the basis of both extensions.
 
+Batch-011 update: [actual complementary reconstruction](threshold-complement-reconstruction.md) improves the complete eigenfunction charge defect to weight $5/2$. [Threshold channel decay](threshold-channel-decay.md) removes the internal-threshold exclusion from the first moment and proves every spatial moment $p<5$, with a stronger uniform point-spectrum consequence. The earlier proof below remains a historical intermediate result.
+
 ## Result
 
 Let $\Pi_9$ be the original physical internal SU(2) projection onto the full reducing sum of ordinary types $\mu_2\ge9$, and let

@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: focused primary-source check and new elementary derivations; no positive-point-spectrum absence theorem for BFSS is obtained. The original [all-fixed-rank question](../input/69-bfss-higher-rank-excited-states.md) remains unresolved. The new conclusions below have not been independently reviewed.
 
+Batch-011 update: [infinite valley transport](infinite-valley-transport.md) treats the complete toy Hermite tail, deriving current coercivity, all-end Airy decay, and a necessary positive point-energy bound. It also constructs exact nonzero decaying solutions on one end. The separate [polynomial channel theorem](polynomial-channel-absence.md) proves positive-point absence under a specified injective coupling; neither result is a BFSS absence theorem.
+
 ## Result
 
 Polynomiality does impose an exact restriction not present in the earlier [analytic rational comparison](analytic-coupled-counterexample.md): a finite expansion in the natural moving fast oscillator cannot be an exact eigenfunction of the two-dimensional supersymmetric quartic valley operator. The slow coefficients may be completely arbitrary smooth functions. A related highest-degree argument excludes the natural Cartesian Cartan/off-diagonal Gaussian ansatz for BFSS, with arbitrary smooth Cartan coefficients and any finite polynomial off-diagonal dressing.

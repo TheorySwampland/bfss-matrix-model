@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: a new all-polynomial-moment theorem for actual SU(3) eigenfunctions in the specified high-superspin nonthreshold sector, with a Schwartz-regularity corollary. It extends the completed first-moment theorem and uses the accepted fast-slice identities and the unit's preceding channel deductions. The combined derivation has not been independently reviewed. No absence or exponential-decay conclusion is asserted.
 
+Batch-011 update: [threshold channel decay](threshold-channel-decay.md) proves all spatial moments $p<5$ even at admitted internal thresholds and reduces the exceptional set for Schwartz regularity to the sector-admitted threshold set. Its smooth momentum recoupling and multipole criterion describe the remaining threshold endpoint. The argument below is the earlier nonthreshold bootstrap.
+
 ## Result and convention
 
 Use the notation of [high-superspin-first-moment.md](high-superspin-first-moment.md). In particular,

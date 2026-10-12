@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: a new local-finiteness consequence of the high-superspin first-moment theorem, obtained by making its energy dependence explicit and using compactness. The derivation has not been independently reviewed. It concerns only point spectrum in one fixed sector.
 
+Batch-011 update: [unprojected complementary reconstruction](threshold-complement-reconstruction.md#uniform-high-superspin-sum) and [threshold-uniform division](threshold-channel-decay.md#uniform-first-moment-and-point-spectrum) remove the threshold exception and make the first-moment bound uniform on the entire specified high-superspin reducing sum. It has only finitely many positive point eigenvalues, counting multiplicity, below every finite energy ceiling. The fixed-sector result below is the earlier intermediate theorem.
+
 ## Result
 
 Fix an exact SU(3) superspin/color-conjugation sector $(\kappa,\chi)$ with $\kappa_3\ge13$. Let

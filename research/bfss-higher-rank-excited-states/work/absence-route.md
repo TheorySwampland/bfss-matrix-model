@@ -4,6 +4,8 @@ Date: 2026-10-12. Status: explicit obstructions and conditional criteria; no abs
 
 Subsequent result: [complex dilation and the sharp expectation cone](complex-dilation-obstruction.md), [balanced collision obstruction](balanced-dilation-collision.md), and a [global analytic coupled counterexample](analytic-coupled-counterexample.md) further delimit generic absence arguments. The separate [ordinary rectangular theorem](rectangular-global-gluing.md) excludes spectrum below that family's breakup threshold for large labels; it does not prove full positive-point-spectrum absence.
 
+Batch-011 update: [polynomial channel absence](polynomial-channel-absence.md) proves an exact first-order Fourier-shell flux mechanism for a specified polynomial supersymmetric matrix model. [Infinite valley transport](infinite-valley-transport.md) proves toy decay while retaining exact nonzero one-ended solutions. These sharpen the structural test below; no BFSS radiation injectivity or all-rank conclusion is inferred.
+
 ## Result
 
 The [singleton construction](singleton-threshold.md) puts zero at the essential bottom of every Spin(9) sector for $N\ge5$. This makes rank five a reasonable place to seek a negative answer, but supplies no exclusion of embedded point spectrum. Three concrete obstructions prevent turning it into such an exclusion by a standard shortcut:

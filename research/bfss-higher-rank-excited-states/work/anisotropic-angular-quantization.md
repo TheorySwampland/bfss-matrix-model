@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: new finite-dimensional and actual-form derivations, pending independent review. The unit [ENTRY.md](../ENTRY.md) and [STATUS.md](../STATUS.md) were read in full. This note gives a quantitative angular coherent-state comparison for every Spin(9) highest weight, identifies its precise loss at a rank degeneration, and transfers the [weighted matching obstruction](anisotropic-weighted-matching-obstruction.md) to actual representations. It does not prove the general anisotropic nonbinding theorem.
 
+Batch-011 update: [stratified angular core](stratified-angular-core.md) and [rank-four subgroup spectrum](rank-four-subgroup-spectrum.md) resolve the divergence on a fixed neighborhood of the isotropic rank-four Gram stratum. Their supported bound retains the full classical coefficient and a positive radius remainder without a negative Gram multiplier. Other collapsed shapes remain open.
+
 ## Result
 
 Let $\nu=(\nu_1,\ldots,\nu_4)$ be any dominant Spin(9) highest weight. Write $\mathcal O_\nu$ for the real skew coadjoint orbit with these skew singular values. For nonnegative weights $w=(w_{ij})$, set

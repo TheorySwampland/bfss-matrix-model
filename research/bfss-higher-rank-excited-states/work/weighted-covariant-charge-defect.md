@@ -4,6 +4,8 @@ Date: 2026-10-12. Status: a full SU(3) projected-charge estimate on a fixed smal
 
 The subsequent [high-superspin theorem](high-superspin-first-moment.md) combines this estimate with internal coercivity and a single global extraction to prove a $3/2$-weighted boundedly regularized residual and full first spatial moment for actual SU(3) eigenfunctions with $\kappa_3\ge13$ and $E\notin\Sigma_9$. The final discussion below records the limitation of this one-power estimate alone.
 
+Batch-011 update: [threshold complement reconstruction](threshold-complement-reconstruction.md) uses the actual localized eigenvalue equation and the newer retained diagonal cancellation to obtain a complete $5/2$-weighted charge defect on the stated high-superspin support. It includes rapid boundary-shell decay and does not assume that the actual complement is its formal minimizer.
+
 ## Result and weight convention
 
 Let $Q_\alpha$ be the sixteen physical SU(3) charges, with $Q_\alpha^2=H_3$ on the physical domain. Let $S_\alpha$ be the exact physical internal-SU(2)-plus-free-center charges, with
