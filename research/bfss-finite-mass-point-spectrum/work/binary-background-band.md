@@ -2,6 +2,8 @@
 
 ## Result
 
+The twenty-sixth-batch [collective correction calculation](binary-collective-band.md) cancels the complete scalar-axis order-$d^{-2}$ vacuum scalar and proves a first-normal-form bound with parameter $N/d^3$. It also finds nonzero residual two- and four-boson columns. Those results do not yet lower the separation requirement of the actual complement theorem below.
+
 The actual binary complement estimate holds on a fixed, rank-independent small operator-norm tube around scalar blocks. An exact annihilation factorization retains the reconstructed kinetic square, including its slow derivatives and orbit spin, without losing the bosonic zero-point cancellation. On a center-separation annulus $d\in[d_0,2d_0]$, fixed small internal operator ratio and center angle, and $d_0^3\ge CNnm$, the physical quadratic ground-band complement obeys
 
 $$

@@ -2,6 +2,8 @@
 
 ## Result and scope
 
+The twenty-sixth-batch [actual squeeze factorization](squeeze-discard-current.md) refines the structure of the critical coefficient term in this note after insertion through the physical frame: the squeeze splits exactly into a partition commutator remainder, an original-gate tail and a pairing with the actual discard. This supplies the previously missing local factorization. The proposed faster decay and rank bounds still require the scalar-jet and weighted-sum justification. The complete physical Gram/source commutator and useful rank bound remain open.
+
 The common fast-band diagonal has exact degree minus one under the actual slow dilation and therefore has zero Euler defect before its auxiliary extension. The complete compressed scalar connection has a different behavior: its defect contains an explicit normal Gaussian squeeze row, the fixed fast-gate row, and the derivative of the actual moving radius floor. The squeeze row has a critical inverse-radius estimate with polynomial rank cost. The gate has an inverse-square estimate, while the floor contributes an inverse-square constant proportional to the chosen floor radius.
 
 The actual child ground projection creates another explicit row. Its commutator with physical dilation has internal rank two, and its insertion into a homogeneous center Coulomb block has the sharp canonical-product two-charge constant $2\sqrt{M_{n,2}}/(d_z-2)$. A bounded finite-rank correction makes dilation preserve the true child ground state, but leaves the excited-child quadratic charge multiplier.
