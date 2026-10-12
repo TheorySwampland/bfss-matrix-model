@@ -1,5 +1,7 @@
 # A ground polarization Ward identity
 
+Twenty-second-batch continuation: [Selected ground energy equivalence](selected-ground-equivalence.md) combines this positive identity with actual shifted-fermion uncertainty. The complete selected energy and the signed response are now bounded above and below by radial spinor energy, modulo cutoff errors; global exhaustion gives an unconditional $O(N^{-5/3})$ inverse-radius error. The cross term left open below is relatively absorbable. The remaining radial $O(N^{-1})$ upper bound is not proved.
+
 Status: an exact positive norm identity for the actual BFSS zero state controls its total two-form fermion polarization and its shifted three-form polarization. It yields an angular positive form and a conditional $O(N^{-2/3})$ bound for the two-form part of the selected degree-six response. The full degree-six response equals one half of an explicit radial Yukawa combination, up to a controlled scalar cutoff term and an error of the same conditional order. This is not an $O(N^{-2/3})$ bound for the complete selected energy. The necessary cutoff premise and the remaining signed Yukawa estimate have not been established. Written 2026-10-12; this is a new derivation without a separate independent review.
 
 ## Convention and premise

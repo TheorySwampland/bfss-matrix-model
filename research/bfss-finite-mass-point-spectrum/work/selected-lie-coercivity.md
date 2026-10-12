@@ -1,5 +1,7 @@
 # Selected Lie coercivity
 
+Twenty-second-batch continuation: [Shifted fermion coercivity](shifted-fermion-coercivity.md) removes the cubic loss retained here and replaces it by a positive cubic term, with a rank-independent inverse-radius remainder. [Selected ground energy equivalence](selected-ground-equivalence.md) then proves a two-sided comparison with radial spinor energy. The required $O(N^{-1})$ upper bound remains open.
+
 ## Result
 
 The actual perpendicular-fermion algebra gives a rank-independent coercivity estimate for the integrated selected radial differential expression. No compact-Lie-group elliptic theorem is needed for this result. The cancellation is explicit: the antisymmetric part of the selected row Gram matrix sees a commutator of perpendicular fermion multipliers, and that commutator is linear in the same multipliers up to a uniformly bounded error.
