@@ -43,7 +43,7 @@ $$
 The source derivative is integrated onto the test vector, so no derivative of the physical forcing is needed. Nonresonant finite point rows use division at each fixed actual parent energy; their constants may deteriorate near a threshold. Combining all child sectors with the weighted physical reconstruction proves
 
 $$
-s<2,quad \langle r\rangle^s\psi\in L^2
+s<2,\quad \langle r\rangle^s\psi\in L^2
 \quad\Longrightarrow\quad
 \langle r\rangle^{s+1/2}\psi\in L^2.
 $$

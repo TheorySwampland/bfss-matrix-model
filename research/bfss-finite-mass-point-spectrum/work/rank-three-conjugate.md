@@ -1,5 +1,7 @@
 # Rank-three conjugate operator
 
+The twenty-first batch completes the next step for a repaired observable: [physical positivity](rank-three-positive-commutator.md), [commutator regularity](rank-three-commutator.md), and [reduced limiting absorption](rank-three-lap.md). The repair inserts a compact center filter and separates broad construction support from narrow test support; regularity is not asserted for the unmodified candidate below. The original graph and self-adjointness results remain inputs to that construction.
+
 ## Status
 
 This twentieth-batch derivation concerns the actual physical $SU(3)$ Hamiltonian on a compact positive energy interval avoiding the positive $SU(2)$ point thresholds. It advances the conjugate-operator route of [Rank-three continuum](rank-three-continuum.md), using the accepted degree-two [Graf geometry](partition-graf-geometry.md). The physical rank-three limiting-absorption principle is not yet concluded here. In particular, regularity of the nonconstant principal commutator must be established separately from decay of its remainder.
