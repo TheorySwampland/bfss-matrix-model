@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: a new full-operator derivation, pending independent review. The unit [ENTRY.md](../ENTRY.md) and current [STATUS.md](../STATUS.md) were read in full. This note closes the uniform exterior comparison identified in [semiclassical-channel-gap.md](semiclassical-channel-gap.md). It uses the authorized exact fast-slice identities, the completed classical SU(3) inequality, and the charged SU(2) semiclassical estimate. It does not establish a new point eigenvalue.
 
+Subsequent result: the [ordinary rectangular exclusion theorem](rectangular-global-gluing.md) sharpens the leading asymptotic below to exact equality with the channel threshold for all sufficiently large ordinary $(k,k,k,k)$, and excludes an eigenvector at that threshold. The general anisotropic and exact superspin statements below retain their original scope.
+
 ## Result
 
 Let $H=h_3$ be the specified physical SU(3) BFSS Hamiltonian, and let $H_\lambda$ denote its ordinary Spin(9) isotypic restriction. Suppose

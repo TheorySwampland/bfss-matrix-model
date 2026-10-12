@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: a new consequence for the actual full SU(3) operator, pending independent review. The unit [ENTRY.md](../ENTRY.md) and current [STATUS.md](../STATUS.md) were read in full. This note combines the new [quantitative radius gap](classical-radius-gap.md) with the [explicit rectangular threshold bound](rectangular-threshold-remainder.md). No long-range interaction expansion is assumed.
 
+Subsequent result: the [exact angular matching estimate](angular-matching-core.md) strengthens the rectangular subthreshold exclusion core to $c k^{2/3}$, for ordinary sectors and both superspin conjugation signs. The $k^{8/15}$ derivation below remains valid.
+
 ## Result
 
 Let $H=h_3$ be the specified physical SU(3) BFSS Hamiltonian, and put

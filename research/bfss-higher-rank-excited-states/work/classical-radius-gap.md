@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: new complete derivation, pending independent review. The unit [ENTRY.md](../ENTRY.md) and current [STATUS.md](../STATUS.md) were read in full. This note strengthens the [full classical obstruction](full-classical-obstruction.md) by a uniform inverse-radius term, then uses the exact formulas in [the localized coherent-state bound](localized-coherent-bound.md) to obtain a positive quantum core correction. Neither result by itself compares the subleading quantum breakup threshold or decides eigenvalue existence.
 
+Subsequent result: the [exact angular matching estimate](angular-matching-core.md) applies the classical inequality below directly on quantum orbital fibers. It improves the rectangular quantum core radius to $c k^{2/3}$ without coherent-state angular smoothing. The classical inequality and the earlier quantum estimate below remain valid.
+
 ## Classical result
 
 Use the classical SU(3) Hamiltonian, angular matrix, and function $F$ from the full classical obstruction. Write

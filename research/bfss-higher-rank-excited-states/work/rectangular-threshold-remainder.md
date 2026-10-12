@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: exact internal Gaussian calculation and explicit threshold upper bound, not independently reviewed. For the four-row superspin rectangle, the trial gives the sharp leading threshold coefficient with an upper error of order $k^{1/3}$ for both prescribed conjugation signs. No matching lower error rate, binding inequality, or eigenvalue conclusion is asserted.
 
+Subsequent result: the [inverse-Gram angular bound](su2-angular-remainder.md) supplies the matching lower error, so the ordinary and both-sign superspin rectangular thresholds now have two-sided remainder $O(k^{1/3})$. The upper calculation below is unchanged.
+
 ## Result
 
 Use the specified physical SU(2) normalization

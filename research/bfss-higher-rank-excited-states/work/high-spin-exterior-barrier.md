@@ -1,6 +1,6 @@
 # High-spin exterior barrier
 
-Date: 2026-10-12. The unit [ENTRY.md](../ENTRY.md) and [STATUS.md](../STATUS.md) were read in full. Status: new exact channel inequality and full-operator extraction comparison, pending independent review. The exterior nonbinding statement posed below is not proved.
+Date: 2026-10-12. The unit [ENTRY.md](../ENTRY.md) and [STATUS.md](../STATUS.md) were read in full. Status: exact channel inequality and full-operator extraction comparison, pending independent review. The subsequent [ordinary rectangular exclusion theorem](rectangular-global-gluing.md) now proves the nonbinding conclusion for all sufficiently large ordinary rectangles. The direct norm-loss argument and targets below record the earlier obstruction; the completed proof uses the actual complementary gap and charge-map Schur cancellation.
 
 ## Result
 

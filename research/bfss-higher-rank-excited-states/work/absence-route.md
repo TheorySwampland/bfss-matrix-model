@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: explicit obstructions and conditional criteria; no absence theorem for BFSS is proved. The operator and rank quantifier are those of the [authoritative problem](../input/69-bfss-higher-rank-excited-states.md). The supplied papers at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a` are accepted within their stated scope, without a separate audit.
 
+Subsequent result: [complex dilation and the sharp expectation cone](complex-dilation-obstruction.md), [balanced collision obstruction](balanced-dilation-collision.md), and a [global analytic coupled counterexample](analytic-coupled-counterexample.md) further delimit generic absence arguments. The separate [ordinary rectangular theorem](rectangular-global-gluing.md) excludes spectrum below that family's breakup threshold for large labels; it does not prove full positive-point-spectrum absence.
+
 ## Result
 
 The [singleton construction](singleton-threshold.md) puts zero at the essential bottom of every Spin(9) sector for $N\ge5$. This makes rank five a reasonable place to seek a negative answer, but supplies no exclusion of embedded point spectrum. Three concrete obstructions prevent turning it into such an exclusion by a standard shortcut:
