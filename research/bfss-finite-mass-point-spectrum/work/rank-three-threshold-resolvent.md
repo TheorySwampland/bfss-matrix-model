@@ -1,5 +1,7 @@
 # Rank-three threshold resolvent
 
+The subsequent [saturated physical current](rank-three-threshold-current.md) complements this point-coefficient calculation and proves the full uniform reduced threshold bound for every position weight greater than one. Its smoothing consequence is also established. Norm boundary continuity and the critical weight one remain separate; the intermediate limitations recorded below describe this coefficient proof itself.
+
 ## Status
 
 This twenty-second-batch calculation treats a fixed positive actual $SU(2)$ point level $\nu$ as a threshold for the physical $SU(3)$ operator. It proves a weighted forced first-root estimate, the resulting actual projected threshold equation, and a uniform compact-core estimate for that threshold coefficient. At the threshold itself, the coefficient gains a half position weight. These are actual physical statements; their sources retain the internally continuous child sector and every original root contribution.

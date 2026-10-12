@@ -50,6 +50,8 @@ $$
 
 The middle condition means an upper bound $\mathfrak S_N\le C/N$ with a fixed constant; together with the first bound in (3), it is also equivalent to $|\mathfrak S_N|=O(N^{-1})$. None of these upper bounds has been proved. The result is a twenty-second-batch derivation, pending independent review. It identifies the radial derivative as the single remaining upper-estimate problem for this selected family and does not produce a positive spectral atom.
 
+The subsequent [negative-weight calculation](radial-negative-weight.md) proves the unconditional global bound $\mathfrak D_N\le(4\,3^{1/3}+o(1))N^{1/3}$ and improves the inverse-moment constant. Its scalar comparison isolates why those weighted identities alone do not reach $O(N^{-1})$. The [full low-window extension](low-window-radial-bound.md) also controls singular observables and radial Clifford form images of arbitrary physical low spectral packets.
+
 ## Complete row comparison
 
 First let $\chi\in C_c^\infty((0,\infty);\mathbb R)$ and use the polar half-density $\Phi=r^{(9(N^2-1)-1)/2}\Omega_N$. Set
