@@ -675,3 +675,5 @@ q_n^{\rm amb}(\psi_{A,R},\psi_{B,R})
 $$
 
 For any $A$, the vector $v_R=\sqrt d\,\psi_{A,R}$ proves (49). Thus an additional estimate involving Gauss generators or the complementary variables is necessary to extract physical internal blocks from the small kinematic internal energy established above.
+
+The ninth-batch [physical block transfer](physical-block-transfer.md) supplies such additional information for a first binary split: it captures the actual fast norm on an even equivariant line, contracts that line, and controls its Berry connection. This produces ordinary physical internal coefficients at a larger polynomial exterior radius. It does not infer Gauss invariance from (7) alone or provide a simultaneous projection for every leaf of the multi-axis tree.
