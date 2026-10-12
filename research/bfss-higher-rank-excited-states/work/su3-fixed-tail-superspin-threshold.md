@@ -8,7 +8,7 @@ Let
 
 $$
 \kappa=(n,b,m,r),\qquad n\ge b\longrightarrow\infty,
-\qquad m>6,\quad 0\le r\le m,
+\qquad m>2,\quad 0\le r\le m,
 $$
 
 be dominant Spin(9) superspin weights on either the integral or the half-integral lattice, with fixed $m,r$. Use the canonical color-conjugation lift fixed in [the superspin exterior theorem](superspin-exterior-threshold.md#color-conjugation-convention), and let $\chi\in\{+1,-1\}$. Define
@@ -24,7 +24,7 @@ p_W,&\text{otherwise}.
 \tag{1}
 $$
 
-The exceptional line is necessarily integral. Then
+The exceptional line is necessarily integral. The original nineteenth-batch statement used $m>6$; the finite proof below only needs $m>2$, which is also the scope of the exact exterior threshold identification. In particular, at the lowest odd integral case $m=3$ the vector construction uses $N=2$, and at the lowest exceptional even case $m=4$ the exponent $p-2$ in (16) is zero, so that construction remains nonzero. Then
 
 $$
 \boxed{
