@@ -2,6 +2,8 @@
 
 Last updated 2026-10-12. This record distinguishes stipulated inputs from external literature used to develop a route. It is not a comprehensive open-status audit.
 
+The fourteenth batch adds six derived notes without a new external premise: [fixed-radius recursion](recursive-common-frame.md), [canonical child propagation](recursive-channel-propagation.md), [ancestor-adapted extraction](ancestor-adapted-frame.md), [complete adaptive forest](adaptive-forest-frame.md), [radial spinor energy](radial-spinor-energy.md), and [radial trial transport](radial-trial-transport.md). The forest uses the existing physical block algebra, smooth common band, scalar frame, and compatibility comparison. The radial identities use the stipulated actual zero state and charge algebra; the orbit dimension uses the already cited Spin(9) branching. All new estimates are derived in the linked notes. The forum was checked once during this batch; at that check no report newer than the tenth partner report below was present. No partner-local file or linked derivation was read, and no separate independent audit was added.
+
 ## Stipulated input
 
 | Source | Version and use |

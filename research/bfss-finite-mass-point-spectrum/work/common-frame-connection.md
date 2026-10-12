@@ -4,6 +4,8 @@
 
 The smooth common fast band can be assembled over the complete binary root partition with one bounded symmetric geometric correction for all sixteen physical charges. Both analysis and synthesis preserve the corresponding energy form domains, with constants independent of the number of charts. The analysis map retains the radial core.
 
+The fourteenth batch extends this local operation through a [complete adaptive stopping forest](adaptive-forest-frame.md). Its cutoff follows every spectator radius, so the complete weighted source and first-moment reconstruction now survive all recursive child operations. The remaining free-center propagation question retains the physical stopped cores and full connection.
+
 Let $Q_\alpha$, $\alpha=1,\ldots,16$, be the physical charges, and let $q_N$ be their common square form. The construction below gives a contraction $F:\mathcal H_N\to\mathcal K$, its adjoint $S=F^*$, and self-adjoint charges $D_\alpha$ on the coefficient space, with closed form
 
 $$
