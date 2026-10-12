@@ -1,6 +1,6 @@
 # SU(3) continuous reconstruction
 
-Date: 2026-10-12. Status: new unrestricted channel reduction, including control of the bounded point-child band and the closed high-energy band. The actual low-type bulk and overlap estimates are now available, but their assembly into a global channel operator is not proved. No first-moment theorem for the whole SU(3) eigenspace is asserted. These deductions have not been independently reviewed.
+Date: 2026-10-12. Status: unrestricted channel reduction, including control of the bounded point-child band and the closed high-energy band. The subsequent [coupled escape theorem](su3-coupled-escape.md) uses these estimates to prove the complete all-label SU(3) first moment and finite total point multiplicity on every compact positive energy interval. It uses a weak physical current rather than an independently self-adjoint assembled global channel operator. The estimates below retain their stated energy ranges; the completed first-moment constant is not uniform down to zero. These deductions have not been independently reviewed.
 
 ## Result
 

@@ -4,6 +4,8 @@ Date: 2026-10-12. Status: new operator-level continuous-channel deduction. The e
 
 ## Result
 
+Subsequent extension: [SU(2) zero resolvent](su2-zero-resolvent.md) proves a common operator-norm limit through zero with physical weights $s>1$, uniformly in all angular support and complex approach directions. The positive-energy proof below retains its lighter range $s>1/2$. The separate [scattering construction](su2-continuous-scattering-transform.md) gives asymptotically complete wave operators intertwining all sixteen charges. Neither extension identifies physical child position with free scattering position in an interacting higher-rank channel.
+
 Let $H=H_2$ be the actual physical relative SU(2) BFSS Hamiltonian, let $\rho=\langle X\rangle$, and let $P_{\mathrm c}=1-P_{\mathrm{pp}}$ be the orthogonal complement of its entire point-spectral subspace. For every compact interval $I\Subset(0,\infty)$ and every $s>1/2$,
 
 $$

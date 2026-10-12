@@ -4,6 +4,8 @@ Date: 2026-10-12. Status: new quantum quadratic-form derivation, pending indepen
 
 ## Result
 
+Subsequent result: [uniform exterior gluing](su4-uniform-exterior-gluing.md) now closes the growing-energy exterior comparison. Together with this core, it proves global nonbinding and threshold-eigenvector absence for ordinary and exact positive-superspin sectors above a fixed sufficiently large fourth-row cutoff, with all row ratios allowed. Energies above the exact threshold remain open.
+
 For a dominant ordinary Spin(9) weight $\lambda=(n,b,m,r)$, set
 
 $$

@@ -4,6 +4,8 @@ Date: 2026-10-12. Status: complete research derivation of the ordinary-sector pr
 
 ## Result
 
+Subsequent result: [uniform exterior gluing](su4-uniform-exterior-gluing.md) now supplies the separate growing-angular-energy argument. It proves that every ordinary or exact positive-superspin sector above a fixed sufficiently large fourth-row cutoff has its own exact threshold as spectral bottom, no subthreshold spectrum, and no threshold eigenvector. The fixed-energy extraction below remains independent of that stronger result.
+
 Let $\mathcal P$ range over the proper unordered partitions
 
 $$
