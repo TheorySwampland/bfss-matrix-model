@@ -2,6 +2,9 @@
 
 Date: 2026-10-12. Status: new global SU(3) deduction, pending independent review. The root [ENTRY.md](../ENTRY.md) was read in full. The proof combines the new adaptive Gram core, the uniform internal Gaussian upper, and an internal-energy/angular trade with the previously established actual complementary-gap and Schur estimates. No independent recheck of that unchanged exterior package is added.
 
+
+Subsequent result: [fixed third-row threshold gluing](fixed-third-row-threshold-gluing.md) removes the compact-cone restriction. A finite cutoff $K_0$ suffices for every label with $\lambda_3\ge K_0$, at each ordinary or exact superspin sector’s own threshold. Energies above threshold remain open.
+
 ## Result
 
 Fix $0<a<M<\infty$. For either Spin(9) weight lattice, either conjugation sign, and every sufficiently large $k$, consider any dominant label with

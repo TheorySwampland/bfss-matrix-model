@@ -2,6 +2,9 @@
 
 Date: 2026-10-12. Status: a new actual-eigenfunction deduction from the accepted scalar fast-line identities and the unit's established charge-block, complementary reconstruction, and channel-division estimates. No angular restriction is needed. The combined deduction has not been independently reviewed.
 
+
+Subsequent result: [the continuous-channel theorem](su2-continuous-channel.md) now controls the actual reduced SU(2) resolvent on compact positive-energy intervals after point-spectrum removal. Its operator proof is separate from the eigenfunction argument below.
+
 ## Result
 
 Let $H_2$ be the physical relative SU(2) BFSS Hamiltonian on $L^2(\mathbb R^{27};\mathscr F_2)$ and put $\rho(X)=\langle X\rangle$. Then every positive-energy eigenfunction is Schwartz:

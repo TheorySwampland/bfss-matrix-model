@@ -2,6 +2,9 @@
 
 Date: 2026-10-12. Status: new complete classical reduction, pending independent review. The unit [ENTRY.md](../ENTRY.md) was reread in full for this continuation. This note does not prove the remaining global SU(4) inequality; it reduces that inequality to an exact four-matrix problem. All statements use the normalization of [the specified Hamiltonian](../input/69-bfss-higher-rank-excited-states.md).
 
+
+Subsequent result: [the SU(4) weighted-frame theorem](su4-weighted-frame-bound.md) proves the remaining inequality and the full classical infimum, with finite strictness at positive fourth angular row.
+
 ## Result
 
 For any rank $N\ge2$, let $X_I,P_I\in\mathfrak{su}(N)$ be traceless Hermitian matrices and set

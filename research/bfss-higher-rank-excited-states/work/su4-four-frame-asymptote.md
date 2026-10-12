@@ -2,6 +2,9 @@
 
 This note gives an exact counterexample to the global bound \(V\ge q_3q_4\), proves its sharp uniform asymptotic replacement when \(q_2/q_3\to\infty\), and strengthens the latter to an exact bound beyond a finite but nonexplicit ratio. The derivation is finite-dimensional and does not use a numerical scan. The plateau argument was developed jointly with the parent analytic task.
 
+
+Subsequent result: [the normalized SO(6) weighted-frame proof](su4-weighted-frame-bound.md) establishes the exact plateau onset $R_0=2$ and closes the global SU(4) classical comparison. The nonexplicit plateau argument below remains an independent earlier proof.
+
 ## Convention
 
 Let \(A_1,\ldots,A_4\) be traceless Hermitian \(4\times4\) matrices with

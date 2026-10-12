@@ -2,6 +2,9 @@
 
 Date: 2026-10-12. Status: new physical test-source formula, conditional on the actual extraction, complementary reconstruction, and multipole filtration already derived in this unit; not independently reviewed. The positive internal SU(2) eigenfunction theorem supplies the Schwartz internal comparison vectors. The result identifies each successive threshold multipole by a convergent pairing with an actual BFSS source independent of the tested eigenfunction. It does not prove cancellation or produce an eigenvalue.
 
+
+Subsequent result: [four fast dressing corrections](threshold-fast-dressing.md) preserve the coefficient and upgrade the growing test to an absolutely convergent ambient Hamiltonian-source pairing. The undressed cutoff formula below remains valid.
+
 ## Result
 
 Fix an actual SU(3) eigenvalue $E>0$ in an exact superspin/color sector with $\kappa_3>6$. Let $\ell$ be a stage of the [threshold multipole filtration](threshold-multipole-filtration.md), and suppose the preceding admitted multipoles of $\psi$ vanish. Thus, with $b_\ell=\ell+5/2$,
