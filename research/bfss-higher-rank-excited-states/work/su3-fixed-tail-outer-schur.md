@@ -93,7 +93,7 @@ After an invariant fast localization to $|Y|\le2L$, the actual form is bounded b
 $$
 \begin{aligned}
 q_3[v]\ge{}&(1-\epsilon)q_2^{\rm ung}[v]+(1-\epsilon)T_{\rm center}[v]
-\omega_0R\langle N\rangle_v\\
++\omega_0R\langle N\rangle_v\\
 &-C(\delta+\eta)R\left(\langle N\rangle_v+\|v\|^2\right)
 -C\left(\epsilon\delta R+L+R^{-2}\right)\|v\|^2,
 \end{aligned}

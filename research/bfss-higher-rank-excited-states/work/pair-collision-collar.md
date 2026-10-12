@@ -106,7 +106,7 @@ One can retain almost all of the internal form. With $\theta_R=B_R/(g b^{4/3})$,
 $$
 q_s[f]\ge
 (1-\theta_R)q_2[f]
-\theta_R\tau\|f\|^2+B_R\|f\|^2,
++\theta_R\tau\|f\|^2+B_R\|f\|^2,
 \qquad
 \theta_R\le C_A b^{-2/3}.
 \tag{11}

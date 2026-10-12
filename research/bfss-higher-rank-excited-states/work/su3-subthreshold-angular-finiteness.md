@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: a new consequence of the completed fixed-tail, separated-row, and large-third-row nonbinding arguments. It concerns the actual integral ordinary rotation sectors and both conjugation signs. The deductions await independent review.
 
+The subsequent [finite binding-sector theorem](su3-finite-binding-sector.md) extends this result to both ordinary weight lattices and to exact positive superspin with third row greater than six. The proof below retains its original integral ordinary scope.
+
 ## Result
 
 Let $H_{3,\lambda,\chi}$ be the actual ordinary signed SU(3) restriction, with its own exact essential threshold $\tau_{\lambda,\chi}$. Among all integral labels
