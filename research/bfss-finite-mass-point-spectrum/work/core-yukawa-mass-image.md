@@ -298,3 +298,7 @@ $$
 Thus any fixed smooth Yukawa image can be captured, with arbitrarily small fixed norm loss, in a fixed enlargement of the original mass window. The enlargement factor depends on the desired loss and the multiplier. This is finer than capture in a window with a different power of rank. It is not exact invariance at $A=1$, and it gives no multiplicity estimate by itself.
 
 The separate [actual force theorem](core-force-packet.md) improves the scalar-potential image error to the same $O(h^{7/4})$ order. Together the two estimates give mass-order form control and fixed-enlargement capture for every fixed mixed polynomial, and improve the [joint constraint](core-packet-constraint.md) to $O(h^{5/12})$ at mass energy. These stronger inputs leave the separate centered-charge norms, coupled angular count and original spectral question unresolved.
+
+## Forty-second-batch continuation
+
+The [forty-second-batch joint resolution](core-mass-scale-resolution.md) extends the fixed-polynomial force and image bounds to compact observation of the actual global packet. Its exact finite Fourier frame gives a growing simultaneous potential–Yukawa observation with total mass-order energy and no extra channel-count factor. The separate [homogeneous-Yukawa calculation](core-potential-frame-frequency.md) supplies an additional Clifford-valued kinetic constraint. Neither result gives a coupled angular count.

@@ -367,3 +367,7 @@ $$
 Under (32), equation (30) gives $\|\delta a_\alpha\Pi_\eta\|+\|\delta b_\alpha\Pi_\eta\|\to0$. Equations (2)--(3) supply an $O(h)$ bound for the left side of (32) at the mass window, not its required improvement. Equivalently, (23) exposes the remaining mixed commutator $[D_\alpha,\mathcal C]$ after the explicit curvature term has been made $O(h^{3/2})$.
 
 Although (10) is a positive radial convexity identity, $U$, $f$, and $V$ need not have a common angular spectral resolution. No scalar harmonic-oscillator reduction or conclusion that $\overline b$ approaches $-\sqrt{2V}$ follows from (10) alone. The proved result is the full annular radial and charge graph control in (2)--(3), together with the centered identities and bounds (23)--(29). A separate centered-norm theorem, a coupled angular count, and global radial capture remain open.
+
+## Forty-second-batch continuation
+
+The [forty-second-batch interior theorem](core-centered-transport.md) strengthens the mixed charge-image graph to $O(h^{4/3})=o(h)$ at mass energy, including compact observation of the actual global packet. Thus the derivative of the whole centered drift image is now individually $o(h)$. The other ordered term remains: separate centered-potential smallness is equivalent locally to $\delta K_\alpha\overline K\Pi_\varepsilon=o(h)$. The new theorem remains interior and imposes no boundary condition on charge images.

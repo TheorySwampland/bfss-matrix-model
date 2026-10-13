@@ -263,3 +263,7 @@ $$
 The collision coefficient identity already proved for this family requires comparison of the actual cut-dependent operator coefficients, not only the scalar identity $\sum_{e,h}p_{e,h}=1$. The new estimate does not claim that those coefficients agree, or that their suffixes define a common canonical product. The auxiliary coefficients in (13) also do not acquire any such operator compatibility merely by being smooth.
 
 What has changed is the analytic obligation: collision Hessian cancellation is no longer necessary in a cut-by-cut auxiliary calculation, because its current discrepancy from the original scalar is controlled by (1). The next substantive requirement is a stopped/free principal-form reduction on the actual coefficient range, with its original cross-cut compatibility. Establishing that reduction would make (19) usable. Without it, the retained principal current in (2) still has no proved favorable stopped-energy bound.
+
+## Forty-second-batch continuation
+
+The [forty-second-batch principal-current theorem](stopped-free-principal-current.md) uses this exact auxiliary smoothing and closes the stopped/free reduction on the actual coefficient range. It proves the preserved Glaeser bound, transports a bounded full-position Clifford factor back to the original ancestor, localizes the actual copied discard by the original scalar row and controls the mixed free derivative by an exact anticommutation identity. Its favorable angular estimate retains actual stopped energy with a polynomial coefficient.

@@ -377,3 +377,7 @@ $$
 $$
 
 The capture occurs in a fixed enlargement of the mass window. Neither (34) nor (35) separates the full centered-charge norms or bounds the dimension of the surviving coupled angular space.
+
+## Forty-second-batch continuation
+
+The [forty-second-batch resolution theorem](core-mass-scale-resolution.md) extends the weighted force and mixed-image estimates to compact observation of the actual global packet, then constructs a growing joint mass-scale frame. The [interior mixed-charge theorem](core-centered-transport.md) uses the weighted force on full charge images, and the [potential-frame theorem](core-potential-frame-frequency.md) uses the universal compact force directly. Their remaining centered and scalar-coercivity requirements are explicit.

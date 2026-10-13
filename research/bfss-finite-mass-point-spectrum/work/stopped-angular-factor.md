@@ -342,3 +342,7 @@ To insert (26) into (2), the relevant original fast maps and actual suffixes mus
 There are three distinct requirements before (21) can improve (2): an actual transport formula for its coefficient and angular differential row; control or cancellation of the descendant-free directional derivative; and a bound for the cubic collision remainder or a construction that removes it. A bounded multiplication commutator with a stopped charge cannot produce a free derivative, because the charge's principal symbol has only stopped momenta. Dependence of its coefficients on free coordinates does not change that fact.
 
 The exact finite Clifford inverse proves that the interacting potential is not an algebraic obstruction to factoring the stopped derivative component. The scalar grouping proves a cancellation of redundant labels on the kernel diagonal. Neither statement yet changes the signed actual current in (2) or its existing nonvanishing direct bound. The finite-mass positive-point-spectrum question remains unresolved.
+
+## Forty-second-batch continuation
+
+The [forty-second-batch actual principal reduction](stopped-free-principal-current.md) applies this coefficient factorization to the full marked position, including free colors. The resulting bounded multiplier transports through the original extraction maps and cancels on the original ancestor after copied-discard localization. A separate mixed identity handles the stopped-position/free-derivative term. This supplies the actual favorable angular bound, with its stopped-energy cost retained.

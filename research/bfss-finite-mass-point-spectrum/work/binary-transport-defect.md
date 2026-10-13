@@ -311,3 +311,7 @@ G_0\chi_1\sum_hD_h\Lambda^{-1}p_hu,
 $$
 
 up to the common factor $-i$ from the physical derivative column. The first term retains the full $\widehat s^2+2d$ denominator. The second retains the actual off-axis oscillator energy. The two-excitation energy is not scalar on a general noncommuting background, and tube smallness alone supplies no new rank power. Equation (26) therefore closes the transport portion of this route, while leaving the energy defect, the connected slow-denominator contraction, and the other remaining physical nonmetric terms to be treated together. It is not a completed target lift or a positive spectral atom theorem.
+
+## Forty-second-batch continuation
+
+The [forty-second-batch slow-denominator calculation](binary-slow-contraction.md) now closes the leading noncommuting contraction, the genuine off-axis energy defect and the full vacuum Laplacian. It preserves the same actual moving inverse and both finite Schur corrections. The complete derivative response is $O(N^{-7/12})$ and the Laplacian response is $O(N^{-5/6})$ on the stated compact singleton data. The remaining physical geometric and interaction columns are listed there.
