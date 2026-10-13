@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch 032. Status: direct angular and free-exterior derivation, together with a consequence for actual BFSS vacuum retention using the accepted singleton lift. The argument has not been independently reviewed. It does not construct the full rank-five scattering operator or prove absence of positive eigenvalues. The research [entry](../ENTRY.md) was read in full.
 
+Batch 033 continuation: [singleton fast flux obstruction](singleton-fast-flux-obstruction.md) evaluates the actual pair-vacuum metric and frozen kinetic denominator, locates the collision layer, and proves that a globally continued inverse-square constituent is unbounded in the free-flux norm in every physical ordinary type. The complete interacting radiation map, its cancellations and collision-face reconstruction remain unresolved.
+
 ## Result
 
 At rank five, fixing an ordinary Spin(9) type leaves a nine-dimensional angular shape space in the completely fragmented channel. Its shape frequency is unbounded even when the ordinary label is fixed. This has three concrete consequences.

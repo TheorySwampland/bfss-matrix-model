@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 031. Status: an actual nonzero canonical pair-transfer tensor, an explicit two-transfer tensor in the negative compensated-sign sector, and a cancellation of the direct entry through third order. The unit [ENTRY](../ENTRY.md) was read in full. The deductions await independent review. The selected tensor is not yet the continuation of the double-short output in [the fixed-type packet](fixed-type-crossing-packet.md), nor a radiation estimate.
 
+Batch 033 continuation: [complete equilateral transfer](complete-equilateral-transfer.md) adds the fermionic pair columns and computes the complete selected two-step row on the actual transported contact output. The leading contraction is nonzero at $v^{-1}$, earlier than the selected bosonic $v^{-3}$ term. Its local Fresnel phase and selected third-order support zero are derived, but actual full-space packet comparison and asymptotic emission remain open.
+
 Batch 032 continuation: the [actual contact calculation](actual-double-short-overlap.md) and [bent internal transport](planar-double-pair-transport.md) give a nonzero overlap of the existing double-short output with the selected input below, at order $v^{-3}$. This closes that internal connection. The full resonant matrix passage, physical Weyl-compatible packet and asymptotic emission remain open.
 
 ## Result

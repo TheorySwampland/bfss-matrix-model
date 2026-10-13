@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: a new quantitative connection between the actual fixed-type core quasimode construction and exact stationary matching. It proves reference amplification in a pole-free boundary chart and a small singular value after retaining a nearby interior spectral window in a physical trace norm. It does not put the quasimodes in the Hermitian matching kernel. An explicit nonnegative core–lead model shows that even small matching singular values and poles approaching the real axis need not produce a Hermitian crossing. The deduction awaits independent review.
 
+Batch 033 continuation: [quantitative core propagation](polynomial-time-core-quasimode.md) strengthens the actual residual to $O(h^{1+\epsilon})$, while [conormal-adapted matching](conormal-adapted-core-matching.md) places the retained core vector directly in the exact radiation kernel. Its nonzero conservative conormal defect is still present; the no-crossing distinction in this note remains essential.
+
 Batch 032 continuation: [narrow-window core conormal control](narrow-window-core-conormal.md) retains a shrinking scaled energy window and constructs actual normalized matching vectors with conservative and outgoing defects $o(h)$ and physical radiation $O(h^\infty)$. Their distance to the exact radiation kernel remains uncontrolled; the no-crossing example below still applies.
 
 ## Result

@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 032. Status: an explicit overlap of the actual contact output of a normalized source with the selected higher-pair input, after internal double-short transport. The finite algebra is exact and has an integer-arithmetic certificate; it has not been independently reviewed. The unit [ENTRY](../ENTRY.md) was read in full. This identifies a previously missing internal connection, not a complete BFSS passage or asymptotic radiation map.
 
+Batch 033 continuation: [complete equilateral transfer](complete-equilateral-transfer.md) shows that the selected higher-pair row also sees an orthogonal fermionic input. Its complete contraction with the same transported actual source begins at $v^{-1}$. The bosonic $v^{-3}$ overlap computed here remains correct but does not determine the leading full row.
+
 ## Result
 
 At the equal-spacing collinear contact, let the short lengths be $a>0$, the long length $2a$, and the unit bend direction $u$. Use the actual decorated splitting tensor and internal Yukawa operator from [the internal crossing algebra](internal-crossing-algebra.md). The normalized angular source is the highest vector of the fixed $(\lambda,\chi)=((6,6,6,0),-1)$ coefficient from [the angular seed](angular-crossing-seed.md):

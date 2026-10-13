@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: an exact stationary matching identity, a conditional radiation bound, and a fixed-angular-type core quasimode obstruction. The quasimodes are for the actual physical SU(3) Hamiltonian after its exact dilation. They are not eigenfunctions and are not asserted to lie in the Hermitian matching kernel.
 
+Batch 033 continuation: [polynomial-time core quasimodes](polynomial-time-core-quasimode.md) use the complete ambient parabolic linear flow and a finite Hermite expansion to obtain actual compact residual $O(h^{1+\epsilon})$ for every fixed $\epsilon<1/8$, in the negative signed sector. The [conormal-adapted chart](conormal-adapted-core-matching.md) puts the filtered core vector exactly in the radiation kernel while retaining its conservative defect. Neither construction supplies a matching zero.
+
 The unit [ENTRY.md](../ENTRY.md) was reread in full. This note uses the [finite core radiation matrix](finite-core-radiation-matrix.md), its [fixed-coordinate reconstruction](matching-kernel-energy-derivative.md), and the [high-energy radiation scale](high-energy-radiation-scale.md). The compact classical orbit is the principal-embedding orbit of [the breathing calculation](high-energy-orbit-stability.md); its stability calculation is not repeated. The new point is the fixed-sector stationary construction and the precise estimate still needed between local packet conversion and matching.
 
 ## Result

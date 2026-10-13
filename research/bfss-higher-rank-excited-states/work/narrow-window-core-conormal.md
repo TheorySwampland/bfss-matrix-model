@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: a new smooth spectral-window construction for the actual compact-core BFSS quasimodes. It gives superalgebraically small complete conormal and outgoing radiation in a shrinking-window exact matching chart, together with an approximate Hermitian null vector of defect $o(h)$. The argument uses finite propagation for the auxiliary wave equation and the nonnegative physical form. It gives no exact matching kernel, Hermitian crossing, or positive eigenvalue. The deduction awaits independent review.
 
+Batch 033 continuation: the [conormal-adapted finite chart](conormal-adapted-core-matching.md) retains the complete interior-window conormal range and makes radiation exactly zero on every pure core coordinate throughout a fixed neighboring-energy chart. Thus the positive-singular-value projection estimate below is unnecessary for this vector after that change of chart. The new [polynomial-time core rate](polynomial-time-core-quasimode.md) supplies conservative defect $O(h^{1+\epsilon})$ and window $w=h^{1+\epsilon/2}$, for fixed $\epsilon<1/8$.
+
 The unit [ENTRY.md](../ENTRY.md) was read in full. The input is the actual compactly supported fixed-sector quasimode from [core quasimode matching](core-quasimode-matching.md), the distant interface of [finite core radiation matrix](finite-core-radiation-matrix.md), and its existing physical trace normalization. This note improves the loss $O(\delta_h/w_h)$ in that note's sharp-projection conormal estimate by smoothing inside the same retained spectral window.
 
 ## Result
