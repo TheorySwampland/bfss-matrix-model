@@ -4,9 +4,11 @@
 
 The normal Gaussian squeeze term in [Rank costs in the actual homogeneous current](homogeneous-current-rank.md) has an exact factorization on analyzed physical vectors through the actual complete discard. Fast fermion parity removes the retained contribution of the fast-odd scalar derivative. The remaining terms are an explicit commutator remainder and an overlap supported by the original fast gate. No partition multiplier is divided out, and no derivative of the discard is introduced.
 
-The exact signed identities and the gate identity below are completed twenty-sixth-batch calculations. The quantitative calculation gives a proposed inverse-fourth-power remainder with constant $Cn^9$, together with a five-halves weighted row acting on the discard. Its sharper label-summed scalar jet estimates are reproduced below, but a complete standalone justification of those estimates and their weighted aggregation was not completed before this batch was frozen. Those quantitative conclusions are therefore recorded as **provisional**, separately from the exact algebra.
+The exact signed identities and the gate identity below are completed twenty-sixth-batch calculations. The twenty-seventh-batch [scalar-jet derivation](squeeze-scalar-jet.md) completes the previously provisional quantitative step: the inverse-fourth-power remainder has constant $Cn^9$, and the five-halves weighted discard row has constant $Cn^3$ at the established floor. The proof includes the label sum, axis denominator, moving spectator floor and both gated kernel endpoints.
 
-This note preserves the completed calculation as of 2026-10-13. It does not establish a physical conjugate observable, the complete recursive forest current, or a point-spectrum exclusion theorem. The existing moving-floor term and true-child ground terms remain present.
+The coefficient insertion in this note still does not establish a physical virial estimate or a point-spectrum exclusion theorem. A compressed connection has matching source terms, and its current cannot be credited separately from those terms. The existing moving-floor term and true-child ground terms remain present. The new quantitative derivation awaits independent review.
+
+The [complete physical identity](physical-squeeze-current.md#exact-connection-invariance) proves that source/connection cancellation explicitly. The same scalar jets have a direct physical application in the [patched Gaussian observable](squeeze-kato-patch.md), whose remaining local chart current still needs control.
 
 ## Maps and conventions
 
@@ -197,7 +199,7 @@ Equations (14)--(16) prove (11). Every discard term is zeroth order in $d$. In p
 
 ## Quantitative remainder calculation
 
-This section records the quantitative batch calculation with the provisional status stated above. Its inputs beyond the preceding note are the scalar fast-jet budgets (17). They are stated explicitly to separate the algebraic result from the remaining quantitative justification.
+This section records the quantitative calculation. Its inputs beyond the preceding note are the scalar fast-jet budgets (17), now proved in the [standalone derivation](squeeze-scalar-jet.md#moving-floor-and-axis-jet).
 
 Fix one binary geometry, meaning its axis and its lowest retained noncollision cut, and sum over its dyadic labels. All those labels use the same fast extraction kernel. Freeze
 
@@ -220,7 +222,7 @@ $$
 \tag{17}
 $$
 
-Here the Clifford norm is the norm of the corresponding physical covector. The quadratic fast dependence in (6) supplies the powers of $t$. The dyadic tensor-product identities sum the scalar factor derivatives before estimating them; they do not count the number of dyadic labels. Freezing only $t$ leaves the eigenvalues and spectral gradients of $X_e$ unchanged, so this calculation does not posit a full spectral Hessian bound at collisions. The stronger mixed scalar derivative budget in the second line, including the moving spectator cutoff, is the additional quantitative input requiring a complete standalone record.
+Here the Clifford norm is the norm of the corresponding physical covector. The quadratic fast dependence in (6) supplies the powers of $t$. The dyadic tensor-product identities sum the scalar factor derivatives before estimating them; they do not count the number of dyadic labels. Freezing only $t$ leaves the eigenvalues and spectral gradients of $X_e$ unchanged, so this calculation does not posit a full spectral Hessian bound at collisions. The standalone record proves the mixed scalar derivative budget in the second line, including the moving spectator cutoff.
 
 The Gaussian estimates of [the preceding note](homogeneous-current-rank.md#gaussian-normal-row-and-the-original-fast-gate) and [the common fast band](common-fast-band.md) give, for each fixed integer $k\ge0$,
 
@@ -260,7 +262,7 @@ For example, the first line uses the $\sqrt n\,B^{-2}$ coefficient in (17) and t
 
 There are at most $9(n-1)$ binary geometries. Combining their rows costs at most the square root of this number. This changes the powers in (20) to $n^7$, $n^9$, and $n^{9/2}$, respectively. The full derivative column has the already established bound $Cn^2/r$, and $V$ is an isometry. Thus the first commutator row, composed with $L_\alpha$, and the second, composed with $V$, each have inverse-fourth-power size $Cn^9$.
 
-Both kernel ends retain the original gate. There $\Omega\asymp\omega_j$, $B_j\ge c\delta\omega_j$, and $B_j\ge cR_0$. The resulting proposed bounded weighted extensions are
+Both kernel ends retain the original gate. There $\Omega\asymp\omega_j$, $B_j\ge c\delta\omega_j$, and $B_j\ge cR_0$. The resulting bounded weighted extensions are
 
 $$
 \boxed{
@@ -272,18 +274,18 @@ $$
 \tag{21}
 $$
 
-These are the provisional quantitative conclusions of (17)--(20). They do not follow from the critical norm estimate on $K_\alpha$ alone.
+These quantitative conclusions of (17)--(20) are justified with the distinct geometry radii retained in the [weighted aggregation](squeeze-scalar-jet.md#physical-weight-and-geometry-sum). They do not follow from the critical norm estimate on $K_\alpha$ alone.
 
 ## The actual discard row
 
-The proposed third estimate in (20), after the finite geometry sum, is
+The third estimate in (20), after the finite geometry sum, is
 
 $$
 \|\mathsf M_{f,\alpha}\|\le Cn^{9/2}B^{-5/2}.
 \tag{22}
 $$
 
-At the prescribed exterior floor, in particular $R_0\gtrsim n$, this is absorbed into $Cn^3/B$. The other two summands in $\mathsf J_{d,\alpha}$ use only the established critical derivative and connection bounds, the $Cn$ norm of the squeeze row, and the gated analysis and synthesis bounds. Hence the quantitative calculation proposes
+At the prescribed exterior floor, in particular $R_0\gtrsim n$, this is absorbed into $Cn^3/B$. The other two summands in $\mathsf J_{d,\alpha}$ use only the established critical derivative and connection bounds, the $Cn$ norm of the squeeze row, and the gated analysis and synthesis bounds. Hence
 
 $$
 \boxed{
@@ -293,7 +295,7 @@ $$
 \tag{23}
 $$
 
-The part depending on (22) inherits its provisional status. The weight on the right is exactly the actual complete discard weight established in [Forced child fast source](forced-child-fast-source.md#transition-and-complete-discard). Thus this factorization uses that theorem's physical vector, rather than an ideal orthogonal fast complement or a derivative-weighted substitute.
+Before absorption, the fast term in (22) has weighted norm at most $Cn^{9/2}\delta^{-1}R_0^{-3/2}$; the [complete estimate](squeeze-scalar-jet.md#actual-discard-weight) holds for every vector in the displayed weighted direct-sum space. The weight on the right is exactly the actual complete discard weight established in [Forced child fast source](forced-child-fast-source.md#transition-and-complete-discard). Thus this factorization uses that theorem's physical vector, rather than an ideal orthogonal fast complement or a derivative-weighted substitute.
 
 ## Exact original-gate overlap
 
@@ -356,4 +358,4 @@ E_\alpha u=\widetilde{\mathcal R}_\alpha Vu
 \tag{28}
 $$
 
-Its inherited source retains its existing one-weight bound. The present calculation neither adds a $-W\eta$ term nor improves that inherited source's weight. It also leaves the moving-floor cost and the excited-child quadratic multiplier from the preceding note. Even after the proposed quantitative bounds (21) and (23) are completed, assembling the full recursive frame, Gram current, physical massive band, and virial domains remains a separate step. No exclusion of positive eigenvalues is claimed.
+Its inherited source retains its existing one-weight bound. The present calculation neither adds a $-W\eta$ term nor improves that inherited source's weight. It also leaves the moving-floor cost and the excited-child quadratic multiplier from the preceding note. The completed quantitative bounds (21) and (23) must be used in the full recursive frame and signed Gram/source current, with the physical massive band and virial domains justified. No exclusion of positive eigenvalues is claimed.

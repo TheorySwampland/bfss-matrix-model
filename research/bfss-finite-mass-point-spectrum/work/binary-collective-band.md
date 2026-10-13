@@ -1,5 +1,7 @@
 # Collective binary dressing at a scalar axis
 
+The twenty-seventh-batch [vacuum correction](binary-vacuum-correction.md) computes the complete next static normal column, including the slow bivector and excited fast-fermion sectors, and solves its homological equation. It also gives the leading velocity Gram without the extensive trace loss. The [actual thin-binary observation](binary-thin-observation.md) limits low-band capture by these finite corrections on the specified narrow slow tube. Neither result yet upgrades the full complement theorem to the per-mode separation scale.
+
 ## Result
 
 Two exact calculations remove specific obstructions to a binary band estimate governed by $N/d^3$ rather than $Nnm/d^3$. They do not yet prove that estimate for the full Hamiltonian.
