@@ -1,5 +1,7 @@
 # Joint angular kernel and scalar transversality
 
+The thirty-sixth-batch [approximate constraint](core-approximate-constraint.md) extends the scalar transversality mechanism to arbitrary vectors: $\lvert\nabla_Sv\rvert^2I\le(64/9)\mathscr T_v+8S_B$. It holds through zero potential and yields $u,Fu\in\ker S_B\Rightarrow u=0$ without the kinetic-endpoint premise. No uniform angular gap or radial count follows.
+
 ## Result
 
 The actual pointwise potential kernel is transverse to multiplication by a nonconstant invariant scalar inside the joint kinetic kernel. Put

@@ -1,5 +1,7 @@
 # Radial equation and the complete charge defect
 
+The thirty-sixth-batch [count transfer](core-radial-count-transfer.md) uses this whole-spectral regularity to give an integral angular-rank bound and a stable finite sampling injection. Its replacement high-color angular space preserves actual Dirichlet low levels to every polynomial order. The remaining instantaneous ranks are not bounded by this regularity alone.
+
 ## Result
 
 The supporting [radial-regularity derivation](core-radial-regularity.md) records the same positive-matrix identity and complete charge estimate for the entire low spectral subspace.

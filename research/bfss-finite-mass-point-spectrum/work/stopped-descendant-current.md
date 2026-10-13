@@ -1,5 +1,7 @@
 # Radial sign in the actual descendant current
 
+The thirty-sixth-batch [angular-current note](stopped-angular-current.md) makes the local diagonal insertion perturbative by an actual weighted potential estimate and suffix reconstruction. It also derives the original angular Ward identity on a compact chart core. The present radial square and its stopped-energy cost remain in force; the angular partition second derivative, bare-row domain and stopped-position form are still open.
+
 ## Result and scope
 
 The radial part of the actual descendant-free current can be reduced to the favorable canonical square. The coefficient comparison is in the full canonical charge graph, hence also in the free derivative graph. It uses the original fast maps, angular weights, gates, moving floors, and later stopping maps; different terminal products are not identified.

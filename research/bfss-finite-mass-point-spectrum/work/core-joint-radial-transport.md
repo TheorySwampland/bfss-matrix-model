@@ -1,5 +1,7 @@
 # A common angular space for the full radial system
 
+The thirty-sixth-batch [simultaneous color reduction](core-radial-count-transfer.md#simultaneous-color-and-potential-reduction) rebuilds the retained space as a low-potential projection inside an exactly high-color ordinary-degree band. The actual low Dirichlet spectrum is preserved to every polynomial order, and both new radial count transfers apply with all outgoing columns recomputed. This does not assert color invariance of the projection defined below.
+
 ## Result
 
 The thirty-fifth-batch [radial-equation estimate](core-radial-equation.md), with its [supporting regularity calculation](core-radial-regularity.md), proves a dimension-independent positive-matrix $H^2$ bound on this retained operator's entire low spectral subspace. It gives $\|h\mathbf q'\|\le C(\varepsilon+h)\|\phi\|$ for the full sixteen-charge defect, including all outgoing columns. At the mass-window scale, the squared derivative is $O(h^2)=o(\varepsilon)$ and the absolute pointwise defect and variance are $O(N^{-5/3})$ for normalized vectors. These estimates do not bound the angular dimension or the radial level count.

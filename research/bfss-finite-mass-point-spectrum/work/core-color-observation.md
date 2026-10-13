@@ -1,5 +1,7 @@
 # Observation of the common color-invariant sector
 
+The thirty-sixth batch strengthens this observation from the invariant sector to the whole auxiliary cap $\mathcal C\le\kappa_\rho d^2/4$, with squared actual low-spectral norm $C_{\rho,b}e^{-c_\rho N^{3/2}}$. See the [full Casimir row](core-color-casimir.md) and [spectral-filter proof](core-color-filter.md). The present color-average identities remain inputs with their original scope.
+
 ## Result
 
 Let $d=N^2-1$, $D=9d$, and $N\ge3$. The simultaneous $SO(d)$ action rotates all color-coordinate vectors and all sixteen fermion color copies. It contains the physical adjoint $SU(N)$ action. Let $P_0$ be its invariant projection on the angular Hilbert space. This is a test projection inside the physical space; the interacting Hamiltonian is not asserted to have the larger color symmetry.

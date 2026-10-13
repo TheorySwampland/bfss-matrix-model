@@ -1,5 +1,7 @@
 # Retained charge after three normal corrections
 
+The thirty-sixth-batch [effective-charge calculation](binary-effective-charge.md) proves that the actual singleton compression differs from the complete slow selected charge by $O(N^{-5/6})$ on natural child support. With the stated kinetic premise, the sharper odd source removes the odd–odd first response and every second response containing an odd remainder below the target error. The remaining even and mixed responses retain explicit source and moving-coefficient defects; their combined target bound remains open. The three normal corrections and their physical cutoff control below are unchanged.
+
 ## Result
 
 Three successive corrections can now suppress the actual binary normal charge below the target scale without assuming that a corrected source remains polynomial-Gaussian. The remaining charge is an explicit retained expression with two correction terms.

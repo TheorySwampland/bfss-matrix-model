@@ -1,5 +1,7 @@
 # Compatibility of the stopped current limit
 
+The thirty-sixth-batch [local diagonal estimate and angular identity](stopped-angular-current.md) give a perturbative diagonal contribution and an exact compact-core cancellation of the common position term. They retain the complete current decomposition proved here and do not yet bound the remaining original angular current.
+
 The thirty-fifth-batch [descendant-current comparison](stopped-descendant-current.md) proves the actual radial comparison on a common output in the canonical and free graphs, yielding the favorable radial square. After summing insertions, its stopped-energy cost is $CN\tau^{-2}E_{\rm stop}$; the spectator cost $C\delta^2\sum_k E_o[\xi_{k,\tau}]$ remains explicit. The angular and local-diagonal descendant currents remain open. This forward update supersedes the radial-gap description below without changing this note's derivation.
 
 ## Result and scope
