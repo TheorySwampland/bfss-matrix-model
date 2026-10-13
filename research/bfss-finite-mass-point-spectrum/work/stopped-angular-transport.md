@@ -1,5 +1,7 @@
 # Actual transport of the angular row
 
+The fortieth-batch [later Clifford-current theorem](stopped-clifford-transport.md) controls the retained current $\mathcal J_{{\rm Cl},k}$ below by the same perturbative error as the remainder. The proof uses actual intermediate synthesis, copied discard, compression to a small scalar derivative and charge integration. The genuine grouped first-cut current, including its stopped/free split and collision compatibility, remains unresolved.
+
 ## Result and scope
 
 The original angular current has an actual grouped canonical representation, with one later Clifford transport current retained explicitly. The first fast extraction transports the original angular Clifford row with a five-halves radius weight. Its scalar row has the stronger weight three. These estimates do not differentiate eigenprojections: the chosen-axis matrix is unchanged when this first fast coordinate is removed.

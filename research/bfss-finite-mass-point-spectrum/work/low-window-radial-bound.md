@@ -1,5 +1,7 @@
 # Radial control of the full low spectral window
 
+The fortieth-batch [balanced charge barrier](core-balanced-barrier.md) enlarges the unconditional turning radius below by $2^{1/3}$. It gives a full physical Dirichlet gap and exponential observation bound for the entire global low window inside every fixed radius below $(81/(16\sqrt2))^{1/3}\mathfrak s_N$. The general low-window bounds in this note remain available outside that enlarged forbidden core.
+
 ## Result
 
 The inverse-radius estimate used for the zero state in [Selected ground energy equivalence](selected-ground-equivalence.md) extends to the entire physical low spectral subspace, including continuous spectral packets. It also gives weighted potential and radial derivative bounds without an outer-radius moment or an eigenvector premise.

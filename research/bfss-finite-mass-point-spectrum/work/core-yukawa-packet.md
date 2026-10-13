@@ -1,5 +1,7 @@
 # Yukawa and scalar polynomial image of a true low packet
 
+The fortieth-batch [joint multiplier constraint](core-packet-constraint.md) uses the image theorem below in an exact same-charge pairing. It proves $\|p(V,f)(f+2x^3V)\Pi_\eta\|\le C_{p,E_0}(\eta+h^{3/2})^{1/4}$ for every fixed polynomial on the true full packet. Separate centered-charge norms and the coupled angular count remain open.
+
 ## Result
 
 The complete physical Dirichlet low spectral packet is stable, in form energy below the radial scale, under every fixed polynomial in the scalar angular potential and the angular Yukawa multiplier. This is a statement about the true full Hamiltonian on a fixed natural ball or annulus, without an angular compression.
@@ -133,7 +135,7 @@ $$
 \begin{aligned}
 q_L[gu]
 ={}&\operatorname{Re}\langle g^2u,Lu\rangle
-h^2\sum_j\|(\partial_jg)u\|^2\\
++h^2\sum_j\|(\partial_jg)u\|^2\\
 &+h^2\operatorname{Re}\sum_j
 \langle\partial_ju,[g,\partial_jg]u\rangle.
 \end{aligned}
@@ -172,7 +174,7 @@ give $\|x^{-1}u\|\le C$. Equations (9)--(13), with $g=f^m$, yield
 $$
 q_L[f^mu]
 \le C_m\varepsilon+C_mh^2\|x^{-1}u\|^2
-C_mh^{3/2}\|h\nabla_yu\|\|x^{-1}u\|
++C_mh^{3/2}\|h\nabla_yu\|\|x^{-1}u\|
 \le C_m(\varepsilon+h^{3/2}).
 \tag{14}
 $$

@@ -1,6 +1,6 @@
 # Deep-potential exclusion and angular constraint propagation
 
-The thirty-eighth-batch [full-image extension](core-full-image.md) controls the retained packet's full Yukawa image below the radial scale. The thirty-ninth-batch [scalar-image theorem](core-scalar-image.md) and [Yukawa-packet theorem](core-yukawa-packet.md) now control every fixed potential–Yukawa polynomial image of the true full ball or annulus low spectrum at $O(h^{3/2})=o(h)$. Their captured window is wider than the mass window; full centered norms and the angular count remain open. The [second-moment count](core-potential-band-count.md) still shows that sufficiently broad two-sided scalar bands can have exponential high-color dimension.
+The thirty-eighth-batch [full-image extension](core-full-image.md) and thirty-ninth-batch [scalar image](core-scalar-image.md) and [Yukawa image](core-yukawa-packet.md) retain their stated full and retained scopes. The fortieth-batch [joint multiplier constraint](core-packet-constraint.md) now proves $\|(f+2x^3V)\Pi_\varepsilon\|=O(h^{3/8})$ on the true mass-window packet. The separate [balanced barrier](core-balanced-barrier.md) enlarges the unconditional forbidden core radius by $2^{1/3}$. Full centered-charge norms and the coupled angular count remain open; the [second-moment count](core-potential-band-count.md) still shows exponential multiplicity in a sufficiently broad scalar band.
 
 ## Result
 

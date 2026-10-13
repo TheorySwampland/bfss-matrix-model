@@ -49,8 +49,8 @@ This small commutator controls the additional first-derivative term in the matri
 $$
 q_L[gu]
 =\operatorname{Re}\langle g^2u,Lu\rangle
-h^2\sum_j\|(\partial_jg)u\|^2
-h^2\operatorname{Re}\sum_j\langle\partial_ju,[g,\partial_jg]u\rangle.
++h^2\sum_j\|(\partial_jg)u\|^2
++h^2\operatorname{Re}\sum_j\langle\partial_ju,[g,\partial_jg]u\rangle.
 $$
 
 For every fixed polynomial $p$ in the commuting multipliers $V,f$, the actual full packet therefore obeys
@@ -183,7 +183,7 @@ $$
 \boxed{
 \mathcal J_{{\rm ang},k}
 =\mathcal J_{{\rm cut},k}(\tau)+\mathcal J_{{\rm Cl},k}
-\mathcal R_{k,N}(\tau,R),\qquad
++\mathcal R_{k,N}(\tau,R),\qquad
 |\mathcal R_{k,N}|
 \le P_N\left(\tau^{1/4}q^2+\frac q{\tau R}\right)M^2.
 }

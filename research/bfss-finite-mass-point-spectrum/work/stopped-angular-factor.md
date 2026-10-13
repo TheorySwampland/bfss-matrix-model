@@ -1,6 +1,6 @@
 # Algebra of the stopped angular form
 
-The thirty-ninth-batch [actual transport theorem](stopped-angular-transport.md) now proves the first-extraction Clifford estimate and transports the scalar row through the original suffix. A bounded synthesis from actual terminal coefficients yields a canonical grouped first-cut current. The exact later-suffix Clifford current, its stopped/free derivative split and the collision remainder still prevent application of the local factorization below to the complete signed current.
+The thirty-ninth-batch [actual transport theorem](stopped-angular-transport.md) supplies first-extraction Clifford control, scalar suffix transport and canonical synthesis of the grouped first-cut current. The fortieth-batch [later Clifford-current theorem](stopped-clifford-transport.md) makes its later-suffix current perturbative. The surviving first-cut stopped/free derivative split and cross-cut collision compatibility still prevent application of the local factorization below to the complete signed current.
 
 ## Result and scope
 

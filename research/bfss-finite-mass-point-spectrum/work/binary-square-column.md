@@ -1,6 +1,6 @@
 # Physical binary square column
 
-The thirty-ninth-batch [complete response graph](binary-response-form.md) closes the full ordered-row premise left below. The entire reconstructed metric form is $O(N^{-5/6})$, with its two additional Schur contributions $O(N^{-13/12})$, under the stated first kinetic allowance. The [axial contraction](binary-axial-contraction.md) also combines the even vacuum derivative and odd Yukawa coefficients and bounds the static nonmetric frozen row. Its extension through the actual moving inverse remains open.
+The thirty-ninth-batch [complete response graph](binary-response-form.md) bounds the entire reconstructed metric form by $O(N^{-5/6})$. The fortieth-batch [connected-response theorem](binary-connected-response.md) additionally controls the actual moving quartic and orbit-square responses at $O(N^{-5/6})$, and the mixed $SM$ term and two corrections to the vacuum derivative at $O(N^{-7/12})$. The leading derivative, Laplacian, noncommuting curvature and odd column remain unresolved. The [axial contraction](binary-axial-contraction.md) retains its separate frozen scope; the exact moving intertwiner does not remove its slow denominator or transport defects.
 
 ## Result
 
