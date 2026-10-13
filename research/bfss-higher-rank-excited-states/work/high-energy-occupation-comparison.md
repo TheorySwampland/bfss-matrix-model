@@ -364,3 +364,5 @@ $$
 $$
 
 the linear factor vanishes for $i,j\perp e$, while the quadratic factor vanishes if either index is $e$. Thus this entire cubic multiplier is zero at collinearity. The full Yukawa, kinetic, connection, and degenerate-fiber selection rules remain in the matrix comparison; no nonzero crossing width is asserted.
+
+The subsequent [intrinsic normal-bundle construction](regular-occupation-chart-gluing.md) now glues the growing-occupation reduction on compact regular tubes, and its [fixed-band refinement](regular-band-subprincipal.md) resolves the full first-order compressed generator. The [actual coupling calculation](triangle-pair-transition.md) establishes collinear resonant vanishing and nonzero transverse derivatives. Collision propagation and the actual radiation map remain open.
