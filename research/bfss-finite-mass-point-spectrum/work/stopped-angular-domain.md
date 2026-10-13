@@ -1,5 +1,7 @@
 # Domain of the actual angular current
 
+The thirty-eighth-batch [local sixteen-charge factorization](stopped-angular-factor.md) cancels the interacting potential in a stopped directional symbol. It retains a cubic coefficient-derivative remainder, actual bare/suffix transport and descendant-free derivative components, so it does not yet bound the signed current defined here. Original first-cut label grouping is recorded only with its explicit off-diagonal kernel defect.
+
 ## Result and scope
 
 The second-derivative and supported bare-row obligations in [Angular remainder in the actual descendant current](stopped-angular-current.md) can be discharged for the original dyadic partition. Its angular commutator row belongs to the full canonical charge domain. Applying the actual bare fast map and its actual suffix to this row produces a charge error with one total-radius weight and an inverse-floor gain. The position defect, the copied discard, and all source terms in the angular Ward identity are consequently perturbative at a polynomial floor.

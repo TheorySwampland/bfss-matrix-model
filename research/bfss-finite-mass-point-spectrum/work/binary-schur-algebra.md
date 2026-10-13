@@ -1,5 +1,7 @@
 # Finite Schur algebra with the complete square column
 
+The thirty-eighth-batch [physical square calculation](binary-square-column.md) shows that the sufficient uncontracted targets below do not follow from first kinetic control: gauge reconstruction leaves a genuine second slow derivative, and the axial odd multiplier has a larger rank scale. Its leading metric contraction is nevertheless subtarget by form duality. The exact finite algebra below remains valid; the substantive target is now the complete ordered row contraction, with its stated regularity and cancellation gaps.
+
 ## Result
 
 The retained expression from [the normal elimination](binary-retained-charge.md) admits a finite, ordered regrouping through the complete physical square column. Put

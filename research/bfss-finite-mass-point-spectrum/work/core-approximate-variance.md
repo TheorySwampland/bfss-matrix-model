@@ -1,5 +1,7 @@
 # Approximate radial variance transport
 
+The thirty-eighth-batch [full-image estimate](core-full-image.md) gives strong angular graph bounds for the complete defect, $O(h^{7/12})$ full second angular images and full Hamiltonian residual, and $\mathcal E[f\phi]=O(h^{3/2})$ for the uncompressed Yukawa image at the mass scale. The last estimate lies below $h$ but above the original energy window. Separate centered coefficient norms and the scalar-potential image remain open.
+
 ## Result
 
 The thirty-fifth-batch [radial-equation estimate](core-radial-equation.md) strengthens the bounds below on the entire retained low spectral subspace. Its positive-matrix $H^2$ identity gives $\|h\mathbf q'\|\le C(\varepsilon+h)\|\phi\|$ for the complete sixteen-charge defect, including every outgoing column. At $\varepsilon\asymp h^{5/3}$, the squared derivative is $O(h^2)=o(\varepsilon)$ and the complete pointwise defect and variance are $O(N^{-5/3})$ for normalized vectors. This uses the spectral equation; the present low-form estimates retain their broader scope. No variance gap, angular dimension bound or radial level count follows.

@@ -1,5 +1,7 @@
 # Deep-potential exclusion and angular constraint propagation
 
+The thirty-eighth-batch [full-image extension](core-full-image.md) now controls the Yukawa image in the full annular form at $O(h^{3/2})=o(h)$, while retaining the scalar-potential image and full centered norms as gaps. The [second-moment count](core-potential-band-count.md) also shows that sufficiently broad two-sided scalar bands can still have exponential high-color dimension. Neither extension supplies the remaining complete angular count.
+
 ## Result
 
 The actual low spectrum in a fixed natural core is exponentially suppressed in a sufficiently deep neighborhood of the commuting configuration set. This supplies a lower angular-potential observation, complementary to the existing upper observation. The argument uses the complete physical supercharge, its free Hardy bound, and the quantitative scalar force estimate. It does not count scalar-potential directions or assume that a potential-variance kernel is regular.

@@ -1,5 +1,7 @@
 # Multiplicity of low angular potential
 
+The thirty-eighth-batch [uniform second moment](core-potential-band-count.md) strengthens the scalar upper-count limitation to a sufficiently broad two-sided compressed-potential interval, with the stated high-color and degree margins. The injection retains exponential dimension but does not preserve common kinetic equations or control the full angular square.
+
 The thirty-seventh-batch [universal holomorphic Ward calculation](core-high-color-family.md) proves the exact scalar mean for every degree-$\ell$ invariant holomorphic polynomial and constructs exponential multiplicity at auxiliary color Casimir of order $d^2$. Its full interacting variance and natural-annulus energy remain large. This strengthens the scalar upper-count obstruction without supplying a full radial low count.
 
 ## Result

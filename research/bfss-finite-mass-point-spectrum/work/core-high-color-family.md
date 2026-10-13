@@ -1,5 +1,7 @@
 # High-color common kinetic family
 
+The thirty-eighth-batch [second-moment calculation](core-potential-band-count.md) gives a uniformly conditioned injection of this exponential family into a sufficiently broad two-sided spectral band of the actual compressed scalar potential. The band must contain its stated moment thresholds and the containing projection must retain the family. Its image need not remain in the common kinetic kernel, and no full radial count follows.
+
 ## Result
 
 The new [color observation](core-color-filter.md) removes a large low-color cap from the actual core spectrum. It does not make the common free kinetic kernel small. This note constructs exponentially many physical common positive-kinetic directions with an exact auxiliary color Casimir of order $d^2$, where $d=N^2-1$.

@@ -1,5 +1,7 @@
 # Actual angular mean and its negative endpoint
 
+The thirty-eighth-batch [common-variance calculation](core-common-variance.md) supplies the missing negative-family lower potential moment, $\mu^-_{k,N}\ge4N/(9d+4k+34)$, and upgrades its restricted radial lower bound to all radii. It also gives the exact dual harmonic raising-row description of the negative endpoint without claiming Kelvin completeness. The full constant physical space has a separate positive averaged centered-variance bound.
+
 ## Result
 
 The thirty-fifth-batch [color observation](core-color-observation.md) bounds the actual low-state component of both common kinetic families by $O(N^{-1})$ in norm inside a fixed natural-radius ball, retaining their coupling to the physical complement. The [joint-constraint identity](core-joint-constraint.md) separately controls invariant-scalar transversality and the Yukawa image of any common kinetic endpoint satisfying the potential constraint. The angular mean and endpoint constructions below retain their scope; no full low radial count follows.
