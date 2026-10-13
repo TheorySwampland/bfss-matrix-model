@@ -28,7 +28,7 @@ Here $0\le\chi_s\le1$ is any slow multiplier supported in (1), and $U$ is the ex
 
 In particular, every fixed-degree polynomial correction of the scalar Gaussian remains suppressed in this tube, even if its norm relative to the Gaussian is extensive. Pointwise unitary rotations of the fermions preserve the estimate. Thus the first Spin rotation and the finite-degree vacuum corrections in [the binary calculation](binary-vacuum-correction.md) do not by themselves supply low-band norm in the region (1). The operator theorem concerns this observation, not the full binary band or every child background. It applies to continuum packets as well as point vectors, so it does not settle the original spectral question.
 
-This is a twenty-seventh-batch derivation, pending independent review. It uses the accepted exact slice and the [whole-window transverse barrier](transverse-radius-barrier.md). The only added formula is the standard Hermite generating function identified below.
+This is a twenty-seventh-batch derivation, pending independent review. It uses the accepted exact slice and the [whole-window transverse barrier](transverse-radius-barrier.md). The only added formula is the standard Hermite generating function identified below. The twenty-eighth batch extends it to [the principal Gaussian](binary-principal-observation.md) and, with a small absolute operator-width condition and interior slow collars, proves an [unfiltered actual parent observation](binary-thin-localization.md).
 
 ## Physical geometric comparison
 
