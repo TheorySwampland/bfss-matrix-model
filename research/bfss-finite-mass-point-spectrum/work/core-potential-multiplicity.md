@@ -39,6 +39,8 @@ In particular $k\asymp d$ lies in the natural angular regime and still has poten
 
 The same subspace has zero diagonal Yukawa compression, and the Hamiltonian restricted to radial functions with angular values in $\mathcal W_k$ has a gap of order $N^{7/3}$ when $k\asymp d$. Thus these vectors are not candidates for the desired $O(N^{-1})$ energy states. They show precisely which information is lost in passing from the full radial charge system to a scalar-potential count. These are direct thirty-second-batch derivations, pending independent review.
 
+The thirty-third batch constructs a different vacuum adapted to all sixteen free charges and takes its full Spin(9) orbit. That [common highest-weight family](core-joint-highest-weight.md) has dimension of order $N^{14}$, the same scalar-potential quotient, and an explicitly positive interacting variance. Its actual restricted radial energy remains of order $N^{7/3}$; neither construction supplies a low BFSS state.
+
 ## Physical polynomial and fermion
 
 Use the canonical real symmetric spatial gamma matrices $\gamma^i$ and Hermitian fermions $\psi_\alpha^b$ with $\{\psi_\alpha^b,\psi_\beta^c\}=\delta_{\alpha\beta}\delta_{bc}$. The selected charge has free Clifford generators

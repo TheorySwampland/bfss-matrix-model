@@ -1,5 +1,7 @@
 # Singleton lift through a joint charge inverse
 
+The thirty-third-batch [moving-background extension](binary-joint-background.md) supplies a selected joint inverse on a fixed noncommuting tube, its complete-space realization, and an exponential physical slow-cutoff bound. The full moving-band output retains an additional normal-connection adjoint and the unresolved physical remainder. The constant-reference calculation below remains useful for its exact derivative-source contraction.
+
 ## Result
 
 The reconstructed child-momentum source admits a nonlocal correction that keeps the complete selected child charge in its denominator. For the split $1+(N-1)$, at a scalar reference separation $d$, this correction satisfies the exact response formula

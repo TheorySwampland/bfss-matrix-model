@@ -1,5 +1,7 @@
 # Actual transport of the stopped radial current
 
+The thirty-third-batch [spectator comparison](stopped-free-comparison.md) proves a perturbative estimate for each actual spectator insertion current with its own rational regularization. It retains the original fast maps and compatibility defects by reordering disjoint refinements and transporting the insertion. The descendant-free comparison below remains open, as does compatibility of those separate current limits with the common regularization of the complete residual.
+
 ## Result and scope
 
 Two parts of the stopped-current problem can be transported through the actual fast maps and future suffix.
