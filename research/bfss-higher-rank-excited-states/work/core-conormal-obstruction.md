@@ -4,6 +4,8 @@ Date: 2026-10-14. Batch: 034. Status: a new exact positive-form identity for the
 
 The unit [ENTRY](../ENTRY.md) was read in full. Inputs are [conormal-adapted core matching](conormal-adapted-core-matching.md), [polynomial-time core quasimode](polynomial-time-core-quasimode.md), [narrow-window core conormal](narrow-window-core-conormal.md), and the exact-pole Cauchy uniqueness in [stationary core spectral response](stationary-core-spectral-response.md). Their quasimode and matching constructions are used without rechecking unchanged arguments.
 
+Batch 035 continuation: [quantitative pole conormal](quantitative-pole-conormal.md) proves an explicit complete-conormal lower bound $c h^2R^{-4}\exp[-C(1+R^3/h)]$ on every exact Dirichlet pole and an exponentially narrow spectral window. It does not exclude cancellation with the boundary part of a full constrained zero.
+
 ## Result
 
 Keep the fixed operator, interface, trace norm, retained window with $0<w\le1/2$, and adapted chart of the first input:

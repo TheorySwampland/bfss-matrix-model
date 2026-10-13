@@ -6,6 +6,8 @@ The unit [ENTRY](../ENTRY.md) was read in full. The inputs are the complete ambi
 
 Batch 034 continuation: the [mixed-polarization instability](nonlinear-mixed-polarization.md) shows that the underlying classical orbit is nonlinearly unstable. This does not alter the construction below, which uses complete linearized flow bounds and a finite Hermite remainder on its stated time window, without assuming nonlinear stability.
 
+Batch 035 continuation: [averaged cubic core](averaged-cubic-core.md) gives all 45 physical normal-slice modes, explicit periodic frames and removable averaged cubic data. It identifies the remaining equivariant quantum construction for a possible $O(h^{4/3})$ residual; the actual theorem below remains the proved rate.
+
 ## Result
 
 Let

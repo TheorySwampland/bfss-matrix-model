@@ -4,6 +4,8 @@ Date: 2026-10-12. Status: new derivation from the accepted scalar-center fast os
 
 Batch 034 continuation: after the [collision obstruction](balanced-dilation-collision.md), the [frozen-child obstruction](frozen-child-distortion.md) shows why an undeformed child throughout a relative binary cone also fails to clear the unrestricted real continuum. These two results require a genuinely recursive prescription; they do not rule one out.
 
+Batch 035 continuation: [softened balanced dilation](softened-balanced-dilation.md) gives a global real deformation with gap-dependent normal contraction and a closed sectorial leading oscillator model. Its unbounded Jacobian prevents inferring an actual globally controlled distorted BFSS operator from those facts.
+
 ## Result
 
 Write the physical BFSS Hamiltonian as $h=T+V+F$, with $T=-\Delta/2$, $V=V_4\ge0$ homogeneous of degree four, and the Hermitian fermion potential $F=V_F$ homogeneous of degree one. On the common gauge-invariant smooth compactly supported core define the polynomial differential expression

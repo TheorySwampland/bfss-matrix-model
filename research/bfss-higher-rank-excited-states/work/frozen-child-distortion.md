@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 034. Status: a new obstruction to a specified cluster deformation, pending independent review. The [entry](../ENTRY.md) was read in full. This is a statement about a proposed distorted operator, not an absence theorem for BFSS eigenvalues.
 
+Batch 035 continuation: [softened balanced dilation](softened-balanced-dilation.md) expands every commuting internal separation and therefore does not satisfy the frozen-child hypothesis below. Its real geometry and leading oscillator form are established; the full distorted Hamiltonian remains open.
+
 ## Result
 
 Changing the balanced singleton distortion near a collision is necessary by the [commuting-curve obstruction](balanced-dilation-collision.md). One seemingly natural repair is insufficient: deform the separation between clusters, contract the cross-block fast coordinate, and leave the child Hamiltonian unchanged throughout a binary cone. If that undeformed child region contains every compact child configuration at all sufficiently large outer radii, every real child spectral energy remains in the Fredholm essential spectrum of any closed realization of the resulting distorted differential expression.

@@ -4,6 +4,8 @@ Date: 2026-10-14. Batch: 034. Status: a new finite-order interior reconstruction
 
 The statement is about a prepared $D=(2,2,0)$ coefficient near the equilateral event. The transported contact vector fixes its polarization. It is not an assertion that the entire state produced by the earlier contact passage has this preparation.
 
+The batch-035 [asymptotic continuation](higher-pair-asymptotic-observation.md) gives an invariant separation from the five principal equilateral backgrounds and identifies two later resonance radii. It records the fourth-order binary comparison still required to resolve this local $h^3$ amplitude in an absolutely continuous detector. The existing $O(h^2)$ Cook estimate does not suffice.
+
 ## Result
 
 Let $h=L^{-3/2}$ and let $\mathbb H_h=H_3/L$ be the actual scaled physical SU(3) BFSS Hamiltonian. Put the symmetric equilateral event at time zero. Use the horizontal root frames, off-energy-only canonical convention, and vectors $d,e,p$ of [complete equilateral transfer](complete-equilateral-transfer.md). All Cartan Clifford factors are retained. Fix a sufficiently large bend speed $v$, independently of $h$, and set

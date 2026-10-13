@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 034. Status: an exact constrained invariant subsystem, an analytic negative averaged quartic coefficient, and a local classical instability argument; pending independent review. The unit [ENTRY](../ENTRY.md) was read in full. This result concerns the bosonic principal SU(3) breathing orbit. It does not establish absence of quantum eigenstates or a quantum decay rate.
 
+Batch 035 continuation: [valley turnaround](nonlinear-valley-turnaround.md) proves that every nonaxial outward excursion in this exact subsystem turns in finite time and returns through the central region. Local orbital instability below does not imply one-way valley escape. Successive excursion heights are not bounded uniformly by that argument.
+
 ## Result
 
 Two perpendicular color-spin-two polarizations give a negative quartic direction that is absent when only one perpendicular spatial direction is retained. In Cartesian principal generators, set
