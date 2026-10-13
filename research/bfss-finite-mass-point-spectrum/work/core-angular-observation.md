@@ -2,6 +2,8 @@
 
 ## Result
 
+The thirty-first batch adds a matching lower-degree exclusion: the [two-sided angular band](core-angular-band.md) confines the observed core between two positive multiples of $N^2$. A separate [potential observation](core-potential-observation.md) gives exponential suppression above angular quartic scale $O(N^{-1})$.
+
 The actual global low spectral subspace has an exponentially small high-angular tail in every fixed natural-radius ball. The proof combines a scalar angular energy barrier, a paired angular cutoff commuting with one radial Clifford multiplier, and the invariance of the original spectral subspace under that physical supercharge.
 
 Put

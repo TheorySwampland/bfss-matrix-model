@@ -2,6 +2,8 @@
 
 ## Result
 
+The thirty-first batch strengthens the Dirichlet truncation to an [angular interval bounded below and above by multiples of $N^2$](core-angular-band.md#exact-form-in-an-angular-interval), and derives [actual scalar Schur normal forms](core-schur-transport.md) with an explicit finite-cutoff buffer.
+
 There are two actual BFSS conclusions.
 
 * The entire low Dirichlet spectral subspace in a fixed natural-radius ball has exponentially small angular tail beyond a fixed multiple of $N^2$. The exponent is of order $N^{3/2}$. Consequently the finite angular restriction approximates every mass-scale Dirichlet level, with its multiplicity, to exponentially small mass-scaled error. No global radial-derivative premise is transferred to the Dirichlet problem.
