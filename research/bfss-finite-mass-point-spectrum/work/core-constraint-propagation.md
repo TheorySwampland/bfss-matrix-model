@@ -1,6 +1,6 @@
 # Deep-potential exclusion and angular constraint propagation
 
-The thirty-eighth-batch [full-image extension](core-full-image.md) now controls the Yukawa image in the full annular form at $O(h^{3/2})=o(h)$, while retaining the scalar-potential image and full centered norms as gaps. The [second-moment count](core-potential-band-count.md) also shows that sufficiently broad two-sided scalar bands can still have exponential high-color dimension. Neither extension supplies the remaining complete angular count.
+The thirty-eighth-batch [full-image extension](core-full-image.md) controls the retained packet's full Yukawa image below the radial scale. The thirty-ninth-batch [scalar-image theorem](core-scalar-image.md) and [Yukawa-packet theorem](core-yukawa-packet.md) now control every fixed potential–Yukawa polynomial image of the true full ball or annulus low spectrum at $O(h^{3/2})=o(h)$. Their captured window is wider than the mass window; full centered norms and the angular count remain open. The [second-moment count](core-potential-band-count.md) still shows that sufficiently broad two-sided scalar bands can have exponential high-color dimension.
 
 ## Result
 

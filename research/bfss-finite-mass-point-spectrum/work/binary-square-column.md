@@ -1,5 +1,7 @@
 # Physical binary square column
 
+The thirty-ninth-batch [complete response graph](binary-response-form.md) closes the full ordered-row premise left below. The entire reconstructed metric form is $O(N^{-5/6})$, with its two additional Schur contributions $O(N^{-13/12})$, under the stated first kinetic allowance. The [axial contraction](binary-axial-contraction.md) also combines the even vacuum derivative and odd Yukawa coefficients and bounds the static nonmetric frozen row. Its extension through the actual moving inverse remains open.
+
 ## Result
 
 The complete physical column in [the finite Schur algebra](binary-schur-algebra.md) contains a genuine second slow derivative. The constant flat slow Laplacian cancels from its principal column, but the eliminated off-block gauge momentum contributes a nonconstant metric. Its exact principal coefficient is

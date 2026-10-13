@@ -1,5 +1,7 @@
 # Full angular image of the low radial range
 
+The thirty-ninth-batch [scalar-image theorem](core-scalar-image.md) distinguishes true full Dirichlet packets from retained angular packets and advances the scalar image. The [Yukawa-packet theorem](core-yukawa-packet.md) removes the finite-degree restriction for the true full packet and controls every fixed polynomial in the scalar potential and Yukawa multiplier below the radial scale. Its matrix multiplier identity retains the noncommuting derivative term. These wider-window results do not supply a mass-window count or full centered coefficient norms.
+
 ## Result
 
 The actual finite-degree support and the [radial-equation estimate](core-radial-equation.md) control a second full angular charge image of every retained low spectral vector. All norms below include the outgoing angular components. Put

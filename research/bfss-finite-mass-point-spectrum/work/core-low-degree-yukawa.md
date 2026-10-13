@@ -1,5 +1,7 @@
 # Yukawa coefficient row at low angular degree
 
+The thirty-ninth-batch [true-packet extension](core-yukawa-packet.md) combines the coefficient row below with a trace-norm bound for its Clifford commutators. The resulting normalized commutator column is $O(d^{-1/2})$ and controls the matrix multiplier error for full Dirichlet polynomial images, without an angular-degree restriction.
+
 ## Result
 
 The actual full sixteen-fermion BFSS Yukawa coefficient row has order $N^{3/2}$, uniformly on the complete fermion module. Its bound follows from an exact color-Casimir decomposition and does not require a Spin(9) singlet, a fermion-parity restriction, or a gauge-singlet assumption. Gauge-singlet constant angular spinors have the same optimal rank power.
