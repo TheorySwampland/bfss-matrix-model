@@ -1,5 +1,7 @@
 # Connected binary response through the moving inverse
 
+The forty-first-batch [transport-defect theorem](binary-transport-defect.md) proves the conditional full Hilbert-valued row bound for $\mathcal L_h$ below, with sharp scale $t/d$. Its three specified moving response defects are $O(N^{-7/12})$. The leading slow-denominator contraction and off-axis energy defect remain unclosed.
+
 ## Result
 
 Several nonmetric pieces of the physical square column can be passed through the complete moving Schur row without preserving a frozen Wick contraction inside the inverse. On the natural singleton data, the full quartic and orbit-square contributions are each $O(N^{-5/6})$, and the complete mixed orbit–reconstructed contribution is $O(N^{-7/12})$. These statements retain the actual nonlocal inverse and both finite Schur corrections.

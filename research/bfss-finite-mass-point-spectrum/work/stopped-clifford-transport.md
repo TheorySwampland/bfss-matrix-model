@@ -1,5 +1,7 @@
 # Current of the later Clifford transport
 
+The forty-first-batch [scalar continuity theorem](stopped-cut-current.md) permits smooth auxiliary coefficients in the remaining original first-cut current, with perturbative comparison error. It preserves every map and coefficient vector used here. The stopped/free principal reduction and actual cross-cut compatibility remain open.
+
 ## Result and scope
 
 The later-suffix Clifford current retained in [Actual transport of the angular row](stopped-angular-transport.md), equations (26)–(28), is perturbative on the actual coefficient range. Its pointwise Clifford transport defect is not assigned a better radius weight. Instead, compression with the actual even fast section expresses the leading defect as the Clifford derivative of a scalar with weight three-halves. A charge integration by parts controls the current of that derivative without taking a spectral Hessian or differentiating a source.

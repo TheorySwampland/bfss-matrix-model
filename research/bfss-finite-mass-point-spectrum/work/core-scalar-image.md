@@ -1,5 +1,7 @@
 # Scalar potential image of the low radial range
 
+The forty-first-batch [actual force theorem](core-force-packet.md) improves the true full-packet scalar-image error here from $O(h^{3/2})$ to $O(h^{7/4})$, below the original mass scale. It uses this note's moments and weaker image estimate as inputs. The separate retained-image result below keeps its stated scope.
+
 ## Result
 
 The scalar potential image has a dimension-independent form bound on the **true full Dirichlet spectral range**, on either a fixed natural annulus or a natural ball. The entire true packet has every fixed potential moment, including the inverse-radius weighted moment. For the retained angular restriction, a separate fourth-moment argument and bounded truncation give norm capture of its full scalar image in an enlarged full Dirichlet spectral range below the scale $h$.

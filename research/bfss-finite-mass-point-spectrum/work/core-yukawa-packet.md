@@ -1,5 +1,7 @@
 # Yukawa and scalar polynomial image of a true low packet
 
+The forty-first-batch [correlated Yukawa column](core-yukawa-mass-image.md) and [actual scalar force](core-force-packet.md) improve the true full-packet polynomial-image error below from $O(h^{3/2})$ to $O(h^{7/4})$. Every fixed mixed image now has mass-order form energy and fixed-enlargement capture. The present derivation remains a valid weaker input.
+
 The fortieth-batch [joint multiplier constraint](core-packet-constraint.md) uses the image theorem below in an exact same-charge pairing. It proves $\|p(V,f)(f+2x^3V)\Pi_\eta\|\le C_{p,E_0}(\eta+h^{3/2})^{1/4}$ for every fixed polynomial on the true full packet. Separate centered-charge norms and the coupled angular count remain open.
 
 ## Result

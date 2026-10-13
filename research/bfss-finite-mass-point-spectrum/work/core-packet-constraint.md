@@ -1,5 +1,7 @@
 # Joint multiplier constraint on the true low packet
 
+The forty-first-batch [actual force and mixed-image theorem](core-force-packet.md#mixed-image-and-joint-constraint) improves $h^{3/2}$ to $h^{7/4}$ in the bounds below, using the same exact pairing. The mass-window norm rate is therefore $O(h^{5/12})$, with all fixed polynomial weights. Separate centered norms and the coupled count remain open.
+
 ## Result
 
 The entire true physical Dirichlet low spectral packet satisfies a norm constraint between its angular Yukawa multiplier and scalar potential. The argument combines the actual same-charge anticommutator with the full polynomial-image theorem. It does not compress the outgoing angular images or require a finite angular degree.
