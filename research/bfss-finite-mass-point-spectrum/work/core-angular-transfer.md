@@ -2,6 +2,8 @@
 
 ## Result
 
+The thirtieth batch strengthens both observations to exponential accuracy at a fixed $O(N^2)$ cutoff: see the [actual global observation](core-angular-observation.md) and the [Dirichlet spectral transfer](core-chiral-coercivity.md#finite-angular-dirichlet-spectrum). The estimates below remain valid and supply the angular algebra used there.
+
 The actual radial charge algebra gives a stronger angular statement than the degree tightness in [Radial compatibility curvature](radial-compatibility-curvature.md#actual-angular-scale). For every fixed natural-radius ball and fixed low-energy window, the entire physical spectral subspace has squared angular tail $O(N^{-2})$ above a sufficiently large **fixed multiple of $N^2$**. An ordinary smooth angular cutoff at another fixed multiple of $N^2$ then has charge error $O(N^{-4/3})$ in that ball. This is smaller than the mass-scale charge budget $N^{-1/2}$.
 
 A separate theorem applies to the actual Dirichlet low spectral subspace, without assuming that it comes from global low spectral vectors. Every low Dirichlet eigenvalue, with multiplicity, is approximated to $o(N^{-1})$ by a finite angular system if its degree cutoff satisfies $L/N^{25/12}\to\infty$. This theorem retains the radial Dirichlet condition, every physical Spin(9) type and both fermion parities.
