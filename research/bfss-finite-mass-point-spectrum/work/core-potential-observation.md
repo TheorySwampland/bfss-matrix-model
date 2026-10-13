@@ -250,6 +250,8 @@ at large rank. Their gradient costs $CJ/\mathfrak s_N$. The same spectral IMS re
 
 The angular-potential and ordinary angular-degree observations both apply to the original low subspace. Their projectors are not interchangeable, and no joint commuting spectral decomposition is asserted.
 
+The thirty-second-batch [common angular-space theorem](core-joint-radial-transport.md) supplies a different construction: a bounded polynomial filter and an angular buffer capture the actual Dirichlet low space in the low spectrum of a finite angular compression of $v$. Its exact form restriction preserves all low eigenvalues and multiplicities with exponential mass-scaled error, while retaining the outgoing columns of all sixteen charges. This does not make the original degree and potential multiplication projectors commute.
+
 ## Scope
 
 The estimate excludes substantial observed low-energy norm in a compact region where the quartic potential dominates the maximal adverse Yukawa contribution. It does not compare $V$ with the state's signed Yukawa expectation, identify a particular matrix geometry, or prove that the remaining allowed region carries an exact bound state. The retained core count, radial capture and original point-spectrum question remain unresolved.

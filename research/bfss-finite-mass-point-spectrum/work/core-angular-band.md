@@ -38,6 +38,8 @@ preserves every low Dirichlet level and multiplicity with mass-scaled error at m
 
 The new input is the [actual coefficient-row estimate](core-low-degree-yukawa.md), derived from the fermionic color Casimir. The upper tails were proved in [Exponential angular observation](core-angular-observation.md) and [Chiral core coercivity](core-chiral-coercivity.md#finite-angular-dirichlet-spectrum). The present note derives the lower tails and the two-sided consequence. These thirty-first-batch derivations are pending independent review.
 
+The thirty-second-batch [common-space reduction](core-joint-radial-transport.md) further combines this angular band with the actual low-potential observation. It preserves all low Dirichlet levels in a single finite angular space and gives a bounded-coefficient radial system retaining all sixteen charges and their outgoing columns. The radial count remains unresolved.
+
 ## Low angular form gap
 
 Write the actual Yukawa multiplier as

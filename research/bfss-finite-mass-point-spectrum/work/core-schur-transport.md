@@ -397,3 +397,5 @@ n_{[0,C_{\rho,C_0,c_1}/N]}(V_{d,J}).
 $$
 
 This retains every direction of $\mathcal W$ simultaneously. It does not assert that the count on the right is small. In particular it neither supplies a rank-independent number such as 255 nor replaces the outgoing charge column in the physical retained Hamiltonian. The new input is the potential-weighted BFSS commutator and its subcritical error scale; the unresolved step is a dimension or radial-mass bound using further actual coefficient structure, potentially the compatibility of the sixteen charges.
+
+The thirty-second-batch [explicit potential multiplicity](core-potential-multiplicity.md) makes this distinction quantitative. In any retained interval containing degree $2k\asymp d$, it constructs a $(d+1)^3$-dimensional physical positive-branch subspace with potential Rayleigh quotient $N(36d+30k)/[(9d+4k)(9d+4k+2)]$. Its Schur Rayleigh quotient is nevertheless $O_\rho(d^{-1})$, and its restricted radial energy is of order $N^{7/3}$. Thus a scalar count at the stated thresholds is large without providing near-critical directions or low-energy BFSS states.
