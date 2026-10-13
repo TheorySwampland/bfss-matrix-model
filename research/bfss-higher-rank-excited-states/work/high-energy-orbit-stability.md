@@ -12,7 +12,7 @@ The SU(3) breathing orbit from the reducible $2+1$ embedding has genuine transve
 
 Over one full breathing period their Floquet multipliers are exactly $3+2\sqrt2$ and $3-2\sqrt2$. They survive the linear Gauss constraint, are orthogonal to gauge directions, and include tangents to exact Gauss-constrained initial data. The residual U(1) stabilizer makes the quotient singular; the eight-dimensional count is in the linear symplectic slice before its residual quotient, not a claim that the singular reduced space has eight independent canonical pairs.
 
-For the principal SU(2) embedding in SU(3), every physical scalar block instead has a nontrivial Jordan monodromy with multiplier $+1$ over the full period. This is degenerate parabolic behavior, not strict elliptic stability. Five shear blocks remain after removing the ordinary gauge, time, and rotation directions. Neither embedding supplies a nondegenerate elliptic orbit for the usual local elliptic-quasimode construction.
+For the principal SU(2) embedding in SU(3), every physical scalar block instead has a nontrivial Jordan monodromy with multiplier $+1$ over the full period. This is degenerate parabolic behavior, not strict elliptic stability. In particular, five shear blocks remain after removing the ordinary gauge, time, and rotation directions. Neither embedding supplies a nondegenerate elliptic orbit for the usual local elliptic-quasimode construction.
 
 The same calculation classifies every SU(2) embedding: an adjoint half-integer color spin produces a physical hyperbolic channel; integer color spins produce Jordan endpoints. In particular the $2+1+\cdots+1$ embedding has $8(N-2)$ real hyperbolic configuration directions in its linear slice for every $N\ge3$.
 

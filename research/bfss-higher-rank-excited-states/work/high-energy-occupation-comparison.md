@@ -1,0 +1,366 @@
+# High-energy occupation comparison
+
+Date: 2026-10-13. Status: new actual local form comparison and local Dirichlet Feshbach reduction on compact regular Cartan charts, with an occupation-dependent error. The root [ENTRY.md](../ENTRY.md) was reread in full. This extends the [high-energy scale result](high-energy-radiation-scale.md); it is not an independent review. No global matching injectivity or BFSS positive eigenvalue follows.
+
+## Result
+
+Let $L\to\infty$ be a physical slow-coordinate scale and put
+
+$$
+h=L^{-3/2},\qquad X=L b+L^{-1/2}t.
+\tag{1}
+$$
+
+Here $b$ is an ordered traceless diagonal SU(3) nine-tuple in a compact regular Cartan chart. All three center differences have lengths bounded above and below. Choose a fixed spatial axis $e$ on this chart such that their $e$-components are also bounded away from zero. The fast coordinate $t$ has $48$ real components. The precise local physical domain and gauge reconstruction are given below.
+
+Write $\mathcal N(b)$ for total supersymmetric fast occupation, including all three root planes and their fermions, on the residual $T^2$-neutral fiber. Let $P_M(b)=\mathbf1_{[0,M]}(\mathcal N(b))$. It is a smooth finite-rank bundle projection; it uses total occupation rather than a spectral cutoff of the variable-frequency fast Hamiltonian. Set
+
+$$
+\eta=h\sqrt{M+1}.
+\tag{2}
+$$
+
+There are constants independent of $h,M$, provided $\eta$ is sufficiently small, with the following properties.
+
+* The actual scaled physical form compressed to this bundle differs from the Born–Oppenheimer form on that finite-rank bundle by a relative $O(\eta)$ in the semiclassical slow graph.
+* If the scaled target energy is at most $\Lambda$ and $M\ge A_0(1+\Lambda)$ for a sufficiently large fixed chart constant, the actual Dirichlet complementary form has a positive gap on its entire domain. This statement uses an arbitrary-vector lower bound, not an occupied-input estimate.
+* The exact local Feshbach form differs from the band compression by $O(\eta^2)$ in that same graph. At fixed $M$, these errors are respectively $O(h)$ and $O(h^2)$.
+
+More explicitly, choose a smooth orthonormal band frame $I_M(b)$ and define
+
+$$
+\begin{aligned}
+\nabla^M&=I_M^*\partial_b I_M,\\
+\mathcal V_M(b)&=I_M^*H_f(b)I_M,\\
+\mathfrak q_{\rm BO}[f]
+&=\tfrac12\|h\nabla^M f\|^2
++\langle f,\mathcal V_Mf\rangle.
+\end{aligned}
+\tag{3}
+$$
+
+The notation $\nabla^M$ includes differentiation of $f$, not only the connection matrix. Local frames suffice, since the expression is invariant under unitary frame changes; no global triviality of the finite-rank bundle is assumed. Its connection is the one induced by the exact physical slice and oscillator trivialization. With $\mathfrak q_h$ the actual form of $H_3/L$ after unitary pullback,
+
+$$
+\boxed{
+|\mathfrak q_h[I_Mf]-\mathfrak q_{\rm BO}[f]|
+\le C\eta\bigl(\mathfrak q_{\rm BO}[f]+\|f\|^2\bigr).
+}
+\tag{4}
+$$
+
+For $0\le z\le\Lambda$, the local Feshbach form $\mathfrak f_{h,M,z}$ satisfies
+
+$$
+\boxed{
+|\mathfrak f_{h,M,z}[f]-(\mathfrak q_h[I_Mf]-z\|f\|^2)|
+\le C\eta^2\bigl(\mathfrak q_{\rm BO}[f]+\|f\|^2\bigr).
+}
+\tag{5}
+$$
+
+In particular, the comparison permits slow derivatives of size $h^{-1}$ at bounded scaled energy. It does not assume fixed smooth slow coefficients. For $L=E$ and a fixed normalized energy ceiling, the physical slow momenta can be $O(E^{1/2})$, and angular derivatives can be $O(E^{3/2})$. The physical form errors corresponding to (4) and (5) are then $O(E^{-1/2})$ and $O(E^{-2})$ on normalized bounded-model-energy vectors.
+
+At a physical target energy $E$, take $\Lambda=E/L$ and $M\asymp A(1+E/L)$. Then
+
+$$
+\eta\le C_A\left(L^{-3/2}+\frac{\sqrt E}{L^2}\right).
+\tag{6}
+$$
+
+Thus a growing occupation bundle gives an actual local comparison throughout $E^{1/4}\ll L\lesssim E$. The small parameter fails at $L\asymp E^{1/4}$; no uniform reduction through that core scale is claimed. Holding $M$ fixed cannot cover the whole intermediate region because the normalized target $E/L$ diverges there.
+
+## Exact local physical domain
+
+Use the accepted [exact slice and charge formula](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), Lemma `lem:slice` and equations `fast:density`, `fast:R-coordinate`. Set the block partition to $1+1+1$, so the slow algebra is the Cartan algebra and its brackets vanish. Choose $e$ so that the three ordered eigenvalues of $b_e$ stay in disjoint windows. On a slightly larger chart than needed below,
+
+$$
+|\alpha(b_e)|\ge\delta>0
+\tag{7}
+$$
+
+for every root $\alpha$.
+
+Let $K$ be a bounded smooth domain in the eighteen Cartan coordinates, with closure in this chart. Work first with residual-torus-equivariant smooth functions compactly supported in $K\times\mathbb R^{48}$. Their inverse gauge reconstruction defines actual physical functions on the corresponding spectral-window domain. Give its slow boundary the Dirichlet realization, and take the closed form generated by these physical core vectors.
+
+The exact spectral slice permits arbitrary fast coordinates: its uniqueness is fixed by the diagonalization of $X_e$, and the fast coordinate has zero $e$-component. Its Jacobian is
+
+$$
+j(b)=|\det_{\mathfrak n}\operatorname{ad}(b_e)|,
+\tag{8}
+$$
+
+independent of $t$. On $\overline K$, $j$, $j^{-1}$, and every needed derivative are bounded. All measure and density factors in what follows are those of the exact unitary pullback. No discontinuous extension of a fiber projection across the boundary is made.
+
+This local domain is gauge invariant; an individual fixed-$e$ chart is not a global Spin(9)-invariant exterior. The theorem is about its actual Dirichlet operator. A finite family of axes covers a compact regular Cartan shape set because finitely many nonzero pair vectors can always be separated by some projection. In particular, spatial collinearity is allowed when the center vectors remain pairwise distinct. Constants deteriorate on collision strata, and this note does not glue the local reductions across chart boundaries or collisions.
+
+## Fast neutral bundle
+
+At diagonal $b$, change the linear $e$-slice in each root plane to the perpendicular slice of its center difference, including the positive linear density factor. The accepted neutral-square identity gives
+
+$$
+E_v(b)^2=H_f(b)
+=\sum_{a<b}\omega_{ab}(b)\mathcal N_{ab}(b),
+\qquad
+\omega_{ab}=|b^a-b^b|.
+\tag{9}
+$$
+
+This identity holds for each real unit supercharge spinor on the **whole** residual $T^2$-neutral space. It does not impose neutrality separately in each root plane. The Cartan fermions remain a complete spectator Clifford factor. Each root oscillator has sixteen real bosonic coordinates and sixteen complex fermionic creation/hole modes above its filled ground. Its bosonic and fermionic ground energies cancel.
+
+Set $\mathcal N=\sum_{a<b}\mathcal N_{ab}$. Its integer eigenvalues and finite multiplicities are independent of $b$, even when root frequencies coincide. On the compact chart,
+
+$$
+c\mathcal N\le H_f(b)\le C\mathcal N.
+\tag{10}
+$$
+
+A smooth local change to fixed oscillator and Clifford frames has logarithmic derivatives that are quadratic bosonic/fermionic operators. Consequently a parameter derivative changes occupation by at most a fixed number, which may be taken to be two, and
+
+$$
+\begin{aligned}
+\|(\partial_bP_M)u\|
+&\le C\sqrt{M+1}\,\|(\mathcal N+1)^{1/2}u\|,
+&&u=P_Mu,\\
+\|(\partial_bP_M)v\|
+&\le C\sqrt{M+1}\,\|(\mathcal N+1)^{1/2}v\|,
+&&v=(1-P_M)v.
+\end{aligned}
+\tag{11}
+$$
+
+For the second estimate, the derivative of the projection sees only a fixed-width layer above the cutoff. These bounds follow from the creation/annihilation coefficients $\sqrt n$ and from differentiating an oscillator frequency, which produces a quadratic squeezing generator. Fermionic frame derivatives have bounded degree and bounded norm because their space is fixed finite dimensional. They preserve total torus neutrality. The same reasoning gives the band Born–Huang bound
+
+$$
+\|(1-P_M)\partial_b(I_Mf)\|^2
+\le C(M+1)\langle f,(\mathcal N+1)f\rangle.
+\tag{12}
+$$
+
+These are estimates on a moving bundle. Replacing them by a claim that $P_M$ commutes with slow differentiation would lose the scale relevant to this task.
+
+## Actual scaled charge
+
+In the source formula use its large parameter $L^3=h^{-2}$ and zero mass. Physical spatial dilation and division of the charge by $\sqrt L$ give the exact expression
+
+$$
+\mathcal Q_{v,h}
+=E_v(b)+hD_v^{\rm C}+hA_v(b,t,p_t)
++h^2\sum_jB_{v,j}(b,t)p_{b_j}.
+\tag{13}
+$$
+
+Here $D_v^{\rm C}$ is the free Cartan charge. The operator $A_v$ has fast polynomial degree at most two, consisting of the source's $[t,t]$, $t p_t$, finite spin, and density terms. Each $B_{v,j}$ is linear in $t$. Their coefficients and parameter derivatives are bounded on $\overline K$. Formula (13) is exact in the source's fixed fast-coordinate representation; it is not an expansion that discards higher fast powers.
+
+Define the graph norm
+
+$$
+\|u\|_{\mathcal X_h}^2
+=\|h p_bu\|^2+\langle u,(\mathcal N+1)u\rangle.
+\tag{14}
+$$
+
+The oscillator part is uniformly equivalent to $\|p_tu\|^2+\|tu\|^2+\|u\|^2$. If $u=P_Mu$, the polynomial bounds and (11) yield
+
+$$
+\boxed{
+\|[\mathcal Q_{v,h}-(E_v+hD_v^{\rm C})]u\|
+\le C\eta\|u\|_{\mathcal X_h}.
+}
+\tag{15}
+$$
+
+For example, a quadratic fast term satisfies $\|A_vu\|\le C\sqrt{M+1}\|(\mathcal N+1)^{1/2}u\|$. A factor $t(hp_bu)$ has the same $\sqrt{M+1}$ loss because differentiation moves the band by at most a fixed number. Equation (14) keeps the raw slice derivative. If one first transports to a fixed Fock frame and separates its quadratic connection, an apparent additional fast cubic term has coefficient $h^2$ and bound $C\eta^2$ in the bare coefficient graph; retaining the covariant derivative accounts for it without changing (15).
+
+The Cartan and fast odd Clifford variables anticommute. Therefore the derivative part of the cross anticommutator cancels, and averaging all sixteen principal charge squares gives
+
+$$
+\frac1{16}\sum_{\alpha=1}^{16}
+\|(E_\alpha+hD_\alpha^{\rm C})u\|^2
+=\tfrac12\|hp_bu\|^2+\langle u,H_fu\rangle
++h\langle u,\mathcal C(b,t,p_t)u\rangle,
+\tag{16}
+$$
+
+where $\mathcal C$ is fast-linear with bounded coefficients. Only a parameter derivative of $E_\alpha(b)$ remains. In particular $|\langle u,\mathcal Cu\rangle|\le C\|u\|\|(\mathcal N+1)^{1/2}u\|$. This calculation retains the torus Gauss condition used in (9); treating individual root charges as separately physical is unnecessary.
+
+Expanding the exact squared charges using (15)–(16) proves the compressed comparison with
+
+$$
+\mathfrak q_0[u]=\tfrac12\|hp_bu\|^2+\langle u,H_fu\rangle,
+$$
+
+with relative error $C(\eta+\eta^2)$ in $\mathfrak q_0+\|\cdot\|^2$. For $u=I_Mf$, the exact derivative splitting is
+
+$$
+\mathfrak q_0[I_Mf]
+=\mathfrak q_{\rm BO}[f]
++\tfrac{h^2}{2}\|(1-P_M)\partial_b(I_Mf)\|^2.
+\tag{17}
+$$
+
+Equation (12) controls the last term by $C\eta^2(\mathfrak q_{\rm BO}+\|\cdot\|^2)$. For $\eta\le\eta_0$, this proves (4), with a constant independent of occupation cutoff. This proof works in the full semiclassical graph and therefore retains growing derivative and angular actions.
+
+## Complementary gap on arbitrary vectors
+
+An estimate only on $P_M$ inputs would not justify Feshbach elimination. The required full-complement bound comes instead from the exact physical kinetic and potential forms on the chosen spectral slice.
+
+The tangential momenta $p_b,p_t$ are components of the ambient momenta. Eliminating the missing off-diagonal $e$-momentum adds its nonnegative square. After the exact density conjugation, the resulting lower bound for the scaled kinetic form is
+
+$$
+T/L\ge c(\|hp_bu\|^2+\|p_tu\|^2)-Ch^2\|u\|^2.
+\tag{18}
+$$
+
+Density derivatives are bounded on $K$. In this fixed slice $t_e=0$, and the identity
+
+$$
+[X_e,X_r]_{\rm off}
+=L^{1/2}[b_e,t_r]
+$$
+
+has no quadratic-fast remainder. Its contribution alone gives
+
+$$
+V_4/L\ge c_\delta|t|^2.
+\tag{19}
+$$
+
+This estimate holds for arbitrary fast $t$, not only inside a small occupied oscillator ball. Finally the finite Clifford dimension and linearity of Yukawa coupling imply
+
+$$
+\|V_F/L\|\le C(1+h|t|).
+$$
+
+Absorb the last linear term into a fixed fraction of (19). Together with (18), this proves for every vector in the actual local form domain
+
+$$
+\boxed{\mathfrak q_h[u]\ge c\|u\|_{\mathcal X_h}^2-C\|u\|^2.}
+\tag{20}
+$$
+
+On the pointwise complement $Q_M=1-P_M$, $\mathcal N\ge M+1$. Hence, if $M\ge A_0(1+\Lambda)$ with $A_0$ fixed sufficiently large,
+
+$$
+\boxed{
+\mathfrak q_h[v]-z\|v\|^2
+\ge c_1\|v\|_{\mathcal X_h}^2,
+\quad v=Q_Mv,\quad0\le z\le\Lambda.
+}
+\tag{21}
+$$
+
+The projection preserves the local physical form domain. Its finite oscillator kernel has all fast moments, and differentiating it has bounded finite-rank kernel for each fixed $M$. Thus $P_Mu$ has controlled slow derivative and all higher fast moments whenever $u$ has the actual form norm. It also preserves the zero slow trace because it acts pointwise in $b$. Residual equivariance is preserved exactly. These observations give a closed complementary form and its inverse; no global exterior projection is being assumed.
+
+The actual complementary form norm can be stronger than $\mathcal X_h$, because the exact form contains quartic-fast terms. Only the lower control (21) is needed. No equivalence in the opposite direction on arbitrary complementary vectors is asserted.
+
+## Exact local elimination
+
+For retained $u=I_Mf$, let
+
+$$
+b_f(v)=\mathfrak q_h(v,u),\qquad v\in Q_MD(\mathfrak q_h).
+$$
+
+Pointwise orthogonality removes the $z$ term. The off-diagonal estimate is
+
+$$
+\boxed{|b_f(v)|\le C\eta\|v\|_{\mathcal X_h}
+\bigl(\mathfrak q_{\rm BO}[f]+\|f\|^2\bigr)^{1/2}.}
+\tag{22}
+$$
+
+Here is why no additional uncontrolled power of $M$ is concealed in this estimate. The exact charge (13) is polynomial in the fast variables, and each parameter derivative changes oscillator occupation by a bounded number. Its squared Hamiltonian therefore has a fixed occupation bandwidth. For smooth retained $u$, there is a fixed $k_0$, independent of $M,h$, such that its exact Hamiltonian image lies in occupation at most $M+k_0$. Thus only
+
+$$
+v_{\rm near}=\mathbf1_{(M,M+k_0]}(\mathcal N)v
+$$
+
+contributes to $\mathfrak q_h(v,u)$. The equality follows first from the differential operator paired against smooth tests and then by form-core approximation. Differentiating this thin-shell projection costs $C(M+1)$, while its supporting shell has norm at most $C(M+1)^{-1/2}\|v\|_{\mathcal X_h}$. Therefore
+
+$$
+\|v_{\rm near}\|_{\mathcal X_h}\le C(1+\eta)\|v\|_{\mathcal X_h}.
+$$
+
+Apply the occupied-input comparison, polarized on the enlarged band $P_{M+k_0}$, to $v_{\rm near}$ and $u$. The remainder costs $C(\eta+\eta^2)\|v_{\rm near}\|_{\mathcal X_h}\|u\|_{\mathcal X_h}$. The leading fast cross form vanishes because $H_f$ commutes with $P_M$. The leading slow kinetic cross form contains a derivative of $P_M$ in every nonzero term and costs $C\eta$ by (11). This proves (22) for $\eta\le\eta_0$. In particular it controls the remainder/remainder pairing without incorrectly estimating the charge remainder on the entire unbounded high-occupation space.
+
+This bandwidth argument belongs to the exact fixed-$e$ spectral slice. The globally covariant nearest-point normal bundle used in [regular singleton occupation](regular-singleton-occupation.md) has nonlinear geometric coefficients. No growing-$M$ bandwidth or Schur estimate for that different projection is inferred here without an additional coefficient-tail or gluing argument.
+
+Let $\mathcal R_{h,M,z}$ be the inverse of the actual complementary Dirichlet form in (21), as an operator from its form dual to its form domain. Exact completion of the square defines
+
+$$
+\begin{aligned}
+\mathcal T_{h,M,z}f&=I_Mf-\mathcal R_{h,M,z}b_f,\\
+\mathfrak f_{h,M,z}[f]
+&=\mathfrak q_h[I_Mf]-z\|f\|^2
+-\langle b_f,\mathcal R_{h,M,z}b_f\rangle.
+\end{aligned}
+\tag{23}
+$$
+
+The subtracted term is real and nonnegative for real $z$ in the stated range. Equations (21)–(22) bound it by $C\eta^2(\mathfrak q_{\rm BO}+\|\cdot\|^2)$, proving (5). They also give the useful reconstruction estimate
+
+$$
+\|\mathcal R_{h,M,z}b_f\|
+\le C\frac{\eta}{\sqrt{M+1}}
+\bigl(\mathfrak q_{\rm BO}[f]+\|f\|^2\bigr)^{1/2}.
+\tag{24}
+$$
+
+All omitted fast levels are included through this actual inverse. The construction is local in the slow domain $K$, with its chosen Dirichlet boundary. It does not impose the radiation condition of the full SU(3) problem, and it does not identify the resulting local eigenvectors with full-space bound states.
+
+## Energy and occupation range
+
+For an arbitrary normalized actual vector supported in this chart with physical energy at most $E$, equation (20) gives
+
+$$
+\langle\mathcal N\rangle\le C(1+E/L).
+$$
+
+Consequently $M=A(1+E/L)$ loses at most $C/A$ squared norm under occupation projection. This is an arbitrary-vector statement. For a homogeneous local solution, the exact reconstruction (24) provides additional control of its complementary component; it is not inferred from the Markov bound alone.
+
+At that cutoff, (6) shows that the normalized form approximation becomes sharp whenever $L/E^{1/4}\to\infty$. Its physical content is the same scale separation as the typical occupied fast displacement:
+
+$$
+|Z|\sim\sqrt{M/L}\sim\frac{\sqrt E}{L},
+\qquad
+\frac{|Z|}{L}\sim\frac{\sqrt E}{L^2}\sim\eta.
+\tag{25}
+$$
+
+The growing occupations are therefore controlled precisely while their displacement remains small compared with the regular center separation. At the core scale they fill a finite fraction of that separation, and the comparison error need not vanish. The earlier fixed-vacuum obstruction and this growing-window comparison address different projections.
+
+## Neutral graph and classical symbol
+
+For a fixed occupation cutoff the principal matrix symbol of (3) is
+
+$$
+\boxed{p_M(b,\xi)=\tfrac12|\xi|^2I+\mathcal V_M(b),}
+\qquad
+\operatorname{eig}\mathcal V_M(b)\subset
+\left\{\sum_{a<b}\omega_{ab}(b)n_{ab}:\sum n_{ab}\le M\right\},
+\tag{26}
+$$
+
+with only the actual torus-neutral Fock multiplicities included. Berry, Clifford, and fast-level couplings enter the controlled lower-order comparison. Occupation-energy crossings are retained inside the matrix bundle, so this statement requires no artificial gap between all individual graph potentials.
+
+In particular the connected triangle graph
+
+$$
+W_\triangle(b)=|b^1-b^2|+|b^2-b^3|+|b^3-b^1|
+\tag{27}
+$$
+
+is present at total fast occupation three. Choose one bosonic creator of root charge $\alpha_{12}$, one of charge $\alpha_{23}$, and one of charge $\alpha_{31}$. Their charges sum to zero, and the product is a nonzero vector in the neutral fiber. This would be incorrectly removed by imposing separate neutrality in each root plane or by importing the even-occupation rule of the $2+1$ fiber.
+
+Equation (27) supplies an actual local neutral band for studying compact collision-free classical graph trajectories, including trajectories that pass through spatially collinear configurations. It does not yet supply a scalar adiabatic eigenbundle globally along such a trajectory: fast polarization multiplicity, graph crossings, connection holonomy, and any chosen ordinary rotation sector must still be retained. The local comparison also leaves the subsequent propagation from regular Cartan charts to the pair-collision region and the exact radiation matrix unresolved.
+
+One exact crossing occurs at every spatially collinear triple. If the largest pair distance is $r_{\max}$, triangle equality gives $W_\triangle=2r_{\max}$. The latter is the energy of a neutral two-quantum pair occupation on that longest root. Hence positive color gaps do not give a spectral gap isolating the scalar triangle graph along a trajectory through collinearity.
+
+This crossing by itself does not prove a nonzero transition coefficient. At a collinear point choose $e$ along the common spatial line. Then $b_r=0$ for $r\ne e$ and $t_e=0$. In the cubic bosonic term
+
+$$
+\sum_{i<j}\left\langle[b_i,t_j]+[t_i,b_j],[t_i,t_j]\right\rangle,
+$$
+
+the linear factor vanishes for $i,j\perp e$, while the quadratic factor vanishes if either index is $e$. Thus this entire cubic multiplier is zero at collinearity. The full Yukawa, kinetic, connection, and degenerate-fiber selection rules remain in the matrix comparison; no nonzero crossing width is asserted.

@@ -4,6 +4,8 @@ Date: 2026-10-13. Status: a compact child localization that annihilates the chil
 
 The entry was read in full. The starting gap is [homogeneous zero current](su3-homogeneous-zero-current.md), equations (9)--(10). The ordinary comparison and the precise adapted radius are in [localized child intertwiner](su3-local-child-intertwiner.md). The product zero resolvent in [zero product and gluing](su3-zero-product-gluing.md) is not used to identify a physical inverse.
 
+Continuation in batch 022: the [relative child-current tail](relative-child-current-tail.md) proves (39) below with a power rate and supplies the filtered model and actual relative orbit moduli. The [homogeneous model-energy insertion](homogeneous-model-energy-insertion.md) proves the separated graph estimate for (41) and the resulting current regularity. The final section below retains the original gap and counterexample to explain why these additional proofs were necessary.
+
 ## Product setting
 
 Write
@@ -102,7 +104,7 @@ There is a direct incompatibility with retaining the ground state under an exact
 
 $$
 \|h^{1/2}J_L\phi\|^2
-\|J_L\phi\|^2\langle v_\epsilon,T_yv_\epsilon\rangle
++\|J_L\phi\|^2\langle v_\epsilon,T_yv_\epsilon\rangle
 \le C_L^2\|\phi\|^2\langle v_\epsilon,T_yv_\epsilon\rangle.
 $$
 

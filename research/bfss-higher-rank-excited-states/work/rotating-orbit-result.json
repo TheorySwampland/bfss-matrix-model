@@ -1,0 +1,722 @@
+{
+  "scope": "Floating-point constrained linear-flow pilot; no nonlinear or quantum conclusion.",
+  "case": [
+    {
+      "embedding": "principal",
+      "radii": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "omega": [
+        1.4142135623730951,
+        1.4142135623730951,
+        1.4142135623730951
+      ],
+      "moment_plane_entries": [
+        2.8284271247461894,
+        2.8284271247461894,
+        2.8284271247461907
+      ],
+      "gauss_rank": 8,
+      "combined_constraint_rank": 38,
+      "moment_stabilizer_dimension": 12,
+      "orbit_rank": 14,
+      "linear_slice_phase_dimension": 92,
+      "kernel_dimension": 7,
+      "squared_kernel_dimension": 14,
+      "positive_real_eigenvalues": [],
+      "pure_imaginary_squared_frequency_multiplicity": [
+        [
+          2.0,
+          3
+        ],
+        [
+          6.0,
+          20
+        ],
+        [
+          12.0,
+          13
+        ],
+        [
+          20.0,
+          3
+        ]
+      ],
+      "constraint_preservation_error": 3.0220977787429473e-15,
+      "quotient_representative_error": 3.552713678800501e-15,
+      "constraint_orbit_error": 4.662112108114186e-15,
+      "hessian_symmetry_error": 4.440892098500626e-16
+    },
+    {
+      "embedding": "2+1",
+      "radii": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "omega": [
+        1.4142135623730951,
+        1.4142135623730951,
+        1.4142135623730951
+      ],
+      "moment_plane_entries": [
+        0.7071067811865475,
+        0.7071067811865475,
+        0.7071067811865475
+      ],
+      "gauss_rank": 7,
+      "combined_constraint_rank": 37,
+      "moment_stabilizer_dimension": 12,
+      "orbit_rank": 13,
+      "linear_slice_phase_dimension": 94,
+      "kernel_dimension": 3,
+      "squared_kernel_dimension": 6,
+      "positive_real_eigenvalues": [],
+      "pure_imaginary_squared_frequency_multiplicity": [
+        [
+          0.75,
+          20
+        ],
+        [
+          2.0,
+          6
+        ],
+        [
+          3.75,
+          8
+        ],
+        [
+          6.0,
+          5
+        ],
+        [
+          6.75,
+          4
+        ],
+        [
+          12.0,
+          1
+        ]
+      ],
+      "constraint_preservation_error": 1.6653345369377344e-15,
+      "quotient_representative_error": 1.6871468131008795e-15,
+      "constraint_orbit_error": 1.790811838982305e-16,
+      "hessian_symmetry_error": 0.0
+    },
+    {
+      "embedding": "principal",
+      "radii": [
+        1.0,
+        1.0,
+        0.99
+      ],
+      "omega": [
+        1.4071602609511116,
+        1.4071602609511116,
+        1.4142135623730951
+      ],
+      "moment_plane_entries": [
+        2.8143205219022223,
+        2.8143205219022223,
+        2.7721414249637415
+      ],
+      "gauss_rank": 8,
+      "combined_constraint_rank": 40,
+      "moment_stabilizer_dimension": 8,
+      "orbit_rank": 12,
+      "linear_slice_phase_dimension": 92,
+      "kernel_dimension": 2,
+      "squared_kernel_dimension": 4,
+      "positive_real_eigenvalues": [
+        [
+          0.14106735979665752,
+          0.0
+        ],
+        [
+          0.1410673597966605,
+          0.0
+        ]
+      ],
+      "pure_imaginary_squared_frequency_multiplicity": [
+        [
+          0.0119907,
+          2
+        ],
+        [
+          0.0159965,
+          1
+        ],
+        [
+          1.9801,
+          2
+        ],
+        [
+          2.0,
+          1
+        ],
+        [
+          5.9204,
+          8
+        ],
+        [
+          5.9801,
+          8
+        ],
+        [
+          6.0,
+          4
+        ],
+        [
+          11.8209,
+          2
+        ],
+        [
+          11.9200514,
+          2
+        ],
+        [
+          11.9204,
+          6
+        ],
+        [
+          11.9801,
+          2
+        ],
+        [
+          12.0,
+          1
+        ],
+        [
+          19.8490579,
+          2
+        ],
+        [
+          19.9044035,
+          1
+        ]
+      ],
+      "constraint_preservation_error": 2.5206143084748883e-15,
+      "quotient_representative_error": 1.2490009027033011e-14,
+      "constraint_orbit_error": 1.7319796382639314e-15,
+      "hessian_symmetry_error": 2.220446049250313e-16
+    },
+    {
+      "embedding": "principal",
+      "radii": [
+        1.0,
+        1.0,
+        1.001
+      ],
+      "omega": [
+        1.4149208458426217,
+        1.4149208458426217,
+        1.4142135623730951
+      ],
+      "moment_plane_entries": [
+        2.8298416916852425,
+        2.8298416916852425,
+        2.8340868074228074
+      ],
+      "gauss_rank": 8,
+      "combined_constraint_rank": 40,
+      "moment_stabilizer_dimension": 8,
+      "orbit_rank": 12,
+      "linear_slice_phase_dimension": 92,
+      "kernel_dimension": 2,
+      "squared_kernel_dimension": 4,
+      "positive_real_eigenvalues": [
+        [
+          0.0346422788120959,
+          0.0
+        ],
+        [
+          0.03464227881209953,
+          0.0
+        ],
+        [
+          0.040000395776329106,
+          0.0
+        ]
+      ],
+      "pure_imaginary_squared_frequency_multiplicity": [
+        [
+          0.002001,
+          2
+        ],
+        [
+          2.0,
+          1
+        ],
+        [
+          2.002001,
+          2
+        ],
+        [
+          6.0,
+          4
+        ],
+        [
+          6.002001,
+          8
+        ],
+        [
+          6.008004,
+          8
+        ],
+        [
+          12.0,
+          1
+        ],
+        [
+          12.002001,
+          2
+        ],
+        [
+          12.0080005,
+          2
+        ],
+        [
+          12.008004,
+          6
+        ],
+        [
+          12.018009,
+          2
+        ],
+        [
+          20.009604,
+          1
+        ],
+        [
+          20.0152106,
+          2
+        ]
+      ],
+      "constraint_preservation_error": 4.4576830405983105e-15,
+      "quotient_representative_error": 1.925681836212334e-13,
+      "constraint_orbit_error": 2.0534957115555587e-15,
+      "hessian_symmetry_error": 4.440892098500626e-16
+    },
+    {
+      "embedding": "principal",
+      "radii": [
+        1.0,
+        1.0,
+        1.01
+      ],
+      "omega": [
+        1.4213022197970424,
+        1.4213022197970424,
+        1.4142135623730951
+      ],
+      "moment_plane_entries": [
+        2.842604439594084,
+        2.842604439594084,
+        2.885278509953589
+      ],
+      "gauss_rank": 8,
+      "combined_constraint_rank": 40,
+      "moment_stabilizer_dimension": 8,
+      "orbit_rank": 12,
+      "linear_slice_phase_dimension": 92,
+      "kernel_dimension": 2,
+      "squared_kernel_dimension": 4,
+      "positive_real_eigenvalues": [
+        [
+          0.10958230877846284,
+          -1.878617285535326e-15
+        ],
+        [
+          0.10958230877846284,
+          1.878617285535326e-15
+        ],
+        [
+          0.12650242647651921,
+          0.0
+        ]
+      ],
+      "pure_imaginary_squared_frequency_multiplicity": [
+        [
+          0.0201,
+          2
+        ],
+        [
+          2.0,
+          1
+        ],
+        [
+          2.0201,
+          2
+        ],
+        [
+          6.0,
+          4
+        ],
+        [
+          6.0201,
+          8
+        ],
+        [
+          6.0804,
+          8
+        ],
+        [
+          12.0,
+          1
+        ],
+        [
+          12.0201,
+          2
+        ],
+        [
+          12.0800486,
+          2
+        ],
+        [
+          12.0804,
+          6
+        ],
+        [
+          12.1809,
+          2
+        ],
+        [
+          20.0964029,
+          1
+        ],
+        [
+          20.1530597,
+          2
+        ]
+      ],
+      "constraint_preservation_error": 2.304442634349759e-15,
+      "quotient_representative_error": 3.047562202596055e-14,
+      "constraint_orbit_error": 1.966584982858433e-15,
+      "hessian_symmetry_error": 4.440892098500626e-16
+    },
+    {
+      "embedding": "principal",
+      "radii": [
+        1.0,
+        1.0,
+        1.1
+      ],
+      "omega": [
+        1.4866068747318506,
+        1.4866068747318506,
+        1.414213562373095
+      ],
+      "moment_plane_entries": [
+        2.9732137494637003,
+        2.9732137494637003,
+        3.4223968209428905
+      ],
+      "gauss_rank": 8,
+      "combined_constraint_rank": 40,
+      "moment_stabilizer_dimension": 8,
+      "orbit_rank": 12,
+      "linear_slice_phase_dimension": 92,
+      "kernel_dimension": 2,
+      "squared_kernel_dimension": 4,
+      "positive_real_eigenvalues": [
+        [
+          0.34694955828159046,
+          0.0
+        ],
+        [
+          0.34694955828159224,
+          0.0
+        ],
+        [
+          0.3999999999999997,
+          0.0
+        ]
+      ],
+      "pure_imaginary_squared_frequency_multiplicity": [
+        [
+          0.21,
+          2
+        ],
+        [
+          2.0,
+          1
+        ],
+        [
+          2.21,
+          2
+        ],
+        [
+          6.0,
+          4
+        ],
+        [
+          6.21,
+          8
+        ],
+        [
+          6.84,
+          8
+        ],
+        [
+          12.0,
+          1
+        ],
+        [
+          12.21,
+          2
+        ],
+        [
+          12.8038106,
+          2
+        ],
+        [
+          12.84,
+          6
+        ],
+        [
+          13.89,
+          2
+        ],
+        [
+          21.0,
+          1
+        ],
+        [
+          21.6265634,
+          2
+        ]
+      ],
+      "constraint_preservation_error": 2.3659128793424135e-15,
+      "quotient_representative_error": 3.2890357104520263e-15,
+      "constraint_orbit_error": 2.24515291629608e-15,
+      "hessian_symmetry_error": 4.440892098500626e-16
+    },
+    {
+      "embedding": "principal",
+      "radii": [
+        0.99,
+        1.0,
+        1.01
+      ],
+      "omega": [
+        1.4213022197970424,
+        1.414284271283535,
+        1.4071602609511114
+      ],
+      "moment_plane_entries": [
+        2.7860366112461614,
+        2.8285685425670692,
+        2.870888364392458
+      ],
+      "gauss_rank": 8,
+      "combined_constraint_rank": 41,
+      "moment_stabilizer_dimension": 6,
+      "orbit_rank": 11,
+      "linear_slice_phase_dimension": 92,
+      "kernel_dimension": 1,
+      "squared_kernel_dimension": 2,
+      "positive_real_eigenvalues": [
+        [
+          0.0868639687961277,
+          0.0
+        ],
+        [
+          0.17572321790252007,
+          0.0
+        ],
+        [
+          0.17742396425626203,
+          0.0
+        ]
+      ],
+      "pure_imaginary_squared_frequency_multiplicity": [
+        [
+          0.0076435,
+          1
+        ],
+        [
+          0.0310867,
+          1
+        ],
+        [
+          0.0317107,
+          1
+        ],
+        [
+          1.9801,
+          1
+        ],
+        [
+          2.0002,
+          1
+        ],
+        [
+          2.0201,
+          1
+        ],
+        [
+          5.9311177,
+          4
+        ],
+        [
+          5.9405,
+          4
+        ],
+        [
+          6.0002,
+          4
+        ],
+        [
+          6.0605,
+          4
+        ],
+        [
+          6.0696823,
+          4
+        ],
+        [
+          11.8429648,
+          1
+        ],
+        [
+          11.8460805,
+          1
+        ],
+        [
+          11.962475,
+          1
+        ],
+        [
+          11.9994003,
+          1
+        ],
+        [
+          12.0004458,
+          1
+        ],
+        [
+          12.0004543,
+          1
+        ],
+        [
+          12.0008,
+          4
+        ],
+        [
+          12.0384352,
+          1
+        ],
+        [
+          12.1559195,
+          1
+        ],
+        [
+          12.158925,
+          1
+        ],
+        [
+          19.9453815,
+          1
+        ],
+        [
+          20.0027917,
+          1
+        ],
+        [
+          20.0573889,
+          1
+        ]
+      ],
+      "constraint_preservation_error": 2.4077955297868894e-15,
+      "quotient_representative_error": 1.1688566781131726e-14,
+      "constraint_orbit_error": 1.9995540722613636e-15,
+      "hessian_symmetry_error": 4.440892098500626e-16
+    },
+    {
+      "embedding": "2+1",
+      "radii": [
+        0.99,
+        1.0,
+        1.01
+      ],
+      "omega": [
+        1.4213022197970424,
+        1.414284271283535,
+        1.4071602609511114
+      ],
+      "moment_plane_entries": [
+        0.6965091528115405,
+        0.7071421356417674,
+        0.7177220910981142
+      ],
+      "gauss_rank": 7,
+      "combined_constraint_rank": 40,
+      "moment_stabilizer_dimension": 6,
+      "orbit_rank": 10,
+      "linear_slice_phase_dimension": 94,
+      "kernel_dimension": 3,
+      "squared_kernel_dimension": 6,
+      "positive_real_eigenvalues": [],
+      "pure_imaginary_squared_frequency_multiplicity": [
+        [
+          0.75005,
+          20
+        ],
+        [
+          1.9801,
+          2
+        ],
+        [
+          2.0002,
+          2
+        ],
+        [
+          2.0201,
+          2
+        ],
+        [
+          3.7156088,
+          4
+        ],
+        [
+          3.7848912,
+          4
+        ],
+        [
+          5.9311177,
+          1
+        ],
+        [
+          5.9405,
+          1
+        ],
+        [
+          6.0002,
+          1
+        ],
+        [
+          6.0605,
+          1
+        ],
+        [
+          6.0696823,
+          1
+        ],
+        [
+          6.75045,
+          4
+        ],
+        [
+          12.0008,
+          1
+        ]
+      ],
+      "constraint_preservation_error": 1.2542750524332792e-15,
+      "quotient_representative_error": 1.924337378146894e-14,
+      "constraint_orbit_error": 2.374001151113745e-16,
+      "hessian_symmetry_error": 2.220446049250313e-16
+    }
+  ]
+}
