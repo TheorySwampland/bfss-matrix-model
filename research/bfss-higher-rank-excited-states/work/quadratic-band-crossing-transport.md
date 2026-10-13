@@ -423,7 +423,7 @@ $$
 
 That result uses the coefficient-level expansion $A_h-B_h=h^2R_h$, with $R_h:H_h^2\to L^2$ uniformly bounded, and a common uniform elliptic operator domain. Its [propagator proof](regular-band-subprincipal.md#propagator) does not infer Duhamel control from a bare form estimate. Since $O(h)=o(h^{2/3})$, replacing the exact compressed evolution by this complete Taylor evolution preserves any independently justified leading transition coefficient in (20). The refinement includes shape-metric, cubic, Yukawa, and Berry matrices; it does not select a scalar graph band.
 
-To promote (20) and (33) to a local transition statement for the full BFSS operator, the remaining construction must do the following.
+To promote (20) and (33) to a local transition statement for the full BFSS operator, the construction must address the following points. The subsequent packet and interior-propagation notes cited below now do so for prepared local packets, without imposing a fixed parent angular sector.
 
 * Retain the complete resonant occupation cluster and its ordinary-rotation and Clifford structure, with smooth physical frames across the color-regular collinear event.
 * Use the resolved full order-$h$ symbol in compatible physical frames, including the slow-momentum-dependent kinetic term, Yukawa term, and connection. The coupling note supplies specific entries and the collinear vanishing rule; the intrinsic expansion supplies the full matrix operator. Their use in transport must preserve this frame identification and the complete resonant block.
@@ -432,7 +432,7 @@ To promote (20) and (33) to a local transition statement for the full BFSS opera
 
 The subsequent [filtered dressing theorem](regular-band-dressed-dynamics.md#result) now closes the full-tube reconstruction step. At fixed occupation and on a fixed energy window strictly below the complementary gap, its near-isometric filtered embedding has an actual bounded $O(h^2)$ intertwining defect and hence $O(h)$ fixed-time propagation error. The proof obtains weighted complementary leakage from the full low-energy spectral equation, then combines two $O(h)$ factors in the defect. It also compares directly with the complete Taylor generator $B_h$.
 
-The stationary Feshbach form's $O(h^2)$ Schur error is not itself interpreted as a time-local Hamiltonian. Together, (36) and the separate dressing theorem provide the required operator-comparison precision. The crossing wavepacket reduction and full-space boundary control remain open before a physical local transition can be asserted.
+The stationary Feshbach form's $O(h^2)$ Schur error is not itself interpreted as a time-local Hamiltonian. Together, (36) and the separate dressing theorem provide the required operator-comparison precision. The subsequent [quadratic crossing wavepacket theorem](quadratic-crossing-wavepacket.md) proves this PDE reduction with $O(h^{7/10})$ error, including compatible frame identification and the exceptional-band support rule. The [interior propagation theorem](regular-tube-interior-propagation.md) removes the artificial boundary for the prepared packets with $O(h)$ error. Together they establish a local full-space BFSS packet law, while parent-sector selection and global radiation remain separate.
 
 ## Limit
 
