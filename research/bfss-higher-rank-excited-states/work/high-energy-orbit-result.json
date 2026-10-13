@@ -1,0 +1,336 @@
+{
+  "scope": "Numerical pilot; exact derivation is in high-energy-orbit-stability.md.",
+  "amplitude": 1,
+  "half_period": 2.62205755429212,
+  "growth_exponent": 0.3361381543958857,
+  "reducible_2_plus_1": {
+    "active_full_spectrum": [
+      [
+        -0.25,
+        8
+      ],
+      [
+        -0.0,
+        8
+      ],
+      [
+        2.0,
+        7
+      ],
+      [
+        6.0,
+        1
+      ]
+    ],
+    "active_divergence_free_spectrum": [
+      [
+        -0.25,
+        8
+      ],
+      [
+        -0.0,
+        8
+      ],
+      [
+        6.0,
+        1
+      ]
+    ],
+    "perpendicular_spectrum_per_direction": [
+      [
+        0.0,
+        1
+      ],
+      [
+        0.75,
+        4
+      ],
+      [
+        2.0,
+        3
+      ]
+    ],
+    "divergence_rank": 7,
+    "hessian_symmetry_error": 0.0
+  },
+  "principal_3": {
+    "active_full_spectrum": [
+      [
+        -0.0,
+        5
+      ],
+      [
+        2.0,
+        15
+      ],
+      [
+        6.0,
+        1
+      ],
+      [
+        12.0,
+        3
+      ]
+    ],
+    "active_divergence_free_spectrum": [
+      [
+        -0.0,
+        5
+      ],
+      [
+        2.0,
+        7
+      ],
+      [
+        6.0,
+        1
+      ],
+      [
+        12.0,
+        3
+      ]
+    ],
+    "perpendicular_spectrum_per_direction": [
+      [
+        2.0,
+        3
+      ],
+      [
+        6.0,
+        5
+      ]
+    ],
+    "divergence_rank": 8,
+    "hessian_symmetry_error": 4.440892098500626e-16
+  },
+  "floquet": [
+    {
+      "lambda": -0.25,
+      "relative_tolerance": 1e-09,
+      "success": true,
+      "half_period_monodromy": [
+        [
+          1.4142135623782273,
+          2.856250572133468
+        ],
+        [
+          0.35010933901794755,
+          1.4142135622724363
+        ]
+      ],
+      "exact_half_period_trace": 2.8284271247461903,
+      "trace_error": 9.552669766321742e-11,
+      "determinant_error": 1.4377832258105627e-11,
+      "full_period_trace": 5.9999999994883755
+    },
+    {
+      "lambda": 0,
+      "relative_tolerance": 1e-09,
+      "success": true,
+      "half_period_monodromy": [
+        [
+          1.0,
+          2.6220575542921214
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "exact_half_period_trace": 2.0000000000000004,
+      "trace_error": 4.440892098500626e-16,
+      "determinant_error": 0.0,
+      "full_period_trace": 2.0
+    },
+    {
+      "lambda": 0.75,
+      "relative_tolerance": 1e-09,
+      "success": true,
+      "half_period_monodromy": [
+        [
+          -1.417754802446325e-12,
+          1.9999999999837634
+        ],
+        [
+          -0.4999999999960188,
+          -2.2420398870792724e-12
+        ]
+      ],
+      "exact_half_period_trace": 1.7319121124709868e-16,
+      "trace_error": 3.659967880736844e-12,
+      "determinant_error": 1.6080692333275692e-11,
+      "full_period_trace": -1.9999999999678386
+    },
+    {
+      "lambda": 2,
+      "relative_tolerance": 1e-09,
+      "success": true,
+      "half_period_monodromy": [
+        [
+          -0.9999999999688469,
+          1.1981402347378716
+        ],
+        [
+          -4.7205683806339493e-11,
+          -0.9999999999527209
+        ]
+      ],
+      "exact_half_period_trace": -2.0,
+      "trace_error": 7.843214966385403e-11,
+      "determinant_error": 2.1873169941954984e-11,
+      "full_period_trace": 1.9999999997300177
+    },
+    {
+      "lambda": 6,
+      "relative_tolerance": 1e-09,
+      "success": true,
+      "half_period_monodromy": [
+        [
+          -1.0000000000665874,
+          6.098955021571761e-11
+        ],
+        [
+          5.244115108440263,
+          -1.0000000001400482
+        ]
+      ],
+      "exact_half_period_trace": -2.0000000000000004,
+      "trace_error": 2.0663515343244399e-10,
+      "determinant_error": 1.1320078208143514e-10,
+      "full_period_trace": 2.0000000010529435
+    },
+    {
+      "lambda": 12,
+      "relative_tolerance": 1e-09,
+      "success": true,
+      "half_period_monodromy": [
+        [
+          0.9999999996376626,
+          -7.27282262191764e-11
+        ],
+        [
+          7.188841408448298,
+          0.9999999996189065
+        ]
+      ],
+      "exact_half_period_trace": 1.9999999999999996,
+      "trace_error": 7.434304283293613e-10,
+      "determinant_error": 2.2059887250236443e-10,
+      "full_period_trace": 1.999999997467475
+    },
+    {
+      "lambda": -0.25,
+      "relative_tolerance": 2e-12,
+      "success": true,
+      "half_period_monodromy": [
+        [
+          1.4142135623731504,
+          2.8562505721921743
+        ],
+        [
+          0.3501093390529603,
+          1.4142135623729137
+        ]
+      ],
+      "exact_half_period_trace": 2.8284271247461903,
+      "trace_error": 1.2612133559741778e-13,
+      "determinant_error": 1.9872992140790302e-14,
+      "full_period_trace": 5.999999999999328
+    },
+    {
+      "lambda": 0,
+      "relative_tolerance": 2e-12,
+      "success": true,
+      "half_period_monodromy": [
+        [
+          1.0,
+          2.622057554292121
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "exact_half_period_trace": 2.0000000000000004,
+      "trace_error": 4.440892098500626e-16,
+      "determinant_error": 0.0,
+      "full_period_trace": 2.0
+    },
+    {
+      "lambda": 0.75,
+      "relative_tolerance": 2e-12,
+      "success": true,
+      "half_period_monodromy": [
+        [
+          7.814978048373278e-14,
+          1.999999999999841
+        ],
+        [
+          -0.5000000000000225,
+          1.4239390916381822e-13
+        ]
+      ],
+      "exact_half_period_trace": 1.7319121124709868e-16,
+      "trace_error": 2.203704984363039e-13,
+      "determinant_error": 3.441691376337985e-14,
+      "full_period_trace": -1.9999999999999312
+    },
+    {
+      "lambda": 2,
+      "relative_tolerance": 2e-12,
+      "success": true,
+      "half_period_monodromy": [
+        [
+          -0.999999999999355,
+          1.1981402347351688
+        ],
+        [
+          -1.0997661115119683e-12,
+          -0.9999999999993604
+        ]
+      ],
+      "exact_half_period_trace": -2.0,
+      "trace_error": 1.2847500840962311e-12,
+      "determinant_error": 3.3084646133829665e-14,
+      "full_period_trace": 1.9999999999947953
+    },
+    {
+      "lambda": 6,
+      "relative_tolerance": 2e-12,
+      "success": true,
+      "half_period_monodromy": [
+        [
+          -1.0000000000001537,
+          1.3221368444504833e-13
+        ],
+        [
+          5.244115108584625,
+          -1.0000000000003169
+        ]
+      ],
+      "exact_half_period_trace": -2.0000000000000004,
+      "trace_error": 4.702904732312163e-13,
+      "determinant_error": 2.227107387398064e-13,
+      "full_period_trace": 2.000000000002328
+    },
+    {
+      "lambda": 12,
+      "relative_tolerance": 2e-12,
+      "success": true,
+      "half_period_monodromy": [
+        [
+          0.9999999999989131,
+          -2.7621272782017703e-13
+        ],
+        [
+          7.188841408412125,
+          0.9999999999989925
+        ]
+      ],
+      "exact_half_period_trace": 1.9999999999999996,
+      "trace_error": 2.0938806244430452e-12,
+      "determinant_error": 1.0857981180834031e-13,
+      "full_period_trace": 1.9999999999918399
+    }
+  ]
+}

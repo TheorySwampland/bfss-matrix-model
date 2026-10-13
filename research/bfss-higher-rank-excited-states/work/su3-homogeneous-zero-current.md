@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: a mixed generator bound and relative Dini regularity of the already decaying current errors are proved below. They supply two inputs to a zero-uniform weak-current argument. The persistent child contribution and its model-energy insertion have not been proved regular in the homogeneous norm, so this note does not establish an actual SU(3) zero-uniform limiting absorption principle. These deductions await independent review.
 
+Continuation, 2026-10-13: the [compact ground-annihilating cutoff](ground-preserving-homogeneous-cutoff.md) supplies the homogeneous identification and polynomial generator comparison formulated below in (9)--(10). It uses compact child support and does not split off an unbounded homogeneous ground tail. The remaining task is the relative child-current approximation and model orbit modulus, together with homogeneous model-energy insertion. The historical gap discussion below explains the obstruction repaired by that construction.
+
 ## Homogeneous space
 
 Keep the actual operator and notation of [low-current domain](su3-low-current-domain.md): $H=Q^2$, $P=1-\Pi_0(H)$, $C=P\mathcal A_{\rm raw}P$, and $A=\overline{F(H)CF(H)}$. Choose the fixed upper filter inside the already proved small positive-current range. Inverse powers below are initially defined with a positive lower spectral cutoff and then extended through the displayed bounds. They act on $P\mathcal H$; no removal of the positive point subspace is implicit.
