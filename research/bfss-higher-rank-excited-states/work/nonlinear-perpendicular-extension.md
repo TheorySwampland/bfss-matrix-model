@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 033. Status: a new exact invariant subsystem and its positive quartic averaged normal form, pending independent review. The unit [ENTRY](../ENTRY.md) was read in full. The result concerns restricted classical dynamics and does not establish a quantum eigenstate.
 
+Batch 034 continuation: [mixed perpendicular polarization](nonlinear-mixed-polarization.md) gives an exact two-spatial-polarization subsystem with negative averaged quartic coefficient $-16/21$ and orbital Lyapunov instability of the breathing orbit. The positive confinement statement below remains restricted to its stated subsystem; it does not extend to the full bosonic model.
+
 ## Result and scope
 
 An exact five-coordinate bosonic subsystem contains both diagonal principal-embedding shears and two of the omitted color-spin-two perpendicular modes. It satisfies the full nonlinear Gauss constraint and every spatial angular-momentum constraint identically. Its leading averaged Hamiltonian is positive:

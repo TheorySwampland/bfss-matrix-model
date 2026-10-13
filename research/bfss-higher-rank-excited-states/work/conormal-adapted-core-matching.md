@@ -4,6 +4,8 @@ Date: 2026-10-14. Batch 033. Status: an exact adaptive finite chart places the e
 
 The unit [ENTRY.md](../ENTRY.md) was read in full. Inputs are [narrow-window core conormal](narrow-window-core-conormal.md), [threshold conormal response](threshold-conormal-response.md), [matched collar transmission](matched-collar-transmission.md), [stationary core spectral response](stationary-core-spectral-response.md), and the actual radiation rows in [BFSS boundary radiation](bfss-boundary-radiation-rank.md). The construction changes the finite boundary subspace; it makes no assertion that a prescribed boundary spectral cutoff has the property proved here.
 
+Batch 034 continuation: [core conormal obstruction](core-conormal-obstruction.md) gives an exact negative-resolvent formula for $G^*G$, the uniform bound $G^*G\le D$, and a sharper conditional crossing test that removes the full matrix norm and an upper physical Poisson-Gram bound. The actual gap, radiation-kernel motion and exact transverse zero remain unresolved.
+
 ## Fixed chart
 
 Work in an admitted finite ordinary SU(3) reducing sum, with a fixed conjugation sign if desired, so that the cited complete exterior and finite matching construction applies.

@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: a geometric obstruction to one global distortion prescription, not a BFSS absence theorem. The derivation is new and has not been independently reviewed.
 
+Batch 034 continuation: [frozen child distortion](frozen-child-distortion.md) rules out one simple repair for clearing the unrestricted positive continuum. Leaving an entire child undeformed throughout an exhausting binary cone retains its real spectrum in the Fredholm essential spectrum of any closed distorted realization with the specified local expression. A recursive deformation outside a fixed bounded child core is not excluded.
+
 ## Result
 
 The locally balanced singleton deformation scales commuting center coordinates by $e^{i\theta}$ and transverse root coordinates by $e^{-i\theta/2}$. This preserves the fast Gaussian and its supersymmetric cancellation, as shown in [complex-dilation-obstruction.md](complex-dilation-obstruction.md). For every $N\ge3$, however, its fixed weights cannot extend to a $C^1$ ambient distortion through every exterior cluster collision.

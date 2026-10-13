@@ -4,6 +4,8 @@ Date: 2026-10-14. Batch: 033. Status: a complete selected two-transfer row, incl
 
 The result strengthens [higher-pair crossing](higher-pair-crossing.md): its bosonic input overlap was insufficient to determine the complete row. The additional fermionic term changes the first inverse-speed power from $v^{-3}$ to $v^{-1}$ and does not cancel. The packet formula below is a prepared local matrix-model coefficient; the necessary high-order comparison with the actual BFSS evolution is stated separately.
 
+Batch 034 continuation: [higher-pair local comparison](higher-pair-local-comparison.md) now supplies an actual fourth-order physical reconstruction, normalized equilateral Weyl packet and prepared local amplitude $h^3+O(h^{7/2})$ from the coefficient below. The full earlier contact history and asymptotic emission remain open.
+
 ## Complete row
 
 Use the center plane, horizontal frames, scalar phases and off-energy-only canonical convention of [equilateral pair transfer](equilateral-pair-transfer.md). At the equilateral point all root lengths are $s$. Let $z$ be the unit highest null vector perpendicular to the center plane, and write

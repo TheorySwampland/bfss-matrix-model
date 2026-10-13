@@ -4,6 +4,8 @@ Date: 2026-10-14. Batch: 033. Status: a new quantitative actual-Hamiltonian cons
 
 The unit [ENTRY](../ENTRY.md) was read in full. The inputs are the complete ambient principal-orbit linearization in [orbit stability](high-energy-orbit-stability.md), the actual [negative-sign stabilizer seed](extremal-angular-selection.md#core-sign), and the spectral-center selection in [stationary observation](stationary-high-energy-observation.md). No nonlinear stability premise is used. The polynomial time obtained here is much shorter than any proposed all-time confinement statement.
 
+Batch 034 continuation: the [mixed-polarization instability](nonlinear-mixed-polarization.md) shows that the underlying classical orbit is nonlinearly unstable. This does not alter the construction below, which uses complete linearized flow bounds and a finite Hermite remainder on its stated time window, without assuming nonlinear stability.
+
 ## Result
 
 Let

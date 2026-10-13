@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: new derivation from the accepted scalar-center fast oscillator construction; not independently reviewed. This note excludes a simple absence proof, not positive BFSS eigenvalues.
 
+Batch 034 continuation: after the [collision obstruction](balanced-dilation-collision.md), the [frozen-child obstruction](frozen-child-distortion.md) shows why an undeformed child throughout a relative binary cone also fails to clear the unrestricted real continuum. These two results require a genuinely recursive prescription; they do not rule one out.
+
 ## Result
 
 Write the physical BFSS Hamiltonian as $h=T+V+F$, with $T=-\Delta/2$, $V=V_4\ge0$ homogeneous of degree four, and the Hermitian fermion potential $F=V_F$ homogeneous of degree one. On the common gauge-invariant smooth compactly supported core define the polynomial differential expression

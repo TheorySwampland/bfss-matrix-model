@@ -2,6 +2,8 @@
 
 Batch 033 continuation: [nonlinear perpendicular extension](nonlinear-perpendicular-extension.md) includes the complete diagonal shear core and two genuine perpendicular color-spin-two modes in an exact constrained subsystem. Its positive quartic normal form retains the fast-action correction and gives every-prescribed-polynomial-time confinement. This remains distinct from the [actual quantum core construction](polynomial-time-core-quasimode.md), which obtains a quantitative residual from the complete ambient linear flow without a nonlinear stability premise.
 
+Batch 034 continuation: [mixed perpendicular polarization](nonlinear-mixed-polarization.md) gives an exact two-spatial-polarization subsystem with negative averaged quartic coefficient $-16/21$ and orbital Lyapunov instability of the breathing orbit. The positive confinement statement below remains restricted to its stated subsystem; it does not extend to the full bosonic model.
+
 ## Result and scope
 
 The five principal-embedding shear directions that are free particles at linear order acquire a positive quartic averaged energy inside an exact invariant bosonic ansatz. At fixed positive breathing action, an explicit canonical transformation removes the oscillatory cubic coupling. Its action backreaction begins at weighted degree six, while the degree-four averaged Hamiltonian is
