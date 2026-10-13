@@ -348,3 +348,7 @@ The source $J_uc_\pm$ has compensated sign $\mp$, which agrees with the target $
 ## Scope
 
 The new mechanism is the combination of target multiplicity one with an exact complex-linear symmetry. It proves the complete planar-ray long-pair zero and, after angular reduction, an exact conjugation exclusion for the genuine regular-tube long-pair projector. It does not prove invariance of the triangle source, absence of double-short output, a radiation estimate, or a global BFSS eigenstate.
+
+## Batch 031 continuation
+
+The [higher-pair mechanism](higher-pair-crossing.md) respects this two-quantum selection rule and instead exhibits a nonzero canonical two-transfer tensor into the four-quantum single-root occupation in the negative-sign angular witness. It retains the equal-shape disconnected obstruction; a physical packet and its overlap with the existing double-short output remain open. The [half-integral passage](half-integral-crossing-packet.md) supplies a nonzero actual two-quantum output in a different ordinary type, in both signs.

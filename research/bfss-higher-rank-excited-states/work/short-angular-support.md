@@ -149,3 +149,7 @@ Concretely, choose the isometric angular and fiber embeddings for each matching 
 ## Scope
 
 The label $\lambda_*$ satisfies the established sufficient positive-threshold condition $\lambda_3>4$; it is one of the two minimal representative labels recorded in [the local radiation analysis](local-bfss-radiation-observability.md#lowest-channel-data). Thus there is no angular or color-sign obstruction to this particular nonzero body coefficient in a positive-threshold ordinary sector. The scalar crossing-packet theorem remains unprojected. A normalized fixed-$\lambda_*$ propagation theorem, with its angular differential operator, singular endpoint, reconstructed packet error and global observation, remains to be proved. Dividing the unprojected error by a polynomially small angular projection norm would not supply that theorem.
+
+## Batch 031 continuation
+
+The [half-integral harmonic calculation](half-integral-angular-harmonic.md) now determines the selected source and output's exact compensated normal degrees, with canonical physical signs for an even aspect envelope. It explicitly distinguishes the axis subgroup from the momentum subgroup used above. The [directly normalized packet](half-integral-crossing-packet.md) supplies the actual local fixed-type passage in both signs, including momentum-dependent dressing and physical endpoints.

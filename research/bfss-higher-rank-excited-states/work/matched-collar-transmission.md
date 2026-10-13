@@ -423,3 +423,7 @@ Here $\Gamma=-T^\dagger T'U$ when $T$ has locally constant rank. Equation (37) l
 The actual high-boundary obstruction now has a Hermitian form: $S$ contains the complete real conormal information, its radiation columns are $F$, and all dissipative high-boundary feedback is the explicit nonnegative finite matrix $K$. On the nonradiating subspace, that feedback vanishes exactly. On $\ker A$, it controls the collar correction through (5) and yields (23) once the finite conservative window passes (18).
 
 No value of $f_\delta$, no certified spectrum of $S$, and no high-energy bound for the local reconstruction constants has been supplied. The pure-pole exclusion (29) and physical metric identity (35) are unconditional consequences of the established actual construction. The transmission theorem (23) is a concrete conditional certificate requiring the stated finite data. None of these statements produces an embedded eigenvector or rules out all high positive energies at one rank.
+
+## Batch 031 continuation
+
+The [stationary core spectral response](stationary-core-spectral-response.md) now removes all exact interior-pole coordinates by a constrained reduction that preserves physical reconstruction and radiation. Its residual feedback is $K_{\rm res}=V(I-P_U)V^*\le K$, and the mandatory pole contribution to the conservative and outgoing-real inertia is explicit. The residual conservative matrix and radiation map still require an actual joint-kernel or injectivity calculation.

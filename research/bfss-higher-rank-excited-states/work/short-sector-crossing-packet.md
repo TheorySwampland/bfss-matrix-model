@@ -434,3 +434,7 @@ All root and Cartan decorations are retained, and the standard equivariant physi
 The finite-ray $-3i\sqrt2/4$ coefficient survives in a complete normalized actual-PDE prepared family because the whole protected space reduces the first and second interoccupation spatial jets, the first vertex has no momentum jet, and the remaining connection fluctuation needs another edge before it can reach the long pair. The nonzero passage already breaks permanent-short protection at order $h^{4/3}$ for this source and this reconstructed target.
 
 The packet has no imposed full Spin(9) type. Normalizing a fixed-angular-sector projection would require its own direct norm estimates. The theorem also supplies no long-time escape, outgoing radiation width, or conclusion about positive BFSS point spectrum. Those are separate from the normalized local passage established here.
+
+## Batch 031 continuation
+
+The [finite binary overlap](short-packet-binary-overlap.md) continues this selected coefficient to a nested detector at $T_0=1/2$, against the complete crossing state with the same $O(h^{7/5})$ error. Its outgoing endpoint estimate is paired with the protected background; it also retains the later equilateral single-pair resonance. The [half-integral packet](half-integral-crossing-packet.md) gives a separate directly normalized fixed-type construction. Neither continuation identifies the local observation with an infinite-time BFSS radiation amplitude.
