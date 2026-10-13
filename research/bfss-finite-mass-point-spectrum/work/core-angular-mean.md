@@ -2,6 +2,8 @@
 
 ## Result
 
+The thirty-fifth-batch [color observation](core-color-observation.md) bounds the actual low-state component of both common kinetic families by $O(N^{-1})$ in norm inside a fixed natural-radius ball, retaining their coupling to the physical complement. The [joint-constraint identity](core-joint-constraint.md) separately controls invariant-scalar transversality and the Yukawa image of any common kinetic endpoint satisfying the potential constraint. The angular mean and endpoint constructions below retain their scope; no full low radial count follows.
+
 The mean of the sixteen free angular charges retains a mixed color and spatial tensor term. The physical SU(N) constraint removes only the embedded adjoint part of the color contraction; it does not reduce the mean to the total Spin(9) Casimir. The exact positive expression is instead the Fischer norm of the joint free differential row.
 
 There is also an explicit physical common negative branch. Applying all sixteen free derivatives to the scalar Kelvin transform of the preceding highest-weight family gives a nonzero angular space $\mathcal U_k^-$ with

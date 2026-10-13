@@ -2,6 +2,8 @@
 
 ## Result
 
+The thirty-fifth-batch [color observation](core-color-observation.md) strengthens the restricted energy conclusion: this family and the common negative family lie in the combined color-invariant sector, whose component in the actual global low spectral range inside a fixed natural-radius ball has norm $O(N^{-1})$. The proof keeps its coupling to the rest of the physical space. Its squared observation is $O(N^{-2})$; it is not a global spectral exclusion or a count of the remaining angular sector.
+
 The thirty-fourth-batch [angular-mean extension](core-angular-mean.md#common-negative-construction) constructs a nonzero common negative branch of the same Spin(9) type by applying all sixteen free derivatives to a scalar Kelvin transform. It has degree $2k+16$, the same order-$N^{14}$ dimension and a scalar-potential quotient at most $4N/[9(d-1)]$. Its exact potential coefficient and full interacting variance have not been evaluated. Its natural-annulus centrifugal energy is still large.
 
 The common positive angular branch of all sixteen free BFSS charges contains an explicit physical Spin(9) representation whose dimension is of order $N^{14}$ in the natural angular regime. Its scalar-potential compression is of order $N^{-1}$. Nevertheless its interacting sixteen-charge variance is strictly of order $N^{-1}$ before multiplication by $r^4$, and its actual restricted radial Hamiltonian has energy of order $N^{7/3}$. Thus even a large exact common kernel of the kinetic variance does not identify low BFSS states.

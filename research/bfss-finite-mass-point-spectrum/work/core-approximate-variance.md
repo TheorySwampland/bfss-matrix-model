@@ -2,6 +2,8 @@
 
 ## Result
 
+The thirty-fifth-batch [radial-equation estimate](core-radial-equation.md) strengthens the bounds below on the entire retained low spectral subspace. Its positive-matrix $H^2$ identity gives $\|h\mathbf q'\|\le C(\varepsilon+h)\|\phi\|$ for the complete sixteen-charge defect, including every outgoing column. At $\varepsilon\asymp h^{5/3}$, the squared derivative is $O(h^2)=o(\varepsilon)$ and the complete pointwise defect and variance are $O(N^{-5/3})$ for normalized vectors. This uses the spectral equation; the present low-form estimates retain their broader scope. No variance gap, angular dimension bound or radial level count follows.
+
 The actual sixteen-charge curvature relation gives a quantitative replacement for the smooth-kernel hypothesis in [Full radial variance and its moving kernel](core-radial-variance.md). It applies to the fixed common angular projection from the [joint radial reduction](core-joint-radial-transport.md), including every outgoing charge column.
 
 Let $\mathcal D$ be the retained centered drift row map, $S=\mathcal D^*\mathcal D$ its variance, $\overline m$ the retained mean, and $J$ the complete retained variance, including outgoing energy. On the fixed natural-radius interval and with $h=d^{-1}$, the actual matrices satisfy

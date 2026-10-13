@@ -2,6 +2,8 @@
 
 ## Result
 
+The thirty-fifth-batch [retained-charge continuation](binary-retained-charge.md) supplies a weighted excitation hierarchy for the nonpolynomial inverse responses. With residual-gauge-equivariant data supported with a fixed margin inside the singleton tube and in a natural-radius child ball, three localized physical corrections reduce $\|\mathcal Q\Psi_3-S_2u\|$ to $O(N^{-7/12})$ for $\|r_0\|=O(N^{1/6})$, retaining the complete slow selected charge throughout. The retained estimate $\|S_2u\|=O(N^{-1/2})$ and suitable compact child data remain unresolved; neither a completed physical lift nor a spectral atom follows.
+
 The thirty-fourth-batch [mixed-graph extension](binary-joint-regularity.md) now places the actual polynomial-Gaussian source response in the required localized physical graph. At singleton natural separation it proves $\|R(\chi B^{-1}r)\|\le CN^{-1/4}\|r\|$, including an improved reconstructed derivative and the independent fast-cutoff estimate. The retained charge and moving normal connection still require combined cancellation at the mass scale; the extension is not a completed physical lift.
 
 The moving selected fast oscillator has an exact one-dimensional kernel and a gap of order $d$ on a fixed absolute operator-norm tube, including noncommuting children. This statement concerns one selected charge on the entire fast fiber. It does not assert a common kernel of sixteen charges. More substantially, its compression together with the complete slow selected charge has a self-adjoint inverse after an explicit completion outside the tube:

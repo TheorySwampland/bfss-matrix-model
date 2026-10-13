@@ -2,6 +2,8 @@
 
 ## Result
 
+The thirty-fifth-batch [retained-charge continuation](binary-retained-charge.md) extends this estimate to a weighted excitation hierarchy for nonpolynomial inverse responses. For residual-gauge-equivariant data supported with a fixed margin inside the singleton tube and in a natural-radius child ball, three localized physical corrections give $\|\mathcal Q\Psi_3-S_2u\|=O(N^{-7/12})$ when $\|r_0\|=O(N^{1/6})$. Every inverse retains the complete slow selected charge. The bound $\|S_2u\|=O(N^{-1/2})$ and the availability of suitable compact child data remain open, so this is not a completed physical lift or a spectral-atom result.
+
 The moving inverse constructed in [Moving selected charge on a binary background](binary-joint-background.md) has enough additional regularity to apply the actual binary remainder to its output after a slow localization. This is proved for the actual source
 
 $$

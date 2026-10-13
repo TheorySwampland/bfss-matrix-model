@@ -2,6 +2,8 @@
 
 ## Result
 
+The thirty-fifth-batch [radial-equation estimate](core-radial-equation.md), with its [supporting regularity calculation](core-radial-regularity.md), proves a dimension-independent positive-matrix $H^2$ bound on this retained operator's entire low spectral subspace. It gives $\|h\mathbf q'\|\le C(\varepsilon+h)\|\phi\|$ for the full sixteen-charge defect, including all outgoing columns. At the mass-window scale, the squared derivative is $O(h^2)=o(\varepsilon)$ and the absolute pointwise defect and variance are $O(N^{-5/3})$ for normalized vectors. These estimates do not bound the angular dimension or the radial level count.
+
 The thirty-fourth-batch [approximate-variance estimate](core-approximate-variance.md) develops this same retained radial system. Low charge energy now controls the semiclassical derivative of its centered defects, the absolute pointwise retained variance, and the full angular-potential second moment. These statements keep the outgoing columns and do not assume a regular constraint kernel. The low-level count remains open.
 
 The two previously established observations, [ordinary angular degree](core-angular-band.md) and [angular quartic potential](core-potential-observation.md), can be imposed on one finite angular space while preserving every actual low Dirichlet eigenvalue and its multiplicity. This resolves the noncommutation problem for that spectral reduction. It does not give a bound on the number of retained states.

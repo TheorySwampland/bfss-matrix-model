@@ -2,6 +2,8 @@
 
 ## Result
 
+The thirty-fifth-batch [radial-equation estimate](core-radial-equation.md) bounds the derivative of the complete defect, including outgoing components, on the entire retained low spectral subspace. The [joint-constraint calculation](core-joint-constraint.md) proves that a nonzero joint kinetic/potential kernel cannot be invariant under scalar-potential multiplication; its endpoint Yukawa image has strictly positive potential variance. Neither statement proves kernel absence, a uniform gap or the radial count, and the conditional exact transport below retains its stated regularity premise.
+
 The thirty-fourth-batch [approximate-variance extension](core-approximate-variance.md) now controls retained defect transport without assuming kernel regularity or a variance gap. It keeps all outgoing sources and proves a full angular-potential second moment for low radial sections. The [actual angular mean](core-angular-mean.md) also identifies the surviving mixed tensor and an explicit common negative kinetic branch. Neither extension yet supplies the radial count.
 
 The actual sixteen-charge curvature identity fixes the normal motion of the full angular variance kernel. If that kernel admits a differentiable orthogonal projection, its normal velocity equals the normal part of the mean radial drift. Consequently a radial section lying in this moving kernel has no separate positive energy from its normal angular motion: that motion cancels the normal mean drift exactly.

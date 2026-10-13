@@ -1,6 +1,6 @@
 # Actual transport of the stopped radial current
 
-The thirty-third-batch [spectator comparison](stopped-free-comparison.md) proves a perturbative estimate for each actual spectator insertion current with its own rational regularization. It retains the original fast maps and compatibility defects by reordering disjoint refinements and transporting the insertion. The descendant-free comparison below remains open, as does compatibility of those separate current limits with the common regularization of the complete residual.
+The thirty-third-batch [spectator comparison](stopped-free-comparison.md) controls the actual spectator insertion current, and the thirty-fourth-batch [current-limit comparison](stopped-current-limit.md) proves compatibility with the common regularization. The thirty-fifth-batch [descendant-current comparison](stopped-descendant-current.md) now proves the actual radial comparison on a common output in the canonical and free graphs, yielding the favorable radial square. Its summed stopped-energy cost is $CN\tau^{-2}E_{\rm stop}$, with spectator cost $C\delta^2\sum_k E_o[\xi_{k,\tau}]$ retained explicitly. The angular and local-diagonal descendant currents remain open. These forward updates supersede the corresponding gap descriptions below without changing this note's derivation.
 
 ## Result and scope
 

@@ -1,5 +1,7 @@
 # Compatibility of the stopped current limit
 
+The thirty-fifth-batch [descendant-current comparison](stopped-descendant-current.md) proves the actual radial comparison on a common output in the canonical and free graphs, yielding the favorable radial square. After summing insertions, its stopped-energy cost is $CN\tau^{-2}E_{\rm stop}$; the spectator cost $C\delta^2\sum_k E_o[\xi_{k,\tau}]$ remains explicit. The angular and local-diagonal descendant currents remain open. This forward update supersedes the radial-gap description below without changing this note's derivation.
+
 ## Result and scope
 
 The regularization gap in [Spectator comparison in the actual stopped current](stopped-free-comparison.md) closes. For every original insertion, its common stopped-generator current exists separately and is exactly the sum of its proved ancestor and spectator currents minus an absolutely defined descendant-free current. The proof uses the actual inverse-radius correction, canonical free energy, and an exact rational divided-difference identity. It does not infer limit additivity from the compact-core generator identity.
