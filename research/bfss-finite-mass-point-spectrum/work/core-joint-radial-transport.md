@@ -2,6 +2,8 @@
 
 ## Result
 
+The thirty-fourth-batch [approximate-variance estimate](core-approximate-variance.md) develops this same retained radial system. Low charge energy now controls the semiclassical derivative of its centered defects, the absolute pointwise retained variance, and the full angular-potential second moment. These statements keep the outgoing columns and do not assume a regular constraint kernel. The low-level count remains open.
+
 The two previously established observations, [ordinary angular degree](core-angular-band.md) and [angular quartic potential](core-potential-observation.md), can be imposed on one finite angular space while preserving every actual low Dirichlet eigenvalue and its multiplicity. This resolves the noncommutation problem for that spectral reduction. It does not give a bound on the number of retained states.
 
 Put

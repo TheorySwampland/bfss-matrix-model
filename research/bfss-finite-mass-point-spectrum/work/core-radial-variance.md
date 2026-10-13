@@ -2,6 +2,8 @@
 
 ## Result
 
+The thirty-fourth-batch [approximate-variance extension](core-approximate-variance.md) now controls retained defect transport without assuming kernel regularity or a variance gap. It keeps all outgoing sources and proves a full angular-potential second moment for low radial sections. The [actual angular mean](core-angular-mean.md) also identifies the surviving mixed tensor and an explicit common negative kinetic branch. Neither extension yet supplies the radial count.
+
 The actual sixteen-charge curvature identity fixes the normal motion of the full angular variance kernel. If that kernel admits a differentiable orthogonal projection, its normal velocity equals the normal part of the mean radial drift. Consequently a radial section lying in this moving kernel has no separate positive energy from its normal angular motion: that motion cancels the normal mean drift exactly.
 
 There is also a stronger restriction at a common angular eigenvector. If all sixteen radial drifts have the same eigenvector and eigenvalue at one radius, then the centered kinetic and centered potential rows annihilate that vector separately. In particular, a common angular zero cannot result from cancellation between nonzero centered kinetic and potential rows.

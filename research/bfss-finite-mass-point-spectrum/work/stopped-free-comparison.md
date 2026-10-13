@@ -2,6 +2,8 @@
 
 ## Result and scope
 
+The thirty-fourth-batch [common-limit extension](stopped-current-limit.md) supplies the missing compatibility proof: the complete stopped current equals the ancestor current plus this spectator current minus an ordinary weighted descendant-free pairing, using a common rational regularization. The remaining descendant-free/angular contribution is still uncontrolled. The separate-limit proof below remains its spectator input.
+
 The stopped-spectator current of an original forest insertion has a perturbative bound on the actual analyzed coefficient. The proof uses the actual fast contractions and their adjoints. It neither identifies different interacting products nor replaces a contraction Gram operator by the identity.
 
 Fix an insertion at ancestor $v$, write

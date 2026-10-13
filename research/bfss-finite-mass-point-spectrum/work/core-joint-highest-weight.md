@@ -2,6 +2,8 @@
 
 ## Result
 
+The thirty-fourth-batch [angular-mean extension](core-angular-mean.md#common-negative-construction) constructs a nonzero common negative branch of the same Spin(9) type by applying all sixteen free derivatives to a scalar Kelvin transform. It has degree $2k+16$, the same order-$N^{14}$ dimension and a scalar-potential quotient at most $4N/[9(d-1)]$. Its exact potential coefficient and full interacting variance have not been evaluated. Its natural-annulus centrifugal energy is still large.
+
 The common positive angular branch of all sixteen free BFSS charges contains an explicit physical Spin(9) representation whose dimension is of order $N^{14}$ in the natural angular regime. Its scalar-potential compression is of order $N^{-1}$. Nevertheless its interacting sixteen-charge variance is strictly of order $N^{-1}$ before multiplication by $r^4$, and its actual restricted radial Hamiltonian has energy of order $N^{7/3}$. Thus even a large exact common kernel of the kinetic variance does not identify low BFSS states.
 
 Put $d=N^2-1$, $D=9d$, $a=(D-1)/2$, and let $k\ge0$ be an integer. There is a gauge-invariant, even-fermion angular space $\mathcal U_k$ with

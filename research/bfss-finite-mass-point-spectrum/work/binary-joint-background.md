@@ -2,6 +2,8 @@
 
 ## Result
 
+The thirty-fourth-batch [mixed-graph extension](binary-joint-regularity.md) now places the actual polynomial-Gaussian source response in the required localized physical graph. At singleton natural separation it proves $\|R(\chi B^{-1}r)\|\le CN^{-1/4}\|r\|$, including an improved reconstructed derivative and the independent fast-cutoff estimate. The retained charge and moving normal connection still require combined cancellation at the mass scale; the extension is not a completed physical lift.
+
 The moving selected fast oscillator has an exact one-dimensional kernel and a gap of order $d$ on a fixed absolute operator-norm tube, including noncommuting children. This statement concerns one selected charge on the entire fast fiber. It does not assert a common kernel of sixteen charges. More substantially, its compression together with the complete slow selected charge has a self-adjoint inverse after an explicit completion outside the tube:
 
 $$
