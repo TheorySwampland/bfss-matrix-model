@@ -208,6 +208,8 @@ The interior radius estimate is a constraint for both routes, not an additional 
 
 ## Navigation
 
+* Twenty-seventh batch published at commit `a98858edab947715170a42a6636156f2c16df5f4` and synchronized with `origin/main`. The original research goal remains active.
+
 * [Twenty-seventh batch report](output/batch-27.md): completed scalar jets, physical source-current cancellation and observable completion, physical Kato patch, non-Gaussian binary correction, slow velocity Gram, and actual thin-binary observation.
 
 * Twenty-sixth batch published at commit `94c341f8d7f5b2fdab98bbefe5ca1ecf2ed6205f` and shared in [forum comment 6128540341](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6128540341). Owner's subsequent quota pause ended with the present resumption.
