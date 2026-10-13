@@ -345,3 +345,5 @@ $$
 since $\sigma\rho^2$, $(h/\sigma)\rho^3$, and $\rho^4$ must all be $o(h^{7/6})$. The stated theorem uses $a=2/3$, for which (14) also makes the principal comparison particularly transparent. Equation (27) alone is not offered as a complete extension of every bound to the entire interval.
 
 Full Spin(9) projection remains separate. The [full angular projection calculation](full-angular-projected-packet.md) has a normalization cost $h^{-15/4}$ for its different generic coherent seed, and does not authorize dividing (4) by a projection norm. The present squeezed seed has not had its full-group normalization or fixed-type propagation computed. No radiation injection, stationary-state coverage, or positive point-spectrum conclusion follows from this local double-short-pair passage.
+
+The subsequent [fixed-type calculation](fixed-type-crossing-packet.md) constructs a different, directly normalized $(6,6,6,0)$ multiplicity packet with odd aspect parity. It retains the exact compensated angular operator and obtains the same positive double-short passage coefficient. It does not derive that result by dividing the present remainder by a full-group projection norm.
