@@ -1,5 +1,7 @@
 # Retained charge after three normal corrections
 
+The thirty-seventh-batch [square-column reduction](binary-schur-algebra.md) keeps the three normal corrections below and exactly regroups their retained expression. Finite-output adjunction and excitation weights control the new remainder at $O(N^{-7/12})$ on the stated natural data. The complete physical square column still requires an additional estimate; no target selected lift or exact atom is claimed.
+
 The thirty-sixth-batch [effective-charge calculation](binary-effective-charge.md) proves that the actual singleton compression differs from the complete slow selected charge by $O(N^{-5/6})$ on natural child support. With the stated kinetic premise, the sharper odd source removes the odd–odd first response and every second response containing an odd remainder below the target error. The remaining even and mixed responses retain explicit source and moving-coefficient defects; their combined target bound remains open. The three normal corrections and their physical cutoff control below are unchanged.
 
 ## Result

@@ -1,5 +1,7 @@
 # Multiplicity of low angular potential
 
+The thirty-seventh-batch [universal holomorphic Ward calculation](core-high-color-family.md) proves the exact scalar mean for every degree-$\ell$ invariant holomorphic polynomial and constructs exponential multiplicity at auxiliary color Casimir of order $d^2$. Its full interacting variance and natural-annulus energy remain large. This strengthens the scalar upper-count obstruction without supplying a full radial low count.
+
 ## Result
 
 The actual scalar BFSS angular potential has a large physical low-Rayleigh subspace even after imposing a natural angular band and the positive branch of one actual angular charge. This prevents replacing the remaining core count by a small count for the scalar potential alone at the thresholds specified below. The construction is explicit and uses the complete canonical fermion module.

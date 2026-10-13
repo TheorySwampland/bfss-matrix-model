@@ -1,5 +1,7 @@
 # Effective selected charge on a singleton background
 
+The thirty-seventh-batch [finite Schur algebra](binary-schur-algebra.md) regroups the remaining responses through the complete physical square column $Q\mathcal Q^2P$, with a subtarget finite remainder and the original cutoff/inverse order retained. The actual compression estimate below is used unchanged. Two explicit parity-dependent square-column norms, or a weaker row-contracted estimate, remain sufficient but unproved targets.
+
 ## Result
 
 The actual moving compression is closer to the complete slow charge than the extensive vacuum bounds suggest. For the singleton split, a suitable equivariant phase of the selected fast vacuum gives

@@ -1,5 +1,7 @@
 # Exponential potential observation in the natural core
 
+The thirty-seventh-batch [lower potential observation](core-constraint-propagation.md#threshold-corollary) complements the upper bound below. For every fixed $\theta<81/8$, the actual core low spectrum has exponentially small norm where $r^2\mathcal V/d^2\le\theta$. Together the observations give a two-sided compressed-potential retained band, with the full Dirichlet low spectrum preserved to every polynomial order.
+
 ## Result
 
 The entire actual low spectral subspace is exponentially suppressed where the positive quartic potential exceeds the pointwise Yukawa bound by a fixed factor, inside a fixed natural-radius annulus. The same scalar IMS proof applies to the actual Dirichlet low subspace.

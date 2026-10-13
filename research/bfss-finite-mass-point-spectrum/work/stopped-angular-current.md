@@ -1,5 +1,7 @@
 # Angular remainder in the actual descendant current
 
+The thirty-seventh-batch [angular-domain theorem](stopped-angular-domain.md) closes the original label-summed second derivative and supported bare-row obligations left below. Actual position, copied-discard and Ward-source errors are perturbative at a polynomial floor. The compact-core identity extends to a profile-independent signed stopped-position limit without a moment premise; its favorable sign or sufficient stopped-energy bound remains unproved.
+
 ## Result and scope
 
 The complete local common-band diagonal contribution to the actual descendant current is perturbative. Its proved curvature gain supplies a seven-quarters weighted bound on the actual intermediate coefficient. The terminal free-dilation pairing requires only one power, so the current gains $R^{-3/4}$ without differentiating the diagonal or changing any fast map.

@@ -1,5 +1,7 @@
 # Radial count transferred to actual angular slices
 
+The thirty-seventh-batch [constraint propagation](core-constraint-propagation.md) rebuilds the high-color space below with a two-sided compressed-potential interval and preserves actual low Dirichlet levels to every polynomial order. Both count transfers remain valid with its full columns recomputed. The same note adds deep-potential angular-slice exclusion and separated low-space kinetic/potential matrix elements; the remaining instantaneous ranks are still unknown.
+
 ## Result
 
 The [entire low spectral subspace estimate](core-radial-equation.md) gives two concrete count transfers for the actual retained Dirichlet operator. One uses the integral of an instantaneous angular rank; the other gives a finite simultaneous sampling map with a uniformly positive smallest singular value. Both retain every outgoing charge column. Neither requires a smooth angular kernel or a positive variance gap.

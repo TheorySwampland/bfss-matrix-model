@@ -1,5 +1,7 @@
 # Approximate angular constraint without a potential gap
 
+The thirty-seventh-batch [propagation note](core-constraint-propagation.md) proves actual exponential lower-potential observation and an exact mean-drift identity. The latter separates centered kinetic and potential matrix elements between low radial states at $O(h^{1/3})$. These matrix elements do not control outgoing Yukawa or potential images, so the commutator closure identified below remains open.
+
 ## Result
 
 The actual invariant-scalar transversality has a quantitative extension to every angular vector, with no gap assumption on the potential variance. Use the centered operators

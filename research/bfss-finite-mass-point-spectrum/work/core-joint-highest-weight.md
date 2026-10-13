@@ -1,5 +1,7 @@
 # Common kinetic highest weight and interacting variance
 
+The thirty-seventh-batch [high-color construction](core-high-color-family.md) extends the scalar mean to every homogeneous holomorphic gauge-invariant polynomial of degree $\ell$. Color-harmonic invariants give exact auxiliary Casimir $\ell(\ell+d-2)$ and exponentially many common kinetic directions at some order-$d$ degrees. The pointwise variance bound below still gives their complete potential variance at least $3\mu/2$ and large natural-annulus energy; no low-state family follows.
+
 ## Result
 
 The thirty-fifth-batch [color observation](core-color-observation.md) strengthens the restricted energy conclusion: this family and the common negative family lie in the combined color-invariant sector, whose component in the actual global low spectral range inside a fixed natural-radius ball has norm $O(N^{-1})$. The proof keeps its coupling to the rest of the physical space. Its squared observation is $O(N^{-2})$; it is not a global spectral exclusion or a count of the remaining angular sector.
