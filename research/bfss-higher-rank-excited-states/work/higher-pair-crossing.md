@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 031. Status: an actual nonzero canonical pair-transfer tensor, an explicit two-transfer tensor in the negative compensated-sign sector, and a cancellation of the direct entry through third order. The unit [ENTRY](../ENTRY.md) was read in full. The deductions await independent review. The selected tensor is not yet the continuation of the double-short output in [the fixed-type packet](fixed-type-crossing-packet.md), nor a radiation estimate.
 
+Batch 032 continuation: the [actual contact calculation](actual-double-short-overlap.md) and [bent internal transport](planar-double-pair-transport.md) give a nonzero overlap of the existing double-short output with the selected input below, at order $v^{-3}$. This closes that internal connection. The full resonant matrix passage, physical Weyl-compatible packet and asymptotic emission remain open.
+
 ## Result
 
 At a noncollinear equilateral SU(3) Cartan configuration, write the three root lengths as $r_{12}=r_{23}=r_{13}=s>0$. Let $H=\operatorname{Spin}(7)$ fix the center plane pointwise, retain the entire two-Cartan Clifford module, and use the canonical oscillator frame and off-energy normal form of [the explicit pair-transfer calculation](equilateral-pair-transfer.md). In root-total occupation notation, the common fast-energy $4s$ cluster contains

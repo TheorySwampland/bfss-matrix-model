@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch 031. Status: an exact constrained boundary reduction at an actual interior Dirichlet pole, its compulsory inertia contribution, and a finite optical reduction which removes the pole coordinates while decreasing the nonnegative radiation feedback. These deductions use the established BFSS matching construction and await independent review. No entry of the conservative residual matrix or its radiation map is evaluated; no positive eigenvalue is constructed or excluded.
 
+Batch 032 continuation: [threshold conormal response](threshold-conormal-response.md) keeps a fixed augmented chart through nearby energies and derives the full-Gram real-axis expansion on its radiation-free space. Exact pole identities below must not be differentiated by leaving their pole block artificially zero. The actual residual joint kernel remains unevaluated.
+
 The unit [ENTRY.md](../ENTRY.md) was read in full. The input is the actual [finite core radiation matrix](finite-core-radiation-matrix.md), its fixed-pole chart in [matching kernel energy derivative](matching-kernel-energy-derivative.md), and the Hermitian high-boundary comparison in [matched collar transmission](matched-collar-transmission.md). This calculation concerns global stationary matching at a fixed energy, including every threshold and the complete eliminated exterior response.
 
 ## Result

@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: a proposed actual operator-domain binary reconstruction, including a moving-frame complementary gap and an integrable defect. The derivation is new and awaits independent review. The [entry](../ENTRY.md) was read in full. No child bound-state hypothesis or child collision expansion is used.
 
+Batch 032 continuation: the [actual dynamical graph](binary-dynamical-graph.md) resolves the high-output domain correction and retains a low-channel source. Its [exact-child propagation](binary-effective-propagation.md) gives Cook error $O(h^2)$ with an adjusted asymptotic coefficient, hence the complete-state outgoing observation. The first-order construction below remains the underlying input.
+
 ## Result
 
 Write

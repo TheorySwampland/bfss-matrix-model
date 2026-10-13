@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 031. Status: finite-interface continuation of the directly normalized fixed-type packet, including its momentum-dependent endpoint transformation. The new deduction awaits independent review. The unit [ENTRY](../ENTRY.md) was read in full. The endpoint induction is adapted below; the regular pair-crossing and exact-child identification use [the finite binary overlap](short-packet-binary-overlap.md). No infinite-time BFSS comparison is asserted.
 
+Batch 032 continuation: [effective binary propagation](binary-effective-propagation.md) now places the same complete-state observation in a normalized physical absolutely continuous detector, in both signs. It uses an adjusted asymptotic coefficient, a local endpoint correction and an actual Cook error $O(h^2)$. The finite-interface argument below supplies its input; stationary radiation injectivity remains open.
+
 ## Result
 
 Use the exactly normalized physical incoming multiplet $\psi_{-,h}^{\epsilon}(v)$ of [the half-integral crossing packet](half-integral-crossing-packet.md), with

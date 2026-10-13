@@ -2,6 +2,8 @@
 
 Date: 2026-10-13. Status: explicit classical linearization and exact scalar Floquet calculation; a numerical pilot checks the matrix decomposition and discriminant. This extends the trapped-orbit observation in [absence route](absence-route.md). It proves neither existence nor absence of a quantum eigenvalue.
 
+Batch 032 continuation: [nonlinear breathing-core confinement](nonlinear-breathing-core.md) derives a positive averaged quartic shear energy and confinement for every prescribed polynomial time within an exact invariant bosonic ansatz. It also explains the five linear shear coordinates versus two generic reduced shape coordinates. This does not extend the conclusion to omitted BFSS modes or quantum point spectrum.
+
 ## Result
 
 The SU(3) breathing orbit from the reducible $2+1$ embedding has genuine transverse exponential instability. Its off-block color-spin-$1/2$ perturbation contains eight real divergence-free configuration directions satisfying

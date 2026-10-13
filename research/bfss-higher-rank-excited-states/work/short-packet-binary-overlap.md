@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 031. Status: finite-time continuation and background isolation for the normalized, unprojected packet of [short-sector crossing packet](short-sector-crossing-packet.md). The outgoing binary datum is defined by the transported profile; it is generally not the standard product Gaussian in [binary crossing exit](binary-crossing-exit.md). The argument below does not construct an infinite-time BFSS comparison map. Its endpoint symbol induction and finite-time composition await independent review. The unit [ENTRY](../ENTRY.md) was read in full.
 
+Batch 032 continuation: [effective binary propagation](binary-effective-propagation.md) uses the invariant background separation established here to preserve this overlap against a normalized outgoing detector. The coefficient is adjusted by $O(h)$ at infinity, while its interface correction is local and the residual comparison is $O(h^2)$. The stronger unchanged-coefficient expansion remains unproved.
+
 ## Result
 
 Let $\rho=h^{3/10}$, let $T_0=1/2$, and fix a sufficiently large nonzero bend speed $\nu$. Retain the normalized incoming physical preparation of the short-sector packet theorem, including its order-$h$ endpoint matrix and second-order physical reconstruction. Write

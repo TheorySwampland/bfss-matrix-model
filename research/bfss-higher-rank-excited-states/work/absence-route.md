@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: explicit obstructions and conditional criteria; no absence theorem for BFSS is proved. The operator and rank quantifier are those of the [authoritative problem](../input/69-bfss-higher-rank-excited-states.md). The supplied papers at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a` are accepted within their stated scope, without a separate audit.
 
+Batch 032 continuation: the [rank-five radiation structure](rank-five-radiation-structure.md) shows that fixing an ordinary angular type retains a nine-dimensional shape equation with infinitely many harmonic copies. Its free outgoing map is injective but superalgebraically ill-conditioned. Actual BFSS injectivity therefore needs more than a finite angular reduction or polynomial norm control of the interaction.
+
 Subsequent result: [complex dilation and the sharp expectation cone](complex-dilation-obstruction.md), [balanced collision obstruction](balanced-dilation-collision.md), and a [global analytic coupled counterexample](analytic-coupled-counterexample.md) further delimit generic absence arguments. The separate [ordinary rectangular theorem](rectangular-global-gluing.md) excludes spectrum below that family's breakup threshold for large labels; it does not prove full positive-point-spectrum absence.
 
 Batch-011 update: [polynomial channel absence](polynomial-channel-absence.md) proves an exact first-order Fourier-shell flux mechanism for a specified polynomial supersymmetric matrix model. [Infinite valley transport](infinite-valley-transport.md) proves toy decay while retaining exact nonzero one-ended solutions. These sharpen the structural test below; no BFSS radiation injectivity or all-rank conclusion is inferred.
