@@ -4,6 +4,8 @@ Date: 2026-10-14. Status: exact finite-cluster algebra for the actual collinear 
 
 The unit [ENTRY.md](../ENTRY.md) was reread in full. The inputs are the actual [decorated vertex](decorated-yukawa-vertex.md), [internal Clifford algebra](internal-crossing-algebra.md), [all-bend cross Gram](transverse-crossing-observation.md), and [collinear internal generator](collinear-internal-transport.md). No new coefficient fit or large matrix allocation is used. The Cartan Clifford factor is retained.
 
+The continuation resolves [moving-bend observation and its remaining short-sector invariant](moving-bend-channel-algebra.md), [exact aspect variation and its fixed-bend remnant](aspect-ratio-crossing-transport.md), and [a selected actual second-order breaking of the matched classes](second-order-crossing-vertex.md). The model invariants below retain their stated scope; a physical long-pair passage still requires the [combined contact coefficient and endpoint matching](renormalized-dark-passage.md).
+
 ## Result
 
 The main resonant cluster factors as

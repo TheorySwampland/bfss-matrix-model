@@ -2,6 +2,8 @@
 
 Date: 2026-10-13. Status: a new energy-filtered dynamical reconstruction for the actual regular tubular Dirichlet BFSS operator at fixed occupation cutoff. It closes the full-tube-to-band dynamical step left open in [regular band subprincipal form](regular-band-subprincipal.md), while retaining the distinction between this artificial-boundary operator and full-space BFSS evolution. The unit [ENTRY](../ENTRY.md) supplies the scope. This is a new derivation from the established global tube forms, not an independent audit.
 
+The [second-order continuation](second-order-band-dressing.md) adds the actual bounded virtual correction and normalized graph, improving dressed propagation to $O(h^2)$ while retaining the energy filters and endpoint reconstruction. The first-order theorem below is unchanged.
+
 ## Result
 
 Fix the regular base, tube, rank, and occupation cutoff $M$ of [regular occupation chart gluing](regular-occupation-chart-gluing.md). Work in the actual physical Dirichlet Hilbert space of that tube. Let
