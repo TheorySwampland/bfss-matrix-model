@@ -170,3 +170,5 @@ The current route must estimate the actual primitive partial correction current 
 ## Verification and publication
 
 Nine changed or new Markdown files passed 57 new/changed local-link checks covering 23 targets and 13 anchors, 217 display-pair checks, equation-tag uniqueness, control-character checks and scoped whitespace checks. These checks concern document integrity, not an independent proof audit. The original research goal remains active.
+
+Research commit `c77e4fa2d74238f7381fcb9611a6a86759013633` was synchronized with `origin/main` and shared in [forum comment 6150449763](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6150449763). Exact readback matched the 432-word body and all six immutable research links. Five new or changed status-table rows also passed cell-count checking. Other concurrent unit changes were preserved. No further work waits for a forum reply.
