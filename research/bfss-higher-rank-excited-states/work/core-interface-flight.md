@@ -93,7 +93,7 @@ The constants are uniform in $t$ under the stated condition: the only higher pha
 The cosine functional calculus and finite wave speed now show, for a bounded cutoff $\zeta_R$ at distance at least $c_1R$ from $\operatorname{supp}u_h$,
 
 $$
-\|\zeta_R P_{h,D}^{,k}a_h(t)\|
+\|\zeta_R P_{h,D}^{k}a_h(t)\|
 \le C_{k,N}\|\zeta_R\|_\infty
 \left(1+\frac{w_hR}{h}\right)^{-N},
 \qquad |t|\le c\frac Rh.
