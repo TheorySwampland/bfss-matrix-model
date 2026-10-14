@@ -402,3 +402,5 @@ The condition (16) also separates this point-threshold mechanism from the surviv
 ## Transport continuation
 
 The forty-sixth-batch [resonant transport theorem](stopped-resonant-transport.md) proves a one-power canonical source for the original collared bare row and gives the complete later-Clifford correction with weights $3/2$ and $5/2$. It removes the low-cut replacement loss from this chain and retains the full correction and Gram defect. The first-cut geometry, diagonal/interterminal comparison and continuous stopped-band conclusion required here remain open.
+
+The [forty-seventh-batch first-cut source reduction](stopped-first-cut-source.md) eliminates the redundant decoration connection on the actual compatible coefficient and proves the required $F_{5/2}$ and $G_{3/2}$ bounds for the discard from an admissible output-side stopped-child refinement. The argument retains continuous stopped spectrum and all internal thresholds, with the output spectral projection kept on its original side. The actual kernels, phases and diagonal terms between distinct first cuts still require comparison before the complete correction meets this propagation criterion.
