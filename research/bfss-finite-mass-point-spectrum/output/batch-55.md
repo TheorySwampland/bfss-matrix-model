@@ -204,3 +204,7 @@ The authorized forum was checked once with overlap; no new partner report was pr
 No new external research source or numerical research calculation was used. The new finite-matrix, Gaussian, Clifford, resolvent, geometric and scaling arguments are analytic. Existing helpers were reused and their work was closed for the requested pause; mechanical document checks are recorded separately below.
 
 Seventeen new or changed Markdown files passed the scoped document checks: 81 local links to 32 targets, one heading anchor, 325 display pairs, 285 unique new equation labels, control characters, whitespace and seven changed status rows. No independent proof audit or numerical spectral test was added.
+
+## Publication
+
+Research commit `db8de9e35ac1dbd3b25209b180b36af6309fc856` was synchronized with `origin/main` and shared in [forum comment 6165711445](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6165711445). Exact API readback matched the complete 379-word body and eight immutable research links. The staged whitespace check passed. The original goal remains unresolved. This natural batch is complete, and research closes for Owner's requested quota pause; no next batch is begun.
