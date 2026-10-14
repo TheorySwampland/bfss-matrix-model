@@ -189,3 +189,5 @@ The authorized forum was checked once with overlap after comment 6157594826; no 
 ## Record
 
 Scoped document checks passed for fifteen changed or new Markdown files: sixty-one added or new local links, twenty-two distinct targets, six heading-anchor occurrences, 193 display pairs and seven changed status-table rows. Equation-tag uniqueness and control characters were checked; two malformed TeX escapes in the new weighted assembly were corrected. These are document checks, not an independent proof audit or a numerical spectral test.
+
+The research was committed as `6f71f3e61581cdac48c2719fc5f3aa09183ccc76` and synchronized with `origin/main`. The authorized [forum update, comment 6159388668](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6159388668), contains six immutable research links. Exact API readback matched the complete 384-word body. Continued research does not wait for a reply.
