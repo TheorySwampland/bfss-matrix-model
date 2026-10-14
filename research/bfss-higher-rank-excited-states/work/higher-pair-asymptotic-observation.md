@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 035. Status: a principal radial separation estimate, an exhaustive list of the later resonances on the symmetric four-quantum ray, and a precise sufficient construction for extending the prepared local coefficient to an absolutely continuous detector. The radial and occupation arguments below are new deductions awaiting independent review. The required fourth-order binary comparison is **not established**. The unit [ENTRY](../ENTRY.md) was read in full.
 
+The batch-036 [binary locality construction](binary-sylvester-locality.md) supplies the actual fourth-order Cook comparison identified as missing below. It uses a fixed contour for the actual-output Sylvester inverse, localized corrections and three captured source insertions. The finite higher-pair interface and complete-state overlap remain open; no new $h^3$ asymptotic amplitude is inferred from that comparison alone.
+
 ## Starting result
 
 The [higher-pair local comparison](higher-pair-local-comparison.md) gives, for its explicitly reconstructed normalized $D=(2,2,0)$ preparation of ordinary type $\Lambda=(6,6,6,0)$ and physical conjugation sign $-1$,

@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 035. Status: exact classical theorem with an explicit action bound; a numerical continuation illustrates the mechanism. Pending independent review. The unit [ENTRY](../ENTRY.md) was read in full. This note continues the [local mixed-polarization instability](nonlinear-mixed-polarization.md), rather than repeating its quartic calculation.
 
+The batch-036 [central return map](mixed-polarization-return-map.md) shows that the oscillator action can contract by a factor approaching $3-2\sqrt2$ across the center. Exact adjacent returning excursions can therefore grow by a factor approaching $3+2\sqrt2$. Whether one trajectory has unbounded successive heights remains unresolved because the present long-excursion phase estimate is not accurate modulo $2\pi$.
+
 ## Result and scope
 
 Consider the exact constrained subsystem

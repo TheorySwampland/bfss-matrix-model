@@ -8,6 +8,8 @@ Batch 034 continuation: the [mixed-polarization instability](nonlinear-mixed-pol
 
 Batch 035 continuation: [averaged cubic core](averaged-cubic-core.md) gives all 45 physical normal-slice modes, explicit periodic frames and removable averaged cubic data. It identifies the remaining equivariant quantum construction for a possible $O(h^{4/3})$ residual; the actual theorem below remains the proved rate.
 
+The batch-036 [squeezed quantum core](squeezed-quantum-core.md) gives a different finite-order construction with scaled residual $O(h^{4/3})$ and bounded original-energy error in the same sector. It uses the full normal slice and cubic cancellation without assuming nonlinear stability or extending the time scale of the construction below. Its new graph transfer awaits independent review.
+
 ## Result
 
 Let

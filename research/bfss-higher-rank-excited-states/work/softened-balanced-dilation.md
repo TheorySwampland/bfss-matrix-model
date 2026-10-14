@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 035. Status: a new global real deformation field and its exact normal derivative at the commuting locus, with a sectorial leading oscillator model. The actual globally distorted BFSS Hamiltonian is not constructed. The deduction awaits independent review. The [entry](../ENTRY.md) was read in full.
 
+The batch-036 [uniform geometry](uniform-balanced-geometry.md) replaces this specific unbounded-derivative field by an equivariant $C^{1,1}$ family, holomorphic in its parameter, with uniformly bounded Jacobian and a softened balanced normal differential. An exact gauge identity also controls the full quartic potential and yields a common closed bosonic form. The full supersymmetric domain and cluster cancellation remain separate.
+
 ## Result
 
 There is a simple smooth deformation that avoids both the [fixed-weight collision obstruction](balanced-dilation-collision.md) and the [frozen-child obstruction](frozen-child-distortion.md) at the level of its real geometry. It expands every commuting separation, including internal child separations, but changes its fast normal rate continuously from ordinary expansion near a collision to balanced contraction at large pair separation.

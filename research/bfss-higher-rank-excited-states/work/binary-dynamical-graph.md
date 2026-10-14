@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: new derivation, pending independent review. This note constructs a second dynamical correction in the domain of the actual binary Hamiltonian and identifies its retained source. The [entry](../ENTRY.md) was read in full. The child Hamiltonian is kept exact throughout.
 
+The batch-036 [Sylvester locality and finite recursion](binary-sylvester-locality.md) extends this graph to an actual binary comparison with Cook error $O(h^4)$. It proves the additional base and fast locality, retains the fourth-order source-matching correction, and propagates three captured source families. The earlier $O(h^2)$ result below remains the lower-order input.
+
 ## Result
 
 Use the moving binary box and the transported fixed splitting of [binary Hamiltonian intertwining](binary-hamiltonian-intertwining.md). On a dyadic interval write $R\asymp v(1+t)$, with $v$ sufficiently large and fixed, and abbreviate its actual dynamical generator as

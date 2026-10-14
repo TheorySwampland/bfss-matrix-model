@@ -4,6 +4,8 @@ Date: 2026-10-14. Batch: 035. Status: a new quantitative lower bound for the com
 
 The unit [ENTRY](../ENTRY.md) was read in full. Inputs are the fixed physical norm and negative-resolvent identity in [core conormal obstruction](core-conormal-obstruction.md), the admissible smooth homogeneous interface in [finite core radiation matrix](finite-core-radiation-matrix.md), the fixed conic radius construction in [global exterior Feshbach reduction](global-exterior-feshbach.md), and the actual rate and smooth filter in [polynomial-time core quasimode](polynomial-time-core-quasimode.md) and [narrow-window core conormal](narrow-window-core-conormal.md). Their unchanged constructions are used as inputs. The quantitative boundary argument below is derived directly; no additional unique-continuation theorem is imported.
 
+The batch-036 [core Fano reduction](core-fano-reduction.md) identifies the additional overlap needed to turn this complete conormal bound into an on-shell width: its distance from $A_b\ker T_b$. The same conormal Gram is the total mass of an actual positive background spectral measure, which does not fix the density at the target energy.
+
 ## Result
 
 Fix one smooth positive invariant homogeneous radius $\widetilde r$ used by the matching construction. Write

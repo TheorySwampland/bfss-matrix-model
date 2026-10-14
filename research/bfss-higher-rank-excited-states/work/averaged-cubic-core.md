@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 035. Status: a complete physical linear-slice mode count, explicit periodic symplectic frames, an exact vanishing averaged cubic tensor, and a conditional sharper quantum route; pending independent review. The unit [ENTRY](../ENTRY.md) was read in full. No new quantum quasimode theorem is claimed.
 
+The batch-036 [squeezed quantum construction](squeezed-quantum-core.md) uses this cubic cancellation to derive actual $O(h^{4/3})$ physical quasimodes. It quantizes only the required pure-position cubic by an exact multiplication phase, constructs a direct nonzero fixed-type section and half-return sequence, and records the phase-space graph transfer and weighted operator estimate. The new construction awaits independent review.
+
 ## Result
 
 The principal SU(3) breathing orbit has **45 transverse configuration directions in its physical symplectic slice** after removing the gauge orbit, the broken spatial-rotation orbit, and the breathing action–phase pair. The list includes seven active color-spin-two, total-spin-three directions with scalar coefficient $\lambda=2$. Their periodic solution is $q(t)$, but they are not gauge or spatial-rotation modes. Omitting them would leave the normal-form calculation incomplete.

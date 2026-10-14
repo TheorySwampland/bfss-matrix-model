@@ -6,6 +6,8 @@ The unit [ENTRY](../ENTRY.md) was read in full. Inputs are [conormal-adapted cor
 
 Batch 035 continuation: [quantitative pole conormal](quantitative-pole-conormal.md) proves an explicit complete-conormal lower bound $c h^2R^{-4}\exp[-C(1+R^3/h)]$ on every exact Dirichlet pole and an exponentially narrow spectral window. It does not exclude cancellation with the boundary part of a full constrained zero.
 
+The batch-036 [core Fano reduction](core-fano-reduction.md) expresses actual core-source radiation as $-WF^{-1}$ and compares its width with the conormal distance from $A_b\ker T_b$. It retains singular dark compressions and relates $G^*G$ to total background spectral coupling without inferring a nonzero density at one energy.
+
 ## Result
 
 Keep the fixed operator, interface, trace norm, retained window with $0<w\le1/2$, and adapted chart of the first input:
