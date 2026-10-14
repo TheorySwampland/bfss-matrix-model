@@ -1,0 +1,90 @@
+Positive perpendicular channel: recorded computation output
+Date: 2026-10-14. Batch: 040.
+
+These are concise stdout excerpts from the original successful batch-040
+executions. The three source scripts were subsequently preserved byte-for-byte
+under the filenames below. No calculation was rerun during preservation.
+
+1. Exact matrix contraction and mass-metric Hessian
+
+Source: perpendicular-positive-hessian.py
+Executed command:
+  uv run --with sympy python /tmp/perpendicular_positive_hessian.py
+
+This script computes the c and a mixed sources, bare coefficients, effective
+coefficients, and mass-metric Hessians for biaxial and axial B. It also extracts
+the coefficients in B_cB + |h|^2 for the biaxial B. The general shear formula
+and scalar-cell identities are derived analytically in the Markdown note;
+they are not additional calculations performed by this script.
+
+Daa coefficient matrix:
+Matrix([[10*v0**2 + 15*v1**2 + 15*v2**2, -5*v0*v1, -5*v0*v2],
+        [-5*v0*v1, 15*v0**2 + 10*v1**2 + 15*v2**2, -5*v1*v2],
+        [-5*v0*v2, -5*v1*v2, 15*v0**2 + 15*v1**2 + 10*v2**2]])
+
+biaxial c Hessian / mu, mass-normalized B:
+  {12/5: 2, -36/25: 2, -48/25: 1, 0: 2}
+biaxial a Hessian / mu, mass-normalized B:
+  {-16/25: 3}
+biaxial Dab pairing:
+  Matrix([[12*v0], [-12*v1], [0]])
+
+axial c Hessian / mu, mass-normalized B:
+  {-12/5: 2, 36/25: 2, 48/25: 1, 0: 2}
+axial a Hessian / mu, mass-normalized B:
+  {-16/25: 3}
+axial Dab pairing:
+  Matrix([[12*v0], [12*v1], [-24*v2]])
+
+invariant relation B+h2:
+  {coef1: -1/2, coef2: 3}
+
+2. Numerical Floquet exploration
+
+Source: perpendicular-positive-floquet.py
+Executed command:
+  uv run --with mpmath --with scipy python /tmp/perpendicular_positive_floquet.py
+
+This exploratory integration uses DOP853, rtol=1e-12 and atol=1e-13, over the
+half-period of q. It is not the rigorous interval certificate; that is item 3,
+combined with the exact discriminant derived in the Markdown note.
+
+mu    0.4569465810444636253749208669870230595347
+kappa 0.7266024339384262184495798192579343197042
+beta  0.03879346562746369746953781195734072278319
+
+mode                   lambda                half-period trace      det(M)-1
+s0                     37.460042416217156     -2.7594828804333513     -1.616484723854228e-13
+s2                     34.370049485586684     -2.781506820618656      -1.1612932837579137e-13
+s1                     22.640028277478105      0.9398790985657259     -1.5998313784848506e-13
+c3                     12.917650406386288      2.360907216952298      -4.707345624410664e-14
+c2                      0.0                    2.0                     0.0
+c1                     -7.750590243831773    104.45215634174248      -3.6770586575585185e-13
+c0                    -10.334120325109032    207.42357904615176       5.2091664315412345e-12
+a                       5.167060162554516     -2.4624372234669725     -5.5289106626332796e-14
+b-radial                6.0                   -2.00000000000027       -9.015010959956271e-14
+b-same-tangent          2.0                   -1.9999999999997753     -3.9968028886505635e-15
+b-other-commuting      -6.910007069369526     81.501974375701         -1.2176926134088717e-12
+b-other-noncommuting   10.820014138739053      1.3904065247279025     -6.439293542825908e-14
+
+3. Certified scalar integral and Floquet-band enclosure
+
+Source: perpendicular-positive-bound.py
+Executed command:
+  uv run --with python-flint python /tmp/perpendicular_positive_bounds.py
+
+The final successful script uses 8192 monotone Riemann intervals and 120-bit
+Arb ball arithmetic. Its recorded stdout is:
+
+N 8192 I0 [1.3110 +/- 5.69e-5] I1 [0.5991 +/- 9.77e-5] I2 [0.417 +/- 5.00e-4]
+mu [0.457 +/- 1.15e-4] kappa [0.7266 +/- 8.04e-5] beta [0.0388 +/- 2.61e-5]
+s0 [37.5 +/- 0.0628]
+s2 [34.4 +/- 0.0472]
+s1 [22.6 +/- 0.0530]
+c3 [12.9 +/- 0.0277]
+a [5.17 +/- 6.93e-3]
+b_noncommuting [10.82 +/- 4.95e-3]
+
+Each enclosure lies strictly inside the band stated in the note. The negative
+parameters are hyperbolic analytically; the exact values 0, 2, 6 are handled
+as parabolic edges, not inferred from rounded numerical eigenvalues.
