@@ -1,0 +1,10 @@
+Command: uv run --with sympy python research/bfss-higher-rank-excited-states/work/threshold-static-virial.py
+Exit code: 0
+
+U2 cyclic trace: residual = 0
+H U1 cyclic trace: residual = 0
+Longitudinal commutator trace: residual = 0
+Static quartic coefficient: residual = 0
+Static coefficient: 2 V_perpendicular + 3 V_parallel
+Child kinetic coefficient: -p_parallel^2 - p_perpendicular^2/2
+Both are multiplied by d^(-3).

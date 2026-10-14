@@ -1,0 +1,65 @@
+Command: uv run research/bfss-higher-rank-excited-states/work/stationary_higher_pair_transfer.py --source 12
+Working directory: /Users/Reiko/Project/Research/bfss-matrix-model
+Provenance: original saved-script execution output retained from this session on 2026-10-14; the certificate was not rerun to create this file.
+Execution tool: exec_command
+Original output chunk: 7bd307
+Exit code: 0
+Stream: combined execution output, including the uv package-install message.
+
+Installed 2 packages in 46ms
+{
+  "edge_length": "1",
+  "source_root": "12",
+  "target_root": "13",
+  "initial_energy": "2",
+  "entry": {
+    "a": {
+      "V4": "1/4",
+      "K4": "-4",
+      "intermediate": [
+        {
+          "orientation": "plus",
+          "internal_polarization": "y",
+          "energy": "3",
+          "from_source": {
+            "V3": "sqrt(6)/4",
+            "K3": "-sqrt(6)/2",
+            "C3": "-sqrt(6)/4"
+          },
+          "to_target": {
+            "V3": "sqrt(6)/4",
+            "K3": "sqrt(6)/2",
+            "C3": "3*sqrt(6)/4"
+          },
+          "product": "-9/8"
+        },
+        {
+          "orientation": "minus",
+          "internal_polarization": "y",
+          "energy": "3",
+          "from_source": {
+            "V3": "sqrt(6)/4",
+            "K3": "-sqrt(6)/2",
+            "C3": "-sqrt(6)/4"
+          },
+          "to_target": {
+            "V3": "sqrt(6)/4",
+            "K3": "sqrt(6)/2",
+            "C3": "3*sqrt(6)/4"
+          },
+          "product": "-9/8"
+        }
+      ],
+      "virtual": "9/4",
+      "total": "-3/2"
+    },
+    "b": {
+      "V4": "-1/2",
+      "K4": "0",
+      "intermediate": [],
+      "virtual": "0",
+      "total": "-1/2"
+    }
+  },
+  "symmetric_traceless_scalar": "-2"
+}
