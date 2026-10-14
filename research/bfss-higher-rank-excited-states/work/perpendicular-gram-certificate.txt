@@ -1,0 +1,17 @@
+T0 T0* coefficient: 7/12
+Orthogonal M0/M2/M4 projection identities: True
+Commutator Gram identity and irrep coefficients: True; (3/2, 3/4, -1)
+Quartic irrep eigenvalues: 4/21 7*eta/12 + 3/14 -2/7
+L(M) = -2 M/7 + 2 Tr(M) I/21 + (eta+6/7) J_C
+Critical rank-three projector: C0=0; L(P)=2 P_D/7; L(P)P=0
+Pure-b mass-one Hessian at Poff: {2*tau - 16/7: 2, 0: 16, 5*tau/3 - sqrt(1225*tau**2 - 336*tau + 576)/21 - 8/7: 3, 5*tau/3 + sqrt(1225*tau**2 - 336*tau + 576)/21 - 8/7: 3, 8/7: 6}
+Coupled offdiagonal 2x2 block: Matrix([[2*tau - 16/7, -2*sqrt(6)*tau/3], [-2*sqrt(6)*tau/3, 4*tau/3]])
+Coupled block determinant: -64*tau/21
+Signed Schur T H_b^dagger T* [off3,diag2]: Matrix([[1/(2*tau), 0, 0, 0, 0], [0, 1/(2*tau), 0, 0, 0], [0, 0, 1/(2*tau), 0, 0], [0, 0, 0, 7/(2*(7*tau - 8)), 0], [0, 0, 0, 0, 7/(2*(7*tau - 8))]])
+c quartic diagonal coefficient: -1296*mu**2/(25*(4*tau - 32/7)) + 9/2
+c quartic offdiagonal coefficient: -324*mu**2/(25*tau) + 9/2
+Shear mass-one Hessian: {3*kappa/2 + 2: 2, 5*kappa/2 + 2: 3}
+Active-a Hessian: -48*mu/25, multiplicity 3
+Active-c Hessian: 0, multiplicity 7
+Full Hessian count: 16 positive, 6 negative, 23 zero; 3 massive b modes are hyperbolic
+All exact assertions passed.
