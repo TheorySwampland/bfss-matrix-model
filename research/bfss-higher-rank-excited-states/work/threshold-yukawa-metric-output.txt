@@ -1,0 +1,8 @@
+Command: uv run --with sympy python research/bfss-higher-rank-excited-states/work/threshold-yukawa-metric.py
+Exit code: 0
+
+Color Gram: Matrix([[2, 0, 0, 0], [0, 2, 0, 0], [0, 0, 2, 0], [0, 0, 0, 6]])
+Color Gram trace: 12
+Complex structure squared: Matrix([[-1, 0, 0, 0], [0, -1, 0, 0], [0, 0, -1, 0], [0, 0, 0, -1]])
+Imaginary covariance contraction: Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])
+Schur metric coefficient times frequency cubed: 48

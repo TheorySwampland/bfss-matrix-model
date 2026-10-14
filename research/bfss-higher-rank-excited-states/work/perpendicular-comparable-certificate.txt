@@ -1,0 +1,18 @@
+Dynamical cubic: lam^3 - e1 lam^2 + e2 lam - e3
+e1 = -(3024*mu*x - 175*tau + 120)/105
+e2 = 16*(4536*mu**3*x - 1575*mu*tau*x + 1080*mu*x - 25*tau)/525
+e3 = -768*mu*x*(72*mu**2 - 25*tau)/875
+Spin-three moment derivative rank: 3; nonzero squared singular value: 16/5
+Certified lower bound D: 6618/3125
+Certified lower bound chi_O = 9-alpha^2/(2 tau): 744489/149375
+Certified upper bound chi_D = 9-alpha^2/(12 beta): -17343/1475
+For every x>0: e2<0 and e3>0; exactly one positive real dynamical eigenvalue.
+Discriminant coefficients in increasing x degree, diagnostic: [6.057625187679686, -217.87320160280763, 1728.4310568573324, -14359.466997609214, 71429.53900273475]
+Positive discriminant roots, diagnostic: ['0.0352982754330987', '0.150120335557148']
+Certified discriminant upper bound at x=1/10: -197481132493162330283/36352420806884765625
+Certified discriminant upper bound, decimal: -5.432406649
+Certified shear eigenvalue lower bound at x=1/10: 61/125
+Relative-angle Schur eigenvalues: chi_O, chi_O, chi_O cos(2theta)^2 + chi_D sin(2theta)^2
+Critical relative angle in degrees, diagnostic: 15.4014991800
+Aligned shear crossing x=gamma^2/t, diagnostic: 0.116002682062
+All exact assertions passed.
