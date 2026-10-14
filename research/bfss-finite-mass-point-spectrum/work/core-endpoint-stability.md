@@ -604,3 +604,7 @@ $$
 $$
 
 Under the nonvanishing observation and vanishing-defect assumptions of (50), division by the actual row norm is now justified. For fixed $a>0$ and $A>1$, the fraction of the weighted row outside $[ah,Ah]$ is at most $C_{b_0}(a^2+A^{-1}+\tau^2(1+a))$ for sufficiently large rank. Taking small $a$, large $A$, and then the packet limit gives relative capture at scale $h$. This claim applies to the weighted descendant with its proved norm lower bound. It is not a relative capture assertion for a possibly tiny mean or an approximation by an eigenvector at a single energy.
+
+## Fifty-first-batch continuation
+
+The [negative-descendant theorem](core-negative-descendant.md) proves endpoint and joint-constraint inheritance after normalization by $\sqrt h$, the exact aggregate energy coefficient $672$, and the spectral pushforward intensity with weight $112\chi^2x\nu_y$ under the variable energy $6\nu_y/x$. A separate Hermitian pairing forces a nonzero fraction of the descendant's charge energy outside the negative endpoint. Thus inherited norm constraints do not justify iterating the mass-window argument. Negative-endpoint exclusion remains open.
