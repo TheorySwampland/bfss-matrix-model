@@ -375,3 +375,7 @@ and its absolute residual is $o(1)$. For one fixed profile, improvement instead 
 Neither an eigenfunction of a formally chosen self-adjoint extension nor a negative quartic direction proves (25). The [minimal-domain note](quartic-minimal-domain.md) gives a direct counterexample: for $-\partial_x^2-x^4$ on $C_c^\infty(\mathbb R)$, at every real $\lambda$ there is a positive residual lower bound, even though self-adjoint extensions have eigenvalues. The 45-mode operator is not identified with that scalar model; its own essential self-adjointness, deficiency, and real approximate-point spectrum remain undetermined.
 
 Thus the present gain is the complete order-four operator prescription, the explicit missing charge correction, and a precise transfer criterion. No $o(1)$ BFSS residual or positive BFSS eigenvalue is established without resolving (25) or providing another controlled construction. Even (26), if obtained, would remain a quasimode statement and would not by itself settle exact point spectrum.
+
+## Batch 038 continuation
+
+Batch 038 evaluates the [pure spin-three quartic and full flat-ray Hessian](active-spin-three-quartic.md). The [full-operator support bound](characteristic-normal-profile.md) excludes zero residual in every fixed effective ball, while the [flat-channel calculation](flat-core-channel-obstruction.md) excludes a fixed transverse profile around the new classical zero cone. Varying profiles with expanding support remain the relevant unresolved possibility.

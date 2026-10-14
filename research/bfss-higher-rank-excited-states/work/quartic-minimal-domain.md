@@ -271,3 +271,7 @@ At $E=h^{-4/3}$, (21) would give vanishing absolute original-energy residual cen
 ## Status
 
 The useful next target is to determine whether the **complete equivariant** normal operator satisfies $m(\varepsilon)=0$ at one real $\varepsilon$. A proof may use an actual self-adjoint core theorem, a finite-deficiency essential-spectrum argument, or a direct compact-profile construction. The known kinetic signature and negative quartic coefficient do not decide this target. An arbitrary inverted-quartic extension cannot be used to bypass it.
+
+## Batch 038 continuation
+
+Batch 038 adds a [fixed-support residual floor](characteristic-normal-profile.md) for the complete polynomial normal operator, uniform over real energy, and an [actual flat-cone packet obstruction](flat-core-channel-obstruction.md). These do not classify the real approximate spectrum of the inherited minimal closure. They show why any successful compact-profile sequence must have growing effective support and more than one fixed transverse profile.

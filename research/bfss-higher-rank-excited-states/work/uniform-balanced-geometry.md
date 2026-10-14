@@ -245,3 +245,7 @@ There is a specific remaining geometric demand in a binary cone. When the extern
 One therefore needs a cluster-compatible refinement of the differential, or another direct supercharge/form estimate controlling that region and its nested analogues. The present family removes the unbounded-Jacobian obstruction and establishes uniform complex-parameter geometry and actual bosonic forms. It does not yet construct an analytic realization of the full BFSS Hamiltonian on a common physical domain, clear the positive real essential spectrum, or decide point spectrum.
 
 The proof uses the displayed quadratic identity, resolvent identity, and explicit extension construction. New exact symbolic checks with `uv run --with sympy` verified the logarithmic derivative of (3) and the scalar resolvent decomposition used in (14). No prior coefficient certificate was rerun and no external deformation theorem is assumed to cover the missing supersymmetric step.
+
+## Batch 038 continuation
+
+The subsequent [global SU(2) form](su2-global-balanced-form.md) proves full supersymmetric common-domain closure at rank two using a more explicit principal-axis geometry and fixed-width IMS gluing. The global higher-rank construction still needs recursive external-fast cancellation; bosonic form control alone does not supply it.

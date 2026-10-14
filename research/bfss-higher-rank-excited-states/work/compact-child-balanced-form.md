@@ -197,3 +197,7 @@ It does not yet glue to the global softened deformation. Ordinary scaling of the
 Even a successful global analytic realization would only make a spectral deformation available. It would still require a proof about real eigenvalues in the resulting operator. No positive point eigenvalue, absence theorem, resonance or resolution of the all-rank assertion follows here.
 
 A new exact symbolic check used a three-coordinate SU(3) tuple with a noncommuting $2\times2$ child and complex cross-block entries. For independent slow and fast scale factors $b,a$, it returned $V_4(b(C+B)+aY)=4b^4+(153R^2+23)a^2b^2+116a^4$, verifying (10)'s degree pattern and the transverse leading coefficient. A raw symbolic equality assertion for the latter initially failed because one side was unexpanded; expanding the difference gave exactly zero. This was an algebra check, not a numerical form estimate, and no unchanged certificate was rerun.
+
+## Batch 038 continuation
+
+Batch 038 supplies the first global recursive input: the [SU(2) balanced chart](su2-balanced-chart.md) and [global physical form](su2-global-balanced-form.md) cover the entire child without artificial tube boundaries. Their explicit unbounded-child external metric limitation explains why this does not automatically extend the present SU(3) theorem.

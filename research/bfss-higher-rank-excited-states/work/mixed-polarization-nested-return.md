@@ -340,3 +340,7 @@ The entire motion lies in the exact two-coordinate matrix ansatz established in 
 The deterministic return phase does not block unbounded repeated excursions in this subsystem. The central Weber contraction, combined with the exact phase relation to inverse-square action, supplies a nested selection of genuine trajectories. This strengthens the preceding result from arbitrarily high separate excursions to a single orbit with indefinitely increasing returning heights.
 
 The construction gives an existence result, not a measure statement or a description of typical trajectories. It establishes no connection between this selected set and the local unstable manifold of the principal breathing orbit. The system still has bounded special trajectories, so this is not a global nontrapping theorem. Finally, an unbounded classical returning orbit does not establish quantum scattering, a decay law, or absence of exact positive-energy BFSS eigenstates.
+
+## Batch 038 continuation
+
+The [breathing unstable section](breathing-unstable-section.md) constructs genuine past-asymptotic outgoing data and locates their section germ at the universal finite value $x_B=\pi^2/[9\Gamma(3/4)^4]$. The germ initially moves toward smaller $x$, so this large-$x$ nesting result cannot be applied to it locally or by energy rescaling. A precise finite-global-image spanning condition is recorded there; the intersection remains open.

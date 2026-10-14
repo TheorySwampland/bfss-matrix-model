@@ -253,3 +253,7 @@ $$
 Thus a positive limiting lower bound for this filtered quantity divided by $\eta$ would exclude an $L^2$ eigenstate in that direction, including a putative radiation-free root whose background normalization diverges. Conversely, the limit zero does not establish finite normalization: a slowly divergent inverse-square spectral moment can still have vanishing successive differences. Equation (19) is a necessary condition, not a replacement for the matching theorem.
 
 The new actual obstruction is (4)–(6): the Dirichlet truncation loses charge-domain invariance and has order-one charge mixing. The concrete unresolved computation is now (9)–(11), restricted at conservative roots with the error control (13)–(17). Global BFSS positivity, complete-conormal nonvanishing, and the improved core quasimode do not evaluate those matrix elements. The actual high-energy overlap remains open.
+
+## Batch 038 continuation
+
+The [interface-flight calculation](core-interface-flight.md) evaluates this diagnostic from above on the actual smoothly filtered squeezed-core trajectory: it is superalgebraically small at every polynomial resolution through the distant interface flight time. The source is the full-window filtered vector, not an identified conservative-kernel vector. That distinction and the actual background constraint prevent a trapping or exact-width inference.

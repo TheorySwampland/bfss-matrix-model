@@ -384,3 +384,7 @@ $$
 converges with norm $O(h^{i+1})$, and its tail is $O(h^{i+1}R_t^{-1})$. Set $a_{{\rm out},h}=f_h+a_{1,h}+a_{2,h}+a_{3,h}$. All its summands lie in a fixed reducing child-energy/outer-momentum channel space. Every $J_i$ tends on its captured coefficient to the same leading vacuum embedding: the extra $Y$ terms are $O(h^2R_t^{-2})$ or smaller, and the filtered leading correction tends to zero by the established binary estimate. Hence $v_h(t)$ tends to the corresponding comparison wave. Integrating (2), divided by $h$, proves (3) with the already constructed wave operator.
 
 The construction uses only actual operator-domain maps and common-form differentiation. The contour locality, its fast-barrier extension and the fourth-order source-matching subtraction in (22) are the additional ingredients beyond three formal insertions. The resulting $O(h^4)$ binary comparison is sufficiently accurate to preserve an independently matched $h^3+O(h^{7/2})$ interface overlap. This note supplies that asymptotic comparison, not the still separate interface overlap or a BFSS positive-point-spectrum exclusion.
+
+## Batch 038 continuation
+
+The [fifth-order comparison](binary-fifth-order-comparison.md) extends this actual construction by one reconstruction level and one captured source. Its explicit fifth-degree source subtraction gives generator defect $O(h^6(1+t)^{-3/2})$, Cook error $O(h^5)$ and a matching local physical range estimate with fourth-order endpoint dressing. It does not supply a new contact passage coefficient by itself.

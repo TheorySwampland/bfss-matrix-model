@@ -522,3 +522,7 @@ The result concerns this specified local \(T\to D\) passage. It does not identif
 ## Batch 031 continuation
 
 The [higher-pair calculation](higher-pair-crossing.md) finds a nonzero two-transfer tensor to four quanta on a single root in the same ordinary type and conjugation sign. Its selected all-bosonic input has not been identified with the actual $L_{D,q}Y_TF_h$ output above; that overlap is the next required coefficient calculation. The [half-integral packet](half-integral-crossing-packet.md) provides a different fixed-type family with a nonzero two-quantum long-pair output.
+
+## Batch 038 continuation
+
+The [complete contact higher-pair observation](complete-contact-higher-pair-observation.md) continues this exact normalized physical preparation, including its original filtered reconstruction and shrinking endpoint factor, to an absolutely continuous detector. The overlap is $A_D\mu_\Theta C_vh^{25/6}+O(h^{67/16})$ with nonzero coefficient. The new proof retains the actual squeezed envelope and complete competing histories; it does not change the original source or promote this packet result to stationary injectivity.
