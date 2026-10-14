@@ -328,3 +328,7 @@ $$
 $$
 
 The first term is a positive bosonic oscillator; the second is a constant finite-dimensional fermion operator. This supplies a precise general oscillator to analyze. Equation (32) alone neither makes its bottom energy zero nor proves that its fermionic ground eigenspace is one dimensional. Its physical low band, block-gauge character, and moving connection must still be determined before an actual line or band projection can replace the selected-line step.
+
+## Frozen quantum continuation
+
+The [forty-ninth-batch averaged-band calculation](core-quadratic-band.md) now determines the unique even full-stabilizer-trivial lowest line and an explicit dimension-independent excitation gap under the small-curvature hypothesis. Its ground energy need not be zero. A separate [selected spinor frame](core-quadratic-spinor-frame.md) gives exact selected-charge zero lines with bounded scalar derivative cost, at an implicit curvature threshold and fixed peeled rank. These are frozen-operator conclusions. The full moving quadratic-slice remainder and actual fast-line capture remain to be estimated.

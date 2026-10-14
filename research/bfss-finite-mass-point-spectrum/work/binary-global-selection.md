@@ -481,3 +481,5 @@ $$
 A compression factor bounded away from one costs order $n^{7/3}$. Energy $O(n^{1/3})$ permits only $a-1=O(n^{-1})$, or absolute root-mean-square compression $O(n^{-1/6})$. This excludes that specific global transport shortcut; it does not exclude cutoffs, anisotropic transport or new compact trials.
 
 The present definite advance is the exterior coefficient (19), moment range (22), weighted global isolation (26)–(29), and logarithmic capacity control (37). Natural-radius compact-child availability, a uniform first-crossing upper bound and the positive-point-spectrum question remain open.
+
+The forty-ninth-batch [quantitative local radius selection](binary-radius-selection.md) gives an explicit finite-coupling onset in separated-center charts without a child ground-state scale premise. The global angular IMS loss remains uncontrolled. That note also constructs actual diffuse positive-window packets whose observed norm in any applicable fixed-$a$ high-frequency frame tends to zero, so such a frame does not supply the missing global coverage.

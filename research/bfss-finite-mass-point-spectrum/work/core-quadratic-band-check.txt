@@ -1,0 +1,6 @@
+Original derivation output, archived without rerunning the calculation.
+The norm comparison tests the explicit fermion identity, not the full theorem.
+
+{'eps': 0, 'formula_error': 7.07087764195359e-16, 'min_boson': 0.9905186505005487, 'min_fermion': 0.9905186505005492, 'signature': 0, 'ground_energy': 7.105427357601002e-15}
+{'eps': 0.0001, 'formula_error': 1.4937938701306877e-15, 'min_boson': 0.9903817087489495, 'min_fermion': 0.9903817182662399, 'signature': 0, 'ground_energy': 1.0926665794386281e-08}
+{'eps': 0.01, 'formula_error': 4.541284225843417e-16, 'min_boson': 0.9767692523153884, 'min_fermion': 0.9768620906857426, 'signature': 0, 'ground_energy': 0.00013118889756924546}
