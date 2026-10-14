@@ -450,3 +450,7 @@ $$
 The anisotropic second derivative in (37) survives with the potential derivative. Moreover, an individual color-curl output is gauge-covariant rather than a physical scalar section. Charge polarization of (37) must retain $[hD_M,\mathfrak G_{\alpha\beta}]$, with $\mathfrak G_{\alpha\beta}=\{Q_\alpha,Q_\beta\}-2\delta_{\alpha\beta}L$. It need not vanish on that output. Neither term is discarded here.
 
 All proofs begin on compact smooth physical vectors. Bounded spectral vectors have the required interior regularity, and all transformations used in (3)–(33) preserve physicality and compact support. The frequency-dependent constants are proved in (19), (26), and (27); fixed-rank domain regularity is not used as a uniform estimate. No conclusion has been drawn about the form norm of the $O(h^{4/3})$ descendant remainder beyond the separately proved bounds. Boundary control, separate centered norms, a count of the coupled channels, and the original increasing-rank positive point-spectrum problem remain open.
+
+## Forty-fourth-batch continuation
+
+The forty-fourth-batch [mean-charge hierarchy](core-mean-charge-hierarchy.md) shows that the actual potential-charge descendants leave every fixed mass-window enlargement and identifies their common bounded polar image and contraction defect. The simultaneous [constraint-image theorem](core-constraint-image.md) improves the upper outgoing form energy to $O(h^{7/8})$ and the radial-mean uncertainty lower power to $h^{9/16}$. The possible nonzero centered variance remains.

@@ -893,3 +893,7 @@ $$
 For every prescribed $\theta>0$, first choose $\mu$ and $\tau$ polynomially small and then impose a sufficiently large polynomial floor. Summing the at most $N$ original insertion stages only enlarges the rank polynomial. The weighted-mass coefficient in (76) is then at most $\theta$. All constants are uniform in $L$.
 
 Equation (76) completes the actual weighted angular current, including its later Clifford transport, without changing the frame, stopping parameter, or canonical products. The present note stops here. To reach (45), the weighted radial and ancestor/spectator currents must still be assembled into the complete original correction $B$. Even if that yields (46), the separate weighted stopped-energy bound (47) is required for a first-moment conclusion. No such propagation or positive point-spectrum exclusion is claimed.
+
+## Forty-fourth-batch continuation
+
+The forty-fourth-batch [complete weighted assembly](stopped-weighted-assembly.md) closes the radial, ancestor, outside and diagonal contributions around the angular theorem here. The final unconditional inequality is $E_f^L+\mathcal Z^L\le K_NE_s^L+\mathcal S^L+CM^2$, with the actual spectator cost retained. The [stopped-band theorem](stopped-weighted-energy.md) controls high stopped energy and reduces the remaining sufficient propagation input to its actual positive spectral-band moment plus that spectator budget. Neither moment nor a spectator absorption margin is inferred.

@@ -233,3 +233,7 @@ For moment propagation, the separate [forest conjugate form](forest-conjugate-fo
 Thus the local angular obstruction is removed, while global stopped-energy exclusion or coupled moment propagation remains open. No exact earlier named conditional propagation theorem has been shown here to have all its hypotheses satisfied. The original finite-mass positive point-spectrum question remains unresolved.
 
 The forty-third-batch [weighted escape calculation](stopped-weighted-escape.md) derives the corresponding growing canonical form and actual correction-current reduction, with uniform truncated-radius source and norm capture. Its weighted cut cancellation keeps the original maps and charges weighted stopped energy. The complete geometric escape inequality and a uniform weighted stopped-energy bound remain separate propagation requirements; the unweighted lower alternative here does not supply them.
+
+## Forty-fourth-batch continuation
+
+The [weighted assembly continuation](stopped-weighted-assembly.md) completes the analogous current comparison with $h_L=L\Omega/(L+\Omega)$ on the same original frame. It retains a weighted stopped-energy cost and an explicit spectator-energy cost whose frozen-aperture coefficient is not certified absorbable. The [stopped spectral-band reduction](stopped-weighted-energy.md) provides a uniform high-energy bound and identifies the remaining actual positive-band moment. The original point-spectrum question stays open.

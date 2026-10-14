@@ -314,3 +314,7 @@ Absolute continuity and analyticity imply only $M_\chi,D_\chi>0$ at each fixed r
 There is an explicit physical configuration showing why a pointwise anisotropy bound cannot follow from the radius alone. For $N\geq4$, choose nine Hilbert--Schmidt orthonormal traceless Hermitian matrices $T_i$ and set $X_i=(r/3)T_i$. Then $G=(r^2/9)I_9$ and $A=F=0$ at any prescribed radius. The matrices can be chosen noncommuting, for example by including an embedded noncommuting pair before completing the orthonormal list. Thus even noncommutation and natural radius do not enforce the required Gram anisotropy. A uniform radial ground-state quantile, if separately obtained, would still not by itself establish (17).
 
 Thus (3) is an actual physical trial family and (4), (6), and (16) are unconditional finite-rank inequalities. The natural-scale estimate (17) is conditional on the stated measurable quantities. No assertion is made that the 256th Dirichlet gap is false for the actual model, and these trial vectors do not imply positive spectral atoms.
+
+## Forty-fourth-batch continuation
+
+The [compact binary data theorem](binary-compact-charge-data.md) sharpens the zero-state cutoff condition to the radial resistance $B_n(R)=\sup_xM_n(x)\int_x^Rdt/w_n(t)$, with cutoff energy between $1/(8B_n)$ and $1/(2B_n)$. Its strong natural-ball threshold is sufficient for the conditional physical binary energy lift and 256-dimensional trial space. The required actual radial-distribution lower bound remains unproved.

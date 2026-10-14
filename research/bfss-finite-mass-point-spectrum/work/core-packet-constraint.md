@@ -216,3 +216,7 @@ $$
 Thus the full true low packet concentrates near the joint relation $f=-2x^3V$, with negligible positive Yukawa part. The estimate is valid without differentiating this joint spectral projection.
 
 The relation is a necessary constraint on the actual low packet, not a proof that the pointwise relation has no physical solutions. It does not separately bound $\delta a_\alpha u$ or $\delta b_\alpha u$, count the remaining coupled angular states, preserve the original mass window under polynomial multiplication, or construct an exact positive spectral atom. For the scalar radial exclusion implied by free/potential charge balance, see the separate [balanced core barrier](core-balanced-barrier.md).
+
+## Forty-fourth-batch continuation
+
+The forty-fourth-batch [constraint-image theorem](core-constraint-image.md) retains the small whole-packet norm in the exact matrix identity. At mass energy it improves every fixed weighted constraint norm to $O(h^{7/16})$ and gives image form energy $O(h^{7/4})$, for the native Dirichlet and compactly observed actual global packets. It does not close separate centered norms or the coupled count.
