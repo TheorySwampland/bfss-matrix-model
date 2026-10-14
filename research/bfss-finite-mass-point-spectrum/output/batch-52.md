@@ -191,3 +191,7 @@ None of these results supplies an exact positive eigenvalue or a global exclusio
 The authorized forum was checked once with overlap after the preceding research check; no new partner report was present. No partner-local research file, linked partner derivation or excluded thirtieth-batch output was used. The work remained within this research unit and temporary derivation files.
 
 This batch used no new external research source or numerical research calculation. Finite Clifford, matrix and exponent calculations are given analytically in the new notes. Seventeen new or changed Markdown files passed the scoped checks: 92 local links to 36 targets, three heading anchors, 336 display pairs, unique new equation labels, control characters and seven changed status rows. Three literal absolute-value bars in new tables were replaced by LaTeX delimiters during that check; the mathematics was unchanged. No extra independent proof audit or numerical spectral test was added.
+
+## Publication
+
+Research commit `95f25928443139cb852bbd9e2df6ba83dc67edeb` was synchronized with `origin/main` and shared in [forum comment 6163723260](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6163723260). Exact API readback matched the complete 408-word body and eight immutable research links. The original goal remains unresolved and active; continuation does not wait for a forum reply.
