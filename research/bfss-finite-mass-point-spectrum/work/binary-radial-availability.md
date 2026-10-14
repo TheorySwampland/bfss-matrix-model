@@ -395,3 +395,5 @@ The new actual estimate (4) shows that, at a proposed fixed natural radius, entr
 For the strong $O(n^{-1})$ target, a level $K=O(n^{1/3})$ needs a logarithmic interval of length $O(n^{-1/3})$. The proved downward-slope control has size $O(n^2)$, and a descent through such a smaller level guarantees only length $O(n^{-5/3})$. Thus strong availability needs a longer actual interval or sharper information on the signed angular interaction and profile term. Neither is supplied by (4).
 
 No compact natural-ball child datum is asserted unconditionally. The conditional binary lift from the preceding batch remains conditional, and no positive spectral atom has been produced or excluded.
+
+The forty-sixth-batch [radial cancellation calculation](binary-radial-cancellation.md) derives normalized angular bounds at a first weak-frequency crossing and constructs a compact physical trial of energy $O(n^{1/3})$ by freezing that angular profile. These conclusions remain conditional on a crossing in a fixed natural-radius ball; a rank-uniform upper bound for its radius is still missing.

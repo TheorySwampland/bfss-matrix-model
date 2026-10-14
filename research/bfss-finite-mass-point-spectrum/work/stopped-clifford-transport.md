@@ -457,3 +457,7 @@ dp_c=d_{\rm stop}p_c+d_{\rm desc\,free}p_c,
 $$
 
 with the original canonical synthesis, forcing, and stopped-energy comparison of the preceding note. Its cross-cut collision compatibility and its reduction to favorable stopped energy remain separate obligations. No replacement partition, arbitrary common product, or changed fast map has entered (1)–(36).
+
+## Bare-row continuation
+
+The forty-sixth-batch [transport theorem](stopped-resonant-transport.md) supplies the canonical graph of the original collared bare row. The forced-child discard bound and full suffix corrector therefore apply directly, without low-cut synthesis in the later-Clifford chain. The resulting correction has weight $3/2$ and its new source remainder has weight $5/2$ for every charge. This does not remove other uses of spectral synthesis or close first-cut and diagonal/interterminal transport.

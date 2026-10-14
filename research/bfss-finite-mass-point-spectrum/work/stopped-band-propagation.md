@@ -398,3 +398,7 @@ This is an actual geometric cancellation using the zero child jet and the actual
 The leading $C_{\alpha,\infty}$ remains. When one has the exact same-product scalar frame and its compatible range, that pure center connection is removed by the existing scalar synthesis identity; no small inverse-radius coefficient is needed. For the actual forest, the fast compression, the Gram compatibility row and the coupling between distinct terminal products must be compared before that identity can be used. The present result does not perform that comparison or discard those rows.
 
 The condition (16) also separates this point-threshold mechanism from the surviving continuous child band. A bounded positive spectral interval of $H_s$ has not been shown to possess a bounded child-position moment, and no such property is inferred from finite propagation of a smooth energy filter. Consequently (18)–(32) close a specific scalar threshold remainder, not the full continuous band in (4). The actual band first moment remains unresolved.
+
+## Transport continuation
+
+The forty-sixth-batch [resonant transport theorem](stopped-resonant-transport.md) proves a one-power canonical source for the original collared bare row and gives the complete later-Clifford correction with weights $3/2$ and $5/2$. It removes the low-cut replacement loss from this chain and retains the full correction and Gram defect. The first-cut geometry, diagonal/interterminal comparison and continuous stopped-band conclusion required here remain open.

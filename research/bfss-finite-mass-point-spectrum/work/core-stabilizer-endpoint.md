@@ -163,3 +163,7 @@ The real adjoint inner product supplies the invariant contraction. Each power $0
 The three trivial real color directions contribute forty-eight real fermions, whose full Clifford module has dimension $2^{24}$ and is invariant. Tensoring these factors with the selected invariant nonzero-mode residual eigenvector and the active endpoint vacuum proves the multiplicity in (2). The $O(h)$ constraint estimate holds uniformly on the resulting subspace because every zero-mode operator factor is acted on trivially by the full $f$ and the potential drifts.
 
 Finally, the same actual configuration has $x^6V_N=(289413/20000)(1-N^{-2})>81/8+4$ for large rank, as proved in the endpoint note. Thus neither the necessary scalar radial observation nor stabilizer invariance removes this pointwise family. Control of angular variation, its full physical kinetic energy, and the radial spectral equation remains essential.
+
+## Differential continuation
+
+The forty-sixth-batch [orbit calculation](core-endpoint-kinetic.md) identifies the full stabilizer, computes its color inertia and proves a uniform positive ordinary orbital cost on this endpoint subspace. The separate [normal connection](core-endpoint-normal.md) derives the forced centralizer derivative and complete residual-Clifford charge source. These extend the fiber construction to necessary physical differential conditions; the complete coupled Hamiltonian estimate remains open.

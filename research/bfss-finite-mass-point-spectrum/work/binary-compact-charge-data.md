@@ -518,3 +518,5 @@ The completed new reduction is therefore precise. A bound $\Xi_n(C)\gtrsim n^{-2
 ## Forty-fifth-batch continuation
 
 The [actual radial descent theorem](binary-radial-availability.md) proves that a first logarithmic-slope descent to order $n$ before $Cs_n$ automatically supplies the weak resistance lower bound used here. Its anticommutator keeps the full angular profile. The balanced barrier supplies a lower location for that descent, while the required uniform upper radius and the stronger resistance threshold remain unproved.
+
+The forty-sixth-batch [radial cancellation calculation](binary-radial-cancellation.md) also supplies the weak compact datum directly by freezing the normalized angular profile at a first weak-frequency crossing and using a compact radial packet. Its $O(n^{1/3})$ energy bound is conditional on that crossing occurring in a fixed natural-radius ball; the required uniform upper radius remains unproved.
