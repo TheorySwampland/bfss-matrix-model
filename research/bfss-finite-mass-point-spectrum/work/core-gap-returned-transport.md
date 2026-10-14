@@ -588,3 +588,7 @@ The new work is the stronger odd row, the reduction of the full even source to d
 The unit ENTRY was reread in full. Two existing helpers supplied complementary derivations in `/tmp/bfss-batch53-covariant-transport.md` and `/tmp/bfss-batch53-returned-sylvester.md`; no additional agent was spawned. No external literature, other research unit, partner-local or partner-linked derivation, excluded batch-30 material, forum exchange, or numerical research computation was used. Only this new note is edited by this task.
 
 The remaining question is whether the three $\sqrt h/s$ returned contributions in (31) have a further combined canonical metric structure or cancellation. The separate estimates leave the energy scale $h^{3/2}$, above $h^{5/3}$. No positive observed mass, child spectral atom, or resolution of the original point-spectrum problem follows yet.
+
+## Fifty-fourth-batch continuation
+
+The fifty-fourth-batch [combined-return calculation](core-gap-combined-return.md) retains the actual domains and reorganizes the remaining returns into four combined terms with a mass-compatible remainder. Its actual two-sided compressed estimate and low-source reciprocity give the new norm-retaining filtered coefficient a canonical error $h/s^3$, below mass order. The unfiltered coefficient keeps the bound proved here, and the new theorem retains the fixed-gap, bounded-background and captured-norm premises.

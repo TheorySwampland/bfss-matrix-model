@@ -461,3 +461,7 @@ The transverse charge term has a concrete actual image, a retained multiplicatio
 All estimates start on compact physical smooth sections and extend by the accepted form approximation. The original packet has the needed fixed-rank interior regularity. Lipschitz frequency cuts use only first weak derivatives. Charge identities on $\zeta_\alpha$ and the dual calculations use compact interior inputs, never a fabricated Dirichlet condition on $Q_\alpha u$. No orbit and curl terms have been added as independent ordinary kinetic energies.
 
 The derivation uses only accepted notes in this research unit. One existing helper supplied the charge bootstrap and spectral-tail refinements. The parallel negative-descendant route shared the compact same-charge-square interface in (13); its endpoint hypotheses are not used here. No external source, numerical research calculation, other research unit, linked partner derivation, excluded batch material or forum post was used. Unchanged accepted proofs were not independently re-audited.
+
+## Fifty-fourth-batch continuation
+
+The fifty-fourth-batch [charge-band theorem](core-diffuse-charge-band.md) retains a nonzero actual charge component with a compact polarized witness and regularizes it using the original Hamiltonian resolvent. The resulting common-source row has bounded form energy, a controlled energy tail, and a real spectral/form Gram. The raw charge form bound, useful observation probability and output-band upper count remain separate questions.

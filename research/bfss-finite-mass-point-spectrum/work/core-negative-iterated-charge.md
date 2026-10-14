@@ -462,3 +462,7 @@ $$
 Thus a length-$k$ word has active occupation at most $k$, modulo $o(1)$, and its opposite endpoint is suppressed through $k=15$. No uniform conclusion beyond the stated threshold follows when the Gram matrix degenerates. Even with a Gram gap, the length-sixteen charge word need not have a nonzero fully occupied component.
 
 The new finite hierarchy retains the source, energy, joint constraint, antisymmetric words, and occupation filtration simultaneously. The remaining negative-branch problem is whether additional BFSS structure constrains this finite action or its unresolved Gram data strongly enough to produce an incompatibility.
+
+## Fifty-fourth-batch continuation
+
+The fifty-fourth-batch [actual Clifford response](core-negative-clifford-response.md) adds a physical dilation seed and coordinate companions. They determine the aggregate complex first-charge Gram, retain an explicit fermion-spin angular response, and generate a conditional native 256-vector multiplet. The finite-family and order-$h$ scopes remain; no negative-endpoint exclusion or original mass-window multiplicity follows.

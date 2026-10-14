@@ -345,3 +345,7 @@ Since \(\kappa_B=2\sqrt{2M}|\delta e|\) and bounded radius forces
 It gives no counterexample to (1).
 
 This note bounds the complete leading diagonal coefficient at fixed external gaps and graph buffer. It does not estimate the actual differential return, higher normal terms, or complementary fast response, and therefore does not by itself prove mass-order physical transfer. The color-expression argument is a new derivation whose use in the root theorem should retain its explicit fixed-gap and real-structure hypotheses.
+
+## Fifty-fourth-batch continuation
+
+The fifty-fourth-batch [bulk derivative theorem](core-quadratic-bulk-derivative.md) separately closes the complete actual metric differential row below mass order. The [native covariant-return theorem](core-quadratic-covariant-return.md) controls its complementary range defect. The diagonal coefficient result here is retained unchanged; the even vacuum/excited zeroth-order return still requires its own estimate.

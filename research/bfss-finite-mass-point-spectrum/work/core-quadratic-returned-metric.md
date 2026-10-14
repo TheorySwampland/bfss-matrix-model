@@ -161,7 +161,7 @@ $$
 \boxed{
 K_I(u)\le C\bigl(q_{\rm phys}[\psi]+N^{-1/2}\|u\|^2\bigr),
 \qquad
-K_{m all}(u)\le C\bigl(q_{\rm phys}[\psi]+\|u\|^2\bigr).
+K_{\rm all}(u)\le C\bigl(q_{\rm phys}[\psi]+\|u\|^2\bigr).
 }
 \tag{16}
 $$
@@ -543,3 +543,7 @@ The mean-metric estimate (15), intrinsic partial kinetic estimate (16), and actu
 The unit ENTRY was reread in full. Two existing helpers were reused and no additional agent was spawned. The actual-domain window construction was compared with the new [component returned-transport note](core-gap-returned-transport.md) only for its operator organization. Its stronger canonical floor, special component derivative structure and interior shifted-cokernel estimates were not transferred to this quadratic setting. The quadratic gap, source, window loss and Moore–Penrose series used above are supplied explicitly here.
 
 This is a fifty-third-batch direct derivation. No external literature, other research unit, partner-local or partner-linked derivation, excluded batch-30 material, forum exchange or numerical research computation was used. Only this new note is edited by this task. The preceding accepted quadratic proofs were used at their stated scope and were not independently re-audited.
+
+## Fifty-fourth-batch continuation
+
+The fifty-fourth-batch [bulk derivative theorem](core-quadratic-bulk-derivative.md) closes the traceless bulk row left in (27), and combines it with the other actual metric rows. The [native covariant-return theorem](core-quadratic-covariant-return.md) closes the shifted cokernel, reciprocity and complete returned-series defect. It also gives the actual relative parity and normal-return bounds. The full even static covariant return remains, and the complete quadratic canonical floor (3) is not promoted to mass order.

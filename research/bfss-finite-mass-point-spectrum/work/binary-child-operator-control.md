@@ -663,3 +663,7 @@ $$
 Tilting the axis out of the polygon plane can only increase the ratio. On commuting diagonal tuples the map (47) is diagonal on matrix units, and its norm is the maximum of exactly these crossing-pair ratios. This proves (61), including one-vertex groups and their complements.
 
 This last result only excludes a uniform bound on the maximal Hilbert--Schmidt slope obtained by choosing one axis and one split. It does not exclude an improved estimate of the Haar-Hessian-weighted nuclear norm, an average over geometry, or a different full-charge localization. In particular the Haar Hessian at zero fast coordinate contains a factor of order $\lambda/N^2$, so replacing its weighted action by the largest slope may lose useful averaging. Neither (61) nor the diffuse ray (41) is an actual low-energy mass counterexample.
+
+## Fifty-fourth-batch continuation
+
+The fifty-fourth-batch [diffuse-geometry theorem](binary-diffuse-geometry.md) proves conditional actual capture on an open balanced region by averaging the Haar covariance, inverse gaps and force. It also gives an actual smooth bridge partition of the general diffuse sector with rank-independent weighted IMS. Entry into the specified neighborhood and the full bridge/moving-splitting charge remain unproved; the global commutator theorem here is unchanged.

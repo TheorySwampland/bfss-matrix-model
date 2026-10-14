@@ -428,3 +428,7 @@ The hard result of this batch is therefore (25): both known common charge correc
 ## Source use
 
 The derivation uses this unit's accepted [partial connection](stopped-partial-connection.md), [filtered connection](stopped-filtered-connection.md), [refined transport](stopped-refined-transport.md), [common refinement](stopped-common-refinement.md), [canonical frame connection](common-frame-connection.md), [first-cut source](stopped-first-cut-source.md), [resonant transport](stopped-resonant-transport.md), and [stopped-band propagation](stopped-band-propagation.md). No external literature, webpage or forum was consulted, and no numerical or symbolic research calculation was run. Only this new note was written in this batch.
+
+## Fifty-fourth-batch continuation
+
+The fifty-fourth-batch [common forced-charge theorem](stopped-common-charge-transport.md) closes transport of the complete actual compatible column when its original incoming forcing is retained. The apparent forcing-discard term cancels in the full equation. A common physical upper leaf window and an old normal derivative bound are also established. The full common connection, original sharp-filter order and canonical strong-source requirement are retained.
