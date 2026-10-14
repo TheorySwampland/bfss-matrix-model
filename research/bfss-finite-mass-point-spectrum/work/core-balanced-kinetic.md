@@ -544,3 +544,7 @@ The exact commutator and scalarization identities begin on compact smooth physic
 The fine frame acts on the same global or native full Dirichlet Hamiltonian as the original packet. No charge is assumed to preserve a Dirichlet spectral interval, and no differentiated vector receives an additional boundary condition.
 
 The improved active norm reaches the natural color-frequency scale. It does not remove the ordinary kinetic cost of physical gauge-orbit motion or the centralizer normal directions; the [endpoint kinetic calculation](core-endpoint-kinetic.md) makes those limitations explicit. The new relative capture still requires nonvanishing small-frequency observation. Neither the number of surviving coupled channels nor the original positive point-spectrum question is decided.
+
+## Diffuse uncertainty continuation
+
+The fiftieth-batch [diffuse horizontal estimate](core-diffuse-algebra.md) combines an exact curl divergence with completion of squares to bound the inverse-potential moment $\int r^4U^{-1}|z|^2$ by $s^2\mathcal H[z]$, with a uniform leading coefficient. A frequency-sensitive version applies on $s\mu\le M$. The actual scalarization above then supplies inverse-potential and joint-region observation bounds. The curl cost cannot be assigned entirely to the Gauss divergence, but it is not proved orthogonal to the orbital cost; the complete fermion correction still prevents a full-gap conclusion.

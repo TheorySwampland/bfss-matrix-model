@@ -569,3 +569,7 @@ $$
 Taking the infimum over unit vectors proves (40). This derivation uses only the fixed-model structure, the isolated Lie factor, and elementary operator-norm bounds; it adds no numerical evidence or external input.
 
 Combining (40) with (18) yields a pointwise charge lower bound of order at least $N^{-4L}$ on the fixed-radius configuration, since $h\asymp N^{-2}$. This is a polynomial obstruction to an arbitrarily accurate exact-endpoint common kernel, but it is far weaker than a bound of order $h$ for the squared charge norm. Achieving that scale by (18) would require $\lambda_{N,-}\gtrsim h^{-1}\asymp N^2$, whereas (40) is a decaying lower bound with an unspecified fixed exponent. It also supplies no neighborhood or differentiated-endpoint-error estimate beyond (23)--(39).
+
+## Actual packet continuation
+
+The fiftieth-batch [endpoint stability theorem](core-endpoint-stability.md) closes the positive branch on actual balanced mass packets, using the full Hamiltonian commutator and the existing joint constraint. It needs no special Pauli neighborhood or small cross-pair bracket. The negative branch instead produces a weighted descendant in an energy band of order $h$ and remains unexcluded. A fixed-model pairing construction also gives a uniform upper bound for the complete algebraic fiber gap, so that unrestricted gap cannot grow like $N^2$. An energy-constrained negative-band estimate remains a distinct possibility; no full-stabilizer invariance is asserted for the upper-bound vectors.

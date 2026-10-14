@@ -398,3 +398,7 @@ The present result supplies the correct averaged physical fast band, its explici
 ## Derivation calculation
 
 During the new fermion-matrix derivation, a [small numerical calculation](core-quadratic-band-check.py) compared the direct average of all sixteen coefficient matrices with (14), using real $16\times16$ gamma matrices and a two-dimensional block against a scalar block. The [original output](core-quadratic-band-check.txt) is archived without rerunning it. The three fixed examples gave formula errors below $1.5\times10^{-15}$. Their ground shifts are consistent with (36), including a positive shift on a noncommuting perturbation. This calculation checks the new matrix identity on those examples; it neither proves the theorem nor tests a spectrum of the full BFSS operator.
+
+## Actual capture continuation
+
+The [fiftieth-batch actual quadratic capture](core-quadratic-capture.md) controls the physical packet at fixed peeled rank, radius and gap. Its capture projector uses a curvature-corrected selected-charge zero line and the exact graph Spin lift of the horizontal slow-momentum coefficient. That result does not capture onto the averaged lowest band of the present note or replace the physical projector by the old unrotated frozen projector. Canonical block coefficient energy and transfer at the original mass scale remain open.

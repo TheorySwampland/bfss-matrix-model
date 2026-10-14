@@ -329,3 +329,7 @@ Thus iterating a fixed-$a$ high-frequency frame cannot exhaust general actual lo
 ## Source
 
 The local input is the exact slice, neutral fast line, raw estimate and diagonal compression in the supplied manuscript's [fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). Its [profile argument](../input/openai/threshold-bound-state/sections/06-profiles.tex) supplies the comparison with the earlier qualitative extraction and gluing procedure. The weighted free Dirac inequality and positive child weighted gap are accepted from [the forty-eighth batch](binary-global-selection.md). The fixed-gap frame is used at the scope stated in [its capture note](core-gap-capture.md). The arbitrary-internal estimate, finite projection rate, projected dual estimate, explicit local onset and finite child projection are new derivations here. No external source search is used in this batch.
+
+## Global onset continuation
+
+The fiftieth-batch [global onset theorem](binary-global-onset.md) now glues the same-partition atlas and controls the cross-stratum weighted IMS loss. It proves $\|rQ_N\psi\|\ge2\|\psi\|$ outside a finite recursively specified $R_N=K_N\max(1,R_m:m<N)$, without child ground moments or a compact quantum threshold. The rank growth of the finite geometric constants $K_N$ remains uncontrolled, so a natural-radius bound does not follow.
