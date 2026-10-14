@@ -380,3 +380,7 @@ $$
 $$
 
 The source budget is homogeneous in the input norm, so the finite excess-energy error has been included in the final constant. This derivation does not assume spectator absorption. A uniform bound on the displayed actual spectral-band moment and on $\mathcal S^L$ is sufficient for the first total-radius moment. Alternatively, a separately established spectator absorption margin reduces the requirement to the band alone as described above. Neither bound is supplied here. The original outside-energy cost and the actual positive stopped spectral band are the two remaining terms in (34).
+
+## Forty-fifth-batch continuation
+
+The [explicit spectator absorption](stopped-spectator-absorption.md) removes the separate spectator budget for an admissible profile with $K_3\le26$. The remaining sufficient condition is one positive stopped-band first moment. The [two-source propagation theorem](stopped-band-propagation.md) identifies weighted zeroth-order and divergence conditions uniform through all child thresholds, and closes an actual same-product scalar remainder under a point-child moment premise. The full transported correction and continuous stopped band remain open.

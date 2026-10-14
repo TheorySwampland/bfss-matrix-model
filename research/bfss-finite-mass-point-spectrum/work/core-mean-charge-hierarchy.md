@@ -404,3 +404,7 @@ This is an identity for actual channel images. It does not identify a joint labe
 The outgoing odd potential images have nonzero norm, leave the original mass interval, and admit a common polar description. In the global realization their normalized charge transforms satisfy an actual bounded Clifford hierarchy with a common spectral measure. The even centered potential problem is reduced to the positive contraction defect (23).
 
 These conclusions do not imply spectral invariance of a multiplier image, relative capture of a tiny mean image, separate centered-potential smallness, a bound on the coupled angular dimension, or a positive point-spectrum conclusion. A new mechanism must control $\mathsf D$ on the specific vectors $v$ in (5), or turn the spectral transition in (4) into a global exclusion argument.
+
+## Forty-fifth-batch continuation
+
+The [strong polar-source continuation](core-polar-variance.md) proves a form bound for the mean-charge remainder, sharpens the mass-window components of the potential-charge and constraint images to $O(h^{1/2})$ and $O(h)$, and identifies the compressed mean potential as a negative radial kinetic form. The [configuration-frequency observation](core-configuration-frequency.md) gives relative order-$h$ output capture and a fixed gap from maximal variance under a nonvanishing observed norm. Neither result proves small centered variance.

@@ -264,3 +264,7 @@ The spatial Gram barrier rules out deficient spatial shape in a fixed observed c
 The dimensions in (13) and (22) are full fermion-fiber dimensions. They are not dimensions of gauge-invariant angular sections or of any physical spectral subspace. In particular, the displayed color configurations have stabilizers, and no passage from their pointwise Clifford eigenspaces to global physical sections is asserted.
 
 Finally, with $M_\alpha(r)=A_\alpha/r+r^2B_\alpha$, the centered full radial graph involves the kinetic variance, $r^4S_B$, and their mixed term. The mixed term can cancel or reinforce the separate potential term. Neither the common pointwise potential kernel nor the arbitrarily small positive gap in (25) therefore constructs a low radial state or excludes coercivity of the complete retained radial form. The remaining control must use that full differential structure.
+
+## Forty-fifth-batch continuation
+
+The [residual endpoint calculation](core-polar-endpoint.md) shows that the actual common potential endpoint leaves a large quadratic fermion Hamiltonian. At $q=99/100$, $x=3$, the resulting fiber satisfies the known radial lower-potential condition and the stronger joint constraint with $O(h)$ error. The [stabilizer continuation](core-stabilizer-endpoint.md) retains at least $2^{24}k^{32}$ connected-stabilizer invariant vectors at $N=8k$. Their extension to angular sections with controlled kinetic energy is not proved.

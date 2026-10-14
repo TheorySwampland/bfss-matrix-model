@@ -448,3 +448,7 @@ $$
 $$
 
 Under that additional spectator premise, a uniform upper bound on $E_s^L$ gives the first total-radius moment through (35) and monotone convergence. More generally, the unconditional sufficient requirement from (36) is $\sup_L(E_s^L+\mathcal S^L)<\infty$. Neither requirement is proved here. The assembly closes the weighted radial, angular, ancestor, outside-current, and diagonal contributions, while retaining the actual weighted spectator-energy and stopped-energy obligations. The finite-mass point-spectrum question remains unresolved.
+
+## Forty-fifth-batch continuation
+
+The [explicit spectator calculation](stopped-spectator-absorption.md) replaces the unspecified radial constant by a certified bound when $K_3=\sup t^3[-w_0'(t)]\le26$. An explicit smooth profile instantiates the original profile axioms and gives a spectator coefficient at most $3/4$ at the unchanged aperture. Its new complete inequality absorbs that cost. This is a theorem for the instantiated frame, not an identification of coefficient arrays from different numerical profiles.

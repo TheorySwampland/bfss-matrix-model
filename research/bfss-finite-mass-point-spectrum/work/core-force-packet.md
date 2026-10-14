@@ -381,3 +381,7 @@ The capture occurs in a fixed enlargement of the mass window. Neither (34) nor (
 ## Forty-second-batch continuation
 
 The [forty-second-batch resolution theorem](core-mass-scale-resolution.md) extends the weighted force and mixed-image estimates to compact observation of the actual global packet, then constructs a growing joint mass-scale frame. The [interior mixed-charge theorem](core-centered-transport.md) uses the weighted force on full charge images, and the [potential-frame theorem](core-potential-frame-frequency.md) uses the universal compact force directly. Their remaining centered and scalar-coercivity requirements are explicit.
+
+## Forty-fifth-batch continuation
+
+The [configuration-dependent force theorem](core-balanced-force.md) sharpens the universal bound by retaining $m(y)=(\sum_i\|y_i\|_{\rm op}^2)^{1/2}$. Its scalar localization keeps the transition norm and only first derivatives. The [frequency-local constraint](core-configuration-frequency.md) uses this gain on actual packet vectors without assuming invariance of a low spectral interval under the cutoff.

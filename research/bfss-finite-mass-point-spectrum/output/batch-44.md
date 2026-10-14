@@ -25,7 +25,7 @@ The useful improvement is to retain the small multiplier norm in the spectral te
 
 $$
 q_L[Au]\le\varepsilon\|A\Pi_\varepsilon\|^2
-C_R\left[h^2(s^2\varepsilon+s)+h^2+h(Nd)^{-1/2}\right],
++C_R\left[h^2(s^2\varepsilon+s)+h^2+h(Nd)^{-1/2}\right],
 \qquad s=\sqrt{d/N}.
 $$
 

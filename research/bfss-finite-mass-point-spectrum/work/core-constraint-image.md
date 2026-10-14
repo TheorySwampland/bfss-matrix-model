@@ -263,3 +263,7 @@ $$
 $$
 
 This replaces the previous power $h^{7/12}$, but it still leaves a gap to the upper bound $O(\sqrt h)$. Neither (2), (21), nor (22) separates all centered angular charges, bounds the dimension of the joint constraint band, or decides the original positive point-spectrum question.
+
+## Forty-fifth-batch continuation
+
+The [configuration-frequency continuation](core-configuration-frequency.md) retains the one-particle coefficient norm in both the force and Yukawa commutator. Its gauge and Spin(9) invariant observation gives constraint norm $O(\sqrt h)$ and image energy $O(h^2)$ where that norm is $O(s^{-1})$. No nonvanishing probability in the region is inferred. The unrestricted estimates here remain valid.
