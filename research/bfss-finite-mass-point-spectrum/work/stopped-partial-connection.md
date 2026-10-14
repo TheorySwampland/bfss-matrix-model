@@ -475,3 +475,7 @@ The remaining task is therefore to contract or glue the distinct selected rows (
 ## Source use
 
 The arguments use this unit's accepted [refined transport](stopped-refined-transport.md), [common refinement](stopped-common-refinement.md), [first-cut source](stopped-first-cut-source.md), [resonant transport](stopped-resonant-transport.md), [cross-cut kernel](stopped-cross-cut-kernel.md), [common fast band](common-fast-band.md), [block fast line](block-fast-line.md), [block line connection](block-line-connection.md), and [block line row](block-line-row.md). The original question was also reread from its local input file. No external literature, webpage or forum was consulted, and no numerical or symbolic research calculation was run. Only this new note was written in this batch.
+
+## Fifty-second-batch continuation
+
+The [filtered-connection theorem](stopped-filtered-connection.md) gives the fixed-family scalar sandwich two radius powers and turns its smooth-filter connection defect into one common all-sixteen-charge correction. The original flat angular zero supplies a strong bare collar in the precise order $P\,r_c f(H_s)E_{\rm coll}$. The actual bounded auxiliary module also permits one-sided passage to a finest-leaf window containing zero. Different output families still need a common retained-product comparison; the original sharp-filter commutator and stopped/free marking remain explicit boundaries.

@@ -352,3 +352,7 @@ The selected frozen line retains the preceding evenness and full color-stabilize
 ## Source
 
 The root derivation supplies the collective Fourier commutator inverse, spectral-chain span estimate and their actual-frame application. A focused helper supplied the terminal-pair exponent optimization and the explicit signature obstruction, with the maximal-commutator convention used here. All arguments are recorded above. No external source, numerical calculation or symbolic computation was used.
+
+## Fifty-second-batch continuation
+
+The [actual shrinking-threshold capture theorem](core-quadratic-shrinking-capture.md) now tracks the complete moving coefficients. It proves $q_f\le C(q_{\rm phys}+N^{-2}a^{-50}M)$ and asymptotically complete norm capture for $a\gg h^{3/688}$. This narrower range includes the scalar-frame condition here. Uniform canonical slow transfer and mass-order comparison remain open.

@@ -406,3 +406,7 @@ Moreover, the ambient cutoff coefficient in (38) is of order $N/\theta^2$ at a b
 ## Source and scope
 
 The accepted inputs are the actual corrected lifts and neutral fast line from the supplied manuscript's [lift construction](../input/openai/threshold-bound-state/sections/05-lifts.tex) and [fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), the weighted essential lower bound from [the forty-eighth batch](binary-global-selection.md), and the explicit collar recipe from [the fiftieth batch](binary-global-onset.md). The matching essential upper construction, balanced reach calculation, Gaussian operator capture and relative-gap slice estimates are the new derivations recorded here. No external literature search, source modification, or numerical test is used in this batch.
+
+## Fifty-second-batch continuation
+
+The [actual operator-cylinder capture theorem](binary-operator-capture.md) now controls physical graph vectors under an ordered axis gap and a diagonal-child operator bound, without a normal-vacuum or fast-width premise. Its complete Cartesian sixteen-charge Ward identity gives a tail bounded by $Ce^{-c_L\tau\theta^2\delta^3}M+Cq_\tau/(\tau^2\theta^2\delta^4)$. At balanced natural scaling the fast-cutoff IMS energy coefficient is $O(A^{-6}\theta^{-4}N^{-2})$. A Haar version removes the initial narrow spectral-window hypothesis. Actual child-cylinder confinement and global natural-radius onset remain open.
