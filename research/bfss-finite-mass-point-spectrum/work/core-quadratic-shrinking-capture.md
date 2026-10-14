@@ -353,3 +353,7 @@ The theorem closes the previous fixed-$a$ restriction for actual norm capture in
 ## Source
 
 The main task derives the uniform absorption and actual scalar-row consequence from the accepted capture decomposition and sharper commuting modulus. An existing coefficient-budget helper supplies the explicit inverse, derivative, connection and rectangular-column powers used above. Those new calculations are reproduced in the proof. No numerical research calculation, external source or independent audit of unchanged results was used.
+
+## Fifty-third-batch continuation
+
+At fixed external gaps, [physical curvature absorption](core-quadratic-curvature-absorption.md) now controls the entire leading projected coefficient below mass order. The [returned-metric analysis](core-quadratic-returned-metric.md) separately controls the mean, peeled/center and higher normal derivative rows and constructs an actual complementary intertwiner with its cokernel retained. These fixed-threshold component results do not change the shrinking norm-capture range proved here or supply full canonical mass-order transfer.

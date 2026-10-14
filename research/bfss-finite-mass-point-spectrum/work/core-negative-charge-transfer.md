@@ -504,3 +504,7 @@ $$
 The individual second charges are asserted only in the form dual. The antisymmetric second-charge component has not been removed, and no charge-image form-energy bound is inferred from (41).
 
 The resulting first-stage system has the original negative descendant, sixteen actual charge rows with known order-$h$ spectral intensity, vanishing joint constraint, suppressed weighted double occupation, and the explicit nonzero source $Wv_\ell$. It explains why the first charge does not feed the excluded positive endpoint. It does not exclude the negative branch or construct an original mass-window state.
+
+## Fifty-third-batch continuation
+
+The [finite native hierarchy](core-negative-iterated-charge.md) iterates actual spectrally regularized interior charges while retaining form control, the variable-energy residual, joint constraint and every antisymmetric word. Strong adjacent Clifford relations and the propagated occupation filtration extend the first-charge result here. They do not identify the top word with highest active occupation or exclude the negative branch.

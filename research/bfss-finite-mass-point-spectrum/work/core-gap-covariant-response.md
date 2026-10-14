@@ -708,3 +708,7 @@ The missing estimate is on the returned covariant source, for example (25), or o
 The accepted inputs are this unit's [capture estimate](core-gap-capture.md), [effective-charge estimate](core-gap-effective-charge.md), [mass-comparison construction](core-gap-mass-comparison.md), and [normal-response construction](core-gap-normal-response.md). The unit ENTRY was reread in full. Two existing helpers supplied complementary actual normal-response and operator-Sylvester derivations, recorded temporarily in `/tmp/bfss-batch52-covariant-response.md` and `/tmp/bfss-batch52-operator-sylvester.md`; no further agent was spawned.
 
 No external literature, external research unit, partner-local or partner-linked derivation, excluded batch-30 material, or forum exchange was used. No new numerical or spectral computation was performed. The examples and constants above follow from the displayed exact matrix, Fourier, variational, and operator calculations. Only this new research note is changed by this task; accepted notes and status files are not edited.
+
+## Fifty-third-batch continuation
+
+The [returned-transport theorem](core-gap-returned-transport.md) controls the actual directional source and complete parity mixed-square inverse, improving the canonical floor to $h/s^2\asymp h^{3/2}$. Its finite low-window return has a tail below mass order and an interior positive-metric interface. The remaining normal Hamiltonian return and cutoff-energy inheritance are retained; the original mass scale is not yet reached.

@@ -470,3 +470,7 @@ What remains is an actual common retained-product comparison that carries those 
 ## Source use
 
 The derivation uses this unit's accepted [partial connection](stopped-partial-connection.md), [refined transport](stopped-refined-transport.md), [common refinement](stopped-common-refinement.md), [first-cut source](stopped-first-cut-source.md), [resonant transport](stopped-resonant-transport.md), [stopped-band propagation](stopped-band-propagation.md), and original scalar profile in [tree localization](tree-localization.md). No external literature, webpage or forum was consulted, and no numerical or symbolic research calculation was run. Only this new note was written in this batch.
+
+## Fifty-third-batch continuation
+
+The [actual adjoint theorem](stopped-common-leaf-transport.md) proves the weighted canonical graph needed to return both the scalar and smooth-filter common corrections to the original coefficient space, with a five-halves source and the original sharp projection left in place. A fixed finer family supplies unfiltered compatible reconstruction. Its general transition charge and common filtered-module estimates remain explicit; full selected-row gluing is not claimed.

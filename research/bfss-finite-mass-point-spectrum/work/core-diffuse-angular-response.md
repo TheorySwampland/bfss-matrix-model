@@ -394,3 +394,7 @@ The word transverse in this note means real Hilbert-space orthogonality to the s
 The sign of $\mathscr A$ is now linked to an actual family of gradient and charge responses, with a quantitative Casimir cost and a forced radial current. What remains missing is an upper estimate for the surviving transverse response, or a closed comparison that counts those constrained response sectors at the original mass scale. Equations (4), (27), (28) and (33) do not supply that estimate. They retain the actual angular coupling and the charge image instead of replacing either by a favorable scalar surrogate.
 
 The derivation uses only the linked accepted notes within this research unit. One existing helper derived the row projection and force-current relation and checked the new finite constants during exploration. No unchanged earlier proof was independently audited; no external source, other research unit, excluded batch material, forum post or numerical probe was used.
+
+## Fifty-third-batch continuation
+
+The [actual transverse transport](core-diffuse-transverse-control.md) proves $BQ_\alpha w=O(h^{5/4})$, identifying the commutator row here with the actual constraint-image charge up to $O(h^{1/4})$. It also gives normalized norm retention and an actual order-$h$ spectral relation between the mean and constraint images. The remaining transverse gradient and original observation probability are still open.

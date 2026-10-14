@@ -617,3 +617,7 @@ which is smaller than every required power of $N$. Both the global vacuum and th
 The outstanding physical issue is a coupled bound for the differential metric row, higher normal terms and complementary response in the exact coefficient identity. The accepted estimate (1) remains valid and unchanged. Neither (22), (26), (31), nor the graded identity (36) by itself proves a remainder of order $h^{5/3}$. All calculations in this note concern the actual selected charge at fixed $a$.
 
 This is a fifty-second-batch direct calculation. No external source or numerical computation was used. The Pauli calculation is analytic: one helper derived the complete trace ledger and a second independently checked its first variation with the same bracket, Clifford and centered Fock conventions. The preceding actual capture and canonical transfer are used as accepted inputs, without an independent audit.
+
+## Fifty-third-batch continuation
+
+The [complete curvature estimate](core-quadratic-curvature-absorption.md) proves $|c_v|\le C_K(N\kappa_A+\sqrt N\kappa_B)$ directly from the actual commutators, and the physical block potentials put its complete squared and canonical cross-term contribution below mass order. The nonzero Pauli coefficient here remains valid. The [returned-metric theorem](core-quadratic-returned-metric.md) controls further differential components but leaves the actual bulk/even return and cokernel explicit; the full quadratic canonical floor remains unchanged.

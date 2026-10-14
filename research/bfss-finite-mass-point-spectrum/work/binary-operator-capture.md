@@ -532,3 +532,7 @@ The result does remove one previously independent gap: on any such actual child-
 ## Source and scope
 
 The accepted inputs are the canonical all-sixteen algebra in the supplied [charge section](../input/openai/threshold-bound-state/sections/02-algebra.tex) and the relative operator spectral-projector geometry and invariant scalar cutoff from [the fifty-first batch](binary-rank-onset.md). The actual packet Ward multiplier, its rank-$O(N)$ spectral derivative, the soft-maximum force estimate and the tail/IMS bound are new derivations in this batch. No fixed-rank convergence theorem is used in place of a rank-uniform bound. No external source, old-file edit, numerical test, point-spectrum claim, or ground-state radius conclusion is used.
+
+## Fifty-third-batch continuation
+
+The [global relative-commutator theorem](binary-child-operator-control.md) gives an actual exterior tail and absorbable full-charge IMS estimate without a child cylinder or separating projector. Its retained diffuse commuting sector is not a cover by the gap cylinders used here. Separately, the local theorem above is sharpened by replacing child operator size with the exact transverse Sylvester slope and retaining the full moving-frame derivative.
