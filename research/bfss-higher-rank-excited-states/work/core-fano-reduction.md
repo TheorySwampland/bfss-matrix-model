@@ -4,6 +4,8 @@ Date: 2026-10-14. Batch: 036. Status: an exact real-axis core response formula, 
 
 The unit [ENTRY](../ENTRY.md) was read in full. Inputs are [conormal-adapted core matching](conormal-adapted-core-matching.md), [core conormal obstruction](core-conormal-obstruction.md), and the accepted actual lower bound in [quantitative pole conormal](quantitative-pole-conormal.md). Those results are used without rerunning their proofs or certificates.
 
+Batch 037 continuation: the [normal diagnostic](core-radiation-normal-diagnostic.md) identifies the actual Dirichlet charge-domain defect and gives a positive two-resolvent Gram with explicit local-density and conservative-root error bounds. The required matrix elements and regularity constants remain unevaluated.
+
 ## Exact core response
 
 Keep one fixed physical operator, interface, retained interior space $Z$, and coordinate norm while the real energy $e$ varies. The actual adapted matrix and radiation map are

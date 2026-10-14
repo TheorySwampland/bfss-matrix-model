@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 036. Status: an analytic central-passage map with a controlled small-action error, an outer-excursion asymptotic, and new numerical illustrations; pending independent review. The unit [ENTRY](../ENTRY.md) was read in full. This continues the [turnaround theorem](nonlinear-valley-turnaround.md); it does not repeat its proof or infer a quantum spectral conclusion.
 
+Batch 037 continuation: the [nested-return construction](mixed-polarization-nested-return.md) uses the uniform continuous estimates below to select one exact trajectory with infinitely many geometrically growing, alternating excursions. A fixed central section and nested compact intervals resolve the deterministic phase issue; no quantum conclusion follows.
+
 ## Result
 
 For the exact constrained system

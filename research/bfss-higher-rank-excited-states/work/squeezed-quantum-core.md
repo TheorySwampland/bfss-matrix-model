@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 036. Status: a new finite-order construction of actual compactly supported physical quasimodes, pending independent review. The unit [ENTRY](../ENTRY.md) was read in full. The mode decomposition and cubic cancellation in [averaged cubic core](averaged-cubic-core.md) are accepted inputs; their unchanged calculations were not rerun.
 
+Batch 037 continuation: the [weighted quartic operator](weighted-quartic-core-operator.md) identifies the next full normal expression, including the broken-group charge correction, and the [minimal-domain analysis](quartic-minimal-domain.md) specifies the spectral condition needed for a vanishing original-energy residual. An arbitrary self-adjoint extension of an inverted quartic does not supply that condition.
+
 ## Result
 
 The $h^{1/3}$–$h^{2/3}$ squeeze can be implemented without a positive quartic normal Hamiltonian or a long-time propagation theorem. In the ordinary Spin(9) type $\lambda_0=(6,6,6,0)$ and canonical conjugation sign minus, the construction below gives a sequence $h_j\downarrow0$ and normalized physical vectors $u_j\in C_c^\infty(\mathbb R^{72};\mathscr F)$ such that

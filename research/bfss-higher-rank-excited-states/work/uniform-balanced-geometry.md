@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 036. Status: a uniformly controlled, parameter-holomorphic deformation geometry and a closed bosonic form family. A common closed form for the full supersymmetric Hamiltonian is not proved. These new deductions await independent review. The [entry](../ENTRY.md) was read in full.
 
+Batch 037 continuation: an explicit [compact child chart](compact-child-balanced-chart.md) and [full local form estimate](compact-child-balanced-form.md) control supersymmetric cancellation on a binary exterior tube with a fixed compact noncommuting child. This local construction has not been glued to the global family below or extended uniformly through unbounded child valleys.
+
 ## Result
 
 The unbounded derivative of the specific [quartic-Hessian field](softened-balanced-dilation.md) is avoidable. At each fixed rank there is a gauge, Spin(9), and conjugation-equivariant family of maps $\Phi_s$ with the following properties for sufficiently small complex $s$:

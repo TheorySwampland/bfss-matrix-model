@@ -4,6 +4,8 @@ Date: 2026-10-14. Batch: 035. Status: a principal radial separation estimate, an
 
 The batch-036 [binary locality construction](binary-sylvester-locality.md) supplies the actual fourth-order Cook comparison identified as missing below. It uses a fixed contour for the actual-output Sylvester inverse, localized corrections and three captured source insertions. The finite higher-pair interface and complete-state overlap remain open; no new $h^3$ asymptotic amplitude is inferred from that comparison alone.
 
+Batch 037 continuation: the [prepared interface](prepared-higher-pair-interface.md) closes the finite matching problem for the specified corrected local source. A common occupation frame retains the later resonances, its complete-state feedback is $O(h^4)$, and actual binary range matching gives a normalized absolutely continuous observation $C_vh^3+O(h^{7/2})$. The earlier contact-to-equilateral preparation is still a separate task.
+
 ## Starting result
 
 The [higher-pair local comparison](higher-pair-local-comparison.md) gives, for its explicitly reconstructed normalized $D=(2,2,0)$ preparation of ordinary type $\Lambda=(6,6,6,0)$ and physical conjugation sign $-1$,

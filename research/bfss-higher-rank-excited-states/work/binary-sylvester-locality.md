@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 036. Status: a new actual-output Sylvester locality argument and a finite construction with an integrable fifth-order physical defect. The derivation awaits independent review. The unit [ENTRY](../ENTRY.md) was read in full. The exact child, covariant section, fixed outgoing cone and moving-box form estimates are those of [binary Hamiltonian intertwining](binary-hamiltonian-intertwining.md), [binary dynamical graph](binary-dynamical-graph.md) and [binary effective propagation](binary-effective-propagation.md). No coefficient certificate was rerun.
 
+Batch 037 continuation: the [prepared higher-pair interface](prepared-higher-pair-interface.md) supplies the finite-source regular-to-binary match through third order and combines this Cook theorem with the local nonzero coefficient. Its normalized absolutely continuous detector observes the specified corrected local preparation at order $h^3$; the earlier complete contact history and stationary injectivity remain open.
+
 ## Result
 
 Let $K_h=A_h+p_y^2/2$, where $A_h$ is the exact SU(2) child Hamiltonian, and let $f_h$ be a normalized outgoing coefficient in the captured class of the preceding binary construction, with its required uniform position and filtered-energy moments and fixed smooth child-energy and outer-momentum margins. Joint child, outer and Clifford correlations are allowed. All energy windows below are fixed before choosing a sufficiently large starting radius and outgoing speed. Put $R_t=1+t$; factors depending on the fixed speed are included in constants.
