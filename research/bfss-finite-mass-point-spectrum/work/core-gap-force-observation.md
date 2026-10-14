@@ -344,3 +344,7 @@ The new gap function is $(1+|t|)$-Lipschitz. The derivative of the scalar thresh
 ## Limitation
 
 The result sharpens a spatial observation using the complete physical force. It does not assert that small transverse width forces low fast occupation, that an arbitrary narrow coefficient has a small slow derivative, or that the block-diagonal backgrounds commute. Those further properties require the actual charge equation and its moving normal frame. The unresolved small-frequency probability and the full coupled low-level count remain separate from (4).
+
+## Quadratic-radius continuation
+
+The [forty-eighth-batch quadratic frame](core-quadratic-block.md) derives a rotation-invariant counterpart by thresholding $\sum_i\omega_i^2$. Its exact normal constraint replaces $Z_e=0$, and a rectangular curl identity supplies the force coercivity needed for the same whole-packet IMS mechanism. The frame simultaneously bounds every large-block matrix frequency. The [actual quadratic slice](core-quadratic-slice.md) has its own density and moving connection; the component-gap fast normal form is not transferred without those terms.

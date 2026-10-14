@@ -414,3 +414,5 @@ $$
 $$
 
 The different color terms share the external spinor label and need not commute; (34) does not replace their collective spectrum by sums of scalar eigenvalues. The source estimate (2) instead uses the collective shifted Casimir and is uniform over that full spectrum. Both (26) and (34) remain valid after restriction to the actual stabilizer-invariant residual subspace.
+
+The forty-eighth-batch [complete angular coupling](core-normal-angular-coupling.md) includes the remaining angular terms through an actual charge-symbol cokernel. For the positive endpoint in the stated negative Yukawa band, the complete charge retains a squared-norm lower bound $ch-Ch^2$ after every endpoint-compatible first derivative is allowed. The full compressed operator family also has no pure Gaussian common kernel in either sign. A general entangled common kernel on the negative branch, and transfer to an actual approximate spectral packet, remain unresolved.
