@@ -620,3 +620,7 @@ The closed conclusions are the native local-domain statement (15), shifted-coker
 The unit ENTRY was reread in full for this batch. Two existing helpers were reused, with no additional agents spawned. The accepted preceding quadratic estimates were used at their declared scope and were not independently re-audited. The domain, shifted-cokernel and reciprocity arguments above were derived for the actual quadratic slice; no component-slice estimate was imported.
 
 This is a fifty-fourth-batch direct analytic derivation. No external literature, numerical research computation, other research unit, partner-local or partner-linked derivation, excluded batch-30 material, or forum exchange was used. Only this new note is edited by this task; previously accepted notes are unchanged.
+
+## Fifty-fifth-batch continuation
+
+The fifty-fifth-batch [bounded-source coefficient](core-quadratic-mass-coefficient.md) retains this native range and parity control, improves the original coefficient to the floor $h/s^2$, and proves a native triangular return comparison. The full mass theorem is conditional on the remaining variable metric between two finite excited-pair columns.

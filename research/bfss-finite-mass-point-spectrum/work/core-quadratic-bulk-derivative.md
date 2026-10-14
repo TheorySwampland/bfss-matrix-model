@@ -529,3 +529,7 @@ These statements do not bound every off-diagonal zeroth coefficient by its diago
 ## Source
 
 The exact unit entry was reread in full. The main task derived (28)--(34) and combined it with the actual coefficient-bank calculation supplied by one existing helper, which reused one finite-degree Fock helper. The partial-isometry bank, Wick coefficient derivatives, divergence contraction and moving-bank estimate above are new direct calculations. No external research source, numerical research calculation, other research unit, partner-local or linked derivation, or excluded batch material was used. Unchanged accepted proofs were not independently re-audited.
+
+## Fifty-fifth-batch continuation
+
+The fifty-fifth-batch [actual source calculation](core-quadratic-covariant-source.md) uses this output-side bank estimate to control the complete metric column on ordinary physical coefficients, including its unprojected moving vacuum and ordering. Its [canonical application](core-quadratic-mass-coefficient.md) improves the original coefficient to $h/s^2$; the full filtered mass comparison retains an excited-pair metric gap.

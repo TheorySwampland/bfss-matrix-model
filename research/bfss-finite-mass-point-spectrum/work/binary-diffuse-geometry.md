@@ -638,3 +638,7 @@ On a unit annulus at (10), this upper bound is of order $A^3L N^2\sqrt{\rho_*}$.
 There is also a separate moving-splitting issue. The bridge and a neighboring good band can have arbitrarily close eigenvalues at their common hard boundary. Differentiating $Q_u$ or $P_{u,j}$ in a channel-coordinate charge can therefore produce large frame or connection terms. The smooth actual partition (47) avoids these derivatives, but does not estimate them in a later channel reduction.
 
 The remaining problem is consequently precise: control the full bridge charge together with the derivative of the moving splitting, or prove that actual low-energy mass lies in a region where an averaged estimate such as (8)--(9) applies and pay for selecting it. The present results give neither that mass estimate nor a global Hardy lower bound. They do not yet establish a natural-scale global channel cover, a rank-uniform radius theorem, or the requested conclusion about positive point spectrum.
+
+## Fifty-fifth-batch continuation
+
+The fifty-fifth-batch [diffuse charge reduction](binary-diffuse-charge-reduction.md) supplies an actual singular-value occupation cutoff without the fast-flat shape premise and an exact soft Parseval color-charge representation. It retains its slow geometric premises, full moving-frame cost, bridge dynamics and noncanonical soft coupling.

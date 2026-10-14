@@ -496,3 +496,7 @@ Their ordinary Gram is uniformly positive. A bounded finite Gram correction ther
 One selected pure multiplet carries the selected sector's distribution. Summing the sector measures, or equivalently keeping the full Clifford average as a mixed family, recovers the original seed distribution (19). Neither construction puts these vectors in the original $O(h^{5/3})$ mass window.
 
 The BFSS companion relation therefore fixes a previously undetermined imaginary Gram, forces a nonzero angular response, and gives a concrete finite native multiplet. The retained fermion-spin term and the remaining higher Clifford moments still prevent a negative-endpoint exclusion.
+
+## Fifty-fifth-batch continuation
+
+The fifty-fifth-batch [mixed ladder](core-negative-mixed-ladder.md) combines the native charge with the actual multiplication annihilator, proving a lowering and reverse creation step, eight creations without a full Gram gap, and native energy for the raw angular row. A second creation step retains an explicit non-smallness question.

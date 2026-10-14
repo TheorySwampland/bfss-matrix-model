@@ -341,3 +341,7 @@ An upper bound for the actual output-band dimension, or a coercive comparison fo
 All differential identities begin on compact physical smooth sections and extend by the accepted form approximation. The frequency cutoffs use only first weak derivatives. The actual native resolvent and interior charge interface handle the boundary issue; no artificial boundary condition is placed on a charge output.
 
 This note uses only accepted material in this research unit and new direct derivations. One existing helper developed the polarized witness and spectral Gram argument. There was no external source, numerical research calculation, other research unit, linked partner derivation, excluded batch material or forum use. Unchanged accepted proofs were not independently re-audited.
+
+## Fifty-fifth-batch continuation
+
+The fifty-fifth-batch [resolvent constraint](core-diffuse-resolvent-constraint.md) improves the common source and charge row to a $\sqrt h$ constraint in the actual form norm, proves nonvanishing normalized constraint under the existing observation premise, and gives a mixed position Ward and nonzero actual position-resolvent response. Observation probability, transverse coercivity and an upper count remain open.

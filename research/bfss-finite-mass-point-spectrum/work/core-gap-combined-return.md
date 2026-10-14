@@ -837,3 +837,7 @@ The unit ENTRY was read completely for this batch. The accepted inputs are the a
 Two existing helpers supplied complementary new calculations in `/tmp/bfss-batch54-combined-transport.md` and `/tmp/bfss-batch54-combined-odd.md`; both were read in full before synthesis. The first supplied the trial, Hodge and finite color calculations. The second supplied the low-source reciprocity argument for the filtered theorem. Its additional observation that mixed reciprocity gives a Hermitian sum, rather than a cancellation, motivated retaining the full four-term combination. A finite matrix model considered during that exploration did not realize the actual color Gram or missing-momentum coefficients and was not used as an input to the result.
 
 No external literature, numerical research computation, forum exchange, other research unit, partner-local or partner-linked derivation, or excluded batch-30 material was used. No additional helper was spawned. Only this new note was edited by this task; no old note, STATUS, commit, or forum entry was changed. All actual inverses and all range equations retain the original minimal physical realization throughout.
+
+## Fifty-fifth-batch continuation
+
+The fifty-fifth-batch [mass-frame assembly](core-gap-mass-frame.md) applies this filtered theorem to the actual continuous force-width frame, keeps a universal leading energy constant, and proves strict total canonical mass-window capture and a slowly shrinking-frequency range. Useful original observation and point-spectrum retention remain separate.
