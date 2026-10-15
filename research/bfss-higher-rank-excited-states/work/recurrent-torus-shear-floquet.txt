@@ -1,0 +1,63 @@
+Batch 053: actual shear spectator variational equation
+Numerical diagnostic only; no rigorous multiplier enclosure.
+mu = 0.456946581044464; kappa = 0.726602433938426; nu = 0.177738211555093
+omega_b / sigma = 0.204840503478861
+A_s(theta) / sigma^2 = A0 + Ac cos(2theta) + As sin(2theta)
+A0
+[[ 1.390605881584  0.012350276915  0.              0.
+   0.            ]
+ [ 0.012350276915  1.032631102657  0.              0.
+   0.            ]
+ [ 0.              0.              1.379789192486  0.
+   0.            ]
+ [ 0.              0.              0.              0.982571686658
+  -0.            ]
+ [ 0.              0.              0.             -0.
+   1.090843988733]]
+Ac
+[[ 0.057272548251  0.012350276915 -0.              0.
+   0.            ]
+ [ 0.012350276915  0.306028668718 -0.              0.
+   0.            ]
+ [-0.             -0.             -0.073415675391  0.
+   0.            ]
+ [ 0.              0.              0.             -0.199078921827
+   0.            ]
+ [ 0.              0.              0.              0.
+  -0.090806619751]]
+As
+[[-0.              0.              0.058589027326  0.
+   0.            ]
+ [-0.              0.              0.07658209801   0.
+   0.            ]
+ [ 0.058589027326  0.07658209801   0.              0.
+   0.            ]
+ [ 0.              0.              0.              0.
+  -0.256818891948]
+ [ 0.              0.              0.             -0.256818891948
+   0.            ]]
+Exact instantaneous bound: kappa sigma^2 I <= A_s(theta).
+
+Block even: E0,E2c,E2s; coefficient period pi in theta
+DOP853 accepted nodes: 99; symplectic defect: 7.027e-13
+Monodromy trace: 0.810066511083
+det(monodromy-I): 1.48914884095
+multiplier -0.976420308156-0.215878164296i; real exponent / sigma -4.8862981672e-15
+multiplier -0.976420308156+0.215878164296i; real exponent / sigma -4.8862981672e-15
+multiplier +0.65241585227-0.75786117179i; real exponent / sigma -8.4985393308e-15
+multiplier +0.65241585227+0.75786117179i; real exponent / sigma -8.4985393308e-15
+multiplier +0.729037711428-0.684473531494i; real exponent / sigma -9.16452367359e-15
+multiplier +0.729037711428+0.684473531494i; real exponent / sigma -9.16452367359e-15
+
+Block odd: E1c,E1s; coefficient period pi in theta
+DOP853 accepted nodes: 98; symplectic defect: 5.5e-13
+Monodromy trace: -3.6111352132
+det(monodromy-I): 14.4609519207
+multiplier -0.829652264843-0.558280502472i; real exponent / sigma -4.35785406912e-15
+multiplier -0.829652264843+0.558280502472i; real exponent / sigma -4.35785406912e-15
+multiplier -0.975915341757-0.218149594829i; real exponent / sigma -4.99488257091e-15
+multiplier -0.975915341757+0.218149594829i; real exponent / sigma -4.99488257091e-15
+
+All shear phase variables satisfy the linearized physical moment constraint:
+the base has s=p_s=0 and the compact group acts block diagonally.
+No full c-spectator stability or quantum approximate vector is inferred.

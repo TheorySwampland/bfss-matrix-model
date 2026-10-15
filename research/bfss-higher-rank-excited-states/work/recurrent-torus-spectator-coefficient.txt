@@ -1,0 +1,22 @@
+Complete D_sa = broken-gauge spin two + physical lambda=12 spin one: True
+Invariants I1 = tr(S^2)|v|^2, I2 = v^T S^2 v
+Bare coefficient: {alpha: 5, beta: -8}
+Pure-source pairing: {alpha: -10, beta: 30}
+Cross-source norm: {alpha: 96, beta: -84}
+Gauge-source norm: {alpha: 96, beta: -144}
+Physical-source norm: {alpha: 0, beta: 60}
+Removed-charge term / mu: {alpha: -16/3, beta: 8}
+Complete effective coefficient / mu: {alpha: 0, beta: 0}
+Mass-one a = sqrt(20/3) v; multiply invariant coefficients by 3/20.
+
+Spin-three endpoint B=E, a parallel to e_x:
+Each 2x2 block uses norm 10u^2+6w^2; coefficient is V_c/(mu sigma^2).
+x block: Matrix([[12*(5*nu + 7*tau - 14)/35, -6*(3*nu - tau - 6)/5], [-6*(3*nu - tau - 6)/5, -72*nu/35]])
+x determinant: -216*(69*nu**2 - 21*nu*tau - 252*nu + 98*tau + 294)/1225
+y block: Matrix([[-12*(nu + tau + 2)/5, -6*(33*nu + 7*tau - 42)/35], [-6*(33*nu + 7*tau - 42)/35, -72*nu/35]])
+y determinant: -216*(129*nu**2 + 49*nu*tau - 420*nu - 98*tau + 294)/1225
+z block: Matrix([[-48*(nu - 1)/5, -12*(6*nu + 7*tau)/35], [-12*(6*nu + 7*tau)/35, -72*nu/35]])
+z determinant: 432*nu*(93*nu - 28*tau - 252)/1225
+The remaining xyz line has coefficient -12 nu/35 times its norm.
+For 0<nu<=1/4 and 0<tau<7/4, each displayed determinant is negative.
+Therefore the complete seven-dimensional endpoint inertia is (3 positive,4 negative).

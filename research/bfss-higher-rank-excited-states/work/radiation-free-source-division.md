@@ -2,6 +2,8 @@
 
 Date: 2026-10-16. Batch: 052. Status: the actual regular reference admits a source-specific radiation-free division theorem. A sufficiently localized form source with zero imaginary boundary pairing has an unweighted charge-form response. The proof uses a finite rank perturbation and the existing local Dini Mourre theorem; it needs no energy derivative of the reference resolvent. These deductions await independent review.
 
+Subsequent result: [radiation-free current bound](radiation-free-current-bound.md) uses the unweighted response proved here in an inhomogeneous virial identity. It gives a uniform fixed-window bound on radiation-free sources in terms of the strict current margin and the source current graph, together with a positive spectral-window test for optical injectivity on a specified finite matching subspace. No high-energy rate or positive BFSS matrix margin is supplied by that extension.
+
 The unit [entry](../ENTRY.md) was read in full. The actual operator and domain inputs are the [positive threshold penalty reference](positive-threshold-penalty-reference.md), the [current domain](su3-low-current-domain.md), and the [local Dini criterion](local-mourre-dini-criterion.md). The source to which this applies is the regular reconstruction source in the [mixed threshold reference](mixed-positive-threshold-reference.md). All constants and auxiliary perturbations below concern one fixed energy and one fixed source.
 
 ## Statement
