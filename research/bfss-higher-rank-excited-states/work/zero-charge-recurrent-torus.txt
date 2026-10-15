@@ -1,0 +1,46 @@
+Batch 049: actual zero-energy, zero-charge recurrent torus
+The Floquet result below is numerical, not interval certified.
+mu: 0.456946581044464
+kappa: 0.726602433938426
+beta: 0.0387934656274637
+k=12 mu^2/25: 0.100224085405548
+nu=|a/sqrt(3mu)|^2/|B|^2: 0.177738211555093
+alpha=sqrt(nu)/2: 0.210795049488296
+omega_a / |B|: 0.485875982325274
+omega_b / |B|: 0.204840503478861
+<F,L_z E>=omega_b/omega_a: 0.421590098976593
+Fixed-angular-momentum radial acceleration eigenvalues:
+[-0.97150724+0.j -0.36706163+0.j]
+Fixed-angular-momentum radial frequencies / |B|:
+[0.98565067-0.j 0.60585612-0.j]
+
+Unused-spatial block: color span(E_0,E_2c,E_2s)
+Coefficient period: pi in theta, 15.3367747112 at |B|=1
+DOP853 accepted time nodes: 58
+Monodromy trace: -282.778879918
+Numerical symplectic defect (Frobenius): 7.021e-10
+multiplier -313.984695532+0i; real exponent / |B| +0.374873097677
+multiplier +33.1788608097+0i; real exponent / |B| +0.228334380368
+multiplier -1.00000093722+0i; real exponent / |B| +6.1109137659e-08
+multiplier -0.999999062783+0i; real exponent / |B| -6.11091882934e-08
+multiplier +0.0301396725385+0i; real exponent / |B| -0.228334380367
+multiplier -0.00318486860727+0i; real exponent / |B| -0.37487309768
+
+Unused-spatial block: color span(E_1c,E_1s)
+Coefficient period: pi in theta, 15.3367747112 at |B|=1
+DOP853 accepted time nodes: 71
+Monodromy trace: 36.0706606902
+Numerical symplectic defect (Frobenius): 6.998e-11
+multiplier +35.9498656653+0i; real exponent / |B| +0.233564449821
+multiplier +0.0464892546414+0.998918790094i; real exponent / |B| -1.88936862465e-15
+multiplier +0.0464892546414-0.998918790094i; real exponent / |B| -1.88936862465e-15
+multiplier +0.0278165156251+0i; real exponent / |B| -0.233564449821
+
+Interpretation: 3 numerical hyperbolic pairs in each unused spatial copy.
+There are 5 copies, giving 15 numerical hyperbolic pairs in full scalar dynamics.
+The exact spatial-orbit solution B(t) has multiplier -1; its numerical
+double multiplier may split slightly because the monodromy is ill conditioned.
+A non-unit Floquet mode has zero linearized physical moment map:
+the SO(6) charge is the conserved Wronskian with anti-periodic B(t),
+and the SO(3) charge vanishes by orthogonality of the spatial copies.
+No quantum reducing subspace, fermion compression, or Weyl sequence is inferred.

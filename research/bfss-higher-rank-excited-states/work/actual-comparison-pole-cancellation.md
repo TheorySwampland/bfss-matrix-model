@@ -29,7 +29,7 @@ r_h(e)=(\mathbb H_h-e)P_h(e).
 \tag{3}
 $$
 
-Here $P_h$ denotes a comparison field or a finite source column, not a spectral projection. The present calculation applies if this field and residual have the weighted properties stated below. Equation (1) alone does not supply (3) with differentiated energy bounds: multiplying its absolute time majorant by $t$ is not integrable. The properly supported local nonreal parametrix called $P_5(z)$ in the fifth-order comparison note is also not already a global sharp-energy scattering field.
+Here $P_h$ denotes a comparison field or a finite source column, not a spectral projection. The present calculation applies if this field and residual have the weighted properties stated below. Equation (1) alone does not supply (3) with differentiated energy bounds: multiplying its absolute time majorant by $t$ is not integrable. The companion [terminal channel completion](binary-terminal-channel-completion.md) improves the terminal reconstruction using $W_h$, preserves the same initial field and $a_{\rm out,h}$, and proves an integrable first time moment for that improved physical defect. Its time-modulation derivative still does not identify the sharp-energy residual (3). The properly supported local nonreal parametrix called $P_5(z)$ in the fifth-order comparison note is also not already a global sharp-energy scattering field.
 
 ## BFSS weighted pairing
 
