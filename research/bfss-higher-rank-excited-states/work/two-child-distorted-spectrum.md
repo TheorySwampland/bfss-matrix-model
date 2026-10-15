@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Batch: 041. Status: exact spectrum and form inverse of the complete two-child channel model, including physical equal-block exchange. This is a channel theorem, not a global SU(4) Fredholm theorem. The new BFSS deduction awaits independent review. The unit [ENTRY](../ENTRY.md) was read in full.
 
+Batch047 update, 2026-10-16: the already established [SU(2) eigenfunction theorem](su2-positive-eigenfunction-decay.md) proves that the full positive point spectrum is finite below every finite ceiling, including near zero. Consequently $\mathcal P_2+\mathcal P_2$ and $(\{0\}\cup\mathcal P_2)+(\{0\}\cup\mathcal P_2)$ are finite below every ceiling. The hypothetical zero-accumulation warning in the original limited-input derivation below does not occur for the actual BFSS child. The [fixed-rank positive-threshold theorem](fixed-rank-positive-threshold.md) incorporates this stronger input together with the corresponding SU(3) finiteness result; the original channel derivation is retained.
+
 ## Result
 
 Put $A=H_2(i\theta)$, $a=e^{-2i\theta}$, and take the small fixed nonzero angle allowed by the [actual child theorem](su2-distorted-essential-spectrum.md). Let $\mathcal H_2$ be the full physical child Hilbert space and $\mathcal Q_2=D(H_2^{1/2})$ its actual cancelling form domain. Define the labeled two-child and free-center channel forms by
