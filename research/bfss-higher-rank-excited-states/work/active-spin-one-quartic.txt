@@ -1,0 +1,20 @@
+Command: uv run --with sympy python research/bfss-higher-rank-excited-states/work/active-spin-one-quartic.py
+Date: 2026-10-16
+
+Quadratic source coefficient matrix: Matrix([[10*v0**2 + 15*v1**2 + 15*v2**2, -5*v0*v1, -5*v0*v2], [-5*v0*v1, 15*v0**2 + 10*v1**2 + 15*v2**2, -5*v1*v2], [-5*v0*v2, -5*v1*v2, 15*v0**2 + 15*v1**2 + 10*v2**2]])
+Profile norm: 20*(v0**2 + v1**2 + v2**2)/3
+Bare potential: 9*(v0**2 + v1**2 + v2**2)**2
+Source shear norm squared: 100*(v0**2 + v1**2 + v2**2)**2/3
+Source radial norm squared: 3200*(v0**2 + v1**2 + v2**2)**2/3
+Green averages: 10/693 -4/693
+Bare time average: 4/77
+Removed-charge contribution: 0
+Complete pure-a quartic: -64*(v0**2 + v1**2 + v2**2)**2/27
+Mass-one coefficient: -4/75
+Mixed source Dca identically zero: True
+Mixed bare coefficient: -||c||^2 |v|^2 - v^T Qc v
+Mixed Green averages: 1/21 -1/42
+Complete mixed coefficient: (16/21)(3 v^T Qc v - 2 ||c||^2 |v|^2)
+Mass-one mixed coefficient: (4/35)(3 a^T Qc a - 2 ||c||^2 ||a||^2)
+Directional Q eigenvalue / norm: {8/15: 2, 0: 2, 1/3: 2, 3/5: 1}
+Mass-one mixed upper bound: -(4/175)||c||^2 ||a||^2
