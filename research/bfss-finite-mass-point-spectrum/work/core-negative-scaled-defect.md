@@ -486,3 +486,7 @@ None of these facts supplies a coercive estimate for the remaining angular ampli
 ## Provenance
 
 The new derivations are the actual occupation cutoff (5)--(11), occupation-resolved scaled calculus (14)--(20), native real spectral Gram (21)--(24), common actual radial profile and moment (25)--(32), and the actual descendant orthogonality and gap boundary (33)--(35). Two existing helpers developed the occupation and radial calculations, respectively, and then froze. The independent same-batch physical source improvement is used through (3) and the linked new note. No external source, search snippet, download, numerical research calculation, other research unit, linked partner derivation, additional helper, old-note edit, index edit, git action or forum action was used. Accepted earlier proofs were not independently re-audited.
+
+## Sixty-fifth-batch continuation
+
+The sixty-fifth-batch continuation concentrates the actual raw defect in selected occupation zero and makes the mean angular response a quantitative detector of total excess. The inactive vacuum amplitude and its full connection remain unresolved. See the [new derivation](core-negative-angular-amplitude.md).

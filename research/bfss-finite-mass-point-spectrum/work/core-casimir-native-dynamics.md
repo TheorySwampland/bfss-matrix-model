@@ -484,3 +484,7 @@ The principal completed result is (18): an actual native low-energy input satisf
 The separate kinetic and representation arguments retain all Clifford components and the ordinary physical form domain. Their present counting conclusion is (40), with the further high-Casimir restriction (43). A uniform native count or an unconditional low-radius mass gap is still absent. The unresolved step is to combine native high-Casimir content with stronger control of the negative Yukawa contribution, or with a more restrictive actual Gauss geometry, without replacing the full Hamiltonian by a fermion compression.
 
 The representation and fiber estimates (5)--(7) are the accepted input from the linked sixty-third-batch transfer. The Sylvester, graph, angular, and character-counting derivations above are the sixty-fourth-batch result. They use no original-packet constraint, external source, numerical calculation, or assumption about commuting spectral projectors for $H$ and $C_F$.
+
+## Sixty-fifth-batch continuation
+
+The sixty-fifth-batch continuation couples actual Yukawa frequency moments to a full native heat estimate and strengthens complete Gauss counting. The remaining count still does not imply a uniform rank bound. See the [new derivation](core-casimir-coupled-dynamics.md).

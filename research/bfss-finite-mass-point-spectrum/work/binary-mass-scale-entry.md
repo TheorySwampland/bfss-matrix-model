@@ -412,3 +412,7 @@ g_4[u]=\mu\|\mathscr C_\perp u\|^2
 本批把两个层面分开了。实际支撑层面，(1) 已证明必须容纳至少自然 $N^{1/3}$ 尺度的 child 算子宽度，不能继续通过 $\eta^2\lesssim\lambda$ 压低所有慢连接误差。局部正规形层面，(32) 给出固定 $S+T$ 尚未移除的具体源列；仅有原生四费米子重求和不足以消除该列。
 
 若继续这条候选路线，下一步需要在更宽慢区域中同时构造低能 child 数据和控制完整物理电荷，或者对 (32) 的实际四玻色源作能保留全阶余项的进一步处理。单独把分离常数选得更大、使用第 63 批的快振幅 cutoff，或只追加固定阶形式展开，都没有支付上述实际进入成本。
+
+## Sixty-fifth-batch continuation
+
+The sixty-fifth-batch continuation admits natural child width in the ordinary graph, constructs a genuine four-boson transport correction and identifies actual child cutoff capacity conditions. The full residual and unconditioned child input remain open. See the [new derivation](binary-wide-tube-correction.md).

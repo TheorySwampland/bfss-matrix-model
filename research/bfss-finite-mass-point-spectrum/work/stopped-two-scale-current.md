@@ -576,3 +576,7 @@ $P\kappa_{\rm ang}F_c^*$ and $F_c\kappa_{\rm ang}P$
 are unchanged. No new internal filter is commuted through them.
 
 The established advance is the actual old-free current bridge (15)--(20), its vanishing escape cost (23), the unconditional adjustable margin (24)--(28), and preservation of the corresponding weighted mass and positive virial (29)--(31). The remaining task is the principal newly released free current, or a different argument that closes the original stopped-tail pairing and supplies positive compact internal retention. The finite-mass accumulation question remains open.
+
+## Sixty-fifth-batch continuation
+
+The sixty-fifth-batch continuation controls the actual combined principal kinetic form and full refinement/copied-discard source currents for the newly released center. The main internal and inherited connection currents remain open. See the [new derivation](stopped-new-free-current.md).

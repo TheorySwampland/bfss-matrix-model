@@ -370,3 +370,7 @@ For every fixed compact radius, the low-quadratic-radius capacity can now be obs
 The excluded interval is near the geometric minimum $N\rho^2=1$. It does not eliminate the entire scale $\rho\asymp N^{-1/2}$, the intermediate interval up to $N^{-1/3}$, or the fixed-$a$ low-domain target in the preceding finite bulk descent. Nor does a lower bound on the largest eigenvalue of $Q$ alone imply a corresponding lower bound on $\operatorname{Tr}(Q-I/N)^2$: one exceptional eigenvalue can carry that operator-norm deviation. The separate positive variance observation (31) instead uses the full physical form and a fixed balanced cap. It does not establish observation of that cap from an arbitrary original packet.
 
 The exact increasing-rank positive eigenvalue target, useful uniform native counts and global spatial capture remain open. The proof uses only the own-unit accepted physical barrier and new matrix differential identities above. No external research source, numerical spectral experiment, partner-local derivation or excluded source was used in this derivation.
+
+## Sixty-fifth-batch continuation
+
+The sixty-fifth-batch continuation enlarges the forbidden region using actual quadratic moments, improves its spectral suppression and gives direct form entry with a strict purity floor, without a balanced-cap capture premise. See the [new derivation](core-quadratic-purity-barrier.md).

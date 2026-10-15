@@ -474,3 +474,7 @@ The two leading mechanisms remaining in (8) and (10) are the momentum-space quad
 ## Provenance
 
 The new derivation is the actual commuting-Hessian estimate (5)–(8), the variable-Clifford identity and complete source gain (9)–(18), the whole physical localization (19)–(21), the matching force gain (22)–(24), and the complete scaled source and lower measure (25)–(31). One existing helper derived the coefficient contractions, the cubic source estimate and the stronger scaled-source consequence while the physical localization and lower-scale argument were developed in parallel, then read this new note once for necessary gaps. Coordination with the negative branch used messages about the evolving physical spectral scale; no partner local or linked derivation was read. No external source, numerical research calculation, additional helper, other research unit or excluded batch material was used. Earlier accepted proofs were not re-audited.
+
+## Sixty-fifth-batch continuation
+
+The sixty-fifth-batch continuation proves one further physical source derivative, reaching the actual $h^{1/6}\mathsf A$ scale and a limiting third-moment bound. It does not supply arbitrary-order iteration or fixed-energy tightness. See the [new derivation](core-diffuse-source-bootstrap.md).
