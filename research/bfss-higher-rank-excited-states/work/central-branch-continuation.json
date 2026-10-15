@@ -152,5 +152,10 @@
       ],
       "max_energy_drift_before_return": 7.776002064474596e-13
     }
-  ]
+  ],
+  "original_command": {
+    "local": "uv run --with numpy --with scipy python /tmp/bfss_branch050.py",
+    "continuation": "uv run --with numpy --with scipy python /tmp/bfss_branch050_continue.py"
+  },
+  "consolidation": "Recorded outputs of the completed batch050 computation, before consolidation into central-branch-continuation.py. No numerical rerun was performed during artifact formatting."
 }

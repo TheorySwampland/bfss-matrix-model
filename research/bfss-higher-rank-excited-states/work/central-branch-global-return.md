@@ -140,9 +140,9 @@ The constant is uniform as the initial radius tends to zero at fixed sufficientl
 
 ## Focused continuation
 
-The reproducible source is [central-branch-continuation.py](central-branch-continuation.py), run with `uv run --with numpy --with scipy python research/bfss-higher-rank-excited-states/work/central-branch-continuation.py`. It uses DOP853 at relative tolerance $2\times10^{-13}$ and absolute tolerance $2\times10^{-15}$. The local maximum step is $0.10$; continuation beyond the fixed section uses $0.04$.
+The consolidated reproducible source is [central-branch-continuation.py](central-branch-continuation.py), invoked with `uv run --with numpy --with scipy python research/bfss-higher-rank-excited-states/work/central-branch-continuation.py`. The [saved numerical output](central-branch-continuation.json) records the completed local shooting and continuation runs from which it was consolidated; the integration was not rerun during source formatting. The calculation uses DOP853 at relative tolerance $2\times10^{-13}$ and absolute tolerance $2\times10^{-15}$. The local maximum step is $0.10$; continuation beyond the fixed section uses $0.04$.
 
-The original floating-point data are preserved in [the computation record](central-branch-continuation.json). They were not recomputed for publication. The local shooting data are:
+The local shooting data are:
 
 | Number of downward crossings $n$ | Initial $b$ | $\dot d$ at $x=0$, $d=-0.08$ |
 | --- | --- | --- |
