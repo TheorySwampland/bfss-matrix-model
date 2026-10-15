@@ -446,3 +446,7 @@ No unconditional half-position moment or finite-mass point-spectrum conclusion f
 ## Source use
 
 The proof uses this unit's accepted [weighted point-packet theorem](stopped-weighted-charge-control.md), [physical range identity](stopped-physical-range-current.md), [polar range theorem](stopped-canonical-range-variation.md), and stated [stopping support](stopped-weighted-energy.md). The existing [multiplet current](multiplet-current.md), [physical virial domain](physical-virial-domain.md), and stated [native threshold theorem](core-frequency-native-count.md) were consulted only to fix the scope of already available current and compactness inputs. One existing helper contributed the current reduction and its domain accounting. No additional helper, external source, forum, numerical or symbolic research calculation was used. Only this new note was written.
+
+## Sixty-second-batch continuation
+
+The sixty-second-batch [total-coordinate transport](stopped-free-clifford-transport.md) controls the total-radius principal current and every fixed stopped-radius portion of the marking difference. The free principal term is reduced to an explicit weak stopped-coordinate tail. Tail control and a positive compact stopped observation remain unproved.

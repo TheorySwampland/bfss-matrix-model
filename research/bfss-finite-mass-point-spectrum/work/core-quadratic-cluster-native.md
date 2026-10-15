@@ -560,3 +560,7 @@ The remaining internal step is to identify the compressed vacuum-bundle operator
 The exact own-unit ENTRY was read in full at the start of batch 61. The frozen geometry, graph rotation and actual modified linear symbol from batch 60 are used as accepted inputs, without reopening their proofs. The current canonical-entry note was read in full at its explicit physical interface. The narrowing, nonlinear fast-odd comparison, complete physical parity form, original complementary closure, graph source, native range estimate and dressing identities are new derivations displayed above.
 
 One existing helper was reused for the complete physical anticommutator and the local projected Friedrichs argument; its final derivation was read in full. No other agent was added. No external retrieval, numerical research calculation, other unit, partner-local or partner-linked material, excluded batch-30 source, old-file or index edit, git operation or forum action was used. Only this new work note was written in the repository.
+
+## Sixty-second-batch continuation
+
+The sixty-second-batch [ordinary terminal comparison](core-quadratic-terminal-charge.md) now compares the actual compressed and returned operators with ordinary physical child charges, retaining the Berry and full Gauss means and proving the native domain. Its per-layer map is used by the [actual finite-depth observation](core-quadratic-recursive-observation.md).

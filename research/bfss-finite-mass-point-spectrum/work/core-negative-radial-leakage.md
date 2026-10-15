@@ -458,3 +458,7 @@ The second term is the angular deficit of the preceding batch. Equivalently it i
 The new cancellation isolates the actual vacuum source $[K_\alpha,q]$ and the separate clamp commutator. The actual radial residual has the nonnegative energy defect (23)–(28), and its charge determines the resolvent-weighted leakage through (32). These are stronger identifications of the existing positive term, with a sufficient quantitative bound (33).
 
 What remains unproved is smallness of that defect, suppression of the clamp commutator at the required scale, or a strict native lower bound for (35) on all admissible physical profile amplitudes. In particular the order-one matrix transport term in (27) and the moving-vacuum cost in (35) remain. No contradiction, full angular gap, or additional state in the original mass window is claimed. Both reused helpers completed their derivations and stopped; no child agent or background computation was started.
+
+## Sixty-second-batch continuation
+
+The sixty-second-batch [clamp response theorem](core-negative-clamp-response.md) makes the retained clamp source o(h), proves native agreement of the allowed projection conventions, and expresses the actual excess as one scalar plus 135 positive angular-commutator components. The excess itself remains unresolved.

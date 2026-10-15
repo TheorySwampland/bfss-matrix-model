@@ -424,3 +424,7 @@ The unresolved next interface is a Hamiltonian form-compactness or transverse co
 ## Provenance
 
 The new derivation is the finite-degree extension (5)–(9), the nested-cutoff operator-norm bootstrap (10)–(16), and the raw normal and defect-kernel argument (20)–(30). One existing helper developed and checked these new steps within the same research unit. No external source, numerical research calculation, additional helper, other research unit, linked partner derivation or excluded batch material was used. Unchanged accepted inputs were not independently re-audited.
+
+## Sixty-second-batch continuation
+
+The sixty-second-batch [Hamiltonian defect theorem](core-diffuse-hamiltonian-defect.md) proves an actual covariant-gradient energy tail and conditional physical descendant tails. It identifies the remaining high-energy mass of the constraint image with this raw response measure. The full physical Clifford contraction and its spectral mismatch remain.

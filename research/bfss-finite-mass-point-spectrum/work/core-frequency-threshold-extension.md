@@ -429,3 +429,7 @@ $C_{\rm rad}^2(\Lambda\delta^2+C_{\rm IMS}+o(1))$.
 For fixed geometry and fixed $\delta>0$, this is a finite constant and (37) applies. The requirement that this constant be less than $49/8$ has therefore been removed from the counting step.
 
 The actual child identification, its native boundary, and its positive energy budget remain hypotheses of this interface. The present proof does not supply a missing internal tensor-factor map. It also gives no positive point atom: its conclusion concerns the finite count of a shrinking window in expanding Dirichlet balls.
+
+## Sixty-second-batch continuation
+
+The sixty-second-batch [center multiplicity calculation](core-native-center-multiplicity.md) specializes this comparison under the accepted unique even kernel input. It gives all angular parity counts and the first two positive levels, including the fixed-rank limit of the native 256th level. It supplies no onset uniform in growing rank.

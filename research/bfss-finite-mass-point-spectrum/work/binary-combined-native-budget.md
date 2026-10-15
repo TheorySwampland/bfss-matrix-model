@@ -543,3 +543,7 @@ $\mu\lambda M\asymp A^{-2}N^{1/3}M$，四费米子新增 sea 的中心量级为
 $\mu\lambda^3M\asymp A^{-8}N^{1/3}M$。平衡分块 $M\asymp N^2$ 中二者都远大于 $N^{-1}$。完整物理电荷中的进一步抵消仍是必要问题，而不是本批界的直接推论。
 
 本批只新增本文件，未修改旧稿或索引，未进行外部检索、数值实验或其他研究单元操作。
+
+## Sixty-second-batch continuation
+
+The sixty-second-batch [native Clifford return](binary-native-clifford-return.md) inserts these rows into the complete physical kinetic square, including the transverse reconstructed momentum. A separate Clifford-degree argument gives the four-fermion sea increment a direct full-Fock contraction bound. Paid entry, remaining low-energy cancellation and mass-scale control are still needed.

@@ -451,3 +451,7 @@ whenever the right side is finite. Here \(D_\lambda\) denotes the actual bounded
 ## Source record
 
 The exact own-unit ENTRY was read in full at the start of batch 61. Batch-60 normalization and native small-threshold results are accepted inputs and were not re-audited. The new canonical-cluster/actual-label source and the new threshold-extension source were read in full before using their stated interfaces; their linked older proofs were not reopened. The existing helper's complete new scalar-localization derivation was read before integrating (32)–(37). The nested observation, normalized kernel/exterior row, mass-graph tail comparison and strict descent are new derivations in this note. Only own-unit and temporary files were used. No external or numerical calculation was used, no new helper was spawned, and the frozen temporary manuscript was copied into this research unit by the main task.
+
+## Sixty-second-batch continuation
+
+The sixty-second-batch [recursive observation](core-quadratic-recursive-observation.md) implements this strict descent using the newly proved ordinary terminal map. It retains the original positive Gram through finite depth, identifies the true kernel/center/bulk targets, and keeps the missed bulk trace explicit.
