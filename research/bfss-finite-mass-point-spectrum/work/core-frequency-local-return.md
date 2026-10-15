@@ -606,3 +606,7 @@ The native positive return (35) separately closes the boundary limitation of the
 None of these estimates forces a positive annular probability for every original global packet, proves a useful uniform native count, or creates a positive spectral atom. The global radial escape issue and the increasing-rank point-spectrum question remain open. Energy separation of the source and output is not treated as a contradiction, and related source images are never counted as independent states.
 
 The accepted inputs are the actual source theorem, the actual Cartesian scalar charge commutator, and the global and native physical realizations. The new derivation is the minimal/maximal domain comparison, doubled-charge intertwiner, positive local Gram estimate, local trace and coupled-range consequence, and normalized native cosine return. Only this research unit and a temporary helper derivation were used. There was no external source, numerical research computation, or independent re-audit of accepted proofs.
+
+## Sixtieth-batch continuation
+
+The [sixtieth-batch native count](core-frequency-native-count.md) adds the actual coupled source-window trace inequality and a full-fiber increasing-rank count bound. It also proves fixed-rank stabilization to the finite global kernel dimension for canonical $0<L<49/8$, with operator-norm convergence of zero-extended Dirichlet projections. The original observation deficit and critical cluster constant are retained.

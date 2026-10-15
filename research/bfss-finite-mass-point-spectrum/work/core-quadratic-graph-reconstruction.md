@@ -273,3 +273,7 @@ For a native Dirichlet input, (20) has not been proved: its form charge image ca
 The exact unit entry was reread before this batch. This proof uses the already established original scalar force observation, scalar-frame derivative budget and native physical lift at their stated interfaces. Its new steps are the form-polarization estimate (12), the mass-scaled graph reconstruction and the global form-dual intertwining consequence. No external source, numerical research calculation, partner-local or partner-linked material, excluded batch material or other research-unit file was used.
 
 The same physical reconstruction is now close in charge norm relative to the mass scale, as well as in ordinary norm. This closes neither the original observation lower bound nor an exact canonical reduction of an eigen-equation. It supplies no independent state count, global radius coverage or affirmative or negative answer to Physics Atlas #70.
+
+## Sixtieth-batch continuation
+
+The [sixtieth-batch cluster return](core-quadratic-cluster-return.md) now carries this same physical graph reconstruction through the actual finite cluster row and its synthesis. It also proves form-small curvature discard and a positive strict global return. At the critical cluster radius the IMS cost is of mass order; no internal child factorization or observation lower bound is inferred.

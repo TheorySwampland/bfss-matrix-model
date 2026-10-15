@@ -609,3 +609,7 @@ $|F_r'|\le C_rhF_r^{1-1/(2r)}$。因此
 对任意实际态 $f$，仍只能先置 $g=W^*f$，用 (44) 保持所有电荷范数。要从实际小能量推出 $g$ 靠近裸真空或适当低占据子空间，还缺少完整余项的秩一致界、非中心方向与原连接的合并，以及相应补空间 coercivity。还须支付宏观硬轴进入成本，并将全部连接和 cutoff 误差降至质量尺度。当前没有 $o(N^{-1})$ 的总预算，也没有由此得到正本征值或有限质量原子。
 
 本批只新增本文件。推导使用第 58 批接受的算子定义、Wick 恒等式与单块色 Dirac 引理；未重审旧证明，未使用外部文献、数值实验或其他研究单元。
+
+## Sixtieth-batch continuation
+
+The [sixtieth-batch complete matching](binary-combined-charge-remainder.md) identifies the fourth-order negative scalar with a removed positive charge-column component. The remaining orthogonal column and slow/third-order cross term stay. The specified native combination has an all-order full-Fock bound, and a genuine noncentral tube has an integrated charge comparison. The other complete native terms, connections and hard-axis entry remain unproved.

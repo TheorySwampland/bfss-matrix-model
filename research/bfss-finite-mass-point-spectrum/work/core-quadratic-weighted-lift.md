@@ -460,3 +460,7 @@ The bounds are uniform at fixed observation geometry and fixed peeled rank. They
 The exact unit ENTRY was reread in full at the start of this batch. One existing helper was reused for the native weighted-domain identity and its rank budgets, without further delegation. Its complete new temporary derivation, including its final weighted-correction continuation, was read before finalization. The companion new charge-graph reconstruction note was also read. The accepted physical potential, source, native domain and mass-lift results were used only at their displayed interfaces, without independent re-audit of unchanged arguments.
 
 Only this new repository note was written. No external retrieval, numerical research computation, other research unit, partner-local or partner-linked source, excluded batch-30 input, final curvature cutoff, index edit, forum action or git operation was used. The new direct derivation remains subject to independent review.
+
+## Sixtieth-batch continuation
+
+The [sixtieth-batch internal dynamics](core-quadratic-cluster-dynamics.md) retains this ordinary canonical outer interface and derives a local internal chart, finite-rank connection and actual modified frozen selected gap. The full native differential inverse and ordinary terminal-child map remain open. The [physical cluster return](core-quadratic-cluster-return.md) separately uses the weighted physical moment to retain the original observation at critical radius.

@@ -428,3 +428,7 @@ The new mechanisms are the exact pointwise radial completion, the complete mixed
 All differential identities begin on compact smooth physical vectors and extend through the established physical form approximation. The original observation requires only first weak derivatives. The actual native resolvent and buffered interior charge interface handle the Dirichlet boundary; no charge-invariant Dirichlet spectral interval is assumed.
 
 The transverse coefficient and the mixed current need not be nonzero. Without the current hypothesis, (8) does not imply a positive lower bound for (20) or (24). Even with that hypothesis, (31) retains a positive portion and does not prove tightness of the whole raw transverse energy. The phase-energy tail, full transverse coercivity, original observation probability, actual output-band upper count and finite-mass point-spectrum question remain unresolved. The three actual vectors $w,z,b_2$ and their established constraints are retained throughout; no Gaussian normal law or unproved higher form norm is introduced.
+
+## Sixtieth-batch continuation
+
+The [sixtieth-batch rigidity theorem](core-diffuse-transverse-rigidity.md) proves that degeneration of the common source forces the actual positive frequency branch, native spin endpoint and vanishing of the entire regularized row. It also derives a conditional Gaussian mixture for the normal constraint, keeping the spatial variance distribution. The raw high-energy form defect, fourth-moment limit and phase-energy tightness remain open.

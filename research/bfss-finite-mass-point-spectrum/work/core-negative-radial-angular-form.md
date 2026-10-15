@@ -532,3 +532,7 @@ The derivative term $h\int g_{p,\eta}B_j(\partial_jg_{p,\eta})\,dr$ must also be
 ## Scope
 
 The angular amplitude now has an exact effective quadratic form, a positive radial-profile derivative cost, and an actual leading-order form comparison. The original vector also obeys the sharper vacuum-projected angular Dirac equation. The current gap is the native-scale control of the profile error and the remaining projected charge source. Neither a spectral gap for the effective angular form nor exclusion of all admissible physical amplitudes has been proved. The original increasing-rank finite-mass point-spectrum question remains unresolved.
+
+## Sixtieth-batch continuation
+
+The [sixtieth-batch native estimate](core-negative-angular-native-scale.md) improves the projection to boundedness on the full local form space with energy divided by $h$, and closes its compressed charge equation. An exact positive radial leakage remains for native form convergence. The new angular deficit is saturated by an exact fermion-vacuum representative; the original occupation and moving-frame sources remain.

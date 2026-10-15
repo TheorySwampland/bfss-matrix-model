@@ -615,3 +615,7 @@ The new [weighted native-lift source](core-quadratic-weighted-lift.md) and [phys
 One existing helper supplied the complete new finite-rank cluster recursion, its covariant derivative induction and scalar partition proof. Its full temporary derivation was read before integration. The actual canonical and physical pullback identities, and the exact admissible diffuse-bulk distance example, are recorded above.
 
 No external retrieval, numerical research computation, other research unit, partner-local or partner-linked source, excluded batch-30 input, expanded agent tree, forum action, index edit or git operation was used. These new results are geometric/form-domain interfaces; they do not settle the original positive-point-spectrum question.
+
+## Sixtieth-batch continuation
+
+The [sixtieth-batch exact scaling](core-quadratic-cluster-scaling.md) fixes every child and center normalization and identifies the critical canonical radius $O(\sqrt N)$. The fixed-rank native threshold supplies a conditional positive kernel observation, but its required IMS constant comparison and actual physical child factorization remain open. The [internal dynamics](core-quadratic-cluster-dynamics.md) includes the slow curvature in the actual modified frozen charge.

@@ -426,3 +426,7 @@ Closing one of the stated absorption, return-Gram or compatible-submodule requir
 ## Source use
 
 The derivation uses this unit's published [physical range form](stopped-physical-range-current.md), [actual old-center polar transport](stopped-canonical-range-variation.md), [ordered compatible-range theorem](stopped-compatible-range-transport.md), [universal activity refinement](stopped-refined-transport.md), and [common leaf transport](stopped-common-leaf-transport.md). No external literature, webpage or forum was consulted, and no numerical or symbolic research calculation was run. Only this new note was written in this batch.
+
+## Sixtieth-batch continuation
+
+The [sixtieth-batch weighted balance](stopped-weighted-charge-control.md) controls the actual point-multiplet energy minus its weighted mass, with leading coefficient one, and compares physical/output weighted Gram masses. Divergence produces a compatible weak escape family. A strict propagation margin is still needed for a position moment; the original sharp projector and $PB_0\chi$ are retained.
