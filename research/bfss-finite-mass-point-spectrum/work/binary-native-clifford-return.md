@@ -597,3 +597,7 @@ $C\mu M(\lambda^3+\lambda\eta^2)\|g\|^2$。
 式 (45) 是原 $F$ frame 中固定 canonical 慢 Clifford 系数下，四费米子 sea 新增项的实际收缩。完整 $W=e^Se^T$ 还包含 BF 变换的 principal Clifford 旋转和全部 BF 连接；不能把 (45) 单独当作它们的预算。完整组合的物理平方由前面的 (8)–(29) 同步处理，仍保持同一 $U$ 与全部 Gauss、Duhamel 项。
 
 本批只新增本文件，未修改旧稿或索引，未进行外部检索、数值实验或其他研究单元操作。
+
+## Connection and entry continuation
+
+The [supersymmetric connection transfer](binary-supersymmetric-connection-transfer.md) adds a full physical charge-relative occupation and axial-connection bound. It also pays the physical amplitude cutoff for a specified dressed family by matrix-amplitude finite propagation. General low-state entry, the hard-axis condition and a mass-order candidate remain unproved.

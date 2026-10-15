@@ -405,3 +405,7 @@ $$
 with the complete $\chi$. The actual inherited connection is still $U^*HB_0H^*U$ where that representation is used. It is not replaced by $PB_0P$. The original angular orders $P\kappa_{\rm ang}F_c^*$ and $F_c\kappa_{\rm ang}P$ are unchanged.
 
 The new unconditional result is the physical radial graph bound (8), the uniform total-coordinate current bound (17), and the fixed stopped-radius current bound (23). The remaining task is the actual stopped-tail current estimate (27), or a different mechanism that supplies the missing stopped compact observation together with the required current control. Neither the full weighted half-moment nor the finite-mass accumulation problem is settled here.
+
+## Internal continuation
+
+The [internal atomic-observation theorem](stopped-internal-tail-current.md) identifies what genuinely compact stopped observations can retain and implements finite internal escape descent at the canonical charge level. Its exact inherited source retains the distinction between internal-radius decay and the total-radius current; the latter estimate remains open.

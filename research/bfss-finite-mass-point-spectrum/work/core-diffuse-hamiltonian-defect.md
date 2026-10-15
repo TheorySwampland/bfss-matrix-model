@@ -359,3 +359,7 @@ No step bounds that remaining mass away from zero or forces it to vanish. The ex
 ## Provenance
 
 The new derivation is the full charge-trace positivity (5)–(7), the actual local Bochner and source argument (9)–(16), the conditional physical first-energy consequence (18)–(21), and the exact contraction obstruction (22)–(24). One existing helper derived and checked the covariant positivity, quantitative tail and contraction constants, then read this new note. No external source, numerical research calculation, additional helper, other research unit, linked partner derivation or excluded batch material was used. Unchanged accepted inputs were not independently re-audited.
+
+## Physical transfer continuation
+
+The [physical gradient transfer](core-diffuse-physical-gradient-transfer.md) now retains the full Gauss cancellation in a normalized Jacobian and transfers the actual covariant gradient through a physical weak source. The complete raw response is asymptotically tight in a scaled Hamiltonian variable, while fixed-energy tightness and vanishing of its defect remain open.

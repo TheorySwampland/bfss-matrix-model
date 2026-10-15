@@ -312,3 +312,7 @@ The label trace closes one specific counting interface for the actual bounded co
 ## Source record
 
 The exact own-unit ENTRY was read in full at the start of this batch. The accepted canonical coefficient map, its leading charge estimate and norm capture, the physical canonical block-form identity, the finite cluster scalar identities and the two actual scalar-label bounds were read at their stated interfaces. Their unchanged proofs were not independently re-audited. The new work is the direct canonical peeled moment, exact pre-reconstruction cluster assembly, original positive Gram comparison and actual bounded-label trace argument. No external source, numerical research calculation, other research unit, partner-local or partner-linked derivation, or excluded batch material was used.
+
+## Finite bulk continuation
+
+The [actual finite bulk-radius descent](core-bulk-radius-descent.md) now repeats this canonical entry through a genuine global smooth refresh. At fixed parameters it observes the original compact packet by low-quadratic-radius bulks, genuine finite kernels and free centers, retaining the original Gram. The remaining low-domain capacity and global spatial capture are not established.

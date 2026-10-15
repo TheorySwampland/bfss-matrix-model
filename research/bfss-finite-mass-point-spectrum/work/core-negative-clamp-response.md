@@ -364,3 +364,7 @@ This is a positive representation of the actual excess previously written as an 
 The fixed clamp source is now removed at the required native scale, and the allowed choices of radial projection agree in native norm. The remaining physical quantity is the actual nonnegative excess $\mathfrak E_h$, with the positive response decomposition (27) and the resolvent-weighted leakage formula (3).
 
 No vanishing theorem or strict lower bound for that response is proved here. The moving vacuum projection, occupation commutators, and complete Gauss constraint remain in the accepted source identities used to obtain it. In particular exact radial-profile and exact fermion-vacuum equations have not been imposed simultaneously on the constructed profile. The original finite-mass positive point-spectrum question remains unresolved.
+
+## Coupling continuation
+
+The [excess coupling](core-negative-excess-coupling.md) identifies the radial excess on the equivalent norm-degenerating branches with a positive spatially weighted raw transverse mass. The complete scalar and 135-component angular responses are images of that same unresolved high-energy defect.

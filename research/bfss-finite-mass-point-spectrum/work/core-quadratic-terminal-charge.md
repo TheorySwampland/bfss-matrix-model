@@ -492,3 +492,7 @@ The same-batch [finite-depth observation](core-quadratic-recursive-observation.m
 The own-unit ENTRY was read in full at the start of batch 62. The batch-61 complete differential inverse, range and dressing statements were used as accepted interfaces without reopening their proofs. Only the specific first-order internal coordinate and graph formulas needed for the new mean calculation were read from the preceding dynamics note. The pair covariance, weighted graph first jet, actual projected tensor and ordinary operator comparison above are new derivations.
 
 One existing helper was reused for the path-refined selected row, equivariant section, actual Berry connection and ordinary Gauss/minimal-domain argument; its complete new temporary derivation was read. No other helper was added. No external retrieval, numerical research calculation, other unit, partner-local or partner-linked material, excluded batch-30 source, old-file or index edit, git operation or forum action was used. Only this new work note was written in the repository.
+
+## Support continuation
+
+The [support and parameter transfer](core-quadratic-parameter-transfer.md) adds strict post-filter bulk-radius support, an absolute quadratic-radius mask and exact own-rank dilation. Its explicit finite-rank frozen estimates do not give uniform constants for the entire growing-rank terminal comparison.

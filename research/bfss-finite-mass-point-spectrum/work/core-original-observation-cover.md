@@ -648,3 +648,7 @@ $$
 This is an original-input estimate and does not divide by the observed norm. At a balanced upper radius $a=O_M(s^{-1})$, both new polynomial errors have order $h^{3/2}$, larger than the original mass order $h^{5/3}$. At an intermediate upper radius the displayed $a^3$ factor is essential. A uniform original-mass-order full-form bound for the Casimir image has therefore not been obtained.
 
 The established outcome is the original scalar cover (5), its improved mass-compatible range, and the positive three-branch Gram (11) with a concrete high-Casimir intermediate image, active and orbital derivative control, and the full-form budget (54). A lower bound on the original annular observation itself, a useful spectral exclusion or count for this intermediate image at its actual budget, and the eventual global spectral conclusion remain separate open requirements.
+
+## Casimir continuation
+
+The [Casimir spectral transfer](core-casimir-spectral-transfer.md) strengthens the original positive-fraction observation to near-complete norm capture. Actual fermion weights improve the Casimir bandwidth to 34N, giving mass-order full-form and native spatial transfer at quadratic radius of order N to the power minus one third. The initial observation probability and useful native count remain open.
