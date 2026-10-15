@@ -503,3 +503,7 @@ The new creation ladder resolves the weak second-source obstruction and fixes ac
 ## Scope
 
 The full exact unit `ENTRY.md` was read before this batch. Work stayed within this research unit; two existing helpers were reused, with no additional helper or background task. Both helpers completed their contributions. This branch wrote only this new note and treated the published earlier results as accepted inputs, without an independent audit of unchanged proofs. It did not edit an earlier note or `STATUS`, commit, or post to the forum. There was no new external search, source, snippet, download, or numerical computation.
+
+## Fifty-seventh-batch continuation
+
+The [cubic and occupation constraint](core-negative-occupation-constraint.md) proves that $M$ vanishes in the original observation norm. The complete $2^{16}$ ladder retains that measure without a minor patch. The same note gives a nonzero intermediate physical spin/orbital cost and an occupation-dependent positive form. These remain scale-$h$ statements, not an original mass-eigenstate count.

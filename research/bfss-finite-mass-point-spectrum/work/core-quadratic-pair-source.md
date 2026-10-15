@@ -293,3 +293,7 @@ Consequently the actual cut \(Y_0\) obeys (2)–(3), even though the cut functio
 The full [ENTRY](../ENTRY.md) was reread. The main task and the existing spinor-budget route derived the complete mean and connected row estimate. That route reused one existing helper for the one-boson kernel and its actual phase, grading and cutoff interface. A quadratic-slice helper obtained the same connected factorization during its complementary calculation; the routes coordinated after this overlap appeared. The main task supplied the direct mean-row simplification and fixed-occupation extension and read the complete temporary proof before integrating it here. Accepted unchanged proofs were not independently re-audited.
 
 No external literature or numerical research calculation was used. No other research unit, partner-local or partner-linked derivation, or excluded batch material was read. This note proves the finite-pair metric comparison; it does not prove nonzero original observation, a finite spectral count, or an exact positive spectral atom.
+
+## Fifty-seventh-batch continuation
+
+The [actual overlap theorem](core-quadratic-vacuum-overlap.md) uses the finite pair column above to compare the corrected physical projection with its complete Gaussian–Slater family. Fixed-occupation graph control and parity give dispersion error $C(Q/\lambda+s^{-2}M)$; the [cubic-spinor calculation](core-quadratic-spinor-curvature.md) detects actual transverse curvature. These statements retain all slow spinors and leave the pair-metric proof unchanged.

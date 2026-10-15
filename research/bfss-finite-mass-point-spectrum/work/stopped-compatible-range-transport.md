@@ -396,3 +396,7 @@ No unfiltered compatibility identity is applied to an old sharp-projected coeffi
 ## Source use
 
 The derivation uses this unit's accepted [canonical-source reduction](stopped-common-canonical-source.md), [common charge transport](stopped-common-charge-transport.md), [common leaf transport](stopped-common-leaf-transport.md), [bounded auxiliary module](stopped-common-refinement.md), [refined transport](stopped-refined-transport.md), [filtered connection](stopped-filtered-connection.md), [common frame connection](common-frame-connection.md), and [forced suffix recurrence](stopped-resonant-transport.md). No external literature, webpage or forum was consulted, and no numerical or symbolic research calculation was run. Only this new note was written in this batch.
+
+## Fifty-seventh-batch continuation
+
+The [actual polar-range theorem](stopped-canonical-range-variation.md) normalizes the universal refinement on the original sharp stopped band. The old-center tangential connection has weight $5/2$ and the normal Kato part cancels in the paired first-order current. It retains full $PB_0\chi$, does not identify the physical-root compatible cutoff, and does not control every new center.

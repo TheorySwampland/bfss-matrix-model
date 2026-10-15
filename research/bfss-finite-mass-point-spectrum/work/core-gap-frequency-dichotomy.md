@@ -460,3 +460,7 @@ The current own-unit ENTRY was read in full. The accepted mass frame, configurat
 One existing helper supplied the new complementary source derivation in `/tmp/bfss-batch56-frequency-scale.md`. It was read in full before final synthesis and supplies the uniform supplementary-cutoff estimates, complete squared sums, physical Dirichlet form argument and actual intermediate-label consequence. The helper completed and stopped. No new helper tree was created.
 
 No external literature, numerical research computation, forum action, other research unit, partner-local or partner-linked derivation, or excluded batch-30 material was used. Only this new note was edited; no old note, STATUS, output, or git state was changed. The new results have complete derivations at the stated accepted-input scope and remain subject to subsequent independent review. The original existence question remains unresolved.
+
+## Fifty-seventh-batch continuation
+
+The [normalized full-frequency source](core-frequency-source-return.md) has a contractive all-charge column and actual adjoint return without an output original-packet projection. Through the separated source window $[h^{4/3},Ch^{13/24}]$, the return approximates the whole annular observation and is almost contained in every fixed enlarged global mass window, with error $O(h^{1/6})$. Unprojected mass-order form energy and original annular probability remain unproved.

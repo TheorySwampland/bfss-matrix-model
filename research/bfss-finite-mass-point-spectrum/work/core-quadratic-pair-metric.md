@@ -575,3 +575,7 @@ The result does not supply a positive observed high-frequency norm, an explicit 
 The unit ENTRY was read in full. Two existing helpers were reused for the complete pair-row contraction and the actual scalar-family assembly; neither spawned further agents. Their full derivations were read before synthesis. The root and spinor-budget source derivation is recorded in the linked new pair-source note. The accepted earlier interfaces were used without independent re-audits.
 
 No external literature, numerical research computation, other research unit, partner-local or partner-linked source, excluded batch-30 material, or forum exchange was used. This task edited only this new note. Textual formula and local-link checks are separate from mathematical validation; this direct derivation remains subject to independent review.
+
+## Fifty-seventh-batch continuation
+
+The [corrected capture theorem](core-quadratic-vacuum-compatibility.md) retains the actual pair lift before the final coefficient filter. Its simultaneous spinor capture gives a complete weighted block-curvature moment on the original paid physical support, with error $C_a(Q_a/\lambda+s^{-2}M_a)$. The canonical mass theorem above remains unchanged; the new spatial conclusion is not assigned to the final filtered coefficient.

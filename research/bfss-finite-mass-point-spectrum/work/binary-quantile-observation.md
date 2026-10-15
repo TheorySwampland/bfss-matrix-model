@@ -761,3 +761,7 @@ This test concerns high-energy vectors. It does not exclude a bridge estimate th
 This batch removes the slow quantile premise from diffuse logdet entry and pays the actual axis and averaged-occupation scalar frame at the original $1/N$ energy scale. It also gives a quantitative good-cut observation with macroscopic groups and a small-rank bridge. The missing step is the full low-energy bridge and hard-splitting charge estimate, or another construction of canonical child packets that retains the necessary connection. Entry into the initial diffuse annulus and coverage of a growing-cap intermediate sector are separate premises or open steps, as specified above.
 
 The derivation is new batch-56 analytical work. The preceding fixed-quantile result was used as a starting mechanism, not re-audited. One focused helper completed the integrated-cut derivative and Ward calculation; the other tested the native bridge charge and supplied the graph-domain limitation. No external source, numerical calculation, downloaded material, or neighboring research unit was used. Only this new file was written by this branch.
+
+## Fifty-seventh-batch continuation
+
+The [complete low-energy bridge analysis](binary-low-energy-bridge.md) derives the normal-charge cancellation beyond the small-child tube and isolates the extensive Gaussian source in the full native equation. The paid entry above remains valid. The source calculation does not close the dressed bridge or furnish a low-energy counterexample.
