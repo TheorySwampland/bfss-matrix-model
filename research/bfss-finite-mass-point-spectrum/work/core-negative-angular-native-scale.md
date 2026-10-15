@@ -604,3 +604,7 @@ The native projection estimate is now an operator theorem on the complete local 
 The angular result supplies a further positive quantity saturated at order $o(h)$ on an exact fermion-vacuum representative, with every moving-frame source retained. A strictly positive native lower bound on this quantity under the simultaneous fermion-vacuum and conditional radial constraints is not established. In general the angular deficit has zero modes, including constant angular spinors, so its positivity alone is insufficient.
 
 Neither the leakage bound nor the angular deficit currently excludes a nonzero balanced observation. The original positive point-spectrum existence question remains undecided.
+
+## Subsequent development
+
+The sixty-first batch uses Jacobi and the actual occupation commutator to cancel the angular radial-parameter derivative. It identifies the remaining vacuum angular source, the actual constraint-energy excess and its radial-resolvent leakage bound, while retaining the smooth clamp and complete occupation terms. See the [radial leakage theorem](core-negative-radial-leakage.md).

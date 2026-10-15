@@ -532,3 +532,7 @@ $$
 This counts the original vectors through one actual native target. It does not count the many related source rows as independent states. The stronger whole-subspace observation from that local comparison gives its corresponding direct dimension bound by the same $K_D$.
 
 For the separate fixed-child problem, the bare scalar comparison (40) would grow like $R^{3\cdot9(q^2-1)/2}$ when $ER^2$ stays bounded. It loses the actual supersymmetric threshold cancellation through its linear Yukawa lower bound. The proof of (1) avoids that loss by using the actual exterior charge estimate and compact-core observation. Its remaining limitation is precise: $L<49/8$, with no quantitative large-$q$ control on its onset. The cluster constant condition (26), or a stronger actual threshold count above $49/8$, remains necessary to close that particular cluster interface. None of these count statements determines the positive point-spectrum accumulation required by #70.
+
+## Subsequent development
+
+The sixty-first batch extends the actual native count to every fixed finite scaled threshold, identifies the eventual count away from comparison levels and proves convergence of each fixed scaled Dirichlet eigenvalue. It also enlarges the kernel-only projection window. The fixed-rank scope remains essential. See the [new derivation](core-frequency-threshold-extension.md).

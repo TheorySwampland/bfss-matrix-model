@@ -358,3 +358,7 @@ The original observed row now has a physical cluster reconstruction, a form-smal
 The output is still the original physical system. Neither a canonical internal child split nor elimination of the external fast Gauss sector follows from these scalar operations. Such a reduction requires its own charge, domain and connection estimates. The positive operator $A$ is not asserted to dominate the identity, and the returned near-mass vectors need not be point-spectrum vectors. The original increasing-rank positive-atom question remains unresolved.
 
 Only accepted own-unit interfaces and the new scalar form, weighted multiplier, graph product and signed spectral arguments above were used. The exact own-unit ENTRY was read in full at the start of this batch. No external research source, numerical research computation, other research unit, partner-local or partner-linked material, or excluded batch source was used.
+
+## Subsequent development
+
+The sixty-first batch constructs the cluster directly on the accepted ordinary canonical coefficient, proves its original positive Gram comparison and supplies a trace estimate for the actual bounded continuous-label maps. The physical reconstruction proved here remains available. See the [new derivation](core-quadratic-canonical-cluster.md).

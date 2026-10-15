@@ -547,3 +547,7 @@ $W^*(\widetilde E_\alpha-E_\alpha^0)W$。两个完整电荷中的 $\partial_bW$ 
 尚未完成的是 (23)、(31)、(40) 中其余原生项及全部连接交叉的统一预算，以及进入硬轴窄管域的 cutoff 成本。所有方向的新增 sea 连接尚无本文所需的完整全阶界。自然物理尺度 $\Delta\asymp A N^{1/3}$ 上，即使秩线性预算也仍可能远大于 $N^{-1}$；本批没有推出质量尺度桥接或完整低带 coercivity。
 
 本批只新增本文件，未修改旧稿或索引；未使用外部文献、数值实验或其他研究单元。
+
+## Subsequent development
+
+The sixty-first batch proves an all-direction, full-Fock sea-connection increment for the same four-fermion rotation, and a conditional complete frame-row budget on a specified triangular-frame extension. Full slow-Clifford contraction, remaining native charge cross terms and actual cutoff entry remain open. See the [native connection budget](binary-combined-native-budget.md).

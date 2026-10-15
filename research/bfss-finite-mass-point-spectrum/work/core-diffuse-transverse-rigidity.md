@@ -421,3 +421,7 @@ The actual vectors $w,z,b_2$ remain in their established native form spaces and 
 ## Provenance
 
 The new derivation is the positive bounded factor argument (6)–(10), the equal-norm endpoint argument (11)–(14), the actual source decomposition (16), and the conditional Stein calculation (22)–(28). One existing helper checked the endpoint, native form-dual regularization, normal Clifford compatibility and Gaussian identity. Its role was new derivation within the same research unit; unchanged accepted inputs were not independently re-audited. No external source, numerical research calculation, additional helper, other research unit, linked partner derivation or excluded batch material was used.
+
+## Subsequent development
+
+The sixty-first batch proves every fixed constraint moment in native form norm, upgrades the conditional Gaussian law to moment convergence and derives the Gaussian energy kernel of the actual possible raw form defect. Hamiltonian spectral tightness remains unproved. See the [polynomial and defect theorem](core-diffuse-raw-energy-defect.md).

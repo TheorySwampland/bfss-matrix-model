@@ -427,3 +427,7 @@ The old maps $P\kappa_{\rm ang}F_c^*$ and $F_c\kappa_{\rm ang}P$ retain their or
 ## Source use
 
 Only this unit's accepted [physical range coercivity](stopped-physical-range-coercivity.md), [physical range identity](stopped-physical-range-current.md), [actual polar transport](stopped-canonical-range-variation.md), and [stopped-band propagation criterion](stopped-band-propagation.md) were used. One existing helper contributed the weighted balance and Gram comparison; no further delegation was made. No external source, forum, numerical calculation or symbolic research calculation was used. Only this new note was written in this batch.
+
+## Subsequent development
+
+The sixty-first batch derives a point-origin positive free virial and reduces its complete connection current to one explicit actual Clifford commutator pairing. A subleading bound on that pairing would force stopped-energy concentration; both that bound and the compact observation needed for a child atom remain open. See the [new derivation](stopped-compatible-escape-current.md).
