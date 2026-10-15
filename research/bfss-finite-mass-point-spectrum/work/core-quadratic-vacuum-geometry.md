@@ -478,3 +478,7 @@ The new source estimate (20b) removes every curvature-free term from the common 
 The unit ENTRY was read in full at the start of batch 58. The accepted exact quadratic kinetic/graph formulas, modified selected gap, Dirac gap, actual corrected-column estimate, and batch-57 full-curvature coercivity were used at their stated scope through the direct links above. The [actual Pauli matrix jet](core-quadratic-projected-connection.md) supplies (23)–(24); its pairwise fidelity and normal-derivative consequences are new here. No unchanged result was independently re-audited.
 
 One existing helper derived the common horizontal reference, its Hilbert–Schmidt residual, and the Pauli pair consequence. Its full new temporary proof was read before synthesis. No new agent tree, external retrieval, numerical research computation, partner-local or partner-linked input, other research unit, excluded batch-30 source, forum action, index edit, or git operation was used in this task.
+
+## Fifty-ninth batch continuation
+
+The fifty-ninth batch gives a [finite peeled-cluster construction and actual diffuse-bulk example](core-quadratic-cluster-geometry.md). Its frozen admissible bulk has vanishing weighted curvature but fixed Hilbert–Schmidt distance from every commuting tuple. This refines the geometric scope of the dispersion comparison; it is not a physical low-state example.

@@ -327,3 +327,7 @@ The new theorem closes a specific support-transfer issue: one can now construct 
 The result gives neither a quantitative shrinking rate for the external observation threshold $a$, a positive original annular observation, an exact commuting block family, a mass-order energy theorem for the same corrected physical lift, nor a point-spectrum atom. Applying another sharp canonical mass projection would again require accounting for lost geometric support.
 
 The unit ENTRY was reread in full. This derivation uses only the linked accepted interfaces and the displayed matrix derivative, tail and scalar charge estimates. No new external reference, numerical research computation, other research unit, partner-local or partner-linked source, or excluded batch-30 material was used. No independent re-audit of unchanged inputs was performed. The new direct derivation remains subject to independent review.
+
+## Fifty-ninth batch continuation
+
+The fifty-ninth batch adds [physical charge-graph reconstruction](core-quadratic-graph-reconstruction.md) for the same native lift and a [direct finite peeled-cluster application](core-quadratic-cluster-geometry.md) using its new weighted moment. The latter pays its own physical collar after the lift. The canonical support statement above retains its original scope.

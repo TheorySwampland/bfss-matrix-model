@@ -559,3 +559,7 @@ The empty lowering term at $n=0$ is zero. The paired vector $b^*\zeta_n$ has wea
 ## Scope
 
 The radial kernel and conditional Gamma law give a new actual restriction on the negative branch. The original angular/spectral amplitude remains free in this argument, and its angular kinetic energy is not controlled by differentiating the kernel projection. The angular source calculation is consistent with the already forced spin cost. The fixed oscillator row has outgoing energies of order $nh$. These results do not exclude the negative branch, prove a Spin(9) singlet, or create additional vectors in the original $h^{5/3}$ spectral window.
+
+## Fifty-ninth batch continuation
+
+The fifty-ninth batch derives the [exact radial-angular form](core-negative-radial-angular-form.md), retaining Berry, Born–Huang, clamping and projected-charge sources. It also upgrades the radial profile to an unscaled physical form comparison. Its error is not proved small after division by $h$, and no angular exclusion is inferred.

@@ -499,3 +499,7 @@ The new operator is the explicit positive normal form (17), with the unchanged h
 The annular premise (37) is still not forced for every original global mass-packet sequence. Escape of the original radius therefore remains a separate issue. The normal form reconstructs an observation of an assumed packet and does not establish a positive spectral atom, an increasing-rank count, or a reduction to smaller matrix rank. The physical source copies and continuous time label supply no finite-dimensional range bound.
 
 The accepted mathematical input is the preceding actual source return, the actual Cartesian BFSS charge, and its global physical realization. The new derivation is the positive transfer filter, full source factorization, graph-domain estimate, exact signed-charge transfer bound, retained observation, and finite-propagation tail. Only this research unit and a temporary helper derivation were used. There was no external source, numerical research computation, or independent re-audit of accepted proofs.
+
+## Fifty-ninth batch continuation
+
+The fifty-ninth batch closes the native boundary limitation with a [normalized positive cosine return](core-frequency-local-return.md). The same new note proves a global-to-native local spectral comparison with positive observation error $O(h^{1/3})$, an actual native trace/count interface and a finite-rank approximation to the complete source column. Useful increasing-rank native counts and original observation remain open.

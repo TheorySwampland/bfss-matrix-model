@@ -362,3 +362,7 @@ A useful next step would be a coercive comparison of (18), or its current (21), 
 ## Source use
 
 The derivation uses this unit's accepted [ordered compatible-range theorem](stopped-compatible-range-transport.md), [actual polar range variation](stopped-canonical-range-variation.md), [common canonical source](stopped-common-canonical-source.md), [forced common charge transport](stopped-common-charge-transport.md), [universal activity refinement](stopped-refined-transport.md), and [stopped-band propagation](stopped-band-propagation.md). No external literature, webpage or forum was consulted, and no numerical or symbolic research calculation was run. Only this new note was written in this batch.
+
+## Fifty-ninth batch continuation
+
+The fifty-ninth batch extracts [free-center coercivity from this complete physical weight](stopped-physical-range-coercivity.md), including weighted radial commutators and original polar Gram observation. The remaining critical normal error and weighted-charge upper bound are explicit; no position moment follows from the lower bound alone.

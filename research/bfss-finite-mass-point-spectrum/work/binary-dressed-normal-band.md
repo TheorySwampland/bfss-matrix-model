@@ -574,3 +574,7 @@ T_4\Pi_{\le K}\right\|^2
 因此本批尚未得到实际态的完整修正法向谱带、未支付硬轴谱隙进入成本，也未达到 $o(N^{-1})$ 的总桥接预算。接下来需要的是在允许 $O(\lambda M)$ 总激发的子空间上控制连接项和所有 native 交叉项，而不是恢复一个全局小高斯修正假设。
 
 本批只新增本文件，未使用外部文献、数值实验或其他研究单元。
+
+## Fifty-ninth batch continuation
+
+The fifty-ninth batch proves [full-Fock linear Wick bounds and a genuinely combined dressing](binary-extensive-dressing.md) at extensive occupation. Its new center-connection estimate has no independent multiplicity factor. The full-charge second-order central-jet cancellation does not cancel the fourth-order negative scalar above; the complete remainder, hard-axis entry and actual bridge remain open.

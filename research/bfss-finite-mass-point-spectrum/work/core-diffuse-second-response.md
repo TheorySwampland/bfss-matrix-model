@@ -451,3 +451,7 @@ The new proof consists of the BFSS divergence and CAR curvature estimate (8)–(
 All differential identities start on compact smooth physical vectors and extend through the established compact physical form approximation. The original Lipschitz observation requires only its first weak derivative. No charge is assumed to preserve a native Dirichlet operator domain or spectral band.
 
 The quadratic phase response removes the previously uncontrolled quartic coefficient. It does not show that the normal law is Gaussian: the first response $K_\alpha$ can still contain an unidentified transverse operator. The raw $r_\alpha$ and the norm-small $c_\alpha$ have no proved higher form bound here, and the phase energy has no proved uniform spectral-tail estimate. The original observation lower bound, a full transverse coercivity estimate, an actual coupled band count and the finite-mass point-spectrum question remain open.
+
+## Fifty-ninth batch continuation
+
+The fifty-ninth batch resolves the [actual transverse first-response Gram](core-diffuse-first-response.md), including its radial completion, full mixed current, fixed-resolvent Gram and common regularized charge source. A nonzero mixed current forces a common positive order-$h$ band. That current may vanish, and full raw or phase-energy tightness remains open.

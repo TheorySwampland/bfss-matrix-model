@@ -538,3 +538,7 @@ The closed conclusions are a physical mass-order lift, all-sixteen-charge contro
 The unit ENTRY was read in full at the start of this batch and after context recovery. One existing helper was reused, without further delegation, for the mixed compression, native cutoff and compact-lift calculation; its complete new temporary proof was read. The complete new curvature-collar and vacuum-geometry notes were also read; their geometric statements are not premises of the native lift proof above. Accepted unchanged proofs were used only at the interfaces explicitly stated here.
 
 This task used no external retrieval, numerical research computation, other research unit, partner-local or partner-linked source, excluded batch-30 source, forum action, index edit or git operation. Only this new repository note was written. The new direct derivation remains subject to independent review.
+
+## Fifty-ninth batch continuation
+
+The fifty-ninth batch proves a [mass-scaled physical graph comparison](core-quadratic-graph-reconstruction.md) for this same lift and its [untruncated weighted-curvature bound](core-quadratic-weighted-lift.md). A [finite peeled-cluster localization](core-quadratic-cluster-geometry.md) then has leading energy coefficient one and submass added cost. The observation lower bound, exact child dynamics and spectral atoms remain separate.
