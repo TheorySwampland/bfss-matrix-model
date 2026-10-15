@@ -325,3 +325,7 @@ The unit entry was read in full. The accepted quadratic graph and scalar frame w
 ## Full-curvature continuation
 
 The companion [corrected packet theorem](core-quadratic-vacuum-compatibility.md) now resolves the algebraic kernel question at the same fixed small-curvature threshold. An exact Hilbert–Schmidt identity shows that (4) controls all rectangular commutators, hence $\ell\sum\|[A_i,A_j]\|_{\rm HS}^2+k\sum\|[B_i,B_j]\|_{\rm HS}^2$. On the original paid physical support, the potential and normal-coordinate cutoffs bound this quantity uniformly, allowing an untruncated observed moment. The frozen-background theorem (5) is unchanged; this additional original-packet conclusion uses the companion proof and its explicit support hypotheses.
+
+## Fifty-eighth-batch continuation
+
+The [actual vacuum-geometry theorem](core-quadratic-vacuum-geometry.md) now proves the matching upper bound by constructing one common horizontal Gaussian–Slater reference. Consequently the scalar dispersion is comparable to the truncated full weighted curvature. Its all-sixteen modified frozen source is controlled by that curvature; a nonzero normal derivative at a commuting background prevents differentiating this norm comparison as a physical source estimate.

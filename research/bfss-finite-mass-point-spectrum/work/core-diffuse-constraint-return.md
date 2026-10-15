@@ -399,3 +399,7 @@ The original source, its first two constraint images, the actual phases, and the
 The coefficient $c_\alpha$ in (25) need not vanish under the established estimates. Consequently the phase calculation alone identifies neither a linear oscillator charge nor a Gaussian constraint law. It proves bounded actual phase energy, but does not prove that this energy is uniformly tight in a bounded scaled spectral interval. The raw charge still has no proved form bound. A route to $Y^2r_\alpha$ would additionally require control of $B^3Q_\alpha w$; that estimate is not used or claimed here.
 
 The positive compressed current in (1) controls a particular original mass-space response. It gives no upper bound for the full transverse gradient, no coupled upper count for the actual output band, and no proof that the original observation is nonvanishing. The original finite-mass point-spectrum question remains open.
+
+## Fifty-eighth-batch continuation
+
+The [second-response calculation](core-diffuse-second-response.md) evaluates the actual differentiated BFSS coefficients of the phase response. Its new color and Clifford estimates sharpen the second response and the resulting phase energy, retaining the full physical source and the unresolved higher form questions. The fixed-resolvent returns and original observation premise in this note remain in force.

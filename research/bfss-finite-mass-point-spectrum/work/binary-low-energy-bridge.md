@@ -676,3 +676,7 @@ Qf+E_{v,\perp}^{-1}QT_vf
 可继续使用的精确接口是 (33)、(35)、(60) 和 (64)：先保留完整 child/Gauss 行完成曲率抵消，再在相容物理图中处理非线性 $R_2$ 源及慢投影连接。一个能用在第 56 批实际保留态上的后续结果，仍须同时解决硬切口进入成本或平滑相容替代，以及 (42) 量化的广延修正。不能只证明逐个快模的局部修正小，也不能把硬投影的几何小秩当作电荷误差小。
 
 本批只新增本文件。推导使用本单元的规范算符定义和本批的代数、Gaussian 计算；未使用外部文献、数值实验或其他研究单元。
+
+## Fifty-eighth-batch continuation
+
+The [unitary normal-subspace continuation](binary-dressed-normal-band.md) constructs a common first-column correction with a small occupation density, gives an exact actual Yukawa binomial band and its extensive overlap loss, and controls one specified four-fermion connection normal form. These results do not make the complete dressed Hamiltonian band or the actual low-energy entry theorem unconditional. The hard axis gap, full conjugated remainders and growing total occupation remain explicit.

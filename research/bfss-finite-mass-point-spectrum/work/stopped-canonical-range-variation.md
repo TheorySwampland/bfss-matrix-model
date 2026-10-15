@@ -410,3 +410,7 @@ The new result therefore gives an actual polar contraction, a strong tangential 
 ## Source use
 
 The derivation uses this unit's accepted [universal activity refinement](stopped-refined-transport.md), [bounded auxiliary module](stopped-common-refinement.md), [ordered compatible-range theorem](stopped-compatible-range-transport.md), [common canonical source](stopped-common-canonical-source.md), [actual common leaf transport](stopped-common-leaf-transport.md), [forced common charge transport](stopped-common-charge-transport.md), and [stopped-band propagation](stopped-band-propagation.md). No external literature, webpage or forum was consulted, and no numerical or symbolic research calculation was run. Only this new note was written in this batch.
+
+## Fifty-eighth-batch continuation
+
+The [physical range form](stopped-physical-range-current.md) now identifies the complete critical connection square with the actual normal canonical-energy residual before the original sharp stopped projection. The resulting positive compatible-range form agrees with the physical charge form in the exact Gram metric up to weight five halves. It retains the inherited connection and its cross terms, and does not close the original projected source or a free-center coercive comparison.

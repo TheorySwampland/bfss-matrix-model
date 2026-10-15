@@ -376,3 +376,7 @@ The phase, full slow-spin space, and actual Gauss contribution inside $J_g,Y_{0,
 This proof uses the accepted own-unit quadratic-slice and finite-source results at their stated scope. One existing helper supplied the fixed-occupation graph estimate and the exact logarithm commutation. That helper also ran an exploratory finite-matrix numerical probe before returning to the analytic graph calculation; no numerical result is used here. No unchanged-proof audit, other-unit source, partner-linked source, excluded batch-30 material, or forum action was used.
 
 The helper also made one exploratory finite-matrix numerical probe before being redirected to the analytic graph estimate. That probe supplies no premise or evidence for any statement in this draft; the proof and its constants are analytic.
+
+## Fifty-eighth-batch continuation
+
+The [vacuum-geometry continuation](core-quadratic-vacuum-geometry.md) gives a rank-independent pairwise scalar overlap bound in the complete weighted child curvature, a common approximate modified-fast vacuum, and a two-sided scalar dispersion theorem. The full physical projection comparison keeps the odd trial and its stated floor. The [paid canonical collar](core-quadratic-curvature-collar.md) provides shrinking curvature support after filtering with an explicit mass-compatible cost.

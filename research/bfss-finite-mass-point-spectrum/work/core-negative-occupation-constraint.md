@@ -302,7 +302,7 @@ $$
 \boxed{
 j_a=\frac89\tau_a-\frac1{36}b_a,
 \qquad
-\lambda_a=\frac19\tau_a+\frac1{72}b_a.
+\lambda_a=\frac59\tau_a+\frac1{72}b_a.
 }
 \tag{27}
 $$
@@ -321,7 +321,7 @@ $$
 \langle\lambda_a,F(\mathsf A)\lambda_a\rangle
 \end{pmatrix}
 =\frac{F(0)T_0}{81}
-\begin{pmatrix}64&8\\8&1\end{pmatrix}
+\begin{pmatrix}64&40\\40&25\end{pmatrix}
 +\frac43X_F
 \begin{pmatrix}4&-2\\-2&1\end{pmatrix}
 +o(1).
@@ -330,6 +330,8 @@ $$
 $$
 
 The positive-energy matrix annihilates the combination $j/2+\lambda=\tau$. Thus the nonzero spin and orbital responses cancel in the conserved total rotation, without either response being zero.
+
+The [fifty-eighth-batch continuation](core-negative-angular-compatibility.md) corrects the original zero-energy coefficient here: $\lambda=\tau-j/2$ gives $5\tau/9$, so the zero-energy matrix in (28) is $(64,40;40,25)/81$. The positive-energy matrix, the lower bounds (2), and the first-charge Gram (30) are unaffected.
 
 At $F=1$, its diagonal gives the coefficients in (2) on the inner observation. To remove assumption (23) from those lower bounds, take any subsequence on which the enclosing spin norm is bounded and use (28); on subsequences where it tends to infinity, the spin lower bound is automatic. For the orbital statement, a bounded enclosing orbital norm also bounds the enclosing spin norm by $b=32\lambda-20j$, while an unbounded orbital norm again makes its lower bound automatic. This proves the two liminf assertions in (2).
 
@@ -487,3 +489,7 @@ The new constraints leave a definite remaining possibility: the observed geometr
 ## Scope
 
 The full exact unit `ENTRY.md` was read before this batch. Work stayed within this research unit, using two existing helpers and no additional helper. Earlier published results were treated as accepted inputs; unchanged proofs were not independently audited. This branch wrote only this new note and did not edit an earlier note or `STATUS`, commit, or post to the forum. There was no new external search, source, snippet, download, or numerical computation.
+
+## Fifty-eighth-batch continuation
+
+The [radial and angular continuation](core-negative-angular-compatibility.md) derives a conditional radial kernel, its Gamma density, the actual leading variance and a fixed finite oscillator row. It also isolates the retained angular charge source and records the local coefficient correction above. The angular amplitude and its derivative cost remain uncontrolled; neither a global radial law nor an original mass-window count follows.

@@ -551,3 +551,7 @@ The unprojected vector $\Omega\Pi\psi$ has not been shown to have form energy of
 ## Source and computation
 
 The mathematical inputs are the accepted actual packet, force, and frequency-source results linked above. The new work is the bounded Clifford normalization, complete averaged source estimate, positive-defect norm return, signed-charge Sylvester bound, and their reconstruction consequence. Only this research unit and a temporary helper derivation were used. There was no external source, numerical research computation, or re-audit of accepted proofs in this batch.
+
+## Fifty-eighth-batch continuation
+
+The [positive form return](core-frequency-form-return.md) modifies this operator by an explicit positive average under the actual global supercharge flows. It retains every original source window, gives exact support in an arbitrarily slightly enlarged original mass window, and preserves the annular observation with a rapidly decreasing spatial tail. This is a theorem about the modified return; it does not assert a graph bound for the unchanged sharp return or a Dirichlet analogue.
