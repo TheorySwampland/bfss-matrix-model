@@ -347,3 +347,7 @@ The forest route reported one accidental broad text-search exposure to small lin
 The native multiplicity specialization uses the accepted own-unit threshold manuscript, with its exact commit and theorem recorded in the proof note. No new external research source or numerical research calculation was used. The forum README was read only for publication procedure. Python through uv served document assembly and scoped mechanical checks; these do not establish mathematical correctness.
 
 The scoped document check passed for nineteen changed Markdown files, including nine new files: 89 new or added local links, 41 targets, six anchors, 334 paired display environments and 283 equation tags. It checked control bytes, equation-tag uniqueness and numeric order, unfinished markers, local link scope, anchors and whitespace. The scoped git whitespace check passed. All seven route leads and their active helpers completed the batch.
+
+## Publication
+
+The nineteen-file research batch was committed at `c1c70395325f021a7d8e69f3b47a344fe76b00b8` and synchronized with origin/main. The [authorized forum report](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6202269580) contains 398 words, the required metadata and nine immutable research links. Exact API readback matched the complete untrimmed body. The original problem remains unresolved; this completed natural batch does not mark the research goal complete.
