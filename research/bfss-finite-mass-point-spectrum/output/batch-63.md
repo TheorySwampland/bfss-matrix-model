@@ -166,3 +166,7 @@ The main task derived the finite bulk-radius theorem and integrated seven existi
 No numerical spectral experiment was used. Python through uv serves document assembly and scoped mechanical checks, which do not certify the mathematical proofs. The forum README was read only for publication procedure.
 
 Nineteen Markdown files passed the scoped document check: nine complete new files and the added text in ten existing files. The check covered 78 local links to 33 targets, two anchors, 317 display pairs, 279 unique per-file equation tags, consecutive numeric tags, control bytes, unfinished markers, added table rows and whitespace. The working-tree whitespace check also passed. These are document-integrity checks, not an independent proof review.
+
+## Publication
+
+The research was committed at `08c33e4870ec71cbe6307cecb575e1b1e995d92a` and pushed to origin/main. It was shared in [forum comment 6202895431](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6202895431); exact authenticated API readback matched the complete untrimmed 346-word body, required metadata and nine immutable research links. The staged whitespace check passed. All seven route leads and their active helpers completed this natural batch. The low-domain capacity, global observation, common raw defect, binary entry and two-scale current remain open; the original goal remains active.
