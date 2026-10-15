@@ -458,3 +458,7 @@ $$
 Indeed $(F(\mathsf A)-1)b_{mn}=o_{\mathcal H}(1)$, so $y_{\alpha,mn}-z_{\alpha,mn}=o_{L^2}(1)$ after the standard enclosing-cutoff comparison. Thus the angular Gram is an actual native differential response, in addition to its regularized formulation.
 
 The explicit unresolved BFSS object in the mixed ladder is now $\mathcal R_{\gamma\beta}t$. The actual first lowering and reverse creation steps are closed, including their native form energy and their full geometric Gram, while a second energy-raising step depends on this retained source.
+
+## Fifty-sixth-batch continuation
+
+The [finite creation ladder](core-negative-second-creation.md) gives the actual retained second source explicitly and proves that it tends to zero in the native form dual, without asserting small $L^2$ norm. It closes every finite creation band and its determinant-Gram spectral measure and adds a physical angular constraint.

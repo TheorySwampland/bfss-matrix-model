@@ -529,3 +529,7 @@ These are intermediate source bounds. The resulting squared additive floor is $h
 ## Provenance
 
 This is a fifty-fifth-batch direct derivation, pending independent review. The complete unit ENTRY was read. The accepted ambient Hermite-bank estimate, actual quadratic normal form, complete projected connection and physical child-potential bounds are used at their established scope. The source-column calculation was developed by the spinor-budget route and integrated here with the leading covariant-source calculation. No external source or numerical experiment was used for this note, and no unchanged argument received an additional independent audit.
+
+## Fifty-sixth-batch continuation
+
+The [finite-pair source calculation](core-quadratic-pair-source.md) now controls the actual excited-pair metric by a complete coefficient-row estimate of order $h$. This is the additional pair-to-pair estimate that the vacuum-source theorem above did not supply.

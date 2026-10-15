@@ -389,3 +389,7 @@ An upper count for the actual constrained output band and a lower bound for the 
 All differential identities start on compact smooth physical inputs and extend by the accepted form approximation. The only frequency-cutoff estimates use first weak derivatives. The native resolvent and interior charge interface preserve the boundary distinction throughout; no native charge is assumed to preserve a spectral interval.
 
 This note uses accepted material in this research unit and new direct derivations. The one existing helper developed the mixed position and potential-charge Ward identities and completed its work. There were no external sources, network searches, numerical research calculations, other research units, linked partner derivations, excluded batch material or forum activity. Unchanged accepted proofs were not independently re-audited.
+
+## Fifty-sixth-batch continuation
+
+The [actual position-energy calculation](core-diffuse-position-energy.md) proves the strong constraint before regularization for the position, potential-charge and constraint images. It gives the nonzero second image $B^2w/h$, its return to the original packet, a two-step actual spectral relation and a complete spin-observation calculation.

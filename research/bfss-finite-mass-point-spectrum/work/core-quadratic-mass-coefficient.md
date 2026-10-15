@@ -634,3 +634,7 @@ The closed new conclusions are the complete finite leading source (7)–(10), it
 The unit ENTRY was read in full for this batch. Two existing helpers were reused for the finite actual source/trial calculation and the bounded-source reconstruction/filter calculation; neither spawned further agents. The root and spinor-budget source calculation was read in full and is recorded in the linked new source note. Temporary derivations were read before synthesis. The previously accepted proofs were used at their stated scope, without independent re-audits.
 
 No external literature, numerical research computation, other research unit, partner-local or partner-linked source, excluded batch-30 material, or forum exchange was used. Only this new note was edited by this task. Work is being closed at the requested natural batch boundary; the remaining metric interface is recorded rather than replaced by a frozen-symbol assertion.
+
+## Fifty-sixth-batch continuation
+
+The [pair-metric theorem](core-quadratic-pair-metric.md) now proves the operator comparison (48), so the filtered conclusion (52) is unconditional at the stated fixed-channel scope. It also retains a universal leading energy constant two, assembles the actual scalar family and gives slow-diagonal and strict canonical mass-window consequences. The original unfiltered estimate and proofs above retain their stated scopes.

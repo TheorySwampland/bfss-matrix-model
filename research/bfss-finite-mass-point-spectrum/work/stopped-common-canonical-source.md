@@ -353,3 +353,7 @@ No old sharp stopped projector is moved through an analysis, synthesis, scalar n
 ## Source use
 
 The derivation uses this unit's accepted [root partition](root-partition.md), [common frame connection](common-frame-connection.md), [first-cut source](stopped-first-cut-source.md), [refined transport](stopped-refined-transport.md), [filtered connection](stopped-filtered-connection.md), [common leaf transport](stopped-common-leaf-transport.md), and [common charge transport](stopped-common-charge-transport.md). The problem input was read locally; none of its external links was opened. No external literature, webpage or forum was consulted. No numerical or symbolic research calculation was run. Only this new note was written in this batch.
+
+## Fifty-sixth-batch continuation
+
+The [ordered compatible-range theorem](stopped-compatible-range-transport.md) controls the complete inherited-source term with the original left filter retained and constructs actual common compatible energy cutoffs. It retains the initial connection and identifies the remaining canonical variation of the compatible range; it does not upgrade the unfiltered connection to a strong source.

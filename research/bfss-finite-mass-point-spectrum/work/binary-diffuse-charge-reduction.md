@@ -638,3 +638,7 @@ The next missing estimate is coercivity for that full compatible charge, or an e
 ## Provenance
 
 This is the new batch-55 derivation. It uses the fixed BFSS algebra and the already adopted Cartesian physical-charge framework; the previous flat-neighborhood statement was not re-audited. The two focused helper derivations supplied the log-determinant entry and the exact smooth-frame/lift formulas. No external source, numerical experiment, downloaded material, or neighboring research unit was used in this batch. All results above are analytical statements with their stated hypotheses, not a claim of an independently reviewed solution of the research problem.
+
+## Fifty-sixth-batch continuation
+
+The [cut-average observation](binary-quantile-observation.md) removes the slow quantile-cylinder premise on a fixed diffuse packet, retains the full moving-frame and crossing derivatives, and pays the actual scalar frame below original mass order. Initial diffuse-annulus capture, growing-cap coverage, the hard splitting and full low-energy bridge charge remain separate.
