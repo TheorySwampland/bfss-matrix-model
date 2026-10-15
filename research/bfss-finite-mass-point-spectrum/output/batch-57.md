@@ -264,8 +264,8 @@ One primary paper, [Daura Serrano, Kohn and Lawn (2022)](https://link.springer.c
 
 The main task read all eight complete new proofs before integration. Document assembly and scoped mechanical checks use Python through `uv`; those checks do not establish mathematical correctness.
 
-## Publication
-
 The scoped check passed for eighteen Markdown files, including nine new files. It checked 85 new or added local links to 32 targets, seven anchors, 357 display pairs and 331 consecutive equation tags, together with control characters, duplicate tags and unfinished markers. The checker was adjusted to distinguish mathematical bracket products from Markdown links; one trailing blank line was removed. The tracked-file whitespace check passed. No further independent proof audit was added.
 
-Publication and exact forum readback are recorded after the scoped checks and commit. The original research goal remains active and unresolved.
+## Publication
+
+The research was committed as `d28a433df2ddfef7fadce78fd376bd433ee92015` and synchronized with origin/main. The [forum report](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6199212949) contains nine immutable research links; exact API readback matched its complete 328-word body. The staged whitespace check passed. This natural batch is complete. The original research goal remains active and unresolved; continued work does not depend on a forum reply.

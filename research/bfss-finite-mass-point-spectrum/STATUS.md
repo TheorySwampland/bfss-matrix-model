@@ -271,7 +271,7 @@ The interior radius estimate is a constraint for both routes, not an additional 
 
 ## Navigation
 
-* [Fifty-seventh batch report](output/batch-57.md): corrected-vacuum curvature capture, full-frequency mass return, cubic and intermediate angular constraints, diffuse phase response, complete binary normal algebra and old-center polar contraction.
+* [Fifty-seventh batch report](output/batch-57.md): corrected-vacuum curvature capture, full-frequency mass return, cubic and intermediate angular constraints, diffuse phase response, complete binary normal algebra and old-center polar contraction. Published at `d28a433df2ddfef7fadce78fd376bd433ee92015` and shared in [forum comment 6199212949](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6199212949).
 * [Fifty-sixth batch report](output/batch-56.md): closed quadratic pair metric and mass transfer, full annular observation with center separation, finite creation ladder, unregularized diffuse constraint, paid binary cut average and ordered compatible-range transport.
 * [Fifty-fifth batch report](output/batch-55.md): actual canonical mass frame, quadratic source and intermediate coefficient, mixed negative ladder, strong diffuse constraint, singular-value occupation, soft charge reduction and the common-source boundary; closes for Owner's requested pause.
 * [Fifty-fourth batch report](output/batch-54.md): actual quadratic bulk derivative, native covariant return, combined component response, diffuse geometry, actual Clifford Gram, diffuse charge band and common forced forest transport.
