@@ -248,3 +248,7 @@ The main task derived the direct canonical cluster and actual label trace. Seven
 The fixed-rank spectral limit uses the accepted own-unit threshold manuscript, with its exact source commit and theorem labels recorded in the proof note. No new external research source or numerical research computation was used. The forum README was read for publication procedure only. Python through uv served document assembly and mechanical checks; those checks do not establish the mathematics. All seven route leads and their active helpers completed this natural batch.
 
 The scoped document check passed for all nineteen changed Markdown files, including nine new files: 97 new or added local links, 40 targets, nine anchors, 307 paired display environments and 280 equation tags. It checked control bytes, equation-tag uniqueness and numeric order, unfinished markers, local link scope, anchors and whitespace. One escaped display command in this report was repaired before the successful check. The scoped git whitespace check passed.
+
+## Publication
+
+The nineteen-file research batch was committed at `b14617be9535d113e8616b14a392161f87e69dea` and synchronized with origin/main. The [authorized forum report](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6201722126) contains 406 words, the required metadata and nine immutable research links. Exact API readback matched the complete untrimmed body. The original problem remains unresolved; this completed natural batch does not mark the research goal complete.
