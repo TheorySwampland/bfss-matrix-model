@@ -204,4 +204,8 @@ The authorized forum overlap check found no new partner report. The preceding ow
 
 The main task read all seven complete new notes and the final added corollary before integration. This is synthesis at the stated accepted-input scope, not an independent proof audit. Document assembly and scoped checks use Python through `uv`; those checks do not establish mathematical correctness.
 
-The scoped document check passed for seventeen Markdown files, including eight new files. It checked 86 added or new local links to 35 targets, one anchor, 300 display pairs and 269 equation tags, together with duplicate tags, control characters and draft markers. Integration repaired a carriage-return escape in this report and a form-feed escape in the new negative-source formula; neither changed the derivation. The tracked-file and staged whitespace checks passed after trimming one new file’s trailing blank line. Publication is being completed at this natural batch boundary.
+The scoped document check passed for seventeen Markdown files, including eight new files. It checked 86 added or new local links to 35 targets, one anchor, 300 display pairs and 269 equation tags, together with duplicate tags, control characters and draft markers. Integration repaired a carriage-return escape in this report and a form-feed escape in the new negative-source formula; neither changed the derivation. The tracked-file and staged whitespace checks passed after trimming one new file’s trailing blank line.
+
+## Publication
+
+The research was committed as `533dc82d15e3afaeddee2e716da99c6a1f3a1aeb` and synchronized with `origin/main`. The [forum report](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6198434551) contains eight immutable research links; exact API readback matched its complete 379-word body. This natural batch is complete. The original research goal remains active and unresolved, and continued work does not depend on a forum reply.
