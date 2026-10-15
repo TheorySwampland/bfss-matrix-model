@@ -522,3 +522,7 @@ The actual native input is now restricted by three distinct mechanisms: the acce
 The moment-domain observation from the quadratic purity barrier can supply genuine geometric restrictions after its actual form-domain transfer. Its purity floor alone does not force a fixed positive $Z$, and none of the arguments here supplies balanced-cap capture. The resulting counting exponents remain positive in the unresolved regimes; this work does not prove a uniform count or a general gap. Further progress would need a stronger evaluation of the actual potential and moment integral in (27), or another restriction on the surviving interacting space.
 
 The unchanged representation, bandwidth, native-domain, and Casimir graph inputs are those of the linked sixty-fourth-batch note. The fourth/sixth moment calculations, strict Clifford heat factor, improved Haar character integration, and physical heat comparison above are the new work. The only external analytic source used is the linked original Golden--Thompson paper; the matrix, group, and counting calculations are displayed explicitly.
+
+## Sixty-sixth-batch continuation
+
+The sixty-sixth-batch [interaction continuation](core-casimir-potential-entropy.md) gives uniform full-Yukawa entropy and an actual quartic phase bound. A separate [full Casimir heat estimate](core-orbit-casimir-heat.md) supplies an allocated extensive angular penalty. Their complete costs enter the actual native comparison; the useful final sign remains unproved.

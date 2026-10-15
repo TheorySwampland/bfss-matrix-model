@@ -1018,3 +1018,7 @@ The uniform theorem is restricted to fixed safe radius, fixed positive terminal 
 ## Provenance
 
 This batch writes only this new research note. The actual source and pair-metric calculation, internal native calculation, and the displayed new coefficient estimates use this research unit and temporary derivations. No external result is newly imported. During a context recovery, an erroneous wildcard entry-read command displayed the ENTRY.md files of the two other research units as well as this unit's entry. No research result from those entries was used; no other material in those units was read, and subsequent reads used exact paths in this unit. This access event is recorded rather than covered by a claim that no other-unit file was read.
+
+## Sixty-sixth-batch continuation
+
+The sixty-sixth-batch [adaptive descent](core-quadratic-adaptive-descent.md) uses the true quadratic support to make outer depth fixed and retains ordinary children without internal recursion. It keeps the complete native theorem at the conservative power stated here; critical analytic control remains open.

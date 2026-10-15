@@ -607,3 +607,7 @@ $P\kappa_{\rm ang}F_c^*$ and $F_c\kappa_{\rm ang}P$,
 remain unchanged. No filter is moved through those expressions.
 
 The new conclusions are the complete filtered-test refinement-source estimate (15), the positive kinetic and leading current budget (20)--(27), and the estimate of the original nonisometric source in an output-filtered physical test (38)--(40). The principal connection current, including its interaction with the retained inherited current, remains the obstacle to a full new-free current descent. The finite-mass accumulation question remains open.
+
+## Sixty-sixth-batch continuation
+
+The sixty-sixth-batch [main connection-current analysis](stopped-main-connection-current.md) proves complete internal total-Euler closure and transfers the new-free principal current to remaining stopped tails. The actual inherited commutator and original copied-discard source remain; no closure is inferred from one selected fully-free component.

@@ -586,3 +586,7 @@ q_{\rm slow}[u]=O(N^{-1})+O(N^{-5/3}),\qquad
 本批完成了三个可直接衔接的接口：自然慢宽度下的改进普通图、真正存在的四玻色输运修正及其共同十六电荷有限耦合源块预算、实际 child 自然半径截断的归一化容量条件。快振幅 cutoff 和新增轴连接对同一个新候选均已计入。
 
 仍未控制的关键量是 (31) 中的 $q_{\mathcal R}$，以及 (40) 所要求的实际 child 输入及其半径分布。即使只看已支付源块，在平衡自然尺度 $\Delta=AN^{1/3}$、$\tau=1$ 上也有 $\mu\lambda^4M\asymp A^{-11}N^{7/3}$；固定分离常数下，这仍不是 $N^{-1}$ 小量。本批没有构造无条件的质量尺度低能态，也没有推出原问题的点谱结论。
+
+## Sixty-sixth-batch continuation
+
+The sixty-sixth-batch [complete dressed-source analysis](binary-complete-dressed-source.md) retains the full residual of this same candidate, derives the common sixteen-charge velocity correction and its natural-scale norm obstruction, and records the angular transport and spectral-wall terms in the actual child radial equation.

@@ -433,3 +433,7 @@ The constants are uniform over a fixed bounded-rank-loss family after its exact 
 Global compact capture, useful remaining interacting-bulk capacity, a full growing-parameter canonical map and the exact increasing-rank positive-point-spectrum question remain open.
 
 No external research source, numerical spectral experiment, partner-local or partner-linked derivation, or excluded source was used. The new estimates follow from actual matrix moments, physical form inequalities and scalar spectral localization in the stated domain.
+
+## Sixty-sixth-batch continuation
+
+The sixty-sixth-batch [interaction estimate](core-casimir-potential-entropy.md) adds a genuine positive-potential capture to the actual moment-supported row. The [supported localization](core-low-capacity-localization.md) composes these scalar constraints with sharp native Casimir capture while retaining original Gram and source density.

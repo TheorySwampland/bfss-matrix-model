@@ -541,3 +541,7 @@ Uniform physical form multipliers pass the new norm-tight scale to the actual sc
 ## Provenance
 
 The new derivation is the actual variable-coefficient quadratic quantization (7)–(12), the complete finite commutator and native form return (13)–(18), the multiplication and whole-cutoff source control (19)–(27), and the lower physical scale with third-moment constraint (28)–(31). One existing helper derived the quantized coefficient estimates and the finite source closures while the complete physical source and spectral consequence were assembled in parallel. Coordination with the negative branch used messages about the actual active-vacuum conclusion and the new physical scale; no partner local or linked derivation was read. No external source, numerical research calculation, additional helper, other research unit or excluded batch material was used. Accepted earlier proofs were not re-audited.
+
+## Sixty-sixth-batch continuation
+
+The sixty-sixth-batch [vacuum source](core-diffuse-vacuum-source.md) completes one further finite weak source step, obtaining scale $h^{1/8}\mathsf A$, a limiting fourth moment and the actual next-source vacuum constraint on finite bands. Fixed-energy escape remains possible.

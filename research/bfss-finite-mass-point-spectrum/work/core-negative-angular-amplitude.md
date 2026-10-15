@@ -426,3 +426,7 @@ Accordingly, neither the vacuum raw mass nor $\mathfrak E_h$ is proved to vanish
 ## Provenance
 
 The new results are the directional transfer (7)--(12), moving-frame multiplier theorem (13)--(19), actual anticommutator and vacuum concentration (20)--(24), one-occupation angular response and mean detection (25)--(30), and the uniform charge reduction (31)--(32). The two existing helpers supplied the directional and Clifford connection calculations. Their finite zero-occupation check (33)--(34) is recorded only as an unresolved covariant-coercivity boundary. Accepted earlier proofs were used as inputs without an independent audit. No external source, search snippet, download, numerical research calculation, other research unit, local or linked partner derivation, additional helper, old-note edit, index edit, git action or forum action was used.
+
+## Sixty-sixth-batch continuation
+
+The sixty-sixth-batch [vacuum equation](core-negative-vacuum-equation.md) proves the remaining moving-vacuum connection is $O(h)$ by finite CAR contraction and expresses the actual response as a compressed physical commutator, with exact radial and antisymmetric equations. Its strong norm decay remains open.
