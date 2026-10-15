@@ -442,3 +442,7 @@ No equality between this radial-resolvent-weighted leakage and $\mathfrak E_h$ i
 ## Provenance
 
 The new derivation is the exact bridge (5), the equivalence (8)--(11), the weighted strong and energy coupling (14)--(18), the common Hamiltonian defect description (19)--(23), the Clifford projection formula (25)--(28), and the full pointwise mean-row trace (29)--(33). Two existing helpers developed the coefficient correspondence and the finite Clifford calculations, respectively. No external source, search snippet, download, numerical research calculation, other research unit, linked partner derivation, or excluded batch material was used. Only this new note is written; unchanged accepted inputs are used without independent re-audit.
+
+## Sixty-fourth-batch continuation
+
+The sixty-fourth-batch continuation restricts the raw defect to four active occupation sectors, proves scaled spectral decoupling and a common radial profile, and retains the unresolved angular amplitude. See the [new derivation](core-negative-scaled-defect.md).

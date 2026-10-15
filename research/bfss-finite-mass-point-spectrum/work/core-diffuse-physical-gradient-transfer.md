@@ -398,3 +398,7 @@ The unresolved question is whether the norm-small actual annihilation defect can
 ## Provenance
 
 The new derivation is the physical Jacobian cancellation (4)–(6), the dimension-independent intertwiner and actual source (7)–(16), the full raw scaled spectral capture (17)–(21), and the common-observation coupling (22)–(25). One existing helper derived the Hessian and adjoint-source bounds, checked the force estimate and read this new note for necessary gaps. Coordination with the negative branch used messages about the actual common observation and response identities; no partner local or linked derivation was read. No external source, numerical research calculation, additional helper, other research unit or excluded batch material was used. Accepted earlier proofs were not re-audited.
+
+## Sixty-fourth-batch continuation
+
+The sixty-fourth-batch continuation contracts the actual second source before estimation and improves the upper raw spectral scale to $h^{1/4}\mathsf A$, without fixed-energy tightness or defect vanishing. See the [new derivation](core-diffuse-second-source.md).

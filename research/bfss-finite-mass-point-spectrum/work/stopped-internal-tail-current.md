@@ -394,3 +394,7 @@ $\mathcal P_L(C_{{\rm f},L})=o(X_L)$.
 The original source $M_I^{1/2}P(s-B_0\chi)+[T_I,M_I^{1/2}]P\chi$, with the full $\chi$, remains. The original angular orders $P\kappa_{\rm ang}F_c^*$ and $F_c\kappa_{\rm ang}P$ are unchanged. None of the new internal filters is moved through those expressions.
 
 The unconditional advance is the compact internal atomic-observation theorem (9)--(14), its lower-threshold free-energy balance (15), and the actual finite internal refinement at the canonical charge level (19)--(23). The outstanding task is to transport the point-origin current through that refinement with sufficient control of both radial scales, or to prove the required current bound and a positive compact observation directly on the original family. The finite-mass accumulation question remains open.
+
+## Sixty-fourth-batch continuation
+
+The sixty-fourth-batch continuation controls the old free-center current through a weak physical Gram-defect identity and complete adjustable internal column. The new free principal current remains open. See the [new derivation](stopped-two-scale-current.md).

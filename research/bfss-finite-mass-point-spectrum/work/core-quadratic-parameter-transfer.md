@@ -364,3 +364,7 @@ The actual post-filter coefficient now supplies three compatible inputs: the ori
 The fixed-parameter finite bulk observation accounting is supplied in the same batch by the [actual finite-depth radius descent](core-bulk-radius-descent.md) and the [native bulk observation](core-quadratic-bulk-observation.md). These continuations use the retained support and original Gram comparison; the latter transfers the native missed trace to low-quadratic-radius capacity.
 
 A low-quadratic-radius count and a capacity bound below $256$ remain unavailable. A theorem with a prescribed decreasing $a(h)$ or increasing peeled rank also needs quantitative bounds for the previously accepted outer and native constants. The new support restoration and fixed-parameter finite observation accounting do not supply those missing estimates.
+
+## Sixty-fourth-batch continuation
+
+The sixty-fourth-batch continuation quantifies slice and internal-frame costs. Its scope distinguishes proved parameter-dependent interfaces from the full growing-parameter canonical map. See the [new derivation](core-quadratic-shrinking-radius.md).

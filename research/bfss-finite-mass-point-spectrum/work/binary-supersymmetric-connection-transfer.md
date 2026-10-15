@@ -510,3 +510,7 @@ $\mu_0\lambda_0^3M\asymp A^{-8}N^{1/3}M$。
 平衡分块中它仍为 $N^{7/3}$ 量级的固定小系数，远大于 $N^{-1}$。虽然 (33) 可将一个已经达到质量能量尺度的候选列以 $o(N^{-1})$ 费用置入实际振幅管内，本文没有构造这样的候选列，更没有构造题面要求的精确正点谱原子。
 
 本批只新增本文件，未修改旧稿或索引，未进行外部检索、数值实验或其他研究单元操作。上述新推导尚待独立复核。
+
+## Sixty-fourth-batch continuation
+
+The sixty-fourth-batch continuation proves a narrow-tube energy obstruction and identifies a four-boson Taylor residual for the specified dressing. It does not supply a mass-order candidate. See the [new derivation](binary-mass-scale-entry.md).

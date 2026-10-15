@@ -610,3 +610,7 @@ There are two distinct completed transfers. For $a\gtrsim N^{-1/3}$, the origina
 Neither result proves that the low-radius branch has positive norm. Applying the preceding high quadratic block frame at the critical scale would cost $h^2a^{-6}\asymp N^{-2}$, above $m_N\asymp N^{-10/3}$. The high block normal form has not been extended to that scale. The broad norm transfer also does not establish a uniform native count or exclude a spectral atom.
 
 All original-packet statements here require the actual $\Pi$ and interior annular observation in (1)--(2). A low-radius coefficient or target space obtained from another block reduction is not automatically such a packet; its operator, domain, trace, and error budget must first be matched to these hypotheses. No claim about an arbitrary reduced bulk vector is included.
+
+## Sixty-fourth-batch continuation
+
+The sixty-fourth-batch continuation uses the native spectral equation to obtain exponentially accurate norm and graph Casimir filtering at fixed quadratic radius, with physical angular and count bounds. See the [new derivation](core-casimir-native-dynamics.md).

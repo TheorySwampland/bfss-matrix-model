@@ -266,3 +266,7 @@ $$
 for sufficiently large $N$. A term corresponding to no actual terminal pattern can be omitted. The bound follows by taking the trace of the terminal Gram lower bound on the original finite native space, then using the integrated pointwise operator-norm bound against the finite target projection. The exact center–bulk convolution can be retained instead of the upper bound (22), and the [same-batch coupled trace](core-quadratic-bulk-observation.md) can retain additional actual bulk masks.
 
 Equation (23) replaces the earlier unobserved large-block term by a genuine low-quadratic-radius Dirichlet capacity. It is an actual compact-core reduction for every fixed $a>0$. It does not bound that capacity, justify exchanging $a\downarrow0$ with $N\to\infty$, or establish a count below 256. The polynomial center factors are retained. No spatial capture of a global exact positive eigenstate, no exact point atom at increasing rank, and no massive-window exclusion follow without an additional dynamical estimate on the remaining low-radius bulk or on global escape.
+
+## Sixty-fourth-batch continuation
+
+The sixty-fourth-batch continuation proves a genuine gap near the minimum quadratic radius and an actual positive variance observation on a fixed balanced cap. It does not yet bound the remaining low-domain capacity. See the [new derivation](core-quadratic-minimal-cone.md).
