@@ -453,3 +453,7 @@ The parallel higher-source route retains the same actual vacuum response; the ne
 ## Provenance
 
 The new derivations are the exact weighted completion (5)--(8), the positive angular form and its explicit Hardy expression (9)--(18), the native vacuum commutator (19)--(23), the form-norm concentration of the actual radial derivative (24)--(28), and its angular spectral concentration (29)--(32). The two existing helpers supplied the angular square completion and the native commutator calculation. All physical charge identities, the actual negative constraint branch, the original native realization and the full Fock space were retained. Accepted inputs were used without a new audit of unchanged proofs. No external source, search snippet, download, numerical research calculation, other research unit, local or linked partner derivation, additional helper, old-note edit, index edit, git action or forum action was used.
+
+## Sixty-eighth-batch continuation
+
+The [sixty-eighth-batch angular theorem](core-vacuum-angular-gap.md) gives actual local strong compressed equations, $\|\theta J_h\psi\|=O(h)$ with its radial source retained, and a uniform subcritical physical form gap. The [parallel Gauss theorem](core-vacuum-zero-source.md) excludes a fixed strip above the centrifugal threshold for the actual packet on its existing balanced support. Neither controls the surviving compressed commutator globally.

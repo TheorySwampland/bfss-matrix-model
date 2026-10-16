@@ -622,3 +622,7 @@ F_1I\le
 本批给出真正的动量依赖幺正及其完整 child 模型恒等式，而不要求一阶修正的 Hilbert 范数小。它同时显示新结构的代价：纵向动量度量返回慢坐标连接，并生成显式正曲率源。模型屏障 (26) 要求完整 $\mathscr K_Q$ 参与取消；参考 Schur 逆 (28)–(30) 本身不能代替这项工作。
 
 实际候选的硬慢管进入费用、归一化和新输入上的旧四玻色预算仍未支付。child 侧已经取得小自然半径的指数质量界及严格容量反向界，但较大自然常数上的真实容量输入仍缺。下一步应共同处理动量连接、非中心曲率与全部静态源，不能将本批模型下界升级为完整低能排除，也不能将参考正规谱隙当成完整谱隙。
+
+## Sixty-eighth-batch continuation
+
+The [sixty-eighth-batch full-velocity calculation](binary-full-velocity-curvature.md) identifies a first-BF static coefficient that cancels half of the zero-momentum slow curvature, derives its finite-momentum residual and preserves the entire physical remainder on the new input. A full conjugated normal reference and conditional natural-radius exterior-to-capacity theorem are also proved. Neither the complete cancellation nor the needed rank-uniform exterior strength is established.

@@ -306,3 +306,7 @@ The frame (6) gives actual mass-compatible Casimir localization, exact Gram and 
 They do not close the large-radius interacting problem. In particular, on the complete fermion space the spherical Casimir cost is at most $C/R^2$, while a classical Yukawa phase can have a negative direction of order $R$. Retaining the exact joint trace in (17), or avoiding the previous Schatten split, does not by itself supply the missing transverse quantum zero-point energy. A sharp band or a real source mask might remove such regions, but their occupation cannot be inferred from these heat inequalities alone.
 
 The exact own-unit entry was read in full. The full representation, highest-weight bound, actual bandwidth, physical form nonnegativity and existing native heat interfaces are accepted own-unit inputs used at their stated scope. The second-order Fourier bound, exact Casimir frame and coupled Weyl-integrand estimate are derived here. No numerical research experiment, other research unit or independent audit of unchanged proofs was used in this note.
+
+## Sixty-eighth-batch continuation
+
+The [sixty-eighth-batch quantum transport theorem](core-casimir-quantum-transport.md) extends the same actual bandwidth to the full heat semigroup. At inverse mass time the padded quantum-band integral approximates it in operator norm for the same $0<\alpha<1/3$ width range. The full source covariance enters the original-space count; a useful band quantum capacity remains open.

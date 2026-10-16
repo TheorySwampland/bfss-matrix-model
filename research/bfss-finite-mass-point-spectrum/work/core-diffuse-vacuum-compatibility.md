@@ -438,3 +438,7 @@ The equations (31) leave $P_0\mathscr R_{h,\alpha}P_0\psi$. Its formal compressi
 Even vanishing of this next source on every positive finite $\mathsf D_h$ band would only force the current scaled raw measure toward its zero endpoint. It would not, by itself, exclude escape at a slower diverging physical energy. For example, at the level of spectral estimates alone, energies $\lambda_h=|\log h|$ escape every fixed $\mathsf A$ band while $h^{1/8}\lambda_h$ and $h^{1/4}\lambda_h^2$ both tend to zero. This observation is not a construction of a physical BFSS state.
 
 A closure must therefore control the surviving inactive commutator at physical scale, or provide a coercive estimate uniform down to the zero endpoint of the scaled measure. Neither follows from a finite occupation count, skew adjointness, or the fourth-moment bound. No further source iteration is claimed here.
+
+## Sixty-eighth-batch continuation
+
+The [sixty-eighth-batch zero-source theorem](core-vacuum-zero-source.md) combines the actual angular balance with physical Gauss/Casimir coercivity. It excludes the region $t-81/4-t^2/(240x^6a^2)<0$ and makes the localized raw/Jacobian and full filtered zero-occupation source vanish there. The remaining region still lacks a complete fixed-physical-energy tightness or positive zero-source identity.

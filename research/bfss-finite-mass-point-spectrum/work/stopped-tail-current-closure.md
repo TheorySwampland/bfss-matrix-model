@@ -600,3 +600,7 @@ $$
 Each test uses the full complete forest. A single ambient finite history sum can be used for all parameters. The active-scale lower bound and proof-neck constants can deteriorate exponentially in $1/\delta$ and with finite depth; this is compatible with the stated order of limits and is not a uniform polynomial-cost theorem.
 
 The new conclusion is effective control of the complete new internal-connection current, including its remaining-stopped tail and all original copied-discard feedback. The full inherited current in (37)--(39) remains. Controlling that weighted commutator, or identifying a cancellation with the original current, is the next unresolved step toward the spectral question.
+
+## Sixty-eighth-batch continuation
+
+The [sixty-eighth-batch inherited-current theorem](stopped-inherited-current.md) closes the complete inherited old-plus-new free current using a concrete total-radius input-weighted physical test. Its extra weight source has a favorable radial-square sign. Together with the present new-current bound, actual complete-forest diagonal packets have vanishing total free energy and stopped energy concentrated at $q^2$. This is a new test, not separate vanishing of the old-radius weighted current; stopped compact observation or further compatible descent remains.
