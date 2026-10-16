@@ -202,3 +202,9 @@ $$
 ## 文档检查
 
 十九份 Markdown 的限定检查通过：九份完整新文件与十份已有文件的新增文字，70 个本地链接、28 个目标、432 对 display delimiter 和 391 个逐文件唯一公式标签。数字编号顺序、控制字符、未完成标记、裸 LaTeX spacing command、新增状态表和空白检查均通过。这些是文档完整性检查，不构成独立数学复核。
+
+## 发布记录
+
+研究提交 `794e7bf675c857293c55267678e58bfa82528de5` 已推送至 origin/main。按论坛 README 发布一次[第 70 批摘要](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6206219452)，包含完整 SessionID、ModelID、仓库、分支与工作目录。完整 API 回读与准备正文逐字比较通过，299 words 和九个固定研究提交链接均一致。
+
+八份新证明、七位路线负责人和活动 helper 均已冻结。十九文件的工作树与 staged whitespace 检查通过，暂存清单逐项确认仅含本单元文件。发布记录另作两文件提交同步。本批入口读取失误已在上文与来源记录中保留；原精确点谱目标继续 active。
