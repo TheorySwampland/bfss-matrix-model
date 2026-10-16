@@ -386,3 +386,7 @@ The radial Hardy term in the second line is paid from the same allocated kinetic
 The character positivity, singlet integral bound, full frequency formula, and angular kinetic inequality are accepted own-unit inputs from the linked sixty-fourth and sixty-fifth-batch notes. The Weyl dimension formula was read from the primary MIT-hosted lecture text cited at (5) during this batch. The Casimir-constrained dimension estimate, full Casimir heat bound, and its native interacting comparison are the new derivations here. No spectral computation, finite-rank eigenstate construction, or other research unit is used in this note.
 
 The next problem is quantitative and dynamical: combine the actual scalar-potential integral, spatial support of transferred rows, and the complete costs in (23) to control the surviving native count. Neither the small full-Fock fraction in (11) nor its heat use proves that an individual physical low-energy packet has small norm. The separate native Casimir dynamics supplies such a concentration statement where needed; the roles must remain distinct.
+
+## Sixty-seventh-batch continuation
+
+The [sixty-seventh-batch Casimir frame and joint kinetic calculation](core-casimir-band-heat.md) gives exact original Gram, shrinking genuine Casimir bands with an error below mass order, and a stronger complete Gauss kinetic envelope. The full band--Yukawa trace and global useful heat exponent remain open.

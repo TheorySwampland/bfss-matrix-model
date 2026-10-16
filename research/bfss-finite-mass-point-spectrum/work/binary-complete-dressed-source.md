@@ -634,3 +634,7 @@ $g_Q(r)=16^{-1}\sum_\alpha\|Q_\alpha^{\rm hd}w(r)\|_\Sigma^2$，则
 对 child 输入，第 65 批的容量标准仍然精确：自然壳层上的 $F(R_1)\int_{R_1}^{R_2}p(r)^{-1}\,dr$ 需要达到 $k$ 的量级，并同时控制壳内电荷质量。式 (38)–(47) 指明原方程尚缺的实际信息是角向输运交换子和谱墙条件 trace；既没有证明这些信息足够，也没有证明容量标准不成立。
 
 因此当前最具体的下一步是含慢动量、保留完整度量和非中心曲率的共同正规形，以及真实 child 的上述条件角向控制。此前所有有限耦合源余项仍保留，完整质量尺度候选与原点谱存在性问题均未闭合。
+
+## Sixty-seventh-batch continuation
+
+The [sixty-seventh-batch velocity resummation](binary-velocity-resummation.md) completes the longitudinal correction by a genuine Fourier--metaplectic unitary and retains the full ordinary-child model. Its new curvature cost, clipping source and exact full physical remainder remain visible. The actual child small-radius mass and capacity bounds also identify a lower-side natural-radius restriction.

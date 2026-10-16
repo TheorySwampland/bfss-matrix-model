@@ -446,3 +446,7 @@ $$
 Thus the explicit third-source bands must satisfy the same active vacuum constraint as the actual raw defect. The conclusion is conditional only in this vacuum statement; (1)–(22) hold without the negative endpoint hypothesis.
 
 The unresolved part is the inactive amplitude in (25), or an estimate that makes the corresponding source bands in (30) small. The available bounds do not supply it. In particular, neither the $O(h)$ raw connection nor the fourth-moment bound is a proof of fixed-energy tightness or of a vanishing mean angular response.
+
+## Sixty-seventh-batch continuation
+
+The [sixty-seventh-batch vacuum compatibility calculation](core-diffuse-vacuum-compatibility.md) proves physical-scale force tightness and a continuous full source on the form dual, allowing the actual vacuum replacement and five nonvacuum compatibility equations. Its zero-occupation component and fixed-scale raw Jacobian tail remain unresolved.

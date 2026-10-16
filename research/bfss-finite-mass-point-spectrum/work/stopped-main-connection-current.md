@@ -585,3 +585,7 @@ are unchanged. No canonical filter is commuted through them.
 The limiting convention is to remove outer test cutoffs at fixed $L$ and fixed internal filters or scalar-column parameters, using the displayed weighted pairings. Then take $L\to\infty$ along the actual internally escaping family. The stopped cutoff $J$ in (30) is fixed during this limit. To make the scalar construction small, take the $L$ limit first at fixed $\delta,J$, then the desired $J\to\infty$ capture limit, then $\delta\downarrow0$. No estimate is obtained by exchanging an unproved tail limit with these steps.
 
 The new exact usable principal structure is (20) and (30). The entire new internal connection has been reduced to its surviving stopped marking, with bounded stopped pieces removed. The inherited connection has been assembled into a Hermitian weighted commutator after a proved current comparison and removal of the complete nonisometric source. A uniform tail bound or an appropriate cancellation with that inherited commutator is still needed to close the new-free current descent. The finite-mass accumulation question is not resolved.
+
+## Sixty-seventh-batch continuation
+
+The [sixty-seventh-batch complete forest](stopped-tail-current-closure.md) changes the auxiliary stopping and completion rule and makes the entire new connection current arbitrarily small, including stopped tails and all original copied-discard feedback. Its parameter-dependent physical tests preserve the full inherited weighted current, which remains the unresolved obstruction.

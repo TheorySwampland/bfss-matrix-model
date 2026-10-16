@@ -476,3 +476,7 @@ The new finite connection bound, controlled off-vacuum block, positive radial/an
 ## Provenance
 
 The new derivations are the finite connection contraction (5)--(8), force-dependent finite CAR block and actual compressed commutator (9)--(16), complete one-occupation equation and positive form (17)--(25), its vacuum radial realization (26)--(30), and mean reconstruction (31). The two existing helpers supplied the finite CAR and spin-matrix calculations, then froze. The original observations, all fermion modes, full physical Gauss relation and native realization were retained. Accepted prior proofs were used as inputs without independent re-audit. No external source, search snippet, download, numerical research calculation, other research unit, local or linked partner derivation, additional helper, old-note edit, index edit, git action or forum action was used.
+
+## Sixty-seventh-batch continuation
+
+The [sixty-seventh-batch vacuum coercivity calculation](core-vacuum-commutator-coercivity.md) resolves the full CAR cross term by exact square completion, producing a positive angular operator. It also proves native form concentration of the actual radial derivative. Strong decay of the remaining compressed commutator is still open.

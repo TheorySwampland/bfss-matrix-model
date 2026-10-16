@@ -568,3 +568,7 @@ The new completed results are the rank-sensitive actual radial ledger, the paid 
 The full extraction theorem remains on the already proved native range $a=h^\gamma$, $0<\gamma<2^{-26}$. The new critical-scale conclusions concern geometry, the actual refresh-cap operation and the conditional target-capacity budget. They do not establish a full native map, a positive point-spectrum atom, a finite BFSS point count, or an answer to the finite-mass accumulation problem.
 
 The exact own-unit ENTRY was read in full. Only two existing helpers were reused. Their complete new derivations were read; the accepted sources were consulted only for the displayed interfaces. Only this new repository note and new temporary derivations were written. No other research unit, partner-local or partner-linked source, excluded material, external retrieval, numerical research computation, old-file or index edit, git action or forum action was used.
+
+## Sixty-seventh-batch continuation
+
+The [sixty-seventh-batch energy-adaptive analysis](core-quadratic-energy-adaptive-return.md) proves a true normal-dimensional physical tube bound, a statewise complete finite-pair metric lower bound, and necessary scales for actual graph capture. These constrain the present critical-scale architecture; they do not enlarge the native sufficient range or supply an actual mass-image exclusion.
