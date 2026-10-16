@@ -283,3 +283,7 @@ The remaining region $\mathfrak d\ge0$ can carry positive ordinary angular kinet
 ## Provenance
 
 The new derivation is the combination (14)--(17), its legal scalar localization and strict threshold (18)--(20), and the actual raw/Jacobian and full-source consequences (21)--(26). The existing helper checked the pointwise Gauss constants, the radius powers and the strict scalar strip. The accepted fiber inequality, angular identity and source mapping were used as interfaces without a new audit of unchanged proofs. Only this new note was written. No external source, numerical research calculation, other research unit, excluded partner material, additional helper, old-note edit, index edit, git action or forum action was used.
+
+## Forward interface
+
+The sixty-ninth batch retains the full inertia, the Casimir contribution and radial-column removal. Two quartic debits strictly enlarge the actual forbidden region, with transverse kinetic and inertia remainders and localized full-source consequences. The surviving vertical current remains distinct. See the [new derivation](core-vacuum-inertia-source.md).

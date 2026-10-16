@@ -355,3 +355,7 @@ The accepted raw radial graph bounds and the parallel zero-occupation higher sou
 ## Provenance
 
 The new derivations are the strong inner compressed equations (9)--(12), the use of the uniform Ward multiplier estimate (13)--(17), the strong local angular operator bound (18)--(21), and the uniform subcritical form gap with quantitative actual localization (22)--(26). The two existing helpers supplied the finite local source argument and the form-gap calculation, then froze. The new Gauss/Casimir interface was exchanged directly with the parallel diffuse lead and is proved in its separate note; it was not used to justify the independent form theorem (3). Accepted proofs were used as inputs without an independent audit. No external source, search snippet, download, numerical research calculation, other research unit, local or linked partner derivation, additional helper, old-note edit, index edit, git action or forum action was used.
+
+## Forward interface
+
+The sixty-ninth batch gives a positive weighted identity for the surviving angular source, a full-CAR Born estimate and an explicit complete current. The gauge-orbit square completion isolates the inverse-inertia Casimir double commutator, whose sign remains uncontrolled. See the [new derivation](core-vacuum-angular-transport.md).

@@ -505,3 +505,7 @@ S_a=\frac{R_1^2}{16}\sum_\alpha
 \]
 
 普通 $q_k[u]$ 小不能控制 (33) 的无界权重。因此本节不从一般 near-zero 状态推出自然半径紧性。也不主张实际 $\gamma_k$ 的上界，不将任何远通道的 $o(1)$ 误差提升成尚未证明的 $o(R^{-2})$ 展开。
+
+## Forward interface
+
+The sixty-ninth batch merges all same-order gamma channels and the Gaussian second jet into a genuine complete leading zero-momentum pair-row lower bound. A separate actual singleton-channel construction proves that the log-squared exterior strength proposed here is impossible along ranks with the stated proper-child zero mode and moment. Full finite-momentum control and actual channel mass remain open. See the [new derivation](binary-full-momentum-source.md).

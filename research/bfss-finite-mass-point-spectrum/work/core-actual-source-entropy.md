@@ -507,3 +507,7 @@ Equations (19)--(21) are the valid consequence when the actual scalar fractional
 ## Provenance
 
 The ambient canonical contraction and actual factor order are the accepted quadratic-return interfaces. The original Gram, native energy and fiber density are the accepted localization and source-capacity interfaces. Equations (7)--(34) are new analytic consequences derived above; the explicit terminal-loss, profile-power, second-moment-deficit and conditional-energy arguments incorporate the new helper derivation read in full. Equations (34a)--(34b) use the new quantum-transport source, also read in full. No external source, numerical computation, partner-local material or assumption about an ordinary-child kernel is used.
+
+## Forward interface
+
+The sixty-ninth batch inserts proved original tube occupation into the full reference covariance without cutting the actual output. It evaluates normalized-vacuum conditional and common-branch threshold-pair kernels, retaining the actual filter order and the remaining cross-splitting capacity problem. See the [new derivation](core-coherent-source-capacity.md).

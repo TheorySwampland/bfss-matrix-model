@@ -487,3 +487,7 @@ are unchanged. The copied discard is retained explicitly in (19), (18), and (35)
 The new conclusion is a proved cancellation of the complete inherited old-plus-new free current for a concrete total-radius input-weighted test, together with a favorable sign for its unavoidable weight source. It yields vanishing total free energy along the stated complete-forest diagonal. Converting this concentration into the required point-spectrum conclusion still requires a proper stopped compact observation or a further compatible descent argument; this note does not assert that step.
 
 No external literature, forum source, numerical research calculation, or symbolic research calculation was used. Only this new note was written.
+
+## Forward interface
+
+The sixty-ninth batch strengthens this output to a remaining-radius weighted residual, proves its stability under complete refinement, and forces finite compact observation and an exact proper-child tensor point atom. This applies to the specified internally escaping fixed-rank moment-failure branch; the original compact-retention alternative is retained. See the [new derivation](stopped-energy-observation.md).

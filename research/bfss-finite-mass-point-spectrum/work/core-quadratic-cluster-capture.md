@@ -650,3 +650,7 @@ The new unconditional physical result is the original spectral Gram suppression 
 The cluster row (32)--(41) gives exact scalar Gram, actual small-chart support, and an ordinary fallback. Its separated-cluster model supplies a positive vacuum capture range (44), but a complete native source/return theorem at that range and occupation control of the fallback remain open.
 
 Under its actual complementary-gap hypothesis, (46)--(56) gives a nonperturbative native contraction into a closed harmonic form with leading-one energy and original Gram. The missing ordinary-child form comparison is independent of that contraction. All ordinary children and full Clifford components have been retained throughout; no kernel reduction or local heat bound has been substituted for the remaining physical interface.
+
+## Forward interface
+
+The sixty-ninth batch extends actual critical normal exclusion from the narrow regime to every radius o(a), through an exact averaged Cartesian divergence. It also gives an actual curvature-Gram observation and an exact native harmonic quotient retaining the deficiency metric; mass-order curvature capture and ordinary normalized-return control remain. See the [new derivation](core-quadratic-wide-normal-capture.md).

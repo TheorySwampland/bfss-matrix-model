@@ -943,3 +943,7 @@ $$
 with an operator-norm error tending to zero at $\beta\asymp m_N^{-1}$ for the same range $0<\alpha<1/3$. The form restriction $H_{J_s}$ retains the bosonic kinetic and quartic terms, Gauss covariance and quantum Yukawa coupling. It is not the finite matrix $(P_{s,w}\Phi P_{s,w})|_{\operatorname{ran}P_{s,w}}$ in (C5). The thermal-fiber calculation here cannot evaluate or lower-bound the heat of that quantum restriction.
 
 The resulting forward constraint is precise: Casimir localization is available at mass-compatible width and preserves the original quantum Gram, while the projected classical Clifford pressure can remain extensive in one of those bands. A useful negative physical exponent must obtain an additional estimate from actual band kinetic/covariance information or from interacting transverse quantum dynamics. None of the preceding inequalities implies positive-spectrum discreteness, balanced capture, or existence or nonexistence of the exact positive point-spectrum atoms asked for in the original problem.
+
+## Forward interface
+
+The sixty-ninth batch derives the sharp attained actual degree–Casimir curve, the full Clifford gradient transform, and an explicit physical band free-heat optimization. The resulting angular and entropy improvements still do not remove the thermal pressure by these comparisons. No tracial entropy deficit is silently treated as a Yukawa Gibbs deficit. See the [new derivation](core-band-kinetic-capacity.md).

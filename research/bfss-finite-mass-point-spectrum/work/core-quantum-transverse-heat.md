@@ -427,3 +427,7 @@ These comparisons do not rule out using an already authorized actual source row,
 ## Provenance
 
 The existing heat-interface helper supplied the local quantum proof, including the affine shift, the full zero-mode count, and the quantified assembly limitation. The finite trace inequalities are proved directly in (15)–(16); the Mehler kernel is used in its displayed normalization. All coefficients and the full Clifford module belong to this research unit. No other research unit, partner derivation, numerical spectral experiment, or independent audit of unchanged proofs supplies a premise of this note. The new conclusion is the local bound (5), not a global physical heat estimate or a solution of the exact positive-point question.
+
+## Forward interface
+
+The sixty-ninth batch proves a full-Fock low-color-rank perturbation bound, an actual native quantum Yukawa comparison retaining the original kinetic and quartic terms, and stability of the complete frozen oscillator ratio. Its time limitation is explicit; it does not complete the global localization of the local oscillator estimate. See the [new derivation](core-quantum-color-trimming.md).
