@@ -537,3 +537,7 @@ The actual $M=I+ZZ^*$ contains the full native inverse and is generally nonlocal
 The closed new component is (25), its explicit normalized-cut realization (29), (34), the actual deficiency bound (37), and the original physical Gram construction (43)–(44). The actual native gap, geometric coefficient bounds, and full product buffer remain their stated inputs. No new critical complementary gap is claimed.
 
 The remaining canonical-charge problem is to bound the normalized symmetric returned form and the actual double commutator in (46), with ordinary graph-domain membership. The radial finite-pair stable-rank dilution does not yet supply such a bound: it controls a bank built with $E'^\dagger$, whereas $M$ and $T$ above contain the complete actual $K$, its moving-domain geometry and its native boundary. No frozen inverse, toy operator, or conditional redefinition of the target has been used to declare that gap closed.
+
+## Seventy-first-batch continuation
+
+The seventy-first batch supplies an explicit buffered ordinary-domain realization of the nonlocal harmonic coefficient, with exponentially small additional original Gram loss. It also deletes an actual low-rank part of the critical fallback using full-Fock native heat and captures low quadratic trace on the retained branch. Ordinary energy comparison and the distributed-trace remainder remain. See [canonical comparison](core-quadratic-canonical-comparison.md).

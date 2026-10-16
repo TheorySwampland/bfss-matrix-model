@@ -370,3 +370,7 @@ The horizontal current bound from [the inertia-source interface](core-vacuum-ine
 For the vertical term, (2) removes active crossings at the actual scale, (22) identifies the obstruction to a nonzero uniform bandwise sign, and (4) gives a source identity using bounded orbit columns. A sufficient and equivalent remaining target, under (2), is that the complete right side of (4) be $o(h)$ for the inner observations required by the angular positive identity. Proving this requires an additional actual correlation estimate or orbital-form source equation. The existing $L^2$ relation $\mathscr Dr_h=o(h)$ and the approximate eigenvalue relation $F\psi=O(\sqrt h)$ do not provide it.
 
 The main unresolved possibility is an actual source selection that makes the Casimir coupling vanish, or a new identity coupling that source to the positive transverse force square. No unselected inactive channel, Gauss term, radial observation boundary, or inverse-inertia cost has been discarded in reaching this formulation.
+
+## Seventy-first-batch continuation
+
+The seventy-first batch proves native bounds for the orbit-force row and column, dimension-uniform radial compression, actual phase-curvature reduction and an angular Ward identity. The relevant radial overlap tends to one; the conditional positive variance has not been transferred at order h. The complete vertical little-oh estimate remains. See [orbit correlation](core-vacuum-orbit-correlation.md).

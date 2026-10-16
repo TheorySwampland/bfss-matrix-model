@@ -720,3 +720,7 @@ I(R_{\rm in},R_{\rm out})
 $|A_k|^2\kappa_k^9\lesssim k^{8/3}$。仅从自然起点处的归一化得到的允许量级是 $O(k^3)$，还缺 $k^{-1/3}$ 的幅度平方抑制。
 
 式 (39) 尚未覆盖全部通道或总壳质量，也尚未控制 (42) 的内部边界幅度与侧向通量。它把下一步缩小到真实通道传输精度、边界振幅和多通道质量分布，而没有重新引入已被条件性远通道障碍排除的 $(\log k)^2$ 统一外区强度前提。
+
+## Seventy-first-batch continuation
+
+The seventy-first batch glues the conditional actual zero-mode channel globally and gains three moment orders using all sixteen free charges. It separately constructs a fixed-rank actual normal Hamiltonian inverse and full-child Schur transport with exponentially small slow-boundary functional. Actual cubic compression, child-orthogonal leakage and natural-rank uniformity remain. See [effective channel transport](binary-effective-channel-transport.md).

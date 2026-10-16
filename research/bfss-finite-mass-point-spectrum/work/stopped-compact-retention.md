@@ -725,3 +725,7 @@ are unchanged. Neither a child point projector nor the compact observer has been
 The new conclusion is the fixed-rank off-threshold half-moment theorem, or equivalently the exact-threshold consequence of any half-moment failure. It covers both the original internal-escape and compact-retention branches. It does not exclude positive point eigenstates at a proper threshold, prove absence of off-threshold eigenstates with finite half moment, or give a constant uniform in $N$. Those distinctions remain relevant to the original finite-mass accumulation question.
 
 No external literature, forum source, numerical research calculation, or symbolic research calculation was used. Only this new note was written.
+
+## Seventy-first-batch continuation
+
+The seventy-first batch treats the finite-half-moment point branch: whole-eigenspace Ward compression, strict leakage, nonthreshold finite multiplicity and a necessary expected-radius scale. Exact child descent reaches finite-moment point leaves but retains zero-mass or fixed-rank near-zero degeneration. It does not settle increasing-rank exact point spectrum. See [finite-moment point state](stopped-finite-moment-point.md).

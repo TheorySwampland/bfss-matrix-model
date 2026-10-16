@@ -648,3 +648,7 @@ Their joint coarea, graph Spin factors, normalized vacua and source pullbacks mu
 The new actual conclusion is (28)–(29): the original critical tube observation removes, at vanishing original Gram cost, every buffered slow critical tube in the existing ordinary-return source, including all its cross-splitting covariance with other rows. The radius transfer is dimension-free and does not require the remaining block to have critical operator radius.
 
 What remains is a bound on the surviving actual interacting heat capacity in (33), with its filters and cross-coherence. The complement of (18) includes the critical rank fallback, inadequate threshold measure, gap collars, larger critical off-diagonal radius, and annular boundary region. Neither the wide occupation theorem nor the frozen exchange computation bounds all of this complement. In particular, no final BFSS point-spectrum accumulation conclusion is asserted.
+
+## Seventy-first-batch continuation
+
+The seventy-first batch compares the actual conditional outer normal Gaussian with a color-cell reference while keeping the identical cutoff and every ordinary variable. A separate genuine macro native heat frame retains all cross covariances with an explicit threshold debit. Full interacting ordinary capacity and macro fallback remain. See [coherent complement capacity](core-coherent-complement-capacity.md).

@@ -1031,3 +1031,7 @@ Neither (O5) nor (O7) transfers to the original operator merely because a cutoff
 The established interacting result is the original-kernel estimate (L15), its actual band and weighted-band cutoff trace (L22), the endpoint refinement (A4), and the source-preserving finite-propagation transfer (S12)–(S15). The source-filter error is handled before the trace and does not acquire a fermionic entropy factor. The Pauli result (P22) is a genuine translated local full-Fock Dirichlet comparison; (O5) is a distinct native invariant-tube gap.
 
 The current whole-core source problem remains open at the geometric interface: the actual surviving outgoing support is a complement of a buffered critical region, and neither a tube cover satisfying (A9) nor an equivalent mass-capture estimate has been established for it. The present estimates supply the precise quantum capacity of such a cover if it can be produced. No global gap, arbitrary independent-temperature source-retention theorem, or resolution of finite-mass point-spectrum accumulation is claimed.
+
+## Seventy-first-batch continuation
+
+The seventy-first batch makes the macro residual entropy obligation explicit and develops actual all-rank macro quantum forms and original-to-native source transfer. Normalized heat pinching retains the full coherent covariance and pays its error before counting. The full outgoing complement and fallback remain open. See [source quantum geometry](core-source-quantum-geometry.md).

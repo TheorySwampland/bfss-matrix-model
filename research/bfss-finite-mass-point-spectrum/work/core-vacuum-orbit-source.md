@@ -320,3 +320,7 @@ The actual column (1) retains nonzero amplitude in bounded ambient energy, is cl
 Two passages remain. First, the physical raw response contracts an orbit column against moving Clifford coefficients. A row contraction can have a color-dimension loss, even when the column has the bound (19); the scalar IMS formula cannot be applied to an operator-valued coefficient without its matrix current. Thus (3) does not establish fixed-$\mathsf A$ tightness of the raw response. Second, the vertical Casimir identity contains the inverse-inertia second commutator and a correlation of the orbit packet with its radial source. The first-commutator bounds (24)--(27) and the differentiated cutoff source (28) do not establish a sign or the required $o(h)$ cancellation in that complete correlation.
 
 The full color representation, Gauss relation, cubic fermion content of the charges, native weak domain, and actual observation boundaries remain in these statements. No global point-spectrum conclusion follows from this batch.
+
+## Seventy-first-batch continuation
+
+The seventy-first batch closes both native multiplier orientations and a complete two-step covariant source equation. The charge, force and next source carry nonzero norm in a common fixed positive band, with quantitative endpoint and energy-tail bounds. The physical raw reconstruction and full current cancellation remain open. See [covariant transport](core-vacuum-covariant-transport.md).
