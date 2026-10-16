@@ -1100,3 +1100,7 @@ The exact missing estimate is therefore a useful upper bound on (S2), or on the 
 The new proved inputs are the sharp attained degree–Casimir curve, the exact minimum harmonic degree of each sufficiently wide actual band, the affine Clifford gradient and explicit Casimir transform, the legitimate separate bosonic-singlet bound, the finite physical band heat inequality (H7), its two-parameter rate (R4), and the exact physical band kinetic bottom on the ball. The thermal comparison specifies their quantitative limitation near the actual surviving interval $s\approx3$–$4$.
 
 The actual source covariance, full Gauss condition, complete fermion space, ordinary children and native form domain have not been replaced by rank counts or selected fermion sectors. No spectral conclusion is claimed. The original finite-mass accumulation question remains unresolved pending a useful interacting band/source capacity estimate or another mechanism that supplies the missing quantum control.
+
+## Seventieth-batch continuation
+
+The seventieth batch gives a genuine interacting orbit-tube heat bound, actual source transfer by finite propagation, and an explicit additional covering-entropy obligation. The sharp degree and band-dimension inputs remain at their original scope. The outgoing complement has no proved adequate cover. See the [interacting quantum calculation](core-interacting-band-quantum.md).

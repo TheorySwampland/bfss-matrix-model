@@ -596,3 +596,7 @@ A useful upper trace or spectral bound on that surviving operator, together with
 ## Provenance
 
 The original narrow-tube observation and the batch-68 entropy, heat-rank and inverse-mass quantum-band interfaces are accepted inputs. The new wide-normal observation through its equation (24) was read in full and used with its actual weights. The new helper derivation of the threshold metric, filter commutator, conditional Gaussian and full-spinor vacuum pair was read in full and integrated. The scalar-reference depletion, common-branch covariance reduction and dense-collinear small-ball calculation are derived above. No external source, numerical computation, partner-local material, kernel reduction, or independent audit of an unchanged proof is used.
+
+## Seventieth-batch continuation
+
+The seventieth batch proves a concrete zero-source slow region for the actual complement reference and retains its projections in every cross-splitting covariance. It also supplies actual finite propagation and a frozen three-flag partial-contraction kernel. The surviving complement quantum capacity and actual chart comparison remain open. See the [coherent kernel derivation](core-coherent-kernel-capacity.md).

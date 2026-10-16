@@ -384,3 +384,7 @@ The positive transverse quantities in (19)--(20) are new control on the actual s
 ## Provenance
 
 The new calculations are the retained Casimir term (9), the full inertia and radial remainder (12)--(14), the actual positive constraint (17)--(20), and the stricter scalar envelope (21)--(26). The existing helper checked their finite constants, operator positivity, and endpoint regularization. The final current interface was coordinated directly with the companion angular-transport calculation; (31) is its pointwise square identity. The previous actual angular and source estimates were used as accepted interfaces without re-auditing unchanged proofs. Only this new note was written. No external source, numerical research calculation, other research unit, excluded partner material, additional helper, old-note edit, index edit, git action or forum action was used.
+
+## Seventieth-batch continuation
+
+The seventieth batch constructs a fixed-small-inertia-cutoff orbit-gradient column with nonzero actual amplitude and a uniform ambient native form bound. Its fixed-A norm spectral tightness is not raw-response energy tightness, and the full vertical correlation remains open. See the [orbit-source derivation](core-vacuum-orbit-source.md).

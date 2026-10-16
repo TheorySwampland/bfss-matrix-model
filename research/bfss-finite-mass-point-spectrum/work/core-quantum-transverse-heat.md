@@ -431,3 +431,7 @@ The existing heat-interface helper supplied the local quantum proof, including t
 ## Forward interface
 
 The sixty-ninth batch proves a full-Fock low-color-rank perturbation bound, an actual native quantum Yukawa comparison retaining the original kinetic and quartic terms, and stability of the complete frozen oscillator ratio. Its time limitation is explicit; it does not complete the global localization of the local oscillator estimate. See the [new derivation](core-quantum-color-trimming.md).
+
+## Seventieth-batch continuation
+
+The seventieth batch proves an exact full oscillator majorization for spatial rank at most eight, an all-time pressure sign with one commuting direction, and an explicit frequency-time sign for arbitrary nine-direction tuples. The improved pressure enters the original local bound with every quartic and displacement error retained. General global assembly and favorable-center capture remain open. See the [triality comparison](core-triality-oscillator-majorization.md).

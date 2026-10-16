@@ -458,3 +458,7 @@ The unresolved part of the completion is precisely the weighted expectation in (
 It is also invalid to infer that the current acting on $\psi$ is small merely because $P_{\rm tr}\mathcal F_{\rm Yuk}\psi$ is small. The current contains a commutator with $q_{\rm full}$, which introduces the force applied to $q_{\rm full}\psi$. The actual relation $(q_{\rm full}+\omega)\psi=O(\sqrt h)$ does not pay the factor $h^{-1}$ in that commutator. The uniform operator-column estimate (22) is not a vectorwise estimate by the corresponding force image.
 
 Thus this batch closes the actual positive identity (1), the finite-CAR Born estimate (19), the full current coefficient (26), and the orbit completion (36). The required further input is a sign or sufficiently sharp actual bound for the vertical double commutator, or another source identity controlling its interaction with the positive transverse force square. No disappearance of the original raw commutator, no compactness conclusion, and no resolution of the finite-mass point-spectrum question follows from the present identities alone.
+
+## Seventieth-batch continuation
+
+The seventieth batch compares the full vertical term to its vacuum-bundle version, gives a complete radial correlation identity with boundary source, and identifies the remaining O(h)-to-o(h) gap. The exact finite-rank full-fiber sign example does not refute a possible asymptotic bundle estimate. See the [vertical Casimir derivation](core-vacuum-vertical-casimir.md).

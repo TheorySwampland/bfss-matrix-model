@@ -514,3 +514,7 @@ Otherwise one could successively choose $L_n\to\infty$ with the mass in the radi
 All of (H), (37), (38) concern one fixed $N$ and one fixed point state. They do not compare different ranks, give constants uniform in $N$, or control how $\mathcal T_N^{\rm pp}$ meets a shrinking $1/N$ window. Excluding the proper thresholds, resolving the compact-retention moment-failure branch, or establishing the required uniform large-rank energy bound remains necessary for the original finite-mass question.
 
 No external literature, forum source, numerical research calculation or symbolic research calculation was used. Only this new note was written.
+
+## Seventieth-batch continuation
+
+The seventieth batch removes the internal-escape hypothesis through a growing identity core and complete inherited-current transport. For an actual fixed-rank positive point multiplet, half-position-moment failure now forces the same exact proper-child point threshold, including the original compact-retention branch. This is not a rank-uniform point-spectrum exclusion. See the [compact-retention derivation](stopped-compact-retention.md).

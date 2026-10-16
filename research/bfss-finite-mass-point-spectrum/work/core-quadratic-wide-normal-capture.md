@@ -574,3 +574,7 @@ $$
 Thus an actual metric comparison, its ordinary-domain commutator, the complete source correction and the returned-charge remainder all have to be controlled in the same normalized metric. Positivity of $M$ does not prove any of these estimates. The finite-pair metric is not substituted for the actual $M$ in (33)--(42).
 
 All factors of $S$ in this open comparison are ordinary child Hamiltonians, centers and spectator Clifford modules with the inherited parameters. None is replaced by a kernel. The unconditional new progress of this batch is the actual occupation estimate (19)--(24) and its positive curvature-Gram consequence (29). The missing mass-order form control of that curvature branch and the actual estimates (39) for the ordinary harmonic comparison remain explicit.
+
+## Seventieth-batch continuation
+
+The seventieth batch constructs complete large-gap curvature rows with a mass-order form cost at fixed parameters and a small original-spectral low-curvature Gram. It also bounds the actual harmonic source and buffered deficiency while retaining the original projection in its contraction. Small-gap fallback, the ordinary domain and normalized energy comparison remain. See the [harmonic return interface](core-quadratic-harmonic-return.md).

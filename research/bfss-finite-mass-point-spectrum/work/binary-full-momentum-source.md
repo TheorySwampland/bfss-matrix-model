@@ -382,3 +382,7 @@ R^2\int\rho^{-2}|f_R|^2
 $\|\widehat\Psi_R-f_R\|=O_k(R^{-3/2})$，控制了正规修正和 cutoff 引起的加权分母差。因此同一极限对 $\widehat\Psi_R$ 成立。将其与 (27) 代入 (17)，令 $R\to\infty$ 即得 (18)。
 
 这一结果不需要跨角向区域拼接，也不声称自由九维径向 Hardy 的 sharp 常数。固定 $C_\varphi$ 已足够说明：在满足 (15) 的子零模存在的无界秩序列上，第 68 批约 $(\log k)^2$ 的全物理外区强度不可能成立。下一步需要实际零模在各通道的幅度或壳质量控制；该统一外区形式下界不能提供所需秩衰减。零模不存在或不满足 (15) 的秩仍不在此条件性结论内。
+
+## Seventieth-batch continuation
+
+The seventieth batch derives the complete finite longitudinal momentum source on the squeezed input, including its vanishing fermion-pair companion and explicit common normal return. It also derives a conditional common weak Dirac equation for actual zero-mode channel coefficients and quantifies the missing amplitude precision. Full physical remainders and natural-shell mass capture remain. See the [finite-momentum return](binary-finite-momentum-return.md).
