@@ -286,7 +286,7 @@ $$
 \tag{24}
 $$
 
-The potentially large normal homogeneity term has already canceled in the second line. The last line comes from $-\nabla_x\Delta_yU\cdot\nabla_xQ$ and is retained explicitly; $|\Delta_yU_s|\le CR^2b$ and $|E_xQ|/s\le Cs/R^2$ bound it by $CRtb\le C\delta_3^2R$. On (10), $\nabla_yQ=O(s^2/R^3)$, $D_y^2Q=O(s^2/R^4)$, $E_xQ=O(s^2/R^2)$, and $\nabla_y(E_xQ)=O(s^2/R^3)$. The floor jet bounds in (17), (23) make (24) at most $C[\kappa+\delta_3^2+\beta\eta_3^3]R$, and in fact its purely macro losses are $O(\delta_3^2R)$. This proves (18) for the actual compatible weight after enlarging the finite constants.
+The potentially large normal homogeneity term has already canceled in the second line. The last line comes from $-\nabla_x\Delta_yU\cdot\nabla_xQ$ and is retained explicitly; $|\Delta_yU_s|\le CR^2[b+t(|X|+|DX|)]$ and $|E_xQ|/s\le Cs/R^2$ bound it by $CR[tb+t^2(|X|+|DX|)]\le C\delta_3^2R$. On (10), $\nabla_yQ=O(s^2/R^3)$, $D_y^2Q=O(s^2/R^4)$, $E_xQ=O(s^2/R^2)$, and $\nabla_y(E_xQ)=O(s^2/R^3)$. The floor jet bounds in (17), (23) make (24) at most $C[\kappa+\delta_3^2+\beta\eta_3^3]R$, and in fact its purely macro losses are $O(\delta_3^2R)$. This proves (18) for the actual compatible weight after enlarging the finite constants.
 
 ## Incompatible forest
 

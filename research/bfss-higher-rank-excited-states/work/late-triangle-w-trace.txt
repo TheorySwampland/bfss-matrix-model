@@ -1,0 +1,33 @@
+Date: 2026-10-20
+Batch: 061
+Working directory: /Users/Reiko/Project/Research/bfss-matrix-model
+
+Actual successful invocation:
+uv run --no-project --with numpy --with sympy python /tmp/bfss_late_q_column.py
+
+Result: exit code 0.
+This record preserves the completed new run; no certificate was rerun.
+The durable copy is work/late-triangle-w-trace.py. Its only change after
+this run is a portable helper-file path.
+
+Scope:
+Full original BB+FF short source contracted into the W-trace difference
+q_raw=T13,W z31^2-z13^2 T31,W at the symmetric late resonance.
+All Cartan and mixed Gauss terms, and the retained H1 diagonal correction,
+are included. Each printed row separates BB and FF, with columns
+[H2,S1], [[D,S1],S1]/2, [[O,S1],S1]/3.
+
+Literal stdout:
+monomials {'V3': 336, 'Y': 8128, 'K3': 1008, 'H1': 7968, 'D': 2304, 'O': 5664, 'H2': 43828}
+W_TRACE_13 1 [[5/6, 0, 0], [-1/6, 0, 0]]
+W_TRACE_13 2 [[5/6, 0, 0], [-1/6, 0, 0]]
+W_TRACE_13 3 [[1/3, 0, 0], [-1/3, 0, 0]]
+W_TRACE_13 4 [[1/3, 0, 0], [-1/3, 0, 0]]
+W_TRACE_13 5 [[1/3, 0, 0], [-1/3, 0, 0]]
+W_TRACE_13 6 [[1/3, 0, 0], [-1/3, 0, 0]]
+W_TRACE_13 7 [[1/3, 0, 0], [-1/3, 0, 0]]
+FIRST [[10/3, 0, 0], [-2, 0, 0]]
+SECOND [[1, 0, 0], [1/3, 0, 0]]
+FIRST_MINUS_SECOND [[7/3, 0, 0], [-7/3, 0, 0]]
+RAW_Q_RAW_PHI_LONGZ 0
+CACHE CacheInfo(hits=856, misses=1112, maxsize=None, currsize=1112) CacheInfo(hits=856, misses=1112, maxsize=None, currsize=1112) CacheInfo(hits=80, misses=320, maxsize=None, currsize=320)

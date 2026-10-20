@@ -1,0 +1,41 @@
+Date: 2026-10-20
+Batch: 061
+Working directory: /Users/Reiko/Project/Research/bfss-matrix-model
+
+Actual successful invocation:
+uv run --no-project --with numpy --with sympy python /tmp/bfss_late_f31_column.py
+
+Result: exit code 0.
+This record preserves the completed new run; no certificate was rerun.
+The durable copy is work/late-triangle-bright-column.py. Its only change
+after this run is a portable helper-file path.
+
+Scope:
+Full static fast-degree-five, Cartan-scalar coefficient at the symmetric
+late resonance s=1, r12=r23=3/2, including all diagonal Cartan generators,
+mixed Gauss terms and the retained first-order diagonal correction.
+Both complete 8-by-8 short-fermion placement matrices were computed for
+the F31 B13,u B13,z output. This is one output projection of the complete
+actual RC/RE input, not the entire outgoing tensor.
+
+Selected literal stdout:
+monomials {'V3': 336, 'Y': 8128, 'K3': 1008, 'H1': 7968, 'D': 2304, 'O': 5664, 'H2': 43828}
+F31 0 0 0 [5*sqrt(2)/6, sqrt(2)/6, -sqrt(2)/2]
+F31 0 0 2 [0, 0, sqrt(2)*I/6]
+F31 0 2 0 [0, 0, -sqrt(2)*I/6]
+F31 1 0 0 [-5*sqrt(2)/6, -sqrt(2)/6, sqrt(2)/2]
+F31 1 0 2 [0, 0, -sqrt(2)*I/6]
+F31 1 2 0 [0, 0, sqrt(2)*I/6]
+CACHE CacheInfo(hits=1800, misses=3256, maxsize=None, currsize=3256) CacheInfo(hits=1800, misses=3256, maxsize=None, currsize=3256)
+
+Identity read from the complete exact matrices:
+N12 = sqrt(2) I_8/2 - i sqrt(2) K/6, N23 = -N12,
+K = (gamma_f1 gamma_f2)|S_minus.
+These displayed coordinate matrices use gamma_u=I to identify the
+physical input S_minus and output S_plus spinors; intrinsically gamma_u
+multiplies each matrix on the left.
+
+On the actual source image KJ=iJ:
+(N12-N23)J = (4 sqrt(2)/3)J.
+The normalized RC source has coefficient -J/4, hence selected output
+-sqrt(2) gamma_u J/3 and norm 4/3. RE has the same norm.

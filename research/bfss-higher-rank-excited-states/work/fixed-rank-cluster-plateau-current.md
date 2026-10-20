@@ -362,7 +362,7 @@ sU_{sss}=R^3\left[f'(H_k)(DX+X)
 \tag{29}
 $$
 
-It costs $C(\kappa_k+\delta_k^2+\beta_k\eta_k^3)R$. The higher terms in (19) cost $C\delta_k^2R$ by (21)–(22). Every macro term in (23) has the same bound; in particular $|\Delta_yU_s|\le CR^2b$ and $|E_xQ|/s\le Cs/R^2$ bound its last term by $CRtb\le C\delta_k^2R$. The finite number of blocks changes only the constant. Hence (28) holds for $w_a^{\rm comp}$ after enlarging $C$.
+It costs $C(\kappa_k+\delta_k^2+\beta_k\eta_k^3)R$. The higher terms in (19) cost $C\delta_k^2R$ by (21)–(22). Every macro term in (23) has the same bound; in particular $|\Delta_yU_s|\le CR^2[b+t(|X|+|DX|)]$ and $|E_xQ|/s\le Cs/R^2$ bound its last term by $CR[tb+t^2(|X|+|DX|)]\le C\delta_k^2R$. The finite number of blocks changes only the constant. Hence (28) holds for $w_a^{\rm comp}$ after enlarging $C$.
 
 ## Incompatible forest estimate
 
