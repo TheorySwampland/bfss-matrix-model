@@ -1,0 +1,10 @@
+ODE: W'=P, P'=-W^3, F'=D, D'=-(5/7) W^2 F
+Initial data: (W,P,F,D)=(1,0,1,0)
+Taylor order: 10; step: 1/64; steps: 151
+Successful Picard enclosures: 151
+Strictly positive whole-step F enclosures: 149
+F(149/64): [0.0070576668465412735, 0.0070576668467030052]
+F(151/64): [-0.0096114043082761082, -0.0096114043081112124]
+F' throughout [149/64,151/64]: [-0.5334172996877381, -0.53340459261416129]
+Certified first zero: 149/64 < T_turn < 151/64
+Certified first-zero slope: 1/2 < d_turn=-F'(T_turn) < 27/50
