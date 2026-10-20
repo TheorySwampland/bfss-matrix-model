@@ -1,0 +1,28 @@
+Batch 059 new calculation record, 2026-10-20.
+
+Invocation from repository root:
+uv run --no-project research/bfss-higher-rank-excited-states/work/binary_late_triangle_bosonic.py
+
+Exit code: 0.
+Scope: exact SymPy arithmetic for the selected static bosonic RR rows and
+the complex-null LL row at s=1, r/s=3/2. This is not a calculation of the
+complete decorated P004 tensor. The output below is preserved from the
+successful new run; the calculation was not rerun to create this record.
+
+sizes 112 1262
+quartic bracket 792
+ff0 H2S1= 1/12 triple= 0 total= 1/12
+ff1 H2S1= 0 triple= 0 total= 0
+ff2 H2S1= 11/4 triple= -8/3 total= 1/12
+fg0 H2S1= 0 triple= 0 total= 0
+fg1 H2S1= 8/3 triple= -8/3 total= 0
+fg2 H2S1= 0 triple= 0 total= 0
+gf0 H2S1= 0 triple= 0 total= 0
+gf1 H2S1= 8/3 triple= -8/3 total= 0
+gf2 H2S1= 0 triple= 0 total= 0
+gg0 H2S1= 11/4 triple= -8/3 total= 1/12
+gg1 H2S1= 0 triple= 0 total= 0
+gg2 H2S1= 1/12 triple= 0 total= 1/12
+NULL_LL 8/3 -8/3 0
+RR_BB yf -11/6 4/3 -1/2
+RR_BB fy -11/6 4/3 -1/2

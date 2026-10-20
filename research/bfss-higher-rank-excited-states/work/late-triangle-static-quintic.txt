@@ -1,0 +1,41 @@
+Date: 2026-10-20
+Working directory: /Users/Reiko/Project/Research/bfss-matrix-model
+
+Invocation:
+uv run --no-project --with numpy --with sympy python research/bfss-higher-rank-excited-states/work/late-triangle-static-quintic.py
+
+Result: exit code 0.
+This record preserves the already-completed successful run; the certificate
+was not rerun to create this file.
+
+Scope:
+Exact purely-fast static degree-five canonical coefficient at
+s=1, a=1/2, z_bend=sqrt(2), r=3/2, in QQ(i,sqrt(2),sqrt(3)).
+The successful assertions check both selected BB entries, all 64 selected
+FF tensor entries including zeros, homogeneous fast degrees, nonzero
+first-order denominators, an independent Clifford bilinear sign, and the
+exact original-source cancellation. Oscillator-frame, slow-Weyl, and
+Cartan-root support exclusions are separate arguments in the linked notes.
+This is not a certificate for the whole T111-to-P004 block.
+
+Stdout:
+monomials {'V3': 336, 'Y': 3008, 'K3': 496, 'H1': 3360, 'H2': 19204}
+BB 0 [-11/6, 4/3]
+BB 1 [-11/6, 4/3]
+FF 0 1 sqrt(2)/2 [-sqrt(2)/24, sqrt(2)/6]
+FF 0 3 sqrt(2)*I/2 [sqrt(2)*I/24, -sqrt(2)*I/6]
+FF 1 0 -sqrt(2)/2 [sqrt(2)/24, -sqrt(2)/6]
+FF 1 2 sqrt(2)*I/2 [sqrt(2)*I/24, -sqrt(2)*I/6]
+FF 2 1 -sqrt(2)*I/2 [-sqrt(2)*I/24, sqrt(2)*I/6]
+FF 2 3 sqrt(2)/2 [-sqrt(2)/24, sqrt(2)/6]
+FF 3 0 -sqrt(2)*I/2 [-sqrt(2)*I/24, sqrt(2)*I/6]
+FF 3 2 -sqrt(2)/2 [sqrt(2)/24, -sqrt(2)/6]
+FF 4 5 sqrt(2)/2 [-sqrt(2)/24, sqrt(2)/6]
+FF 4 7 sqrt(2)*I/2 [sqrt(2)*I/24, -sqrt(2)*I/6]
+FF 5 4 -sqrt(2)/2 [sqrt(2)/24, -sqrt(2)/6]
+FF 5 6 sqrt(2)*I/2 [sqrt(2)*I/24, -sqrt(2)*I/6]
+FF 6 5 -sqrt(2)*I/2 [-sqrt(2)*I/24, sqrt(2)*I/6]
+FF 6 7 sqrt(2)/2 [-sqrt(2)/24, sqrt(2)/6]
+FF 7 4 -sqrt(2)*I/2 [-sqrt(2)*I/24, sqrt(2)*I/6]
+FF 7 6 -sqrt(2)/2 [sqrt(2)/24, -sqrt(2)/6]
+RESULT {'BB': [-11/3, 8/3], 'FF': [-1/3, 4/3], 'sum': [-4, 4], 'inner_cache': CacheInfo(hits=213, misses=315, maxsize=None, currsize=315)}
