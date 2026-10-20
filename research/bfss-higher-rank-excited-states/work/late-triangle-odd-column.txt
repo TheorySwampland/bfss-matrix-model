@@ -1,0 +1,40 @@
+Date: 2026-10-20
+Batch: 060
+Working directory: /Users/Reiko/Project/Research/bfss-matrix-model
+
+Actual successful invocation:
+uv run --no-project --with numpy --with sympy python /tmp/late_triangle_odd_column.py
+
+Result: exit code 0.
+This record preserves the already-completed successful prototype run.
+No certificate was rerun to create this record.
+
+Durable artifact:
+research/bfss-higher-rank-excited-states/work/late-triangle-odd-column.py
+The durable copy has the same Hamiltonian and contraction algorithm, a
+portable helper path, explicit assertions for the observed full matrix
+identities, and compact output. Those archival assertion/printing edits
+were not rerun after the batch-freeze instruction.
+
+Scope:
+Exact full Cartan-contracted static degree-five coefficient at
+s=1, a=1/2, z_bend=sqrt(2), r=3/2 in QQ(i,sqrt(2),sqrt(3)).
+All 32 real Cartan generators, mixed Gauss terms, and the retained H1
+diagonal correction are included. Both complete 8-by-8 short-fermion
+placement matrices were computed. This does not compute the whole
+T111-to-P004 block; geometric and exact-source closure are separate
+arguments in the technical note.
+
+Selected literal stdout:
+monomials {'V3': 336, 'Y': 8128, 'K3': 1008, 'H1': 7968, 'D': 2304, 'O': 5664, 'H2': 43828}
+ODD 0 0 0 [-7/6, -1/36, 4/9]
+ODD 0 0 2 [0, I/36, -5*I/18]
+ODD 1 0 0 [-7/6, -1/36, 4/9]
+ODD 1 0 2 [0, I/36, -5*I/18]
+DIFFERENCE [[0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0]]
+CACHE CacheInfo(hits=2432, misses=2688, maxsize=None, currsize=2688) CacheInfo(hits=2432, misses=2688, maxsize=None, currsize=2688)
+
+Exact matrix identity read from the complete output:
+M12 = M23 = -3 I_8/4 + i K/4,
+K = (gamma_f1 gamma_f2)|S_minus.
+The actual RC/RE source uses M12-M23, hence vanishes entrywise.

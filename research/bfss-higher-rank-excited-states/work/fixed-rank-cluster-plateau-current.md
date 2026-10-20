@@ -1,0 +1,516 @@
+# Fixed-rank cluster plateau current
+
+Date: 2026-10-20. Batch: 060. Status: a simultaneous construction at every fixed finite rank of a common convex degree-five cluster current, a positive bounded regularization, exact plateau compatibility, and the corresponding product source estimate. The rank is fixed before any parameter is chosen; no uniform bound as the rank tends to infinity is asserted. This is a new deduction awaiting independent review. The unit [ENTRY](../ENTRY.md) was read in full. The accepted scalar inputs are [common cluster tree weight](common-cluster-tree-weight.md), [convex normal radius floor](convex-normal-radius-floor.md), [bounded pair cluster current](bounded-pair-cluster-current.md), and the explicit five-center extension [SU(5) cluster plateau geometry](su5-cluster-plateau-geometry.md). The present note supplies the induction that is absent from a rank-by-rank pattern argument.
+
+## Result
+
+Fix an integer $N\ge2$. For every positive integer mass list $\mathbf m=(m_1,\ldots,m_n)$ with $2\le n\le N$ and $\sum_i m_i\le N$, there is a smooth convex homogeneous degree-five potential $\Phi_{\mathbf m}$ on the punctured mass-normalized relative center space
+
+$$
+Z_{\mathbf m}=\left\{(z_i)\in(\mathbb R^9)^n:
+\sum_i m_i z_i=0\right\},
+\qquad \rho^2=\sum_i m_i|z_i|^2.
+\tag{1}
+$$
+
+The construction is invariant under spatial rotations and mass-preserving label permutations. For every proper partition $a$ with $2\le|a|\le n-1$, let $X_a$ be the complete internal center space of its blocks and let $M_a=X_a^\perp$. There is a positive width $\varepsilon_a$ such that
+
+$$
+\Phi_{\mathbf m}(y,x)=\phi_a(y)
+\quad\text{if}\quad
+z=y+x\in M_a\oplus X_a,
+\quad |x|<\varepsilon_a|y|.
+\tag{2}
+$$
+
+The actual macro value $\phi_a$ is specified by the construction. It is generally changed by the stage that creates this plateau.
+
+Use the single coefficient-one tree weight
+
+$$
+w_{\mathbf m}=\sum_Tw_T,
+\qquad
+w_T=\rho^{-5}\prod_{C\text{ proper internal in }T}\rho_C^{-9/2}.
+\tag{3}
+$$
+
+Set
+
+$$
+q=(5\Phi_{\mathbf m})^{1/5},\quad
+h_L=(1+q/L)^{-4},\quad
+\Psi_L'(u)=u^4(1+u/L)^{-4},\quad
+U_L=\Psi_L(q),\qquad L>0.
+\tag{4}
+$$
+
+There is a constant $c_N>0$, allowed to depend on the finite mass family and all final geometric parameters, such that
+
+$$
+\boxed{
+\operatorname{Hess}U_L\ge0,\qquad
+\mathcal R_{w_{\mathbf m}}[U_L]\ge c_Nh_L\rho
+}
+\tag{5}
+$$
+
+for every member of the family and every $L>0$. The notation is
+
+$$
+\mathcal R_w[U]
+=-w^{-1}\operatorname{div}(\operatorname{Hess}U\nabla w)
+-\tfrac14\Delta^2U.
+\tag{6}
+$$
+
+All plateaus in (2) persist in (4). Their actual macro restrictions have positive bounded product currents and the source estimate stated below. These are statements about center and product operators, not yet a physical BFSS eigenvector theorem.
+
+## Finite family and stage
+
+The family of mass lists is finite up to the finitely many label permutations. It is closed under taking a quotient by a partition. Construct every member simultaneously, using a scalar profile that depends on the number of blocks of the current stage and is common to the entire family.
+
+Let $\Phi_{\mathbf m}^{(1)}=\rho^5/5$. Stage $k$, for $2\le k\le N-1$, modifies every member with $n>k$ along all of its $k$-block partitions. A member with $n\le k$ is already complete and is left unchanged. At stage two use the accepted binary logarithmic construction and its [bounded regularization](bounded-binary-cluster-current.md), with the minimum permitted cone width over the finite family. The binary input is valid at every member of this finite family: the tree identity retains root coefficient $-10$ and proper-node coefficient $-45/4$ at arbitrary leaf number, and its compatible internal factor has degree $-d/2$ in $d=9(n-2)$ dimensions. The logarithmic normal calculation and the bounded gauge-jet cancellation remove that dimension exactly. The remaining geometric and incompatible-forest constants are finite at fixed $N$. At each later stage use the explicit convex normal-radius floor, with one common choice of its finite parameters over all mass lists and all $k$-block partitions under consideration.
+
+Thus the $k$-leaf quotient space needed as a macro input at stage $k$ has already completed every proper partition stage $2,\ldots,k-1$. There is no circular appeal to an unfinished current at the same stage.
+
+Every old protected width is allowed to shrink by a factor of two at each later stage. Because there are at most $N-1$ stages, its final width remains positive. When a new outer width is selected, require it to be smaller than a fixed finite geometric constant times $2^{-N}$ times every earlier protected width. This reserves all future shrinkages. The flat-start width is chosen last and is smaller still. All constants in these choices involve a finite family of orthogonal subspaces and fixed finite profile jets.
+
+## Join geometry
+
+Use the convention that $a\vee b$ is the common coarsening generated by the two block equivalence relations. Its internal subspace satisfies
+
+$$
+X_{a\vee b}=X_a+X_b.
+\tag{7}
+$$
+
+For each pair in the fixed finite family there is a constant $C_N$ such that
+
+$$
+|P_{X_{a\vee b}}z|
+\le C_N\bigl(|P_{X_a}z|+|P_{X_b}z|\bigr).
+\tag{8}
+$$
+
+One proof uses pair links: within a block of the join, at most $N-1$ links alternate between blocks of $a$ and $b$, and each link is bounded by the corresponding internal mass-normalized radius. Equivalently, (8) is the finite-dimensional angle estimate for the pair of subspaces. The mass family is finite, so its constant can be chosen uniformly.
+
+If distinct partitions $a,b$ each have $k$ blocks, their join has fewer than $k$ blocks. An intersection of their $\delta_k$-tubes therefore lies in a previously protected join plateau. If the join has one block, (8) contradicts $\rho>0$ when $\delta_k$ is sufficiently small, so that intersection is absent.
+
+The floor replacement in the $a$-tube moves the point by at most $C\delta_k\rho$ in $X_a\subset X_{a\vee b}$ and leaves its $M_{a\vee b}$ coordinate unchanged. The reserved width margins put every replacement point in the same old join plateau. Consequently both corrections vanish there. This proves disjointness of nonzero corrections at a stage; geometric tubes themselves need not be disjoint.
+
+The same estimate preserves older plateaus. Suppose a new $a$-tube meets the smaller protected tube of an old partition $c$.
+
+* If $a$ refines $c$, then $X_a\subset X_c$. The floor changes only an internal coordinate of $c$, and the reserved half-width margin keeps the replacement in the old $c$ plateau.
+* Otherwise $d=a\vee c$ has fewer blocks than $c$. Equation (8), the previously imposed hierarchy of widths, and the new inflation bound put both points in the deeper $d$ plateau with the same $M_d$ coordinate.
+
+In both cases the correction is identically zero. This is the induction that keeps all older plateaus, rather than only the most recent layer.
+
+## Active macro separation
+
+Let $b$ have $j$ blocks at its construction stage. If two of its macrocenters are close, merge those two blocks to obtain $c$ with $j-1$ blocks. Its internal radius consists of the old $b$ internal radius and that one macro gap. Choose a fixed small gap threshold from the old protected $c$ widths, before choosing $\delta_j$.
+
+The original point and every floor replacement then lie in the same $c$ plateau. The correction is zero. Thus the support of every nonzero $b$ correction satisfies
+
+$$
+\min_{B\ne C\text{ blocks of }b}|c_B-c_C|
+\ge\gamma_j R_b,
+\qquad R_b=|P_{M_b}z|\asymp\rho,
+\qquad \gamma_j>0.
+\tag{9}
+$$
+
+Choose $\delta_j$ smaller than a fixed multiple of $\gamma_j$. Individual labels in different $b$ blocks then have separation at least $c\gamma_j\rho$. This converts separation of block centers into separation of labels; the internal displacement inside a block is at most $C\delta_j\rho$.
+
+The constants $\gamma_j$ may deteriorate with $N$ and with previous profiles. They are fixed positive constants before any finer stage is constructed.
+
+## Aggregate normal radiality
+
+The fact needed to iterate the floor is stronger than invariance under rotations inside individual blocks. For every new $k$-block partition $a$, the complete old potential is radial in the aggregate space $X_a$ throughout a sufficiently narrow $a$-tube:
+
+$$
+\Phi_{\mathbf m}^{(k-1)}(y,x)=\Phi_{a,*}(y,|x|).
+\tag{10}
+$$
+
+This follows from the following explicit induction over earlier stages. Fix $a$. Choose its tube narrow enough relative to every fixed separation constant in (9). An earlier active correction $b$ with $|b|<k$ must respect every block of $a$, meaning that $b$ coarsens $a$. Otherwise two labels in one $a$ block would belong to different $b$ blocks and have both separation $O(\delta_k\rho)$ and the lower bound $c\gamma_{|b|}\rho$. Hence every nonrespecting earlier correction is identically zero throughout this entire $a$-tube.
+
+For a respecting $b$, orthogonality gives
+
+$$
+X_b=X_a\oplus V_{ba},\qquad
+V_{ba}=X_b\cap M_a,
+\qquad
+y_b=P_{M_b}y,
+\qquad
+s_b^2=|P_{V_{ba}}y|^2+|x|^2.
+\tag{11}
+$$
+
+At the time the $b$ correction was constructed, its old field was already proved radial in the whole $X_b$ tube. Its replacement is therefore the stored scalar expression
+
+$$
+\Phi_{b,*}\!\left(y_b,
+\mathsf G_{|b|}(R_b,s_b)\right).
+\tag{12}
+$$
+
+Equation (11) makes (12) a function of $y$ and $|x|$ alone. The subtraction of the previous field in that correction is radial in $X_a$ by the earlier-stage induction. Its outer support condition is radial in $X_a$ as well, and the correction agrees to all orders with zero at that boundary. Starting from the isotropic field proves (10) through every earlier stage.
+
+This argument does not assert that arbitrary successive normal flattenings preserve radiality. It uses the exact scalar form (12), the containment $X_a\subset X_b$, and the strict inactivity of every nonrespecting correction. A replacement point used in constructing $b$ can leave the later narrow $a$-tube; this causes no problem, because the previously established full $X_b$ radial formula, rather than radiality at that replacement point in $X_a$, is what appears in (12).
+
+For the binary base the same argument uses its explicit scalar profile in $(R_b,s_b)$. Thus no initial case is missing.
+
+## Exact contraction before the new stage
+
+For $a$ with $k$ blocks, the isometric identification $M_a\simeq Z_{\mathbf m/a}$ obeys
+
+$$
+\boxed{
+\left.\Phi_{\mathbf m}^{(j)}\right|_{M_a}
+=\Phi_{\mathbf m/a}^{(j)},
+\qquad j<k.
+}
+\tag{13}
+$$
+
+The identity includes every tangential derivative. Its stage induction uses the common scalar profiles across the finite mass family.
+
+If a $j$-block partition $b$ respects $a$, it corresponds to one $j$-block quotient partition. Its orthogonal radii agree exactly under contraction. A floor replacement of a point in $M_a$ can be chosen in $M_a$: use its existing normal direction when nonzero, or choose any unit vector in
+
+$$
+X_b\cap M_a,\qquad \dim(X_b\cap M_a)=9(k-j)>0
+\tag{14}
+$$
+
+when the normal radius vanishes. Aggregate $X_b$ radiality makes this choice immaterial. The previous-stage identity therefore identifies the two correction terms exactly.
+
+If $b$ does not respect $a$, put $c=a\vee b$. Then $|c|<j$. On $M_a$, (8) gives $|P_{X_c}z|\le C_N|P_{X_b}z|$. The original point and every $b$ replacement lie in the old $c$ plateau and have the same $M_c$ coordinate; the correction is zero. When $|c|=1$, the narrow $b$ tube has no nonzero intersection with $M_a$.
+
+Summing these terms proves (13). In particular the old restriction in (10) is the completed $k$-macrocenter current, which provides the positive macro input at the new stage. The condition $j<k$ is essential. At stage $k$, the floor associated with $a$ generally changes its own restriction to a different macro function; no exact canonical contraction is claimed after that change.
+
+## General compatible tree factor
+
+Put $p=9/2$. For a fixed $k$-block partition $a$, write
+
+$$
+x=(x_i)_{i\in a},\qquad
+v_i=|x_i|^2,\qquad
+s^2=\sum_i v_i,\qquad
+R=|y|,\qquad
+d_i=9(|i|-1),\qquad d=\sum_i d_i=9(n-k).
+\tag{15}
+$$
+
+Singleton blocks have $d_i=0$ and $v_i=0$ and are omitted from normal differential sums. For a nonsingleton block define
+
+$$
+A_i(x_i)=\sum_{T_i}\prod_{C\text{ internal in }T_i}\rho_C^{-p},
+\qquad A_a(x)=\prod_i A_i(x_i).
+\tag{16}
+$$
+
+The internal root is included in (16). Consequently $A_i$ is homogeneous of degree $-d_i/2$. The laminar tree identity gives
+
+$$
+-\frac{\Delta A_i}{A_i}
+=\frac{45}{4}\sum_{T_i}\pi_{T_i}
+\sum_{C\text{ internal in }T_i}\rho_C^{-2},
+\qquad
+\lambda_a:=-s^2\frac{\Delta_xA_a}{A_a}
+\ge\frac{45}{4}(n-k)\ge\frac{45}{4}.
+\tag{17}
+$$
+
+No lower bound for an internal radius in terms of $s$ is used.
+
+A compatible global tree contains every nonsingleton block of $a$ as a node. It consists of one internal tree on each block and one tree on the $k$ macro leaves. With coefficient one, summing gives the exact factorization
+
+$$
+\begin{aligned}
+w_a^{\rm comp}&=A_a(x)B_a(y,\mathbf v),\\
+B_a(y,\mathbf v)
+&=(R^2+s^2)^{-5/2}
+\sum_{T^{\rm mac}}
+\prod_{J\text{ proper internal in }T^{\rm mac}}
+\left[r_J(y)^2+\sum_{i\in J}v_i\right]^{-p/2}.
+\end{aligned}
+\tag{18}
+$$
+
+Here $r_J$ is the mass-normalized internal radius of the macro cluster $J$. The variance decomposition in every bracket is exact. At $\mathbf v=0$, $B_{a,0}(y)=B_a(y,0)$ is exactly the coefficient-one common tree weight on the quotient mass list.
+
+On the compact active macro-angular set (9), all macro radii occurring in (18) are bounded below by $cR$. Therefore
+
+$$
+Q_a:=B_a/B_{a,0}
+=1-\sum_i k_i(y)v_i+O(s^4/R^4),
+\qquad k_i\ge0,\quad k_i=O(R^{-2}),
+\tag{19}
+$$
+
+with the required finite derivatives in $y$ and in the individual $v_i$. These bounds are uniform as any internal angular radius tends to zero.
+
+## General critical cancellation
+
+Let $A=A_a$ and define
+
+$$
+E_x=x\cdot\nabla_x,\qquad
+L_A=\Delta_x+2\nabla_x\log A\cdot\nabla_x.
+\tag{20}
+$$
+
+For any smooth function $Q(y,\mathbf v)$, homogeneity separately in every block gives the exact identity
+
+$$
+\boxed{L_AQ=4\sum_i v_iQ_{v_iv_i}.}
+\tag{21}
+$$
+
+Indeed the $2d_iQ_{v_i}$ from the ordinary Laplacian cancels the $-2d_iQ_{v_i}$ from the drift. No radial symmetry of $A_i$ is assumed. The operator $E_x^2-2E_x$ also annihilates every linear combination of the $v_i$. Thus the new anisotropic cancellation proved explicitly for $221$ extends to arbitrarily many internal blocks.
+
+For a normal-radial $U(y,s)$, the part of the weight change containing only normal derivatives of $U,Q$ is
+
+$$
+\begin{aligned}
+\mathcal N_A[U,Q]={}&
+-\frac{U_s}{s}\frac{L_AQ}{Q}
+-\left(U_{ss}-\frac{U_s}{s}\right)
+\frac{(E_x^2-2E_x)Q}{s^2Q}
+-U_{sss}\frac{E_xQ}{sQ}.
+\end{aligned}
+\tag{22}
+$$
+
+The remaining part is $Q^{-1}$ times
+
+$$
+\begin{aligned}
+\mathcal M[U,Q]={}&
+-\operatorname{Hess}_{yy}U:D_y^2Q
+-2\operatorname{Hess}_{yy}U(\ell_y,\nabla_yQ)\\
+&-\left[\nabla_y\Delta_yU+
+\nabla_y(U_{ss}-U_s/s)\right]\cdot\nabla_yQ\\
+&-\frac2s\nabla_yU_s\cdot
+\left[\nabla_y(E_xQ)+\ell_yE_xQ\right]
+-\frac{\Delta_yU_s}{s}E_xQ,
+\qquad \ell_y=\nabla_y\log B_{a,0}.
+\end{aligned}
+\tag{23}
+$$
+
+Equations (22)–(23) follow by expanding the Hessian weight-change identity and using $E_x\log A=-d/2$. In particular the last term in (23), from $-\nabla_x\Delta_yU\cdot\nabla_xQ$, is retained.
+
+For (19), the complete quadratic contribution to (22) is
+
+$$
+2sU_{sss}\,\frac{\sum_i k_iv_i}{s^2Q}.
+\tag{24}
+$$
+
+Thus no new tensor remains when more than two normal blocks are present. The individual-block critical identity, rather than a replacement of $Q$ by a radial function, is what removes the dangerous terms.
+
+## One-stage positive current
+
+Use the explicit floor from the normal-radius note,
+
+$$
+\mathsf G_k(R,s)=R\sqrt{2H_k(t)},\qquad t=s/R,
+\qquad b=H_k',\quad X=b'-b/t,\quad D=t\partial_t.
+\tag{25}
+$$
+
+It is convex and nondecreasing in both radii, equals $s$ for $s\ge\delta_kR$, and is constant in $s$ for $s\le\eta_kR$. The logarithmic ramp makes the finite anisotropy norm
+
+$$
+\kappa_k=\max(|X|,|DX|,|D^2X|)
+\tag{26}
+$$
+
+arbitrarily small. The flat start costs at most $C\beta_k\eta_k$ after its finite coefficient $\beta_k$ has been fixed. Its finite normalized derivatives are bounded independently of subsequent reductions of $\eta_k$.
+
+The product-weight identities are independent of the normal dimension once the homogeneity is critical:
+
+$$
+\begin{aligned}
+\mathcal I_A[f]
+&=-\tfrac14 f^{(4)}+\frac{f^{(3)}}{2s}
+-\frac{3f''}{4s^2}+\frac{\lambda_a+3/4}{s^3}f',\\
+\mathcal R_{AB_{a,0}}[U]
+&=\mathcal I_A[U]+\mathcal R_{B_{a,0}}^{,y}[U]
+-\left(\ell_y\cdot\nabla_y+\tfrac12\Delta_y\right)
+(U_{ss}-U_s/s).
+\end{aligned}
+\tag{27}
+$$
+
+At the unbounded level write the modified field as $R^5f_y(H_k(t))$. Its first derivative in $H_k$ is nonnegative by convexity and evenness of the old normal restriction. Equation (17) supplies the same lower bound $45/4$ used in the accepted floor proof; larger $\lambda_a$ is favorable. The full nonnegative first derivative is retained, so the proof does not divide by a normal-curvature coefficient.
+
+The old macro remainder has a positive lower bound by (13). Equations (25)–(27) and the accepted scalar composition identity give
+
+$$
+\mathcal R_{AB_{a,0}}[U]\ge
+[c_0-C\kappa_k-C\delta_k^2-C\beta_k\eta_k]R.
+\tag{28}
+$$
+
+For the actual compatible weight, (24) is controlled by the exact formula
+
+$$
+sU_{sss}=R^3\left[f'(H_k)(DX+X)
++3f''(H_k)tbb'+f'''(H_k)tb^3\right].
+\tag{29}
+$$
+
+It costs $C(\kappa_k+\delta_k^2+\beta_k\eta_k^3)R$. The higher terms in (19) cost $C\delta_k^2R$ by (21)–(22). Every macro term in (23) has the same bound; in particular $|\Delta_yU_s|\le CR^2b$ and $|E_xQ|/s\le Cs/R^2$ bound its last term by $CRtb\le C\delta_k^2R$. The finite number of blocks changes only the constant. Hence (28) holds for $w_a^{\rm comp}$ after enlarging $C$.
+
+## Incompatible forest estimate
+
+For an incompatible global tree, retain every node internal to a block of $a$ and complete this forest inside each block. Complete the resulting macro leaves to a tree. All shared small radii cancel in the ratio to this compatible tree. Every crossing radius is comparable to $R$ on (9), and at least one added internal node has radius at most $s$. Therefore
+
+$$
+w_a^{\rm inc}\le Ct^{9/2}w_a^{\rm comp}.
+\tag{30}
+$$
+
+For a current bound factor an individual incompatible tree as $A_T(x)B_T(y,x)$, with $A_T$ containing exactly its internal nodes. Its Laplacian is nonpositive by the forest identity, its radial logarithmic derivative is a fixed multiple of $s^{-1}$, and all first two derivatives of $B_T$ cost powers of $R^{-1}$. Laminarity gives
+
+$$
+\nabla_x\log A_T\cdot\nabla_x\log B_T=O(R^{-2}).
+\tag{31}
+$$
+
+Since the normal Hessian is radial and the mixed Hessian has its normal index in the $e_s$ direction, every remaining occurrence of $A_T$ reduces to an Euler derivative. Retaining the nonnegative term $-(U_s/s)\Delta A_T/A_T$, the accepted forest expansion gives
+
+$$
+\mathcal R_{w_T}[U]\ge
+-CR\left(1+\frac b{t^3}+\frac{|b'|}{t^2}
++\frac{|b''|}{t}+|b'''|\right).
+\tag{32}
+$$
+
+This argument holds with arbitrary finite macro jets; it does not estimate a singular angular derivative of $A_T$ separately. Equations (30)–(32) give a total negative ramp contribution at most
+
+$$
+CR(\delta_k^{9/2}+\delta_k^{5/2}).
+\tag{33}
+$$
+
+On the flat start the corresponding cost is $CR\delta_k^{9/2}(1+\beta_k\eta_k)$, and on the exact plateau only macro derivatives remain. These estimates are uniform in every nested child radius.
+
+For the entire finite stage choose the logarithmic length first, then $\delta_k$ small enough for every geometry and finite analytic loss, and then $\eta_k$ after computing $\beta_k$. The old positive constant $c_0$ has a positive minimum over the finite family. Equations (28)–(33) therefore prove a uniform positive remainder on every new local replacement.
+
+## Stage assembly and actual macro value
+
+For each $k$-block partition define
+
+$$
+\begin{aligned}
+D_a(y,x)&=\Phi_{a,*}(y,\mathsf G_k(R,|x|))
+-\Phi_{\mathbf m}^{(k-1)}(y,x),\\
+\Phi_{\mathbf m}^{(k)}&=\Phi_{\mathbf m}^{(k-1)}
++\sum_{|a|=k}D_a,
+\end{aligned}
+\tag{34}
+$$
+
+extending $D_a$ by zero beyond the floor's exact outer identity. Smooth matching holds to every order. The old normal restriction is convex and nondecreasing in its last variable, so its composition with the convex floor is convex. The join argument proves that two nonzero corrections cannot coexist at one point. Thus the assembled field is locally either the old convex field or one convex replacement, and its remainder is positive with the single weight (3). Every later floor only increases the normal radius, so monotonicity preserves the old lower bound for the potential itself. Smoothness on the compact unit sphere gives $c\rho^5\le\Phi_{\mathbf m}^{(k)}\le C\rho^5$ with finite positive constants. In particular the gauge in (4) is well defined and comparable to $\rho$.
+
+On the new inner plateau the actual macro value is
+
+$$
+\phi_a(y)=\Phi_{a,*}(y,c_kR),
+\qquad c_k=\mathsf G_k(R,0)/R.
+\tag{35}
+$$
+
+The same-stage overlaps and all later corrections vanish on a smaller fixed protected tube. Consequently (35) is the final restriction there. It is not replaced by $\Phi_{\mathbf m/a}$.
+
+The macro-current estimate for (35) follows either directly from its controlled macro jets in (28), or by taking a fixed internal direction and letting $s\downarrow0$ in the plateau calculation: only macro derivatives remain, the compatible factor tends to $B_{a,0}$ after canceling $A_a$, and the incompatible relative weight tends to zero. This proves the positive bounded macro estimate with its actual quotient tree weight. On protected macro-collision sets the function remains an older coarse plateau, so the conclusion extends there by the same induction.
+
+## Uniform bounded regularization
+
+Use the cutoff parameter $L$ in (4), distinct from the fixed rank ceiling $N$. Set $J_L(v)=\Psi_L((5v)^{1/5})$. Its normalized derivatives are uniformly bounded functions of
+
+$$
+\tau=\frac{(5v)^{1/5}}{L+(5v)^{1/5}}\in[0,1].
+\tag{36}
+$$
+
+At a new stage let $\phi_0(y)=\Phi_{a,*}(y,0)$, the completed canonical macro field supplied by (13), and write exactly
+
+$$
+U_L=J_L(\phi_0)+h_0R^5 f_{L,y}(H_k(t)),
+\qquad h_0=(1+(5\phi_0)^{1/5}/L)^{-4}.
+\tag{37}
+$$
+
+The necessary finite scaled derivatives of $f_{L,y}$ are bounded independently of $L$, its first normal derivative is nonnegative, and $h_L/h_0=1+O(\delta_k^2)$. This is the uniform cutoff jet calculation of the bounded-pair note, applied to the fixed compact old macro profile. No inverse normal curvature occurs.
+
+Apply (21)–(33) directly to (37). Every error acquires the common factor $h_0$, while the old macro current has a uniform positive constant by the preceding-stage induction. Enlarging the finite stage budgets before choosing its profiles gives the scalar inequality in (5) for every $L$ throughout the new stage. This is a simultaneous induction on geometry and bounded positivity, not a claim that any unbounded positive current stays positive after regularization.
+
+The final $q$ is convex because it is the homogeneous gauge of a convex sublevel set of $\Phi_{\mathbf m}$. The function $\Psi_L$ is increasing and convex. Hence $\operatorname{Hess}U_L\ge0$ separately from the scalar remainder argument. The same reasoning applies to each actual macro restriction (35).
+
+## Product source estimate
+
+Let $M_L=\operatorname{Hess}U_L$ and
+
+$$
+A_L=\tfrac12(\nabla U_L\cdot p+p\cdot\nabla U_L),
+\qquad
+\mathcal E_L[f]
+=\int w^2M_L\left(\nabla(f/w),\nabla(\overline f/w)\right)
++\int\mathcal R_w[U_L]|f|^2.
+\tag{38}
+$$
+
+Every proper nonsingleton cluster $C$ belongs to the partition consisting of $C$ and the remaining singleton labels. This partition occurs at some stage $2\le k\le n-1$. Its final protected plateau therefore gives one fixed $\varepsilon_N>0$ such that
+
+$$
+\nabla U_L\cdot P_Cz=0,\qquad
+M_LP_Cz=0
+\quad\text{whenever}\quad \rho_C<\varepsilon_N\rho.
+\tag{39}
+$$
+
+On the complement $|P_Cz|/\rho_C^2\le(\varepsilon_N\rho)^{-1}$. Apply this to the individual cluster gradients in $\nabla\log w_T$ and average with $w_T/w$. It follows that
+
+$$
+|\nabla U_L\cdot\nabla\log w|\le Ch_L\rho^3,
+\qquad |M_L\nabla\log w|\le Ch_L\rho^2.
+\tag{40}
+$$
+
+The same property holds for an actual macro field (35): a small proper macrocluster lies in a previously protected coarser partition, and the stage-$k$ inflation stays in that plateau. Thus its macro current also kills every active singular macro-cluster gradient.
+
+The fixed angular jets and radial cutoff satisfy
+
+$$
+M_L^2\le Ch_L\rho^3M_L,\qquad
+|\nabla M_L|\le Ch_L\rho^2,\qquad
+\rho^{-5}(\Psi_L')^2/\Psi_L''\le C.
+\tag{41}
+$$
+
+For a complete product charge $S$ in a retained chart, extend the macro field independently of the full retained child variables, not only their commuting center coordinates. It then commutes with each retained child operator. Equations (5), (40), and (41) give on $\rho\ge R_0$
+
+$$
+\boxed{
+\|\rho^{-5/2}A_Lf\|^2\le C\mathcal E_L[f],\qquad
+\|\rho^{-5/2}i[S,A_L]f\|^2
+\le CR_0^{-2}\mathcal E_L[f].
+}
+\tag{42}
+$$
+
+Constants are independent of $L$ and all actual child scales. For fixed $L$ the first-order coefficients are bounded, so the complete product resolvent regularization permits the standard weak charge-source pairing without derivatives of the source or a child spectral cutoff. A fixed inner modification contributes only an unweighted product-form error.
+
+Collision subspaces have codimension at least nine. On compact sets at fixed $L$, shrinking cutoffs extend the compact-test identities across them; the exact plateau additionally kills the relevant normal Hessian. This is the same form-density argument as in the accepted finite-rank scalar proofs.
+
+## Fixed-rank consequence and scope
+
+The stage induction proves (2) and (5) for every fixed $N$ and every mass list in its finite family. In particular rank six requires no separate unproved normal tensor: its $222$ factor is handled by the three-block version of (21), its overlapping same-stage tubes are protected by their joins, and the possible loss of aggregate radiality is excluded by (9)–(12).
+
+For two comparable partitions, every refinement collar can be placed within the relevant final protected plateaus. Both principal currents are then restrictions of the same final scalar field after the orthogonal mass-normalized Jacobi identification. Exact equality uses the actual macro value (35). It does not require replacing that value by the canonical quotient field from the earlier contraction identity.
+
+The theorem supplies the common principal center current and complete product source estimate at every fixed finite rank. To obtain a physical BFSS first moment one still needs the actual retained-row equations, matched charge sources, and cancellation of partition derivative terms in one common physical row. No positive-energy absence theorem, eigenstate construction, bound uniform in rank, or bound uniform as the energy ceiling tends to infinity follows from the scalar construction alone.
