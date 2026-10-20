@@ -1,0 +1,511 @@
+{
+  "method": "Exact A2 root-lattice Weyl constant term; full Clifford fiber",
+  "rank": 3,
+  "boson_dimension": 72,
+  "fermion_dimension": 18446744073709551616,
+  "maximum_degree": 12,
+  "fermion_character_laurent_term_count": 817,
+  "haar_normalization": 1,
+  "shell": [
+    {
+      "degree": 0,
+      "dimension": 342992521134080,
+      "even_dimension": 171496260567040,
+      "odd_dimension": 171496260567040,
+      "cumulative_dimension": 342992521134080,
+      "first_moment_omega_coefficient": {
+        "numerator": 6173865380413440,
+        "denominator": 1,
+        "decimal": 6173865380413440.0
+      },
+      "first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 74086384564961280,
+        "denominator": 1,
+        "decimal": 7.408638456496128e+16
+      },
+      "cumulative_first_moment_omega_coefficient": {
+        "numerator": 6173865380413440,
+        "denominator": 1,
+        "decimal": 6173865380413440.0
+      },
+      "cumulative_first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 74086384564961280,
+        "denominator": 1,
+        "decimal": 7.408638456496128e+16
+      },
+      "mean_kinetic_omega_coefficient": {
+        "numerator": 18,
+        "denominator": 1,
+        "decimal": 18.0
+      },
+      "mean_quartic_inverse_omega_squared_coefficient": {
+        "numerator": 216,
+        "denominator": 1,
+        "decimal": 216.0
+      }
+    },
+    {
+      "degree": 1,
+      "dimension": 19771864639340544,
+      "even_dimension": 9885932319670272,
+      "odd_dimension": 9885932319670272,
+      "cumulative_dimension": 20114857160474624,
+      "first_moment_omega_coefficient": {
+        "numerator": 365779495827800064,
+        "denominator": 1,
+        "decimal": 3.6577949582780006e+17
+      },
+      "first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 4507985137769644032,
+        "denominator": 1,
+        "decimal": 4.507985137769644e+18
+      },
+      "cumulative_first_moment_omega_coefficient": {
+        "numerator": 371953361208213504,
+        "denominator": 1,
+        "decimal": 3.719533612082135e+17
+      },
+      "cumulative_first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 4582071522334605312,
+        "denominator": 1,
+        "decimal": 4.5820715223346053e+18
+      },
+      "mean_kinetic_omega_coefficient": {
+        "numerator": 37,
+        "denominator": 2,
+        "decimal": 18.5
+      },
+      "mean_quartic_inverse_omega_squared_coefficient": {
+        "numerator": 228,
+        "denominator": 1,
+        "decimal": 228.0
+      }
+    },
+    {
+      "degree": 2,
+      "dimension": 581350054775095296,
+      "even_dimension": 290675027387547648,
+      "odd_dimension": 290675027387547648,
+      "cumulative_dimension": 601464911935569920,
+      "first_moment_omega_coefficient": {
+        "numerator": 11045651040726810624,
+        "denominator": 1,
+        "decimal": 1.104565104072681e+19
+      },
+      "first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 139716052611037396992,
+        "denominator": 1,
+        "decimal": 1.397160526110374e+20
+      },
+      "cumulative_first_moment_omega_coefficient": {
+        "numerator": 11417604401935024128,
+        "denominator": 1,
+        "decimal": 1.1417604401935024e+19
+      },
+      "cumulative_first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 144298124133372002304,
+        "denominator": 1,
+        "decimal": 1.44298124133372e+20
+      },
+      "mean_kinetic_omega_coefficient": {
+        "numerator": 19,
+        "denominator": 1,
+        "decimal": 19.0
+      },
+      "mean_quartic_inverse_omega_squared_coefficient": {
+        "numerator": 118438765302054,
+        "denominator": 492816547627,
+        "decimal": 240.33033361472516
+      }
+    },
+    {
+      "degree": 3,
+      "dimension": 11618878437447303168,
+      "even_dimension": 5809439218723651584,
+      "odd_dimension": 5809439218723651584,
+      "cumulative_dimension": 12220343349382873088,
+      "first_moment_omega_coefficient": {
+        "numerator": 226568129530222411776,
+        "denominator": 1,
+        "decimal": 2.265681295302224e+20
+      },
+      "first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 2939468776392050343936,
+        "denominator": 1,
+        "decimal": 2.9394687763920506e+21
+      },
+      "cumulative_first_moment_omega_coefficient": {
+        "numerator": 237985733932157435904,
+        "denominator": 1,
+        "decimal": 2.3798573393215744e+20
+      },
+      "cumulative_first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 3083766900525422346240,
+        "denominator": 1,
+        "decimal": 3.0837669005254223e+21
+      },
+      "mean_kinetic_omega_coefficient": {
+        "numerator": 39,
+        "denominator": 2,
+        "decimal": 19.5
+      },
+      "mean_quartic_inverse_omega_squared_coefficient": {
+        "numerator": 2491818556376182,
+        "denominator": 9849445289991,
+        "decimal": 252.9907505459588
+      }
+    },
+    {
+      "degree": 4,
+      "dimension": 177486335601447665664,
+      "even_dimension": 88743167800723832832,
+      "odd_dimension": 88743167800723832832,
+      "cumulative_dimension": 189706678950830538752,
+      "first_moment_omega_coefficient": {
+        "numerator": 3549726712028953313280,
+        "denominator": 1,
+        "decimal": 3.5497267120289533e+21
+      },
+      "first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 47208002297124956405760,
+        "denominator": 1,
+        "decimal": 4.720800229712495e+22
+      },
+      "cumulative_first_moment_omega_coefficient": {
+        "numerator": 3787712445961110749184,
+        "denominator": 1,
+        "decimal": 3.787712445961111e+21
+      },
+      "cumulative_first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 50291769197650378752000,
+        "denominator": 1,
+        "decimal": 5.029176919765038e+22
+      },
+      "mean_kinetic_omega_coefficient": {
+        "numerator": 20,
+        "denominator": 1,
+        "decimal": 20.0
+      },
+      "mean_quartic_inverse_omega_squared_coefficient": {
+        "numerator": 40018719395213620,
+        "denominator": 150457030912143,
+        "decimal": 265.9810522153791
+      }
+    },
+    {
+      "degree": 5,
+      "dimension": 2209362975872437321728,
+      "even_dimension": 1104681487936218660864,
+      "odd_dimension": 1104681487936218660864,
+      "cumulative_dimension": 2399069654823267860480,
+      "first_moment_omega_coefficient": {
+        "numerator": 45291941005384965095424,
+        "denominator": 1,
+        "decimal": 4.529194100538497e+22
+      },
+      "first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 617077464906134874488832,
+        "denominator": 1,
+        "decimal": 6.170774649061349e+23
+      },
+      "cumulative_first_moment_omega_coefficient": {
+        "numerator": 49079653451346075844608,
+        "denominator": 1,
+        "decimal": 4.907965345134608e+22
+      },
+      "cumulative_first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 667369234103785253240832,
+        "denominator": 1,
+        "decimal": 6.673692341037852e+23
+      },
+      "mean_kinetic_omega_coefficient": {
+        "numerator": 41,
+        "denominator": 2,
+        "decimal": 20.5
+      },
+      "mean_quartic_inverse_omega_squared_coefficient": {
+        "numerator": 523103048456942134,
+        "denominator": 1872900200629711,
+        "decimal": 279.3010798338658
+      }
+    },
+    {
+      "degree": 6,
+      "dimension": 23335105041013411282944,
+      "even_dimension": 11667552520506705641472,
+      "odd_dimension": 11667552520506705641472,
+      "cumulative_dimension": 25734174695836679143424,
+      "first_moment_omega_coefficient": {
+        "numerator": 490037205861281636941824,
+        "denominator": 1,
+        "decimal": 4.900372058612816e+23
+      },
+      "first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 6836035485227291008303104,
+        "denominator": 1,
+        "decimal": 6.836035485227291e+24
+      },
+      "cumulative_first_moment_omega_coefficient": {
+        "numerator": 539116859312627712786432,
+        "denominator": 1,
+        "decimal": 5.3911685931262775e+23
+      },
+      "cumulative_first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 7503404719331076261543936,
+        "denominator": 1,
+        "decimal": 7.503404719331076e+24
+      },
+      "mean_kinetic_omega_coefficient": {
+        "numerator": 21,
+        "denominator": 1,
+        "decimal": 21.0
+      },
+      "mean_quartic_inverse_omega_squared_coefficient": {
+        "numerator": 17384937248808011394,
+        "denominator": 59344240928684009,
+        "decimal": 292.9507055233899
+      }
+    },
+    {
+      "degree": 7,
+      "dimension": 215004967403070182916096,
+      "even_dimension": 107502483701535091458048,
+      "odd_dimension": 107502483701535091458048,
+      "cumulative_dimension": 240739142098906862059520,
+      "first_moment_omega_coefficient": {
+        "numerator": 4622606799166008932696064,
+        "denominator": 1,
+        "decimal": 4.622606799166009e+24
+      },
+      "first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 65991437154876108193136640,
+        "denominator": 1,
+        "decimal": 6.599143715487611e+25
+      },
+      "cumulative_first_moment_omega_coefficient": {
+        "numerator": 5161723658478636645482496,
+        "denominator": 1,
+        "decimal": 5.161723658478637e+24
+      },
+      "cumulative_first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 73494841874207184454680576,
+        "denominator": 1,
+        "decimal": 7.349484187420718e+25
+      },
+      "mean_kinetic_omega_coefficient": {
+        "numerator": 43,
+        "denominator": 2,
+        "decimal": 21.5
+      },
+      "mean_quartic_inverse_omega_squared_coefficient": {
+        "numerator": 6992704301926942210,
+        "denominator": 22782746145785669,
+        "decimal": 306.9298256312462
+      }
+    },
+    {
+      "degree": 8,
+      "dimension": 1763473295087822231175168,
+      "even_dimension": 881736647543911115587584,
+      "odd_dimension": 881736647543911115587584,
+      "cumulative_dimension": 2004212437186729093234688,
+      "first_moment_omega_coefficient": {
+        "numerator": 38796412491932089085853696,
+        "denominator": 1,
+        "decimal": 3.879641249193209e+25
+      },
+      "first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 566495261532097132901695488,
+        "denominator": 1,
+        "decimal": 5.6649526153209715e+26
+      },
+      "cumulative_first_moment_omega_coefficient": {
+        "numerator": 43958136150410725731336192,
+        "denominator": 1,
+        "decimal": 4.3958136150410725e+25
+      },
+      "cumulative_first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 639990103406304317356376064,
+        "denominator": 1,
+        "decimal": 6.399901034063043e+26
+      },
+      "mean_kinetic_omega_coefficient": {
+        "numerator": 22,
+        "denominator": 1,
+        "decimal": 22.0
+      },
+      "mean_quartic_inverse_omega_squared_coefficient": {
+        "numerator": 480223983368002262456,
+        "denominator": 1494914834838716491,
+        "decimal": 321.2383556417197
+      }
+    },
+    {
+      "degree": 9,
+      "dimension": 13075249887974355796230144,
+      "even_dimension": 6537624943987177898115072,
+      "odd_dimension": 6537624943987177898115072,
+      "cumulative_dimension": 15079462325161084889464832,
+      "first_moment_omega_coefficient": {
+        "numerator": 294193122479423005415178240,
+        "denominator": 1,
+        "decimal": 2.94193122479423e+26
+      },
+      "first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 4391665589864975648849657856,
+        "denominator": 1,
+        "decimal": 4.3916655898649756e+27
+      },
+      "cumulative_first_moment_omega_coefficient": {
+        "numerator": 338151258629833731146514432,
+        "denominator": 1,
+        "decimal": 3.381512586298337e+26
+      },
+      "cumulative_first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 5031655693271279966206033920,
+        "denominator": 1,
+        "decimal": 5.03165569327128e+27
+      },
+      "mean_kinetic_omega_coefficient": {
+        "numerator": 45,
+        "denominator": 2,
+        "decimal": 22.5
+      },
+      "mean_quartic_inverse_omega_squared_coefficient": {
+        "numerator": 2792145786199554220104,
+        "denominator": 8313019999169893771,
+        "decimal": 335.8762262665514
+      }
+    },
+    {
+      "degree": 10,
+      "dimension": 88702241279211808058769408,
+      "even_dimension": 44351120639605904029384704,
+      "odd_dimension": 44351120639605904029384704,
+      "cumulative_dimension": 103781703604372892948234240,
+      "first_moment_omega_coefficient": {
+        "numerator": 2040151549421871585351696384,
+        "denominator": 1,
+        "decimal": 2.0401515494218715e+27
+      },
+      "first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 31120594180796165568065961984,
+        "denominator": 1,
+        "decimal": 3.1120594180796167e+28
+      },
+      "cumulative_first_moment_omega_coefficient": {
+        "numerator": 2378302808051705316498210816,
+        "denominator": 1,
+        "decimal": 2.3783028080517053e+27
+      },
+      "cumulative_first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 36152249874067445534271995904,
+        "denominator": 1,
+        "decimal": 3.6152249874067444e+28
+      },
+      "mean_kinetic_omega_coefficient": {
+        "numerator": 23,
+        "denominator": 1,
+        "decimal": 23.0
+      },
+      "mean_quartic_inverse_omega_squared_coefficient": {
+        "numerator": 13190627280678713297554,
+        "denominator": 37596910806957587373,
+        "decimal": 350.8433804151188
+      }
+    },
+    {
+      "degree": 11,
+      "dimension": 555958859433940218919256064,
+      "even_dimension": 277979429716970109459628032,
+      "odd_dimension": 277979429716970109459628032,
+      "cumulative_dimension": 659740563038313111867490304,
+      "first_moment_omega_coefficient": {
+        "numerator": 13065033196697595144602517504,
+        "denominator": 1,
+        "decimal": 1.3065033196697595e+28
+      },
+      "first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 203558649382829949752940429312,
+        "denominator": 1,
+        "decimal": 2.0355864938282995e+29
+      },
+      "cumulative_first_moment_omega_coefficient": {
+        "numerator": 15443336004749300461100728320,
+        "denominator": 1,
+        "decimal": 1.54433360047493e+28
+      },
+      "cumulative_first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 239710899256897395287212425216,
+        "denominator": 1,
+        "decimal": 2.397108992568974e+29
+      },
+      "mean_kinetic_omega_coefficient": {
+        "numerator": 47,
+        "denominator": 2,
+        "decimal": 23.5
+      },
+      "mean_quartic_inverse_omega_squared_coefficient": {
+        "numerator": 86279402577222167016322,
+        "denominator": 235646082320293943159,
+        "decimal": 366.1397708278036
+      }
+    },
+    {
+      "degree": 12,
+      "dimension": 3245191498164817769196158976,
+      "even_dimension": 1622595749082408884598079488,
+      "odd_dimension": 1622595749082408884598079488,
+      "cumulative_dimension": 3904932061203130881063649280,
+      "first_moment_omega_coefficient": {
+        "numerator": 77884595955955626460707815424,
+        "denominator": 1,
+        "decimal": 7.788459595595562e+28
+      },
+      "first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 1238901694769679664436311228416,
+        "denominator": 1,
+        "decimal": 1.2389016947696797e+30
+      },
+      "cumulative_first_moment_omega_coefficient": {
+        "numerator": 93327931960704926921808543744,
+        "denominator": 1,
+        "decimal": 9.332793196070493e+28
+      },
+      "cumulative_first_moment_inverse_omega_squared_coefficient": {
+        "numerator": 1478612594026577059723523653632,
+        "denominator": 1,
+        "decimal": 1.478612594026577e+30
+      },
+      "mean_kinetic_omega_coefficient": {
+        "numerator": 24,
+        "denominator": 1,
+        "decimal": 24.0
+      },
+      "mean_quartic_inverse_omega_squared_coefficient": {
+        "numerator": 1575344969138691793360788,
+        "denominator": 4126474378159609183243,
+        "decimal": 381.7653582139263
+      }
+    }
+  ],
+  "zero_shell": {
+    "dimension": 342992521134080,
+    "first_moment_per_vector": "18*omega + 216/omega^2",
+    "yukawa_square_inverse_omega_coefficient": {
+      "numerator": 2304,
+      "denominator": 5,
+      "decimal": 460.8
+    },
+    "second_moment_per_vector": {
+      "omega_squared_coefficient": 333,
+      "inverse_omega_coefficient": {
+        "numerator": 39024,
+        "denominator": 5,
+        "decimal": 7804.8
+      },
+      "inverse_omega_fourth_coefficient": 52326
+    }
+  },
+  "scope": "Exact physical trace data, not a capture bound, finite compression spectrum, or point-spectrum certificate."
+}

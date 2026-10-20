@@ -1,0 +1,570 @@
+# Frozen incoming tail and endpoint center
+
+Date: 2026-10-20. Batch: 068. The unit [ENTRY](../ENTRY.md) was reread in full.
+
+This note proves a derivative block for the exact frozen incoming tail. Its outer data may have the growing scalar derivatives supplied by the [incoming intermediate bridge](anisotropic-critical-intermediate-bridge.md). The original child angle is retained. The transverse phase shear is displayed explicitly, rather than incorporated into an allegedly uniformly differentiable near-identity transfer.
+
+The inputs are the exact frozen metric estimates and frozen variational argument from the [batch-067 tail proof](anisotropic-critical-tail-variation.md), the skew-connection estimate from the [child-gauge note](anisotropic-critical-tail-child-gauge.md), and the accepted [endpoint coordinate and Weber calculation](anisotropic-critical-endpoint-coordinate.md). No previous certificate is rerun.
+
+The result concerns a frozen reference, not the actual coupled incoming tail. The source and target gain-center coordinate calculations at the end are exact endpoint statements; they do not change that distinction.
+
+## Coordinate and reference
+
+Consider the stable side before one high resonance. Write
+
+$$
+\kappa=\widehat\kappa_n,\qquad
+S\asymp\kappa^2,\qquad
+d=r_n-r,\qquad
+m=M\kappa,\qquad
+h=\kappa^{3/4}.
+\tag{1}
+$$
+
+An inessential constant in the intrinsic gap width is absorbed into \(M\). The index can equally be \(n+1\) at the target of a flight. The adjacent critical scales are comparable, so the same estimates apply after that relabeling.
+
+The incoming passage has \(d\) decreasing from \(h\) to \(m\). Set
+
+$$
+H(d)=Q_n(r_n-d)^{1/2},\qquad
+U=H P_n^{-1}X,\qquad
+U=\sqrt I\,v_\vartheta,\qquad
+v_\vartheta=(\cos\vartheta,-\sin\vartheta)^T.
+\tag{2}
+$$
+
+Thus the angle is clockwise, and \(R(t)=\exp(t\mathsf J)\), where
+
+$$
+\mathsf J=
+\begin{pmatrix}0&1\\-1&0\end{pmatrix}.
+$$
+
+Freeze \(a,s>0\) and put
+
+$$
+\lambda=\frac{a^2}{s},\qquad
+\lambda S\in[\lambda_-,\lambda_+]\Subset(0,\infty).
+\tag{3}
+$$
+
+Use precisely the frozen-logarithm reference \(Y_r=\lambda B_n(r)Y\) from batch 067. In these coordinates its incoming equation is
+
+$$
+U_d=\left[\lambda\Omega(d)\mathsf J+C(d)\right]U,
+\qquad
+C=H_dH^{-1},\qquad
+\Omega(d)=-\omega_n(r_n-d)>0.
+\tag{4}
+$$
+
+The change from \(r\) to \(d\) accounts for both signs in (4). In particular,
+
+$$
+\Omega\asymp d,\qquad |\Omega_d|\le C.
+\tag{5}
+$$
+
+Choose one fixed stable anchor \(d_*=c_*\kappa\), with \(c_*\) large enough to lie outside the gap and smaller than \(M\). Define
+
+$$
+\Xi(d)=\int_{d_*}^{d}\Omega(t)\,dt,\qquad
+\Phi(d)=\lambda\Xi(d),\qquad
+V(d)=R(-\Phi(d))U(d).
+\tag{6}
+$$
+
+The anchor does not move with \(a,s\). For \(m\le d\le h\),
+
+$$
+|\Xi(d)|\le Cd^2,\qquad
+\Phi(m)=O(M^2),\qquad
+\Phi(h)=O(h^2/S).
+\tag{7}
+$$
+
+All constants are uniform on the speed compact set in (3). Constants in a statement with fixed \(M\) may depend on that \(M\).
+
+The original child angle has the frozen affine clock
+
+$$
+\beta_m=\beta_h+2\alpha\lambda(h-m).
+\tag{8}
+$$
+
+Equation (8) is kept as an equation for the original \(\beta\). No child-periodic rotation of the transverse coordinate is inserted.
+
+## Exact frozen transfer
+
+Let \(T(m,h;\lambda)\) be the transfer of \(V\) from \(h\) to \(m\). It has determinant one. For sufficiently large fixed \(M\), followed by sufficiently large \(n\),
+
+$$
+\boxed{
+T=I_2+O(M^{-3})+o_n(1),\qquad
+\partial_{\log\lambda}T=O(M^{-1})+o_n(1).
+}
+\tag{9}
+$$
+
+The estimates hold uniformly for \(\lambda S\) in (3). The same estimates hold for the inverse transfer. The \(o_n(1)\) terms are taken at fixed \(M\).
+
+Here is a direct proof for the exact frozen coefficients. Split
+
+$$
+C=q\mathsf J+C_{\rm s},
+\qquad C_{\rm s}^T=C_{\rm s},\qquad
+\operatorname{tr}C_{\rm s}=0.
+$$
+
+The accepted metric and connection estimates give
+
+$$
+\begin{aligned}
+\|C_{\rm s}\|&\le C\left(\frac{\kappa}{d^2}+\frac1n\right),\\
+\|(C_{\rm s})_d\|&\le C\left(\frac{\kappa}{d^3}+\frac1n\right),\\
+|q|&\le C\left(\frac{\kappa}{nd^2}+\frac1{n^2}\right).
+\end{aligned}
+\tag{10}
+$$
+
+The last line is the skew cancellation from the exact square-root metric; using only \(\|C\|=O(\kappa/d^2+n^{-1})\) for that part would give an unnecessary \(O(M^{-1})\) rotation.
+
+Absolute integration first gives uniformly bounded propagators and inverses because
+
+$$
+\int_m^h\|C(d)\|\,dd\le C(M^{-1}+h/n).
+\tag{11}
+$$
+
+For a symmetric trace-free matrix \(E(d)\),
+
+$$
+\frac{d}{dd}\left[R(-\Phi)\mathsf J E R(\Phi)\right]
+=2\Phi_d R(-\Phi)ER(\Phi)
++R(-\Phi)\mathsf J E_dR(\Phi).
+\tag{12}
+$$
+
+Apply (12) to \(E=C_{\rm s}\). The oscillatory coefficient has a primitive with amplitude
+
+$$
+b_0(d)\le CS\left(\frac{\kappa}{d^3}+\frac1{nd}\right),
+\tag{13}
+$$
+
+and a differentiated remainder bounded by
+
+$$
+CS\left(\frac{\kappa}{d^4}+\frac1{nd^2}\right).
+\tag{14}
+$$
+
+The harmless \(1/(nd)\) term generated by \((C_{\rm s})_d\) is bounded by \(1/(nd^2)\) on this shrinking interval. Integrating (13)–(14), including the endpoints, gives
+
+$$
+C\left(\frac{S\kappa}{m^3}+\frac{S}{nm}\right)
+=O(M^{-3})+o_n(1).
+\tag{15}
+$$
+
+Integration by parts inside the transfer formula differentiates the surrounding propagators. Their additional integrand is bounded by \(b_0\|C\|\), whose integral is \(O(M^{-4})+o_n(1)\). The skew part contributes at most
+
+$$
+\int_m^h |q|\,dd
+\le C\left(\frac1{nM}+\frac h{n^2}\right)=o_n(1).
+\tag{16}
+$$
+
+This proves the first estimate in (9).
+
+For the speed derivative, only the rotated symmetric coefficient is differentiated:
+
+$$
+\partial_{\log\lambda}
+\left[R(-\Phi)C_{\rm s}R(\Phi)\right]
+=\Phi R(-\Phi)[C_{\rm s},\mathsf J]R(\Phi).
+\tag{17}
+$$
+
+One integration by parts using (12) now has primitive amplitude
+
+$$
+b_1(d)\le C\left(\frac{\kappa}{d}+\frac dn\right),
+\tag{18}
+$$
+
+and differentiated amplitude bounded by \(C(\kappa/d^2+n^{-1})\). Indeed, the factor \(\Phi/\Phi_d=\Xi/\Omega\) has size \(O(d)\) and derivative \(O(1)\). Thus the endpoints and differentiated amplitudes contribute \(O(M^{-1})+o_n(1)\). The extra surrounding-propagator terms obey
+
+$$
+\int_m^h b_1(d)\|C(d)\|\,dd
+\le C\left[
+M^{-2}
++\frac{\kappa}{n}\log\frac hm
++\frac{h^2}{n^2}
+\right].
+\tag{19}
+$$
+
+Applying this integration by parts in the finite-interval variational formula proves the second estimate in (9). No derivative is exchanged with an infinite-endpoint limit, and no Weber replacement on a growing interval is required.
+
+## Positive phase and metric action
+
+Put
+
+$$
+\eta_h=\vartheta_h-\Phi(h),\qquad
+F(\eta,\lambda)=\arg_{\rm cw}(T(\lambda)v_\eta),\qquad
+g(\eta,\lambda)=\log|T(\lambda)v_\eta|^2.
+\tag{20}
+$$
+
+Choose the lift of \(F\) with \(F-\eta\) small. Define
+
+$$
+\delta_{n,M}=CM^{-3}+o_n(1),\qquad
+\tau_{n,M}=CM^{-1}+o_n(1).
+$$
+
+Equation (9) and \(\det T=1\) give
+
+$$
+\boxed{
+\begin{aligned}
+F-\eta&=O(\delta_{n,M}),&
+F_\eta&=\frac1{|Tv_\eta|^2}=1+O(\delta_{n,M})>0,\\
+g&=O(\delta_{n,M}),&
+g_\eta&=O(\delta_{n,M}),\\
+F_{\log\lambda}&=O(\tau_{n,M}),&
+g_{\log\lambda}&=O(\tau_{n,M}).
+\end{aligned}
+}
+\tag{21}
+$$
+
+For example, the derivative of the clockwise angle is
+\(-\det(Tv_\eta,Tv_\eta')/|Tv_\eta|^2=1/|Tv_\eta|^2\). This is exact positivity, with the near-identity estimate supplied by (9).
+
+The physical frozen outputs are exactly
+
+$$
+\boxed{
+\vartheta_m=\Phi(m)+F(\eta_h,\lambda),\qquad
+I_m=I_h\exp g(\eta_h,\lambda),\qquad
+\beta_m=\beta_h+2\alpha\lambda(h-m).
+}
+\tag{22}
+$$
+
+These formulas are the useful incoming interface. In particular, the metric action has a phase derivative of order \(M^{-3}\), not merely the order \(M^{-1}\) coming from absolute integration of the metric connection.
+
+At fixed \(\lambda\), the derivative in \(\vartheta_h\) is \(F_\eta>0\). If the input amplitude \(a_h\) is obtained from the exact energy chart, its small phase dependence adds the energy terms estimated below and does not alter positivity for sufficiently large \(n\).
+
+## Speed shear and normalized action
+
+Let \(c=s/S\) and \(j=I_h/S^2\). For an arbitrary source variation \(D\), write
+
+$$
+L=D\log\lambda,\qquad
+D\eta_h=D\vartheta_h-\Phi(h)L.
+\tag{23}
+$$
+
+Differentiating (22) gives the full block:
+
+$$
+\boxed{
+\begin{aligned}
+D\vartheta_m
+&=F_\eta D\vartheta_h
++[\Phi(m)-F_\eta\Phi(h)+F_{\log\lambda}]L,\\
+D\log I_m
+&=D\log I_h+g_\eta D\vartheta_h
++[g_{\log\lambda}-g_\eta\Phi(h)]L,\\
+D\beta_m
+&=D\beta_h+2\alpha\lambda(h-m)L.
+\end{aligned}
+}
+\tag{24}
+$$
+
+Thus the raw speed-to-angle column contains the \(h^2/S\) shear. The raw speed-to-action column can contain
+
+$$
+O(\delta_{n,M}h^2/S)+O(\tau_{n,M}).
+\tag{25}
+$$
+
+It is not uniformly \(O(M^{-1})\). Formula (25) is present even in the frozen model.
+
+The shear-renormalized transverse coordinates are the pairs
+
+$$
+(\log I_h,\eta_h=\vartheta_h-\lambda\Xi(h)),
+\qquad
+(\log I_m,\eta_m=\vartheta_m-\lambda\Xi(m)).
+\tag{26}
+$$
+
+In them the transverse transfer is (21). If instead the rotating phase is anchored at \(h\), the residual transfer is conjugated by the speed-dependent rotation \(R(\Phi(h))\). Its derivative then contains a commutator of size \(O(\delta_{n,M}h^2/S)\). Choosing such an anchor does not remove the shear; it moves it into the derivative of the residual matrix.
+
+There is no explicit \(\beta\) dependence in \(T\), \(F\), or \(g\) at fixed \(\lambda\). Their implicit dependence through the exact input energy is small. In the chart \((c,j,\beta_h,\vartheta_h)\), the energy identity and the outer physical-action estimates give
+
+$$
+\begin{aligned}
+\partial_c\log\lambda&=-c^{-1}+O(P(n)S^2),\\
+\partial_j\log\lambda&=O(P(n)S^2),\\
+\partial_{\beta_h}\log\lambda&=O(P(n)S^2),\\
+\partial_{\vartheta_h}\log\lambda&=O(P(n)S^2(1+\kappa/h)).
+\end{aligned}
+\tag{27}
+$$
+
+Here and below \(P(n)\) is a fixed polynomial. For (27), use
+
+$$
+4a_h^4+s^2+2\sqrt3\,a_h r_hJ_{\rm phys,h}=H_{\rm tot},
+\qquad
+J_{\rm phys,h}=I_h h_{\rm phys}+O(I_h^2/n^3),
+\tag{28}
+$$
+
+with \(h_{\rm phys}=O(1)\),
+\((h_{\rm phys})_{\vartheta}=O(\kappa/h+n^{-1})\), and
+\((h_{\rm phys})_\beta=O(n^{-1}+h)\). The energy derivative in \(a_h\) stays bounded away from zero. All input scalar variables lie in positive compact intervals.
+
+Consequently the direct normalized-action and original-child columns of (24), beyond the identity action column and identity child column, have at most
+
+$$
+P(n)S^2
+\left[\tau_{n,M}+\delta_{n,M}\frac{h^2}{S}
++\frac{h^2}{S}+\frac hS\right]
+=o_n(1)
+\tag{29}
+$$
+
+size at fixed \(M\). The separate terms in (29) belong to different output rows; the common bound is written only to record their smallness. The speed column must instead retain (24)–(25).
+
+## Incoming bridge data
+
+Suppose the exact conversion of the canonical adiabatic outer data to (2) has been performed. The incoming bridge supplies, for each source derivative,
+
+$$
+\begin{aligned}
+|Dj|&\le C+P(n)\epsilon_n/h^3,\\
+|Dc|&\le C+P(n)\epsilon_n/h^2,\\
+S|D\beta_h|+S|D\vartheta_h|&\le C,
+\end{aligned}
+\qquad
+\epsilon_n=e^{-\gamma n},\quad \frac{3\pi}{4}<\gamma<\pi.
+\tag{30}
+$$
+
+The scalar values themselves remain in the critical compact set. In particular,
+
+$$
+S\left(1+P(n)\epsilon_n/h^3\right)\to0,\quad
+S\left(1+P(n)\epsilon_n/h^2\right)\to0,\quad
+P(n)\epsilon_n/h\to0.
+\tag{31}
+$$
+
+Equations (27) and (30) imply
+
+$$
+|L|\le C|Dc|
++P(n)S^2(|Dj|+|Dc|)
++P(n)S,
+\tag{32}
+$$
+
+so
+
+$$
+S|L|\to0,\qquad
+h|L|\to0,\qquad
+h^2|L|\to0.
+\tag{33}
+$$
+
+The strongest new term in \(h|L|\) is \(P(n)\epsilon_n/h\); in \(h^2|L|\) it is \(P(n)\epsilon_n\).
+
+Insert (33) into (23)–(24). Uniformly for the input family,
+
+$$
+\boxed{
+\begin{aligned}
+S D\vartheta_m
+&=F_\eta\,S D\vartheta_h+o_n(1),\\
+S D\beta_m
+&=S D\beta_h+o_n(1),\\
+S D\log I_m
+&=g_\eta\,S D\vartheta_h+o_n(1).
+\end{aligned}
+}
+\tag{34}
+$$
+
+Thus the weighted metric-action derivative at the fixed window is \(O(M^{-3})+o_n(1)\), although the ordinary derivative can be of order \(1/(M^3S)\). The leading weighted transverse phase remains positive and differs from the incoming one by a relative \(O(M^{-3})+o_n(1)\) factor. No bounded ordinary scalar Jacobian is asserted.
+
+The child clock in (34) uses the actual original child coordinate of the frozen reference. The canonical completion at the bridge endpoint must already have been differentiated in passing to (30); its weighted conversion estimate is an input from the bridge, not a coordinate change silently dropped here.
+
+## Source and target gain center
+
+There are two strip centers in a full return: the source center \(\psi_{0,n}\) and the target center \(\psi_{0,n+1}\). They must both be differentiated. This section records how the exact endpoint coordinate statement combines with the frozen incoming estimate.
+
+At either fixed-\(M\) endpoint, write the local strip variables as
+
+$$
+x=\frac{s}{c_*S_k},\qquad
+q=\frac{d_kJ_{\rm phys}}{j_*s^2},\qquad
+Z_k=\psi-\psi_{0,k}(x,q),
+\qquad k=n,\ n+1.
+\tag{35}
+$$
+
+The accepted regular gain branch gives
+
+$$
+|q\,\partial_q\psi_{0,k}|\le C,\qquad
+|\partial_x\psi_{0,k}|\le C(1+M^2).
+\tag{36}
+$$
+
+The first estimate is uniform in \(M\); its identity is
+
+$$
+q\,\partial_q\psi_{0,k}
+=-\frac{G_{0,k}}{\partial_\psi G_M}.
+\tag{37}
+$$
+
+The \(M^2\) sensitivity in (36) belongs to the raw speed-dependent endpoint phase. In a fully metric/WKB gain coordinate the corresponding speed derivative is uniformly bounded, by the accepted Weber calculation. One must transform the gain form and both its source phase and endpoint phase together before using that sharper statement. The raw estimate (36) is sufficient for the fixed-\(M\) composition below.
+
+On the exact energy-surface chart with \(s,I\) fixed, the endpoint-coordinate calculation gives
+
+$$
+\boxed{
+\partial_\vartheta Z_k
+=1+O(M^{-1}+k^{-1})>0,\qquad
+\partial_\beta Z_k
+=O(k^{-1}+M\widehat\kappa_k).
+}
+\tag{38}
+$$
+
+For the clockwise convention used here, \(\psi\) and the center are written with the same orientation; reversing both angle conventions leaves the positivity statement unchanged. The gain level is regular on the stipulated scalar rectangle.
+
+The dependence of \(Z_k\) on normalized metric action has size \(O(1)\). Its dependence on normalized speed has size \(O(1+M^2)\). These follow from (35)–(37), with the exact physical-action factor
+
+$$
+J_{\rm phys}=I\,h_{k,M}(\beta,\vartheta)+O(I^2/k^3),
+$$
+
+$$
+h_{k,M}=1+O(M^{-1}+k^{-1}),\qquad
+\partial_\vartheta h_{k,M}=O(M^{-1}+k^{-1}),\qquad
+\partial_\beta h_{k,M}=O(k^{-1}+M\widehat\kappa_k).
+\tag{39}
+$$
+
+In particular, the \(M^2\) speed-center derivative does not multiply the action micromotion.
+
+To apply (38) at the frozen output, interpret \((s,I_m,\beta_m,\vartheta_m)\) as endpoint coordinates and solve the exact energy equation there for the endpoint amplitude. This is a re-embedding of the frozen output into the exact endpoint chart, not a claim that the frozen reference itself satisfies the coupled energy evolution.
+
+At the target, combine (34), (36), and (38)–(39). There is a coefficient \(\mathfrak a_{n,M}\), depending on the endpoint state, such that
+
+$$
+\boxed{
+S\,DZ_{n+1}
+=\mathfrak a_{n,M}\,S\,D\vartheta_h+o_n(1),
+\qquad
+\mathfrak a_{n,M}=1+O(M^{-1})+o_n(1)>0.
+}
+\tag{40}
+$$
+
+Indeed, the transverse phase row contributes
+\((1+O(M^{-1})+o_n(1))F_\eta\); the action-center row contributes a bounded multiple of \(g_\eta=O(M^{-3})+o_n(1)\). The speed-center row is negligible because, at fixed \(M\),
+
+$$
+S(1+M^2)|Dc|\to0.
+\tag{41}
+$$
+
+The original-child row is negligible because its coefficient is
+\(O(n^{-1}+M\kappa)\), while \(S|D\beta_m|\) is bounded. This proves (40) without assigning a bounded ordinary derivative to the target action.
+
+The source center must be retained in the same way:
+
+$$
+DZ_n=(Z_n)_\vartheta D\vartheta_n
++(Z_n)_\beta D\beta_n
++(Z_n)_x Dx_n
++(Z_n)_j Dj_n.
+\tag{42}
+$$
+
+On a fixed-speed, fixed-metric-action source fiber, (38) makes \(Z_n\) an oriented transverse phase coordinate and its original-child dependence tends to zero. For source scalar derivatives bounded on the strip, their contributions to \(S_n DZ_n\) vanish. If a different source family has large scalar derivatives, (42) must be retained rather than replaced by that special-fiber conclusion.
+
+The same source and target coordinate statements hold with corrected radial momentum \(p=s-3euu'/(3e^2+2w^2)\) fixed. The accepted endpoint correction adds
+
+$$
+O((1+M^2)S_k/k)
+\quad\hbox{and}\quad
+O((1+M^2)S_k)
+\tag{43}
+$$
+
+to the transverse and original-child coefficients, respectively. These vanish for each fixed \(M\).
+
+### Pullback of a metric gain center
+
+There is also a useful exact implicit formula when the gain and its actions have all been expressed in the metric/WKB chart. Let \(\widehat\psi_{0,k}(c,q)\) be either the source or target regular center in that chart, so its speed and logarithmic-action derivatives are uniformly bounded. Write
+
+$$
+a_T(c,\eta)=\exp g(c,\eta),\qquad f(c,\eta)=F(c,\eta).
+$$
+
+At fixed \(a\), \(c\partial_c=-\partial_{\log\lambda}\); the small energy-chart correction is covered by (27). The outer center \(\Psi_k\) pulled through the tail solves
+
+$$
+f(c,\Psi_k)
+=\widehat\psi_{0,k}\bigl(c,q\,a_T(c,\Psi_k)\bigr).
+\tag{44}
+$$
+
+Its implicit derivative denominator is
+
+$$
+\mathcal D
+=f_\eta-q(a_T)_\eta\,\partial_q\widehat\psi_{0,k}
+=1+O(\delta_{n,M})>0.
+\tag{45}
+$$
+
+Hence
+
+$$
+q\,\partial_q\Psi_k
+=\frac{q\,a_T\,\partial_q\widehat\psi_{0,k}}{\mathcal D}=O(1),
+$$
+
+$$
+\partial_c\Psi_k
+=\frac{
+\partial_c\widehat\psi_{0,k}
++q(a_T)_c\,\partial_q\widehat\psi_{0,k}
+-f_c}{\mathcal D}
+=O(1).
+\tag{46}
+$$
+
+Thus the tail pullback preserves regularity and the uniform sensitivities of either metric/WKB gain center. Restoring raw physical action requires (38)–(39); subtracting a WKB phase alone is not the full conversion underlying (44).
+
+The endpoint map \((\beta,\vartheta)\mapsto(\beta,Z_k)\) preserves the original \(\beta\) exactly. This is a fiber coordinate statement, not a claimed canonical completion of all four coordinates. In particular, the physical-action conversion has a phase-to-action derivative of order \(M^{-1}\). Under the tangent weight \(\operatorname{diag}(1,1,S,S)\), that entry can have size \(1/(MS)\). A later symplectic inverse argument must retain that exact endpoint change or supply its canonical completion; ordinary coordinate closeness does not imply bounded equivalence in this weighted norm.
+
+## Scope
+
+The new result is the exact frozen incoming transfer (9), its positive phase and metric-action block (21), the explicit raw speed shear (24)–(25), and its composition with the incoming derivative sizes (30). Both source and target gain centers are retained, and exact endpoint centering preserves orientation in the sense of (38)–(42).
+
+An actual coupled incoming-tail theorem still has to control its own derivative relative to this block, including its radial and child-action directions. Frozen positivity and exact endpoint positivity alone do not prove that theorem or a full-return phase cone.
