@@ -1,0 +1,15 @@
+Batch066 fresh frame cubic commutator.
+Command:
+uv run --no-project --with numpy --with sympy python research/bfss-higher-rank-excited-states/work/late-triangle-geometric-frame-row.py
+
+Fresh frame contraction: complete bosonic and fermionic connection.
+a,w 1 1 bosonic frame= -sqrt(2)/6 fermionic frame= -sqrt(2)/6 total= -sqrt(2)/3
+a,w 1 2 bosonic frame= -sqrt(2)*I/6 fermionic frame= -sqrt(2)*I/6 total= -sqrt(2)*I/3
+a,w 2 1 bosonic frame= 0 fermionic frame= 0 total= 0
+a,w 2 2 bosonic frame= 0 fermionic frame= 0 total= 0
+a,w 3 1 bosonic frame= sqrt(2)/6 fermionic frame= sqrt(2)/6 total= sqrt(2)/3
+a,w 3 2 bosonic frame= sqrt(2)*I/6 fermionic frame= sqrt(2)*I/6 total= sqrt(2)*I/3
+Fresh contraction runtime 0.209
+Exit code: 0.
+
+The timer excludes the imported Hamiltonian construction. No previous certificate main was called.

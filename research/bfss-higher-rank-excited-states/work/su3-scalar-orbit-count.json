@@ -1,0 +1,344 @@
+{
+  "scope": "scalar joint invariants; not physical fermionic multiplicities",
+  "group": "SU(3) x SO(9)",
+  "gram_representation": "Sym^2(adj_8) = 1 + 8 + 27",
+  "gram_weights": [
+    {
+      "weight": [
+        -2,
+        -2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        -2,
+        -1
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        -2,
+        0
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        -1,
+        -2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        -1,
+        -1
+      ],
+      "multiplicity": 3
+    },
+    {
+      "weight": [
+        -1,
+        0
+      ],
+      "multiplicity": 3
+    },
+    {
+      "weight": [
+        -1,
+        1
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        0,
+        -2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        0,
+        -1
+      ],
+      "multiplicity": 3
+    },
+    {
+      "weight": [
+        0,
+        0
+      ],
+      "multiplicity": 6
+    },
+    {
+      "weight": [
+        0,
+        1
+      ],
+      "multiplicity": 3
+    },
+    {
+      "weight": [
+        0,
+        2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        -1
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        0
+      ],
+      "multiplicity": 3
+    },
+    {
+      "weight": [
+        1,
+        1
+      ],
+      "multiplicity": 3
+    },
+    {
+      "weight": [
+        1,
+        2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        0
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        1
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        2
+      ],
+      "multiplicity": 1
+    }
+  ],
+  "cartesian_odd_degree_dimension": 0,
+  "rows": [
+    {
+      "gram_degree": 0,
+      "cartesian_degree": 0,
+      "polynomial_invariant_dimension": 1,
+      "harmonic_invariant_dimension": 1,
+      "weight_state_count": 1,
+      "symmetric_power_dimension": 1
+    },
+    {
+      "gram_degree": 1,
+      "cartesian_degree": 2,
+      "polynomial_invariant_dimension": 1,
+      "harmonic_invariant_dimension": 0,
+      "weight_state_count": 19,
+      "symmetric_power_dimension": 36
+    },
+    {
+      "gram_degree": 2,
+      "cartesian_degree": 4,
+      "polynomial_invariant_dimension": 3,
+      "harmonic_invariant_dimension": 2,
+      "weight_state_count": 61,
+      "symmetric_power_dimension": 666
+    },
+    {
+      "gram_degree": 3,
+      "cartesian_degree": 6,
+      "polynomial_invariant_dimension": 8,
+      "harmonic_invariant_dimension": 5,
+      "weight_state_count": 127,
+      "symmetric_power_dimension": 8436
+    },
+    {
+      "gram_degree": 4,
+      "cartesian_degree": 8,
+      "polynomial_invariant_dimension": 20,
+      "harmonic_invariant_dimension": 12,
+      "weight_state_count": 217,
+      "symmetric_power_dimension": 82251
+    },
+    {
+      "gram_degree": 5,
+      "cartesian_degree": 10,
+      "polynomial_invariant_dimension": 53,
+      "harmonic_invariant_dimension": 33,
+      "weight_state_count": 331,
+      "symmetric_power_dimension": 658008
+    },
+    {
+      "gram_degree": 6,
+      "cartesian_degree": 12,
+      "polynomial_invariant_dimension": 161,
+      "harmonic_invariant_dimension": 108,
+      "weight_state_count": 469,
+      "symmetric_power_dimension": 4496388
+    },
+    {
+      "gram_degree": 7,
+      "cartesian_degree": 14,
+      "polynomial_invariant_dimension": 447,
+      "harmonic_invariant_dimension": 286,
+      "weight_state_count": 631,
+      "symmetric_power_dimension": 26978328
+    },
+    {
+      "gram_degree": 8,
+      "cartesian_degree": 16,
+      "polynomial_invariant_dimension": 1292,
+      "harmonic_invariant_dimension": 845,
+      "weight_state_count": 817,
+      "symmetric_power_dimension": 145008513
+    },
+    {
+      "gram_degree": 9,
+      "cartesian_degree": 18,
+      "polynomial_invariant_dimension": 3632,
+      "harmonic_invariant_dimension": 2340,
+      "weight_state_count": 1027,
+      "symmetric_power_dimension": 708930508
+    },
+    {
+      "gram_degree": 10,
+      "cartesian_degree": 20,
+      "polynomial_invariant_dimension": 9916,
+      "harmonic_invariant_dimension": 6284,
+      "weight_state_count": 1261,
+      "symmetric_power_dimension": 3190187286
+    },
+    {
+      "gram_degree": 11,
+      "cartesian_degree": 22,
+      "polynomial_invariant_dimension": 26315,
+      "harmonic_invariant_dimension": 16399,
+      "weight_state_count": 1519,
+      "symmetric_power_dimension": 13340783196
+    },
+    {
+      "gram_degree": 12,
+      "cartesian_degree": 24,
+      "polynomial_invariant_dimension": 67885,
+      "harmonic_invariant_dimension": 41570,
+      "weight_state_count": 1801,
+      "symmetric_power_dimension": 52251400851
+    },
+    {
+      "gram_degree": 13,
+      "cartesian_degree": 26,
+      "polynomial_invariant_dimension": 169618,
+      "harmonic_invariant_dimension": 101733,
+      "weight_state_count": 2107,
+      "symmetric_power_dimension": 192928249296
+    },
+    {
+      "gram_degree": 14,
+      "cartesian_degree": 28,
+      "polynomial_invariant_dimension": 412114,
+      "harmonic_invariant_dimension": 242496,
+      "weight_state_count": 2437,
+      "symmetric_power_dimension": 675248872536
+    },
+    {
+      "gram_degree": 15,
+      "cartesian_degree": 30,
+      "polynomial_invariant_dimension": 973766,
+      "harmonic_invariant_dimension": 561652,
+      "weight_state_count": 2791,
+      "symmetric_power_dimension": 2250829575120
+    },
+    {
+      "gram_degree": 16,
+      "cartesian_degree": 32,
+      "polynomial_invariant_dimension": 2240751,
+      "harmonic_invariant_dimension": 1266985,
+      "weight_state_count": 3169,
+      "symmetric_power_dimension": 7174519270695
+    },
+    {
+      "gram_degree": 17,
+      "cartesian_degree": 34,
+      "polynomial_invariant_dimension": 5028879,
+      "harmonic_invariant_dimension": 2788128,
+      "weight_state_count": 3571,
+      "symmetric_power_dimension": 21945588357420
+    },
+    {
+      "gram_degree": 18,
+      "cartesian_degree": 36,
+      "polynomial_invariant_dimension": 11022641,
+      "harmonic_invariant_dimension": 5993762,
+      "weight_state_count": 3997,
+      "symmetric_power_dimension": 64617565719070
+    },
+    {
+      "gram_degree": 19,
+      "cartesian_degree": 38,
+      "polynomial_invariant_dimension": 23622728,
+      "harmonic_invariant_dimension": 12600087,
+      "weight_state_count": 4447,
+      "symmetric_power_dimension": 183649923622620
+    },
+    {
+      "gram_degree": 20,
+      "cartesian_degree": 40,
+      "polynomial_invariant_dimension": 49564469,
+      "harmonic_invariant_dimension": 25941741,
+      "weight_state_count": 4921,
+      "symmetric_power_dimension": 505037289962205
+    },
+    {
+      "gram_degree": 21,
+      "cartesian_degree": 42,
+      "polynomial_invariant_dimension": 101923647,
+      "harmonic_invariant_dimension": 52359178,
+      "weight_state_count": 5419,
+      "symmetric_power_dimension": 1346766106565880
+    },
+    {
+      "gram_degree": 22,
+      "cartesian_degree": 44,
+      "polynomial_invariant_dimension": 205636157,
+      "harmonic_invariant_dimension": 103712510,
+      "weight_state_count": 5941,
+      "symmetric_power_dimension": 3489348548829780
+    },
+    {
+      "gram_degree": 23,
+      "cartesian_degree": 46,
+      "polynomial_invariant_dimension": 407444140,
+      "harmonic_invariant_dimension": 201807983,
+      "weight_state_count": 6487,
+      "symmetric_power_dimension": 8799226775309880
+    },
+    {
+      "gram_degree": 24,
+      "cartesian_degree": 48,
+      "polynomial_invariant_dimension": 793552667,
+      "harmonic_invariant_dimension": 386108527,
+      "weight_state_count": 7057,
+      "symmetric_power_dimension": 21631432489303455
+    }
+  ],
+  "elapsed_seconds": 0.140343
+}

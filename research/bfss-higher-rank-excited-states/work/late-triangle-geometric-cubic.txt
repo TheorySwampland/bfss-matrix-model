@@ -1,0 +1,15 @@
+Batch066 fresh mixed Gauss cubic commutator.
+Command:
+uv run --no-project --with numpy --with sympy python research/bfss-higher-rank-excited-states/work/late-triangle-geometric-cubic.py
+
+Fresh geometric cubic: V monomials 3008 R+V/2 monomials 2640 spin weights 16
+a,w 1 1 <v,i[B,R] source>= -sqrt(2)/2
+a,w 1 2 <v,i[B,R] source>= -sqrt(2)*I/2
+a,w 2 1 <v,i[B,R] source>= 0
+a,w 2 2 <v,i[B,R] source>= 0
+a,w 3 1 <v,i[B,R] source>= sqrt(2)/2
+a,w 3 2 <v,i[B,R] source>= sqrt(2)*I/2
+Fresh contraction runtime 0.104
+Exit code: 0.
+
+The timer excludes the imported Hamiltonian construction. No previous certificate main was called.

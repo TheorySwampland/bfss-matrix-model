@@ -1,0 +1,25 @@
+n,Q,V = 1 Matrix([[1/2, 0, 0], [0, 1/2, 0], [0, 0, 0]]) 3/4
+critical residual = Matrix([[0], [0], [0], [0], [0], [0], [0]])
+c Hessian mass spectrum = {9: 1, -3/5: 2, 3: 3, -12/5: 1}
+c rescaled L spectrum = {4: 1, -12/5: 2, 0: 3, -18/5: 1}
+Vsc/mu = -9*(3*a**2 + 6*a*b + 3*b**2 + 2*v**2 + 2*w**2)
+shear Hessian /mu mass spectrum = {-18: 1, 0: 2, -9: 2}
+shear rescaled L spectrum = {10: 1, -2: 2, 4: 2}
+b Hessian /mu mass spectrum = {-12/5: 1, 12/5: 2, -6/5: 2}
+b rescaled L spectrum per copy = {-6/5: 1, -14/5: 2, -8/5: 2}
+a Hessian mass spectrum = {-4/35: 2, -16/35: 1}
+a rescaled L spectrum = {-74/35: 2, -86/35: 1}
+c: L=-18/5, multiplicity=1, roots=-3/2 - 3*sqrt(15)*I/10, -3/2 + 3*sqrt(15)*I/10
+c: L=-12/5, multiplicity=2, roots=-3/2 - sqrt(15)*I/10, -3/2 + sqrt(15)*I/10
+c: L=0, multiplicity=3, roots=-3, 0
+c: L=4, multiplicity=1, roots=-4, 1
+s: L=-2, multiplicity=2, roots=-2, -1
+s: L=4, multiplicity=2, roots=-4, 1
+s: L=10, multiplicity=1, roots=-5, 2
+a: L=-86/35, multiplicity=1, roots=-3/2 - sqrt(1015)*I/70, -3/2 + sqrt(1015)*I/70
+a: L=-74/35, multiplicity=2, roots=-3/2 - sqrt(665)/70, -3/2 + sqrt(665)/70
+b: L=-14/5, multiplicity=12, roots=-3/2 - sqrt(55)*I/10, -3/2 + sqrt(55)*I/10
+b: L=-8/5, multiplicity=12, roots=-3/2 - sqrt(65)/10, -3/2 + sqrt(65)/10
+b: L=-6/5, multiplicity=6, roots=-3/2 - sqrt(105)/10, -3/2 + sqrt(105)/10
+complete first-order count = {'stable': 83, 'center': 3, 'unstable': 4}
+All exact identities and dimension assertions passed.
