@@ -1,0 +1,12 @@
+{
+  "description": "A new launch-box evaluation of the accepted finite Q array.",
+  "precision_bits": 128,
+  "theta": "[2.8695380 +/- 5.98e-8]",
+  "kappa": "[0.72660243394 +/- 2.58e-12]",
+  "spin_angle": "0",
+  "seed_quadratic": "[5.3313538 +/- 8.43e-8]",
+  "seed_rayleigh": "[4.824576 +/- 5.09e-7]",
+  "rigorous_lower_quadratic": "5.331",
+  "rigorous_lower_rayleigh": "4.824",
+  "scope": "Positive reference cone at the specified launch. This does not revalidate the previous cone certificate or verify the separate sufficient c-width condition for its nonlinear outgoing map."
+}

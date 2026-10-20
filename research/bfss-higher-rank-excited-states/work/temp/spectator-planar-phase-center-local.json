@@ -1,0 +1,122 @@
+{
+  "status": "unvalidated new parameter-center numerical preparation",
+  "residual": "actual 12D flight; quadratic radial phase; cubic axial tail jet",
+  "rtol": 2e-13,
+  "parameter_order": [
+    "mu",
+    "kappa"
+  ],
+  "base_parameter": [
+    0.4569465810444636,
+    0.7266024339384262
+  ],
+  "fixed_seed": {
+    "bu": [
+      0.8490199947299744,
+      0.5283607182112562
+    ],
+    "cu": [
+      0.21590978325867893,
+      0.36592247805495776,
+      -0.8258162339923141,
+      0.37082509788586404
+    ]
+  },
+  "base": {
+    "theta": 2.869537950282727,
+    "mu": 0.4569465810444636,
+    "kappa": 0.7266024339384262,
+    "initial_energy": 1.1102230246251565e-16,
+    "steps": 1055,
+    "seconds": 0.6185471250209957,
+    "rows": [
+      {
+        "cap": 40.0,
+        "time": 54.10590025934949,
+        "remaining_time": 0.030202542433335512,
+        "blowup_time_estimate": 54.136102801782826,
+        "axial_jet_residual": 1.5743175540446498e-10,
+        "radial_quadratic_residual": 1.1102230246251565e-16,
+        "adapted_stable_norm": 0.03013108165174023,
+        "residual_gradient_theta_mu_kappa": [
+          -3276.483830929436,
+          58397.94758750618,
+          -24035.746093213587
+        ],
+        "phase_center_gradient_mu_kappa": [
+          17.82335900340473,
+          -7.3358354057237625
+        ],
+        "time_gradient_theta_mu_kappa": [
+          6.280201484233508,
+          -60.18594541308882,
+          8.555705057192002
+        ],
+        "branch_time_gradient_mu_kappa": [
+          51.74834025412022,
+          -37.514819345927094
+        ],
+        "event_time_gradient_theta_mu_kappa": [
+          6.28015060842871,
+          -60.15147785266073,
+          8.555227244776443
+        ],
+        "remaining_time_gradient_theta_mu_kappa": [
+          5.087580479849798e-05,
+          -0.03446756042808272,
+          0.00047781241555870673
+        ]
+      },
+      {
+        "cap": 80.0,
+        "time": 54.12100383538095,
+        "remaining_time": 0.015098965805833073,
+        "blowup_time_estimate": 54.13610280118678,
+        "axial_jet_residual": 5.485732907689134e-10,
+        "radial_quadratic_residual": 0.0,
+        "adapted_stable_norm": 0.011344342893620574,
+        "residual_gradient_theta_mu_kappa": [
+          -13109.919651961543,
+          233662.804462547,
+          -96172.21274902571
+        ],
+        "phase_center_gradient_mu_kappa": [
+          17.823359003392955,
+          -7.335835405721663
+        ],
+        "time_gradient_theta_mu_kappa": [
+          6.280195196533709,
+          -60.18583304451144,
+          8.55565887560633
+        ],
+        "branch_time_gradient_mu_kappa": [
+          51.74834055469283,
+          -37.514819401968765
+        ],
+        "event_time_gradient_theta_mu_kappa": [
+          6.280195288193833,
+          -60.1693212848461,
+          8.555660014319649
+        ],
+        "remaining_time_gradient_theta_mu_kappa": [
+          -9.166012386063132e-08,
+          -0.016511759665338483,
+          -1.138713318998963e-06
+        ]
+      }
+    ],
+    "iteration": [
+      {
+        "theta": 2.869537950285809,
+        "residual": -4.0406931706393304e-08,
+        "newton_correction": 3.0821647086851486e-12
+      },
+      {
+        "theta": 2.869537950282727,
+        "residual": 5.485732907689134e-10,
+        "newton_correction": -4.1844138280956915e-14
+      }
+    ],
+    "center_converged": true
+  }
+}
