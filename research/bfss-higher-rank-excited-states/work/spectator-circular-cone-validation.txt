@@ -1,0 +1,69 @@
+Computer-assisted circular spin-three cone certificate, 2026-10-20.
+
+The proof computation executed successfully with:
+uv run --with python-flint python /tmp/validate_c_cocycle_split.py
+
+The preserved validator is the successful script with only its certificate-path lookup changed from the temporary absolute path to its adjacent JSON file, plus the pathlib import. No coefficient, interval operation, grid, assertion, or mathematical algorithm changed. This path-adjusted copy was not rerun. Reproduction command:
+uv run --with python-flint python research/bfss-higher-rank-excited-states/work/spectator-circular-cone-validate.py
+
+Candidate generation was a separate numerical CVXPY/Clarabel optimization on a 12 by 12 phase grid for a symmetric trigonometric matrix with |m|+|n|<=2. It minimized the sum of squared Frobenius norms of its real coefficient matrices, subject to the sampled shifted Lyapunov matrix being >=I. It returned optimal with objective 329.9715771446664. This solver status is not proof evidence. The candidate was conjugated into the displayed harmonic odd basis and rounded to ten decimal places; the resulting JSON coefficients are exact rational decimals. All proof evidence below uses only that JSON and interval arithmetic, not the optimizer or finite-time QR.
+
+Validation used python-flint Arb at 80-bit precision; the interval rho in [0.60936,0.60956] was split into eight equal rational subintervals. Every band used 128 by 128 phase vertices. Interval LDL proved H-1/2 I positive at every vertex; Fourier second-derivative bounds controlled the whole intervening phase squares.
+
+Selected output copied from the completed run, omitting repetitive progress and wall-clock lines:
+
+RHO BAND 1 7617/12500 121877/200000
+second-derivative Frobenius bounds [73.0 +/- 0.0721] [20.56 +/- 9.13e-3] Qnorm bound [31.498165651973949608454 +/- 8.42e-22]
+N 128 interpolation error [0.00705 +/- 8.24e-6]
+verified rows 128 min pivot [0.51739436582373484697120 +/- 2.41e-24]
+GLOBAL H LOWER [0.49295 +/- 8.24e-6]
+
+RHO BAND 2 121877/200000 60941/100000
+second-derivative Frobenius bounds [73.0 +/- 0.0753] [20.6 +/- 0.0472]
+N 128 interpolation error [0.00705 +/- 7.89e-6]
+verified rows 128 min pivot [0.51741123030791752352215 +/- 2.04e-24]
+GLOBAL H LOWER [0.49295 +/- 7.89e-6]
+
+RHO BAND 3 60941/100000 121887/200000
+second-derivative Frobenius bounds [73.0 +/- 0.0786] [20.6 +/- 0.0458]
+N 128 interpolation error [0.00705 +/- 7.53e-6]
+verified rows 128 min pivot [0.51742605415492635345361 +/- 3.83e-25]
+GLOBAL H LOWER [0.49295 +/- 7.53e-6]
+
+RHO BAND 4 121887/200000 30473/50000
+second-derivative Frobenius bounds [73.0 +/- 0.0818] [20.6 +/- 0.0443]
+N 128 interpolation error [0.00705 +/- 7.18e-6]
+verified rows 128 min pivot [0.51743882415120440572445 +/- 8.40e-26]
+GLOBAL H LOWER [0.49295 +/- 7.18e-6]
+
+RHO BAND 5 30473/50000 121897/200000
+second-derivative Frobenius bounds [73.0 +/- 0.0851] [20.6 +/- 0.0429]
+N 128 interpolation error [0.00705 +/- 6.82e-6]
+verified rows 128 min pivot [0.51744954741832750418716 +/- 1.04e-24]
+GLOBAL H LOWER [0.49295 +/- 6.82e-6]
+
+RHO BAND 6 121897/200000 60951/100000
+second-derivative Frobenius bounds [73.0 +/- 0.0884] [20.6 +/- 0.0414]
+N 128 interpolation error [0.00705 +/- 6.46e-6]
+verified rows 128 min pivot [0.51745820168739386875150 +/- 1.24e-24]
+GLOBAL H LOWER [0.49295 +/- 6.46e-6]
+
+RHO BAND 7 60951/100000 121907/200000
+second-derivative Frobenius bounds [73.0 +/- 0.0917] [20.6 +/- 0.0400]
+N 128 interpolation error [0.00705 +/- 6.10e-6]
+verified rows 128 min pivot [0.51746477885917419310103 +/- 8.72e-25]
+GLOBAL H LOWER [0.49295 +/- 6.10e-6]
+
+RHO BAND 8 121907/200000 15239/25000
+second-derivative Frobenius bounds [7.3e+1 +/- 0.0951] [20.57 +/- 9.29e-3]
+N 128 interpolation error [0.00705 +/- 5.73e-6]
+verified rows 128 min pivot [0.51746928095163627635955 +/- 9.54e-25]
+GLOBAL H LOWER [0.49295 +/- 5.73e-6]
+
+The following exact-rational inertia output was identical in every band:
+exact rational Q inertia 1 5 pivots approx [-2.766745846, 1.5914208845623594, -9.013651151321673, -20.531940099744563, -3.2918560969845063, -1.9890241048529338]
+
+Final output:
+CERTIFIED ALL 8 RHO BANDS
+
+Thus the validated round constants are H >= 0.49 I, ||Q|| < 32. The approximate LDL pivots printed above are only a readable display; their signs were evaluated using Python fractions exactly. The minimum interval LDL pivot is not an eigenvalue lower bound: the H lower bound comes from positivity of H-1/2 I at vertices plus the proved interpolation estimate.

@@ -1,0 +1,106 @@
+Circular sa spin-three reflection reduction
+Batch 055. Recorded 2026-10-20.
+
+Provenance
+The companion script preserves the successful new SymPy heredoc body.
+The original command used `uv run --with sympy python -` and exited 0.
+It computed the reflection blocks of the already established tensor,
+not the periodic-cell coefficient. The saved script was not rerun.
+
+Reproduction command
+uv run --with sympy python research/bfss-higher-rank-excited-states/work/spectator-circular-reflection.py
+
+Original output
+norm u0**2 + u1**2 + u2**2 + u3**2 + u4**2 + u5**2 + u6**2
+S block even /36mu Matrix([[-3*d**2, 0, sqrt(15)*(e**2 - f**2)/15, 2*sqrt(15)*e*f/15], [0, -3*d**2, 2*sqrt(15)*e*f/15, sqrt(15)*(-e**2 + f**2)/15], [sqrt(15)*(e**2 - f**2)/15, 2*sqrt(15)*e*f/15, -3*d**2/5 + 8*d*e/5 - 2*e**2/3 - 2*f**2/3, 8*d*f/5], [2*sqrt(15)*e*f/15, sqrt(15)*(-e**2 + f**2)/15, 8*d*f/5, -3*d**2/5 - 8*d*e/5 - 2*e**2/3 - 2*f**2/3]])
+S block odd /36mu Matrix([[-2*e**2/3, -2*e*f/3, -2*sqrt(15)*d*e/5], [-2*e*f/3, -2*f**2/3, -2*sqrt(15)*d*f/5], [-2*sqrt(15)*d*e/5, -2*sqrt(15)*d*f/5, -6*d**2/5 - 4*e**2/5 - 4*f**2/5]])
+cross zero True
+
+Analytic dimensionless reduction (not additional printed computation)
+
+The seven orthonormal tensor polynomials, with p=C_ijk x_i x_j x_k,
+are in this order:
+  (x^3-3xy^2)/2,
+  (3x^2y-y^3)/2,
+  sqrt(3/20) x(4z^2-x^2-y^2),
+  sqrt(3/20) y(4z^2-x^2-y^2),
+  sqrt(3/2) z(x^2-y^2),
+  sqrt(6) xyz,
+  z(2z^2-3x^2-3y^2)/sqrt(10).
+The first four are even under z reflection; the last three are odd.
+
+For unit circular radius and theta as time, the shear matrix has
+d = sqrt(4rho^2-1) cos(theta)/(4sqrt(3)rho),
+e = cos(theta)/(4rho),
+f = sin(theta)/2.
+
+From rho^4=12mu^2/(25kappa) and gamma=3mu/(2rho^2), exactly
+72mu^2/kappa=150rho^4 and 8mu gamma/(175kappa)=rho^2/7.
+If Mbar_s is the matrix printed above and H_a is the planar
+spin-one potential matrix normalized by 4|a|^2/175, the complete
+spin-three equation is
+  c'' = [150rho^4 Mbar_s(theta) + (rho^2/7) H_a(psi)] c,
+  psi=rho theta+psi0.
+Thus only rho remains as a dimensionless constant.
+
+In the odd basis, H_a=-G_a, where
+G_a(psi) =
+  [[5, 0, sqrt(15) cos(2psi)],
+   [0, 5, sqrt(15) sin(2psi)],
+   [sqrt(15) cos(2psi), sqrt(15) sin(2psi), 7]].
+Its eigenvalues are 2,5,10.
+
+Let h=sqrt(4rho^2-1), C=cos(theta), S=sin(theta), and
+v=(5C/2, 5rho S, 3sqrt(5)h C/2).
+Then the complete odd equation is exactly
+  c_-'' + rho^2 [K_s(theta)+G_a(psi)/7] c_- = 0,
+  K_s(theta)=v v^T
+       +15[(1-2rho^2)C^2+2rho^2 S^2] e3 e3^T.
+
+Entrywise, K_s is
+  [[25C^2/4,
+    25rho CS/2,
+    15sqrt(5)h C^2/4],
+   [25rho CS/2,
+    25rho^2 S^2,
+    15sqrt(5)rho h CS/2],
+   [15sqrt(5)h C^2/4,
+    15sqrt(5)rho h CS/2,
+    (15/4)(4rho^2+1)C^2+30rho^2 S^2]].
+The last entry follows by adding
+(45/4)(4rho^2-1)C^2 from v v^T to the displayed scalar remainder.
+This verifies the sum-of-squares identity directly from the printed
+odd matrix, including its kinetic normalization and every factor.
+
+Because 1/2<rho<1/sqrt(2), K_s is positive semidefinite rank two,
+and G_a/7 >= (2/7) I. Thus the odd instantaneous stiffness is
+uniformly positive; this does not by itself classify its dynamics.
+
+Moving shear frame
+Let alpha=arg(cos(theta)+2i rho sin(theta)), continuously lifted,
+R_alpha=[[cos alpha,-sin alpha],[sin alpha,cos alpha]],
+T=diag(R_alpha,1), J=[[0,-1],[1,0]], and
+Omega=diag(alpha' J,0).
+For c_-=T y the exact equation is
+  y'' +2Omega y'
+      +[Omega'+Omega^2+T^T rho^2(K_s+G_a/7)T] y = 0.
+Here
+  alpha'=2rho/(cos^2(theta)+4rho^2 sin^2(theta)).
+The shear kernel in the planar pair is the moving tangential axis.
+Its diagonal coefficient in this moving equation is therefore
+  5rho^2/7 - (alpha')^2
+  <=5rho^2/7 -1/(4rho^2) <-1/7.
+The tangential coupling to the third coordinate remains
+  (sqrt(15)rho^2/7) sin(2psi-alpha).
+The gyroscopic and Euler terms also remain. No scalar decoupling
+or dynamical hyperbolicity is claimed from the negative diagonal.
+
+Fixed-subspace obstruction
+In either reflection block, the family H_a(psi) has scalar real
+commutant. In particular it has no common fixed invariant line.
+For the odd block, the mean matrix separates R^2 from R; the
+cosine and sine Fourier matrices connect the last coordinate to
+the first and second coordinates respectively. A common invariant
+line would have to lie in one mean eigenspace, but these two
+couplings exclude every such nonzero line.
+This does not exclude a moving invariant phase-space bundle.
