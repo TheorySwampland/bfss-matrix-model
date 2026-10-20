@@ -1,0 +1,23 @@
+{
+  "source": "degree-four-compatible-polynomial.json",
+  "source_sha256": "fc8749cb003bc800e7029f88cde33dc3a9c72719b70c171269446bc9950a8bd8",
+  "term_count": 399,
+  "ramp_sigma_coefficient": "161373/2",
+  "flat_nu_coefficient": "5061711/2",
+  "radial_t2_coefficient": "37179/4",
+  "parameters": {
+    "log_length": 8,
+    "delta": "10^-4",
+    "beta": "10^16 exp(16)",
+    "eta": "10^-11 exp(-8)",
+    "beta_eta_squared": "10^-6"
+  },
+  "ramp_absorption_cost": "161373/200000000",
+  "compatible_ramp_loss": "37179/400000000",
+  "compatible_flat_loss": "2111652436711/50000000000000",
+  "incompatible_loss": "100000001000001/2500000000000000",
+  "compatible_weight_dilution_loss": "27/400000000000000000",
+  "total_loss": "32893219653688187/400000000000000000",
+  "strict_lower_bound": "4467106780346311813/400000000000000000",
+  "certified_margin": 11
+}
