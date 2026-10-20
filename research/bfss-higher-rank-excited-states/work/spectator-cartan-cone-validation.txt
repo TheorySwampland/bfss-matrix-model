@@ -1,0 +1,19 @@
+precision_bits 100 grid 128 cn_cutoff 8
+mu [0.457 +/- 1.16e-4]
+kappa [0.7266 +/- 8.05e-5]
+AGM [0.8472130847939790866064991235 +/- 3.29e-29]
+nu [0.680 +/- 5.61e-4]
+Q_norm_sum [26.255552249693068768878933484 +/- 7.90e-28]
+H_theta_theta_bound [170.4 +/- 0.0742]
+H_phi_phi_bound [9.49e+2 +/- 0.636]
+interpolation_loss [0.0843 +/- 3.58e-5]
+cn_tail [5.705842581098064445801780708e-11 +/- 6.50e-39]
+tail_loss [1.928e-9 +/- 9.75e-13]
+completed theta rows 32
+completed theta rows 64
+completed theta rows 96
+completed theta rows 128
+minimum interval LDL pivots [0.095391274773112739248574457865 +/- 9.58e-32] [0.096170822532595510584272660330 +/- 3.52e-31]
+maximum cell determinant upper bound [-28.327716808567830356524113176 +/- 1.31e-28]
+continuous H lower bound [0.8157 +/- 3.58e-5]
+CERTIFIED: H >= 3/4 I, ||Q|| < 32, det Q < 0 on all phases and accepted coefficient intervals
