@@ -1,0 +1,17 @@
+Hamiltonian ready 9.199
+scaled placement/vector 0 3 [-2/3, 0, 1/3]
+scaled placement/vector 0 4 [-2/3, 0, 1/3]
+scaled placement/vector 0 5 [-2/3, 0, 1/3]
+scaled placement/vector 0 6 [-2/3, 0, 1/3]
+scaled placement/vector 0 7 [-2/3, 0, 1/3]
+scaled placement/vector 1 3 [2/3, 0, -1/3]
+scaled placement/vector 1 4 [2/3, 0, -1/3]
+scaled placement/vector 1 5 [2/3, 0, -1/3]
+scaled placement/vector 1 6 [2/3, 0, -1/3]
+scaled placement/vector 1 7 [2/3, 0, -1/3]
+sqrt5 times normalized RC/RE pieces [-20/3, 0, 10/3]
+sqrt5 times normalized RC/RE total -10/3
+normalized RC/RE pieces [-4*sqrt(5)/3, 0, 2*sqrt(5)/3]
+normalized RC/RE total -2*sqrt(5)/3
+cache CacheInfo(hits=20928, misses=4672, maxsize=None, currsize=4672) CacheInfo(hits=20928, misses=4672, maxsize=None, currsize=4672)
+elapsed seconds 18.448

@@ -1,0 +1,14 @@
+Fresh batch065 fixed-variable derivative extraction.
+Successful invocation used the identical script from /tmp/binary-geometric-derivative.py with its engine path fixed to this work directory. The archived script resolves that same engine relative to __file__. The engine's __main__ certificate was not invoked.
+
+Command:
+uv run --no-project --with numpy --with sympy python /tmp/binary-geometric-derivative.py
+
+Output:
+a,w 1 1 <v,C source>= 2*sqrt(2)*I/3 <v,dV source>= -sqrt(2)
+a,w 1 2 <v,C source>= -2*sqrt(2)/3 <v,dV source>= -sqrt(2)*I
+a,w 2 1 <v,C source>= 0 <v,dV source>= 0
+a,w 2 2 <v,C source>= 0 <v,dV source>= 0
+a,w 3 1 <v,C source>= -2*sqrt(2)*I/3 <v,dV source>= sqrt(2)
+a,w 3 2 <v,C source>= 2*sqrt(2)/3 <v,dV source>= sqrt(2)*I
+Exit code: 0.

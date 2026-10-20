@@ -1,0 +1,79 @@
+{
+  "scope": "New full-image residual data, not a spectral certificate.",
+  "cumulant_coefficient_N2d_sigma4": "-240",
+  "spin_trace_pairing_sum": {
+    "(0,)": [
+      "648",
+      "-504",
+      "648"
+    ],
+    "(0, 1)": [
+      "432",
+      "-336",
+      "432"
+    ],
+    "(0, 2)": [
+      "648",
+      "-264",
+      "408"
+    ],
+    "(0, 1, 2)": [
+      "432",
+      "-216",
+      "312"
+    ],
+    "(0, 1, 2, 3)": [
+      "312",
+      "-168",
+      "312"
+    ]
+  },
+  "su3_B4_coefficient_omega_minus2": "254880",
+  "su3_V4_square_coefficient_omega_minus4": 52326,
+  "sphere_potential_mean": "6/37",
+  "sphere_potential_square_mean": "51/1924",
+  "sphere_potential_variance": "15/71188",
+  "sphere_yukawa_second_channel_leakage_square": "589/37",
+  "exact_trial": {
+    "width": "7/2",
+    "coefficient_of_B": "-1/19",
+    "norm_square": "3103/2527",
+    "center": "11264481/152047",
+    "variance": "7689067880121/92473160836",
+    "second_position_moment": "246289/21721",
+    "residual_moment_product_square": "466405567215779496334041/43629007525513899076"
+  },
+  "one_state_numerical_optimum": {
+    "width": 3.990825724236147,
+    "angle": 0.0,
+    "relative_phase_cosine": 1.0,
+    "center": 85.39700309962053,
+    "variance": 129.61025520606745,
+    "residual": 11.384649981710789,
+    "second_position_moment": 10.020689573431694,
+    "residual_moment_product": 114.08204336889862,
+    "gram_leakage_minimum": 56.7037294700043
+  },
+  "two_state_numerical_optimum": {
+    "width": 3.4604599776157787,
+    "angle": -0.4517655597589638,
+    "relative_phase_cosine": 1.0,
+    "center": 73.68077894223048,
+    "variance": 81.37366095095877,
+    "residual": 9.020735056022806,
+    "second_position_moment": 11.458314846940274,
+    "residual_moment_product": 103.36242242274072,
+    "gram_leakage_minimum": 22.218964202998468
+  },
+  "explicit_trial_width3_ratio_minus_one_tenth": {
+    "width": 3.0,
+    "angle": -0.7751933733103613,
+    "relative_phase_cosine": 1.0,
+    "center": 69.59183673469387,
+    "variance": 107.70415104817494,
+    "residual": 10.37806104473157,
+    "second_position_moment": 13.163265306122451,
+    "residual_moment_product": 136.609170894936,
+    "gram_leakage_minimum": 6.98661737730451
+  }
+}

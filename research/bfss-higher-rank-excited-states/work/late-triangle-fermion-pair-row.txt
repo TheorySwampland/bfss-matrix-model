@@ -1,0 +1,31 @@
+Hamiltonian ready 9.725
+CL pair 0 1 [0, 0, 1/6]
+CL pair 0 3 [0, 0, 1/6]
+CL pair 1 2 [0, 0, 1/6]
+CL pair 2 3 [0, 0, 1/6]
+CL pair 4 5 [0, 0, 1/6]
+CL pair 4 7 [0, 0, 1/6]
+CL pair 5 6 [0, 0, 1/6]
+CL pair 6 7 [0, 0, 1/6]
+normalized CL/EL pieces [0, 0, 4/3]
+normalized CL/EL total 4/3
+RC placement/pair 0 0 1 [1/12, 0, 1/24]
+RC placement/pair 0 0 3 [1/12, 0, 1/24]
+RC placement/pair 0 1 2 [1/12, 0, 1/24]
+RC placement/pair 0 2 3 [1/12, 0, 1/24]
+RC placement/pair 0 4 5 [1/12, 0, 1/24]
+RC placement/pair 0 4 7 [1/12, 0, 1/24]
+RC placement/pair 0 5 6 [1/12, 0, 1/24]
+RC placement/pair 0 6 7 [1/12, 0, 1/24]
+RC placement/pair 1 0 1 [-1/12, 0, -1/24]
+RC placement/pair 1 0 3 [-1/12, 0, -1/24]
+RC placement/pair 1 1 2 [-1/12, 0, -1/24]
+RC placement/pair 1 2 3 [-1/12, 0, -1/24]
+RC placement/pair 1 4 5 [-1/12, 0, -1/24]
+RC placement/pair 1 4 7 [-1/12, 0, -1/24]
+RC placement/pair 1 5 6 [-1/12, 0, -1/24]
+RC placement/pair 1 6 7 [-1/12, 0, -1/24]
+normalized RC/RE pieces [4/3, 0, 2/3]
+normalized RC/RE total 2
+cache CacheInfo(hits=3232, misses=2592, maxsize=None, currsize=2592) CacheInfo(hits=3232, misses=2592, maxsize=None, currsize=2592)
+elapsed seconds 12.943
