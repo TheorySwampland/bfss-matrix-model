@@ -74,7 +74,7 @@ $$
 \boxed{
 n_{\sigma^+}(I)
 =m_\sigma(I)
-\sum_{\substack{\tau\in\Gamma_S\\\tau_1>\sigma_1}}
++\sum_{\substack{\tau\in\Gamma_S\\\tau_1>\sigma_1}}
 c_{\sigma^+,\tau}\,m_\tau(I),
 \qquad c_{\lambda,\tau}\in\mathbb N_0 .
 }
@@ -170,7 +170,7 @@ $$
 |w_{\lambda,T}-w_{\lambda,T,R}|
 \le
 8D_\lambda\|f\|_\infty\mathcal T_F(\tau_R-u)
-2D_\lambda\|f\|_\infty^2
++2D_\lambda\|f\|_\infty^2
 \operatorname{erfc}\!\left(\frac{u}{\sqrt2T}\right).
 }
 \tag{15}

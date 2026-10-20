@@ -1,0 +1,59 @@
+Batch 067: new diagnostic, not a Floquet or hyperbolicity certificate.
+
+Command:
+uv run --with numpy --with scipy python research/bfss-higher-rank-excited-states/work/spectator-cartan-c-block-067.py
+
+Successful output:
+{
+  "parameter": {
+    "time": 400.0,
+    "step": 8.0,
+    "phase": 0.0,
+    "mu": 0.457,
+    "kappa": 0.7266,
+    "energy_ratio": 1.0
+  },
+  "diagnostic_only": true,
+  "result": [
+    {
+      "sector": 0,
+      "finite_time_qr_rate": [
+        0.12401164211836191,
+        -0.0008185548135527907,
+        -0.00017839915796248815,
+        -0.12301468814723641
+      ],
+      "qr_rate_sum": -3.8976821770120293e-13
+    },
+    {
+      "sector": 1,
+      "finite_time_qr_rate": [
+        0.12529945948024215,
+        0.0014560541344217014,
+        -0.0010960153356228295,
+        -0.12565949827943312
+      ],
+      "qr_rate_sum": -3.9209524516081727e-13
+    },
+    {
+      "sector": 2,
+      "finite_time_qr_rate": [
+        0.15239159001906177,
+        -0.0007474591562255252,
+        0.0009195957006051535,
+        -0.15256372656381084
+      ],
+      "qr_rate_sum": -3.694289318900701e-13
+    }
+  ]
+}
+
+These are finite-time QR rates at rounded accepted coefficient values for the
+three actual two-configuration spin-three blocks over a diagonal Cartan shear
+circle and an equal-energy radial spin-one orbit on the third axis. The
+tetrahedral scalar pair is not included in these three blocks. No positive
+infinite-time exponent, exponential dichotomy, or obstruction to every positive
+full-block metric is proved by this diagnostic.
+
+The exact incoming construction in spectator-independent-rest-entry.md does not
+use these numerical rates.
