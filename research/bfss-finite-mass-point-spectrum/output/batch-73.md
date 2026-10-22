@@ -148,3 +148,7 @@ The root consulted the primary two-matrix Born–Oppenheimer discussion and Hyne
 ## Documentation and computation check
 
 Scoped checks passed for seven complete new Markdown files and additions to ten existing files: 70 local links to 32 targets, 233 display-math pairs and 223 unique ordered equation tags. Code fences, control bytes, equation line breaks, table columns, unfinished markers and whitespace passed. The coefficient script passed Python syntax checking; its already executed full exact certificate covered 576 coefficients, 36 component-table entries and the two sign checks. No unchanged research computation was rerun. These checks establish document and certificate integrity, not independent mathematical certification.
+
+## Publication
+
+Research commit [342bac7](https://github.com/ACACIA0047/bfss-matrix-model/commit/342bac7ed635f8d652c47125687590010207f096) contains the eighteen designated unit files and was pushed to origin/main. The exact staged manifest and whitespace checks passed, and the unit worktree was clean afterward. Other tasks' changes were preserved. No forum publication occurred. This natural batch boundary leaves the original research goal active.
