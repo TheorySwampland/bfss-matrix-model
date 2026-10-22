@@ -1,0 +1,64 @@
+In file included from /tmp/spectator-planar-normal-cocycle-080.cpp:12:
+In file included from /tmp/spectator-capd-078/install/include/capd/mpcapdlib.h:30:
+In file included from /tmp/spectator-capd-078/install/include/capd/multiPrec/mplib.h:23:
+In file included from /tmp/spectator-capd-078/install/include/capd/multiPrec/MpInt.h:28:
+/opt/homebrew/include/gmpxx.h:2163:29: warning: identifier '_mpz' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+ 2163 | inline mpz_class operator"" _mpz(const char* s)
+      |                  ~~~~~~~~~~~^~~~
+      |                  operator""_mpz
+/opt/homebrew/include/gmpxx.h:2168:29: warning: identifier '_mpq' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+ 2168 | inline mpq_class operator"" _mpq(const char* s)
+      |                  ~~~~~~~~~~~^~~~
+      |                  operator""_mpq
+/opt/homebrew/include/gmpxx.h:2175:29: warning: identifier '_mpf' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+ 2175 | inline mpf_class operator"" _mpf(const char* s)
+      |                  ~~~~~~~~~~~^~~~
+      |                  operator""_mpf
+/tmp/spectator-planar-normal-cocycle-080.cpp:219:13: error: no matching function for call to 'abs'
+  219 |   I maximum=abs(trace);
+      |             ^~~
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h:148:6: note: candidate function not viable: no known conversion from 'const I' (aka 'const Interval<capd::multiPrec::MpReal, capd::multiPrec::MpReal>') to 'int' for 1st argument
+  148 | int      abs(int) __pure2;
+      |          ^   ~~~
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/abs.h:44:54: note: candidate function not viable: no known conversion from 'const I' (aka 'const Interval<capd::multiPrec::MpReal, capd::multiPrec::MpReal>') to 'float' for 1st argument
+   44 | [[__nodiscard__]] _LIBCPP_HIDE_FROM_ABI inline float abs(float __x) _NOEXCEPT { return __builtin_fabsf(__x); }
+      |                                                      ^   ~~~~~~~~~
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/abs.h:45:55: note: candidate function not viable: no known conversion from 'const I' (aka 'const Interval<capd::multiPrec::MpReal, capd::multiPrec::MpReal>') to 'double' for 1st argument
+   45 | [[__nodiscard__]] _LIBCPP_HIDE_FROM_ABI inline double abs(double __x) _NOEXCEPT { return __builtin_fabs(__x); }
+      |                                                       ^   ~~~~~~~~~~
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/abs.h:47:60: note: candidate function not viable: no known conversion from 'const I' (aka 'const Interval<capd::multiPrec::MpReal, capd::multiPrec::MpReal>') to 'long double' for 1st argument
+   47 | [[__nodiscard__]] _LIBCPP_HIDE_FROM_ABI inline long double abs(long double __x) _NOEXCEPT {
+      |                                                            ^   ~~~~~~~~~~~~~~~
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/abs.h:52:52: note: candidate function not viable: no known conversion from 'const I' (aka 'const Interval<capd::multiPrec::MpReal, capd::multiPrec::MpReal>') to 'int' for 1st argument
+   52 | [[__nodiscard__]] _LIBCPP_HIDE_FROM_ABI inline int abs(int __x) _NOEXCEPT {
+      |                                                    ^   ~~~~~~~
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/abs.h:57:53: note: candidate function not viable: no known conversion from 'const I' (aka 'const Interval<capd::multiPrec::MpReal, capd::multiPrec::MpReal>') to 'long' for 1st argument
+   57 | [[__nodiscard__]] _LIBCPP_HIDE_FROM_ABI inline long abs(long __x) _NOEXCEPT {
+      |                                                     ^   ~~~~~~~~
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/abs.h:62:58: note: candidate function not viable: no known conversion from 'const I' (aka 'const Interval<capd::multiPrec::MpReal, capd::multiPrec::MpReal>') to 'long long' for 1st argument
+   62 | [[__nodiscard__]] _LIBCPP_HIDE_FROM_ABI inline long long abs(long long __x) _NOEXCEPT {
+      |                                                          ^   ~~~~~~~~~~~~~
+/tmp/spectator-capd-078/install/include/capd/multiPrec/MpReal.h:304:15: note: candidate function not viable: no known conversion from 'const I' (aka 'const Interval<capd::multiPrec::MpReal, capd::multiPrec::MpReal>') to 'const MpReal' for 1st argument
+  304 | inline MpReal abs(const MpReal& r, MpReal::RoundingMode rnd= MpReal::getDefaultRndMode()) {
+      |               ^   ~~~~~~~~~~~~~~~
+/opt/homebrew/include/gmpxx.h:3346:29: note: candidate template ignored: could not match '__gmp_expr' against 'Interval'
+ 3346 | __GMP_DEFINE_UNARY_FUNCTION(abs, __gmp_abs_function)
+      |                             ^
+3 warnings and 1 error generated.
+In file included from /tmp/spectator-planar-normal-cocycle-080.cpp:12:
+In file included from /tmp/spectator-capd-078/install/include/capd/mpcapdlib.h:30:
+In file included from /tmp/spectator-capd-078/install/include/capd/multiPrec/mplib.h:23:
+In file included from /tmp/spectator-capd-078/install/include/capd/multiPrec/MpInt.h:28:
+/opt/homebrew/include/gmpxx.h:2163:29: warning: identifier '_mpz' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+ 2163 | inline mpz_class operator"" _mpz(const char* s)
+      |                  ~~~~~~~~~~~^~~~
+      |                  operator""_mpz
+/opt/homebrew/include/gmpxx.h:2168:29: warning: identifier '_mpq' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+ 2168 | inline mpq_class operator"" _mpq(const char* s)
+      |                  ~~~~~~~~~~~^~~~
+      |                  operator""_mpq
+/opt/homebrew/include/gmpxx.h:2175:29: warning: identifier '_mpf' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+ 2175 | inline mpf_class operator"" _mpf(const char* s)
+      |                  ~~~~~~~~~~~^~~~
+      |                  operator""_mpf
+3 warnings generated.

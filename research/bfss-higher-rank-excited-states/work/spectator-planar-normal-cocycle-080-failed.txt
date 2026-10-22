@@ -1,0 +1,7 @@
+NEW080: one bounded full normal target, eight scalar blocks and one coupled block; no079 certificate execution.
+Full mu=[0.4569465810434636,0.4569465810454636], kappa=[0.7266024339374262,0.7266024339394262].
+CAPD37057e5899bccaa6cd5701057b7e6ea5e232ef8b; MPFR160; Taylor22; tolerances1e-24; augmented_dimension54.
+Budget: one process; two augmented target passes; <=10000 validated steps; <=2700 seconds checked between steps.
+Pass1 gives a fixed-shape enclosure from its residual and frozen079 gprime<1/27. Pass2 encloses all Jacobi matrices over it.
+The scalar shear block and shear rows of coupled block receive full scalar P_s twist. Clifford not altered.
+PHASE=CENTER_AUGMENTED_RESIDUAL eta=[-9.3863858641409659000000000000001e-1,-9.3863858641409658999999999999999e-1] pre1=[2.2553287681948153099999999999999,2.2553287681948153100000000000001] post1=[2.2553289681948149899999999999999,2.2553289681948149900000000000001] pre2=[2.6198799430095336399999999999999,2.6198799430095336400000000000001] margin=[9.9999999999999999999999999999999e-8,1.0000000000000000000000000000001e-7]

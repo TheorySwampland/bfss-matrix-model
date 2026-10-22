@@ -1,0 +1,9 @@
+{
+  "failed_progress_birthtime": 1792687918.2095892,
+  "failed_progress_mtime": 1792688043.5491846,
+  "failed_elapsed_file_seconds": 125.33959531784058,
+  "last_logged_step": 150,
+  "failed_run_exit_code": 1,
+  "failure": "unexcluded earlier cubic crossing",
+  "failed_interval_state_serialized": false
+}

@@ -1,0 +1,7 @@
+validated_steps=25 time=[9.66685e-1,9.66686e-1]
+validated_steps=50 time=[1.06113,1.06114]
+validated_steps=75 time=[1.27481,1.27482]
+validated_steps=100 time=[2.01212,2.01213]
+validated_steps=125 time=[2.25454,2.25455]
+validated_steps=150 time=[2.25530,2.25531]
+FAIL: unexcluded earlier cubic crossing
