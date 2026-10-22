@@ -1,5 +1,7 @@
 # Smoothed binary channel amplitude
 
+Batch 75 continuation: the same intrinsic coefficient now has an [actual strong channel asymptotic](binary-weak-channel-asymptotic.md), using the separately proved [one-derivative interface](binary-low-test-regularity.md). Its possible leading profile is the [unique full-module quadrupole singlet](binary-quadrupole-kernel.md). Nonvanishing, unsmoothed derivative flux and rank-uniform control remain unproved. The original smooth-flux argument below is unchanged.
+
 ## Result
 
 An actual global weak channel estimate at precision $o(R^{-1-s})$, $2<s<5/2$, has a concrete consequence beyond the previous finite-moment result: every quadratic harmonic channel has a cutoff-independent smoothed amplitude at infinity. The proof only uses smooth shell tests. It does not require an $H^1$ test estimate, a pointwise radial-flux bound, or a complete asymptotic expansion of the parent state.

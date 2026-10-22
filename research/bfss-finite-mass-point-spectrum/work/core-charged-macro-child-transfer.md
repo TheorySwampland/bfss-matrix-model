@@ -1,5 +1,7 @@
 # Charged macro child transfer
 
+Batch 75 continuation: the [coherent normal reference return](core-macro-normal-reference-return.md) removes the normal factor on a quantitatively covered source while retaining every child covariance. Wide collars give an actual mass-order ordinary return and identify the correlated child core that remains. The comparison below is the native input to that result.
+
 The actual two-block native operator admits a comparison with its **complete ordinary children** whose error tends to zero at large block separation, even when the ordinary residual radius is not small. The comparison retains the full quadratic normal Hessian and all cross fermions together. Their linear trace variations cancel because the internal child matrices are traceless. The remaining normal vacuum deficit is of order $L^2/X$, rather than the preceding order-$L$ scalar loss.
 
 A narrow spatial angular frame allows all additional gauge-orbit kinetic squares to remain nonnegative and be dropped. Their spectator charge is never bounded by a child fermion Casimir. The result therefore holds with an arbitrary unitary spectator gauge representation, including charged ancestor normal variables. The actual normal excitation operator is retained. After absorbing the full normal–child Yukawa mixing, the new native form bound is
@@ -502,8 +504,7 @@ This follows on the input Gram space before using the equality of nonzero singul
 The good source range in (C45) has the actual inherited child energy bound
 
 $$
-\sum_{j\ {
-m good}}T_j'^*
+\sum_{j\ {\rm good}}T_j'^*
 (\widetilde H_{j,m}+\widetilde H_{j,n})T_j'
 \le2\Lambda I.
 \tag{C49}

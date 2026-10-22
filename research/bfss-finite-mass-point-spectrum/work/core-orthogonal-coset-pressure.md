@@ -1,5 +1,7 @@
 # Full concave pressure comparison for orthogonal coset tuples
 
+Batch 75 continuation: the [two-row curvature theorem](core-two-row-curvature-majorization.md) extends the comparison to arbitrary finite sums of harmonic symmetric Spin(10) representations. It does not establish arbitrary mixtures of those new representations with the spinor family treated below, independently rescaled blocks or unrestricted tuples.
+
 ## Result
 
 There is an unbounded-rank family of genuinely nine-direction actual BFSS configurations satisfying the complete concave-function comparison

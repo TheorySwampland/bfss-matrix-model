@@ -1,5 +1,7 @@
 # Primitive moment bootstrap and the full connection source
 
+Batch 75 continuation: the [shrinking-band resonant map](stopped-resonant-source-map.md) uses this fixed-state regularity to isolate the only joint polarization requiring the second source power. The remaining continuous-band source still needs a uniform bound near zero energy; finiteness of all the weights below does not supply it.
+
 ## Result and scope
 
 Every positive point energy outside the exact proper-child point threshold set has a Schwartz eigenspace. The new step is a moment bootstrap through the complete inherited connection current, rather than a further estimate on scalar angular cutoffs.

@@ -1,5 +1,7 @@
 # Directional gauge current and its actual variance cap
 
+Batch 75 continuation: an [explicit selected Yukawa sea](core-yukawa-sea-current-obstruction.md) satisfies this cap and the [forced gauge-orbit budget](core-yukawa-sea-orbit-cost.md). These fiber constraints therefore need additional spatial information before yielding an exclusion. The sea is not a constructed native low-energy packet.
+
 ## Result
 
 The spin trace of the returned-current equation loses a physical gauge-current vector. Retaining that vector and controlling its functional localization gives a new actual fermionic support restriction.
