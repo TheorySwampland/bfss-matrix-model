@@ -1,5 +1,7 @@
 # All-time averaged pressure from one-sided curvature bounds
 
+The seventy-fourth-batch [uniform-time stability theorem](core-uniform-time-pressure-stability.md) extends every strict class below to a common pressure neighborhood even when the color kernel changes. The separate [orthogonal-coset theorem](core-orthogonal-coset-pressure.md) supplies additional full-nine majorization classes outside the sufficient one-sided criterion. Neither continuation asserts the unrestricted comparison or actual source capture.
+
 ## Result
 
 A new determinant criterion proves the true averaged oscillator-pressure comparison for all times on genuinely nine-direction, noncommuting BFSS configurations. It applies to three commuting $\mathfrak{su}(2)$ triples acting on a tensor product of spin representations, and to an explicit open neighborhood of each such tuple. These configurations have no commuting spatial direction. A separate block representation gives an exact example already at BFSS matrix rank $N=6$.

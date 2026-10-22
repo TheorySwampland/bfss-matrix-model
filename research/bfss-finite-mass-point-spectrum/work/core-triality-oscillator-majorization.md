@@ -572,3 +572,7 @@ The seventy-first batch proves a quantitative full-nine pressure theorem near an
 ## Seventy-second-batch continuation
 
 The [quadratic stability estimate](core-quadratic-pressure-stability.md) improves the omitted-spatial-direction error from linear to quadratic, retains the triality deficit and supplies a color-pinching bound. The separate [SU(5) obstruction](core-skew-pressure-comparison.md) rules out full pointwise concave majorization even for actual adjoints. It does not contradict the successful comparisons above or the still-open averaged pressure target.
+
+## Seventy-fourth-batch continuation
+
+The [uniform-time stability derivation](core-uniform-time-pressure-stability.md) strengthens (18) to $4k_\varphi\mathcal C$ by applying the complete concave comparison to $\varphi+k_\varphi s^2/2$ and retaining the exact second-moment difference. The earlier bound remains valid. Exact log-cosh curvature then gives neighborhoods whose radius is independent of time, without a color gap. The [orthogonal-coset theorem](core-orthogonal-coset-pressure.md) supplies a different full-nine majorization class at unbounded rank; unrestricted tuples remain outside the proved scope.

@@ -218,3 +218,7 @@ These are local center estimates. The actual outgoing source still needs a contr
 ## Source and execution
 
 The exact unit entry was read in full; the forum is closed and there is no partner unit. This derivation uses the preceding local pressure and triality results without reauditing unchanged arguments. Lewis–Sendov's primary paper was read at its spectral-Hessian statement as a reference for (4); the trace special case and the complex Hermitian form are derived above. No numerical calculation is a premise. The original finite-mass point-spectrum question remains open.
+
+## Seventy-fourth-batch continuation
+
+The [uniform-time stability theorem](core-uniform-time-pressure-stability.md) replaces the exponentially weakening sufficient curvature coefficient by its exact value and strengthens the triality deficit using the full majorization and second moments. It proves one neighborhood valid at every time, with a rank-independent radius under the actual color cap and positive base commutator energy. A further version retains the first derivative and allows changing color kernels around strict determinant or majorization classes. Actual source capture remains separate.

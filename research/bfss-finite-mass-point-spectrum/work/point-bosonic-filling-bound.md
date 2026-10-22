@@ -54,8 +54,7 @@ The transverse diagonal coordinates are nonnegative and may be dropped. Repeated
 Let
 
 $$
-e_N=\inf\sigma\left(-\tfrac12\Delta_X+S(X)
-ight),
+e_N=\inf\sigma\left(-\tfrac12\Delta_X+S(X)\right),
 \qquad X\in\operatorname{Herm}_0(N).
 \tag{6}
 $$
@@ -97,8 +96,7 @@ $$
 The transformed functions vanish at collision walls. On a Weyl chamber this is the usual Dirichlet form, and antisymmetric reflection gives the form on the full hyperplane. The identity follows first away from the walls; closure of the invariant matrix form gives the same kinetic integral and its zero trace at the walls. Equivalently, one can approximate antisymmetric Dirichlet form functions by functions supported away from those walls. Thus the auxiliary bottom is
 
 $$
-e_N=inf_{\substack{u\in H^1(\mathfrak h_N)\ {
-m antisymmetric}\\\|u\|=1}}
+e_N=\inf_{\substack{u\in H^1(\mathfrak h_N)\ {\rm antisymmetric}\\\|u\|=1}}
 \left\{\frac12\|\nabla_{\mathfrak h_N}u\|^2
 +\int S(\lambda)|u(\lambda)|^2d\lambda\right\},
 \tag{10}
