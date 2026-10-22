@@ -1,5 +1,7 @@
 # Polynomial rank control of the weak curvature form
 
+Batch 77 continuation: the [fixed-rank charge form envelope](physical-charge-form-envelope.md) gives $C_n(q+\sqrt q\,\lVert u\rVert)$ and weighted actual allocation. It complements the polynomial-rank estimate below; no useful rank-uniform strict rate follows.
+
 Batch 76 continuation: [full low-energy curvature compression](low-energy-curvature-compression.md) now tends to zero in operator norm at each fixed rank. The [actual squeeze correction](low-energy-squeeze-compression.md) has a stronger explicit threshold rate, and [quadratic Ward resonance](point-quadratic-ward-resonance.md) gives moment-sensitive physical source bounds. These results do not supply useful uniform rank control for the original mass window.
 
 The signed quadratic part of a physical charge has a polynomial, rather than exponential, rank bound on its weak form. A two-parameter induction also proves infinitesimal relative form boundedness with an explicit polynomial rank cost. This sharpens the quantitative domain input to the primitive-source argument; its powers are still too large to close the natural mass window.

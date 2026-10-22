@@ -1,5 +1,7 @@
 # Binary inner-boundary source
 
+Batch 77 continuation: the [physical weighted child inverse](binary-weighted-child-inverse.md) gives every center moment below ten for the complete compact positive-child boundary response. The [forced moment equation](binary-forced-boundary-moment.md) retains every auxiliary cutoff and the complete Schur terms. [Actual collar packets](binary-collar-scale-saturation.md) show why the moving-source radius cost remains.
+
 ## Result
 
 The improved eleventh/thirteenth center moments of [the quadratic-primitive response](binary-quadratic-threshold-primitive.md) do not yet close the actual full-child Hamiltonian equation. The remaining issue can be stated in terms of explicit physical boundary quantities, without replacing the parent equation by a free channel.

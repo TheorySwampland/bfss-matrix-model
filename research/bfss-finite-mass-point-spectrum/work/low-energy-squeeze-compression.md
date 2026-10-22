@@ -1,5 +1,7 @@
 # Low-energy physical squeeze compression
 
+Batch 77 continuation: the [normal-current threshold theorem](normal-curvature-threshold-error.md) removes the additive normal budget and controls the complete physical error below the charge scale. Its rank-two corollary and the [actual source transfer](source-compatible-curvature-transfer.md) yield a [rank-three point gap](point-rank-three-gap.md). The all-form ground/high-energy obstruction below remains valid.
+
 The actual bounded Gaussian correction to physical dilation is smaller than a general bounded observable on the reduced low-energy spectral interval. Its two fast legs are exactly a retained ground line and a normal squeeze line. Combining that structure with the accepted reduced Hardy inequality gives an explicit compression rate and removes its commutator from the possible leading charge-scale obstruction.
 
 The result does not give the same rate for the full quadratic multiplier. The complete normal-normal and removed-band current estimates still contain a precise inverse-radius contribution, and the proper child coefficients are forced form vectors. These two remaining issues are recorded below. This seventy-sixth-batch continuation is a new derivation, pending independent review.

@@ -1,5 +1,7 @@
 # Spatial derivative cost of the selected Yukawa sea
 
+Batch 77 continuation: [integrated kinetic transfer](core-sea-integrated-kinetic-transfer.md) avoids the number inverse under explicit spatial band and excitation hypotheses. The independent [actual packet-width theorem](core-pauli-packet-width.md) excludes shrinking neighborhoods of the whole Pauli family. Broad-region spectral control remains required.
+
 ## Result
 
 The balanced Pauli sea has a compulsory order-one spatial derivative cost, beyond its fiber variance and gauge-orbit derivative. The calculation retains the entire central one-particle cluster and its arbitrary Fock occupations.

@@ -1,5 +1,7 @@
 # A quantitative determinant coupling gap
 
+Batch 77 continuation: the [universal gamma remainder](core-gamma-channel-remainder.md) proves the favorable rank endpoint and a kernel-sensitive resolvent lower bound. A [two-moment criterion](core-spin-channel-moment-remainder.md) and [flat-pencil boundary theorem](core-flat-pencil-determinant-boundary.md) address additional cases. The unrestricted finite-parameter bridge remains open.
+
 ## Result
 
 The determinant subadditivity step in [the averaged-pressure criterion](core-averaged-pressure-determinant.md) has a universal positive remainder. For every nine-tuple of finite-dimensional Hermitian color operators, its gap is at least one eighth of the normalized squared commutator norm. On a common reducing color subspace where the quadratic Casimir is scalar, the coefficient improves to one half. The scalar refinement proves all-time averaged-pressure comparison for every finite-dimensional unitary representation of three commuting copies of $\mathfrak{su}(2)$, including arbitrary direct sums and the resulting half-integer color sectors.

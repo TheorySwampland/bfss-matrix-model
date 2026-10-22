@@ -1,5 +1,7 @@
 # Returned child Yukawa capacity
 
+Batch 77 continuation: [conditional entropy](core-child-conditional-entropy.md) retains the actual correlated source with only scalar inner loss, including at mass time. The [actual local heat bound](core-child-local-heat-bound.md) makes the remaining positive $O(N^2\log L)$ cost explicit; it exceeds the current Yukawa decrement, and fallback remains open.
+
 An actual ordinary child returned from a regular macro branch has a bounded fermionic observation which captures a fixed positive fraction of its original low-energy source Gram. The observation selects a negative tail of the child's configuration-dependent Yukawa matrix. Its pointwise Fock rank has an explicit entropy decrement. For the largest child on the actual returned support, the decrement is at least a constant times $N^2/L^2$; it is of order $N^{5/3-2\eta}$ for the mass-safe collar $L=N^{1/6+\eta}$.
 
 The source remains correlated with its sibling, relative center and every spectator representation. A final heat comparison produces an exact capacity operator with the full returned covariance, including its cross-label blocks. The sharp fermionic selection is used only as a bounded observation. No energy estimate for the selected vector, independent-child covariance, or automatic further macro split is used.

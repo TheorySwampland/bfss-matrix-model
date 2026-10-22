@@ -1,5 +1,7 @@
 # The shrinking-band resonant source map
 
+Batch 77 continuation: [actual input reduction](stopped-resonant-input-reduction.md) pays the critical polarization complement and every fixed smooth high-stopped input. Different canonical products retain an exact marked transfer defect; the extra-weight endpoint remains open.
+
 Batch 76 continuation: [actual wavelength escape](stopped-wavelength-escape.md) and [weighted Hardy estimates](point-weighted-hardy-escape.md) give the complete source $g=o(q)$ and actual joint shell/polarization concentration. The critical weight-one and extra-weight source below remain open. The separate [quadratic physical Ward resonance](point-quadratic-ward-resonance.md) has a double spectral zero, but is not identified with this canonical connection source.
 
 ## Result and scope

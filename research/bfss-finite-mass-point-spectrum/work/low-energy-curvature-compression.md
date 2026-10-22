@@ -1,5 +1,7 @@
 # Low-energy physical curvature compression
 
+Batch 77 continuation: the [complete physical refinement error](normal-curvature-threshold-error.md) is $O(E^{3/4})$, giving the full rank-two strict compression rate. The [rank-three point gap](point-rank-three-gap.md) follows by actual forced-child transfer; higher-rank continuous compression remains open.
+
 At every fixed rank, the weak quadratic part of a physical charge has operator-norm compression tending to zero on the entire energy interval approaching zero. The interval includes the zero eigenspace, of arbitrary dimension. The proof retains the actual common-frame coefficient, its norm contraction, every proper physical child and every term of the one-refinement current. Local compactness is used only for the retained core.
 
 This gives a new fixed-rank threshold statement. It supplies neither a rank-uniform estimate nor a rate smaller than the charge scale $\sqrt E$. An explicit common-square Dirac model below satisfies the analytic ingredients of this argument and has compression asymptotic to a nonzero multiple of $\sqrt E$; it is a boundary to the argument, not a BFSS counterexample. The new seventy-sixth-batch derivation is pending independent review.
