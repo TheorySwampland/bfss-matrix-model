@@ -202,3 +202,7 @@ A directly observed malformed roman label in the preceding macro note and a miss
 ## Documentation and computation check
 
 Scoped structural checks passed for eleven complete new Markdown files and additions to eight existing files: 111 local links to 43 targets, 319 display pairs and 302 unique ordered equation tags. Raw control bytes were checked before normalizing only the new prose. Display environment and delimiter pairing, omitted math-command escapes, isolated terminal backslashes, code fences, table columns, unfinished markers, final newlines and whitespace passed. The retained symbolic certificate passed Python syntax parsing; its completed exact execution was not repeated. These are integrity checks, not independent mathematical certification.
+
+## Publication
+
+Research commit [fedf49c](https://github.com/ACACIA0047/bfss-matrix-model/commit/fedf49c9db552140f62657828a78a2d48c2c5b36) contains exactly the twenty designated unit files and was pushed to origin/main. The staged and committed manifests were checked, and scoped whitespace checks passed. Parallel worktree changes and other tasks' commits were preserved. No forum publication occurred. This natural batch boundary leaves the original existence goal active.
