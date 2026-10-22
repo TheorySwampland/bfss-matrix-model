@@ -1,5 +1,7 @@
 # Integrated kinetic transfer from a gapped Yukawa sea
 
+Batch 78 continuation: [the actual sea-offset constraint](core-sea-offset-occupation.md) separates low-excitation anisotropic mass from isotropic mass with extensive hard occupation, without a gap assumption. It supplies a legitimate near-offset low-density observation but does not prove capture or the smooth-band hypotheses below.
+
 ## Result
 
 An integrated moving-number identity avoids the number inverse in the preceding [spatial reconstruction](core-yukawa-sea-spatial-cost.md). The complete Yukawa force column controls its square term on the entire fermion module. A fast-pair version also removes the central-sector Hessian obstruction identically, and gives a strictly positive kinetic cost while allowing $O(h^{-1/2})$ fast excitations.

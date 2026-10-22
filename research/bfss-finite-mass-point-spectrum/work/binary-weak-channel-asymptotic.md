@@ -1,5 +1,7 @@
 # Weak binary channel asymptotic
 
+Batch 78 continuation: [rank-two physical reconstruction](binary-rank-two-collar-transfer.md) lifts the coefficient asymptotic below to the complete SU(2) zero state, gives all whole-state moments below nine, and pays a specified raw SU(3) collar mismatch. General-rank nonlocal closure and amplitude nonvanishing remain open.
+
 Batch 76 continuation: [the full-kernel observation](binary-full-kernel-observation.md) promotes this amplitude to an ordinary operator between complete finite-dimensional zero kernels and proves its physical Gram limit. [Child-kernel transport](binary-child-kernel-transport.md) removes the dilation connection, while [the boundary source](binary-inner-boundary-source.md) identifies the remaining compact trace and moving-collar requirements. Nonvanishing and injectivity remain unproved.
 
 ## Result

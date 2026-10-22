@@ -1,5 +1,7 @@
 # Normal curvature error at the threshold
 
+Batch 78 continuation: [paired first-cut contraction](paired-first-cut-curvature.md) removes redundant dyadic curvature and its scalar source at $O(E)$, retaining the finite different-cut/axis connection. [Spectral-moment descent](spectral-moment-curvature-descent.md) identifies a sufficient higher graph premise without asserting it for the actual map.
+
 The complete one-refinement curvature error is smaller than the charge scale on the entire reduced low-energy interval. The critical inverse-radius term in the previous budget came from bounding the quadratic fast remainder by a constant on the original hard tube. The actual oscillator moment removes that loss. Weighted versions of the same physical tube estimate then control the complete normal block, removed common band, original fast tail, cutoff current and scalar patch together.
 
 For rank two, there is no retained interacting child multiplier. Combining the new error bound with the previously proved squeeze compression and core estimate therefore gives an actual $O(E^{3/4})$ curvature compression and a positive point-spectrum gap immediately above zero. This is a fixed-rank statement with no useful quantitative gap constant. It does not decide the original increasing-rank finite-mass question. These seventy-seventh-batch derivations are pending independent review.

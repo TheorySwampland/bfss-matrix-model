@@ -1,5 +1,7 @@
 # Quadratic Ward primitive and the physical resonant source
 
+Batch 78 continuation: the [normalized quadratic probe](point-quadratic-probe-transfer.md) has quantitative physical mass-window resonance and a fixed-rank actual canonical transfer without an upper moment bound. The Ward factor still kills the physical energy atom, whose primitive contribution remains uncontrolled.
+
 ## Result
 
 The exact physical Ward leakage of a primitive positive point multiplet has a quadratic-position primitive. Its simultaneous sixteen-charge resonant part vanishes to second order at the physical energy shell. This improves the single spectral factor in the linear coordinate Ward identity, and gives explicit shrinking-window bounds in terms of actual second and fourth position moments. It does not identify that physical source with the complete canonical forest connection source.

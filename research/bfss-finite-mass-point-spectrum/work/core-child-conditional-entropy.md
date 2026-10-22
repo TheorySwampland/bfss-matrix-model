@@ -1,5 +1,7 @@
 # Returned source conditional entropy
 
+Batch 78 continuation: [joint quartic Gibbs entropy](core-child-quartic-gibbs.md) keeps complete child energy and the bosonic partition in one comparison, preserving actual covariance and fallback. Its quartic branch halves the logL coefficient with normalized classical free-energy constants explicit; a separate partition bound is fully rank uniform.
+
 The actual returned source has a fermionic conditional-entropy deficit of order $N^2/L^2$ on its covered macro part. This statement uses almost all of the source after a small scalar inner cutoff; it does not first discard the fixed fraction lost by the sharp Yukawa projection. The environment marginal retains every sibling, center, spectator and source-label correlation. A common finite Fock embedding handles continuous analysis labels without dephasing their covariance.
 
 The resulting original-source dimension inequality separates this negative entropy term from the entropy of the remaining Hilbert factors. A direct oscillator-moment bound makes the latter explicit for one completely returned two-child branch. Its positive order-$N^2\log L$ term is still larger than the proven negative term at the mass-safe collar. Thus the result is a quantitative correlation-preserving constraint, not a point-spectrum exclusion.

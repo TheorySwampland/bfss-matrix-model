@@ -1,5 +1,7 @@
 # Universal gamma-channel remainder and rank comparison
 
+Batch 78 continuation: the [universal fractional determinant theorem](core-universal-fractional-determinant.md) proves the missing finite-parameter bridge for arbitrary positive inputs and the positive Stieltjes function class. It gives universal strict averaged pressure and zero-point bounds. The rank and remainder results below remain valid; their formerly open determinant target is closed.
+
 ## Result
 
 For every finite-dimensional Hermitian nine-tuple $D_1,\ldots,D_9$, the fermionic and bosonic matrices satisfy the universal rank inequality

@@ -1,5 +1,7 @@
 # Real-skew reduction and an actual-adjoint compression obstruction
 
+Batch 78 continuation: [universal determinant and oscillator pressure](core-universal-fractional-determinant.md) are proved for the positive Stieltjes class. This does not include the ordinary concave cap functions obstructed below, so the actual-adjoint counterexample remains valid.
+
 ## Result
 
 The pointwise-in-spinor concave-function comparison fails even for a genuine BFSS adjoint tuple at matrix rank $N=5$. An explicit full-nine tuple of traceless Hermitian matrices $y_i\in M_5(\mathbb C)$, constructed below from the preceding Gaussian-integer example, satisfies

@@ -1,5 +1,7 @@
 # A quantitative determinant coupling gap
 
+Batch 78 continuation: [the universal fractional theorem](core-universal-fractional-determinant.md) closes the unrestricted determinant and averaged-pressure comparison by the normalized-adjoint gamma factorization. Arbitrary ordinary concave majorization is not claimed, and the original physical source assembly remains separate.
+
 Batch 77 continuation: the [universal gamma remainder](core-gamma-channel-remainder.md) proves the favorable rank endpoint and a kernel-sensitive resolvent lower bound. A [two-moment criterion](core-spin-channel-moment-remainder.md) and [flat-pencil boundary theorem](core-flat-pencil-determinant-boundary.md) address additional cases. The unrestricted finite-parameter bridge remains open.
 
 ## Result
