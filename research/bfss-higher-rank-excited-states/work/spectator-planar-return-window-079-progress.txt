@@ -1,0 +1,9 @@
+certified leaves=16 attempts=16 validated steps=2544 pending=112
+certified leaves=32 attempts=32 validated steps=5087 pending=96
+certified leaves=48 attempts=48 validated steps=7678 pending=80
+certified leaves=64 attempts=64 validated steps=10292 pending=64
+certified leaves=80 attempts=80 validated steps=13067 pending=48
+certified leaves=96 attempts=96 validated steps=15718 pending=32
+refine cell=98/128 reason=image not inside fixed direction window
+certified leaves=112 attempts=113 validated steps=18549 pending=17
+certified leaves=128 attempts=129 validated steps=21154 pending=1
