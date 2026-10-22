@@ -1,0 +1,2 @@
+validating actual-Wuu initializer to first downward z=0 crossing
+validating first-section box to next upward z=0 crossing
