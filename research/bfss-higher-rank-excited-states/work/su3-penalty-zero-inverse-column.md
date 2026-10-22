@@ -264,4 +264,3 @@ Consequently the actual squared-resolvent probe return has a norm limit with inn
 The two-weight source estimate has removed the strict \(3/2\) source loss in the old zero-Schur bookkeeping. It has also strengthened the actual dressed spectral budget from \(o(\sqrt\delta)\) to (15).
 
 Neither conclusion controls the positive real-boundary constants in [low probe dyadic criterion](su4-low-probe-dyadic-criterion.md). A column with one full inverse-energy factor can still have unresolved variation on small positive spectral shells. Equations (18)–(19) deliberately keep their sector restriction. To obtain the fractional total-weight return, one still needs a quantitative positive-boundary estimate or a source-specific cancellation in the real-energy Schur derivative. All original point coordinates, the persistent probe and the complete source Gram remain in that problem.
-
