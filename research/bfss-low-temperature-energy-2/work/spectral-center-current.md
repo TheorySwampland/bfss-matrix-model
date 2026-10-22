@@ -450,3 +450,5 @@ In particular, the remaining signed response can be written
 \]
 
 The same mass-dependent staircase is used at both temperatures. The explicit rank-linear contact cancels exactly between them. Formula (25) keeps the charge fluctuation, transverse orbital/gauge correlation, nongauge color-angular term, two-gamma kinetic term, and both potential correlations. No estimate yet bounds their complete signed expectation by a rank-uniform function integrable in \(s\). The two-block calculation establishes a concrete cancellation in the auxiliary fast state; transferring it to these actual-state correlations remains necessary for the original infrared and low-temperature claims.
+
+The subsequent [spectral angular calculation](spectral-angular-cancellation.md) retains the whole Hermitian cross-block angular operator and its moving-frame correction. Its auxiliary fast expectation cancels the full cross contact for arbitrary block counts and unequal gaps. For three or more blocks the isolated Casimir has an extensive defect, which the nongauge angular term cancels. The actual Gibbs transfer and the surviving slow, transverse and potential correlations remain open.
