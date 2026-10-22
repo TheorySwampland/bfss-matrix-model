@@ -1,5 +1,7 @@
 # Coherent macro normal return
 
+Batch 76 continuation: [the returned-child Yukawa observation](core-child-yukawa-capacity.md) captures a fixed positive fraction of this actual ordinary source and supplies an explicit fermionic rank decrement on its inherited support. Its heat-capacity operator keeps the full covariance and fallback; the combined capacity rate remains unresolved.
+
 The correlated macro source can be returned to the complete ordinary children with its normal coordinate and cross-fermion factors removed at an explicitly controlled loss. The return uses the scalar-background normal vacuum on the same actual slice. Its difference from the full interacting quadratic vacuum is bounded in **operator norm**, including the extensive Gaussian and Slater overlap cost. This reference is independent of child coordinates and therefore commutes exactly with the complete-child spectral projections; no commutation of the actual interacting vacuum is assumed.
 
 The raw returned coefficient has canonical ordinary slow energy, not an energy bound containing an uncomputed child connection. Its relative-center connection is computed in an explicit cap gauge, and the remaining derivative cost is paid. A wider residual collar also makes scalar localization affordable at the original mass scale. This gives an actual mass-order ordinary return on a sufficiently far regular macro family, with the failed geometry and all source cross-covariances retained.

@@ -1,5 +1,7 @@
 # Weak binary channel asymptotic
 
+Batch 76 continuation: [the full-kernel observation](binary-full-kernel-observation.md) promotes this amplitude to an ordinary operator between complete finite-dimensional zero kernels and proves its physical Gram limit. [Child-kernel transport](binary-child-kernel-transport.md) removes the dilation connection, while [the boundary source](binary-inner-boundary-source.md) identifies the remaining compact trace and moving-collar requirements. Nonvanishing and injectivity remain unproved.
+
 ## Result
 
 The actual global $H^8$ channel equation determines a complete leading angular profile in a negative Sobolev topology, not only its individual smoothed quadratic fluxes. The leading profile belongs to the common kernel of all sixteen free relative charges. It is allowed to be zero.

@@ -1,5 +1,7 @@
 # All-time averaged pressure from one-sided curvature bounds
 
+Batch 76 continuation: [the exact determinant coupling gap](core-determinant-coupling-gap.md) improves the sufficient criterion below by $1/8$ universally, or by $1/2$ on a common reducing scalar-Casimir sector, and covers arbitrary finite three-spin representations. The independent [Grassmann spatial channel](core-grassmann-curvature-channel.md) proves full concavity for another broad full-nine class. Neither supplies unrestricted comparison or actual source capture.
+
 The seventy-fourth-batch [uniform-time stability theorem](core-uniform-time-pressure-stability.md) extends every strict class below to a common pressure neighborhood even when the color kernel changes. The separate [orthogonal-coset theorem](core-orthogonal-coset-pressure.md) supplies additional full-nine majorization classes outside the sufficient one-sided criterion. Neither continuation asserts the unrestricted comparison or actual source capture.
 
 ## Result

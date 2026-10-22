@@ -1,5 +1,7 @@
 # The shrinking-band resonant source map
 
+Batch 76 continuation: [actual wavelength escape](stopped-wavelength-escape.md) and [weighted Hardy estimates](point-weighted-hardy-escape.md) give the complete source $g=o(q)$ and actual joint shell/polarization concentration. The critical weight-one and extra-weight source below remain open. The separate [quadratic physical Ward resonance](point-quadratic-ward-resonance.md) has a double spectral zero, but is not identified with this canonical connection source.
+
 ## Result and scope
 
 The canonical inverse near zero energy needs an extra center weight only in a shrinking positive stopped-energy band, and only in one simultaneous sixteen-charge polarization. This identifies a smaller quantitative target for the complete intrinsic connection.

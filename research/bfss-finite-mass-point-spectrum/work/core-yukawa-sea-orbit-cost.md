@@ -1,5 +1,7 @@
 # Gauge-orbit kinetic cost of the Pauli Yukawa sea
 
+Batch 76 continuation: [the complete spatial derivative cost](core-yukawa-sea-spatial-cost.md) is $669/128+O(\sqrt h)$ for the selected-plus-fast vacuum bundle at radius two, uniformly over central Fock states. It includes the orbit cost below and must not be added to it again. The remaining angular budget is positive, and transfer from the actual excitation-density bound still needs its annihilator derivative residual.
+
 ## Result
 
 The explicit selected-vacuum sea from [the current obstruction](core-yukawa-sea-current-obstruction.md) has a nonzero but affordable gauge-orbit kinetic cost. At its balanced radius $x=2$,
