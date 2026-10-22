@@ -1,0 +1,35 @@
+[
+  {
+    "rank": 2,
+    "polynomial_norm_squared": 2860,
+    "single_defect_norm_squared": 858,
+    "double_defect_norm_squared": 264,
+    "pair_secant2": "6/5",
+    "pair_secant4": "96/65",
+    "pair_secant4_decimal": 1.476923076923077,
+    "double_defect_cosine": "5/8",
+    "double_defect_cosine_decimal": 0.625
+  },
+  {
+    "rank": 3,
+    "polynomial_norm_squared": 31401903180,
+    "single_defect_norm_squared": 9249206368,
+    "double_defect_norm_squared": 2799686854,
+    "pair_secant2": "9249206368/7850475795",
+    "pair_secant4": "11198747416/7850475795",
+    "pair_secant4_decimal": 1.4265055658323955,
+    "double_defect_cosine": "912458165/1399843427",
+    "double_defect_cosine_decimal": 0.6518287312713866
+  },
+  {
+    "rank": 4,
+    "polynomial_norm_squared": 1378266999528940462656,
+    "single_defect_norm_squared": 402170049220605509792,
+    "double_defect_norm_squared": 120664841961003529568,
+    "pair_secant2": "1933509852022141874/1656570912895361133",
+    "pair_secant4": "30166210490250882392/21535421867639694729",
+    "pair_secant4_decimal": 1.4007717459939935,
+    "double_defect_cosine": "5026261415581201583/7541552622562720598",
+    "double_defect_cosine_decimal": 0.6664756804247042
+  }
+]

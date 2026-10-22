@@ -7,7 +7,7 @@ The actual maximally mixed fermion-singlet variance obeys the rank-uniform lower
 \ge\frac{2688}{25}(N^2-1)+\frac{63}{5}(N-1).
 \]
 
-It also has an exact positive coefficient formula at every rank, involving a polynomial in \(N\) variables rather than a matrix on the \(2^{8(N^2-1)}\)-dimensional fermion space. Exact calculations at ranks two through five give \(\operatorname{Var}_s(A_N)/(N^2-1)\) between approximately \(128.86\) and \(130.27\). A matching rank-uniform upper bound and a limiting constant remain unproved.
+It also has an exact positive coefficient formula at every rank, involving a polynomial in \(N\) variables rather than a matrix on the \(2^{8(N^2-1)}\)-dimensional fermion space. Exact calculations at ranks two through five give \(\operatorname{Var}_s(A_N)/(N^2-1)\) between approximately \(128.86\) and \(130.27\). The subsequent [antipodal-moment estimate](fermion-antipodal-moment.md) proves the actual upper bound \(O(N^{5/2})\) and normalized-trace concentration. A matching extensive upper bound and a limiting variance constant remain unproved.
 
 The [entry](../ENTRY.md) was read in full. This continues the exact [flavor variance reduction](fermion-effective-variance.md) and uses the actual singlet density and the effective operator of [large-mass effective fermion energy](large-mass-effective-fermion.md). No additional state or thermal prescription is substituted. The derivations below have not undergone independent review.
 
