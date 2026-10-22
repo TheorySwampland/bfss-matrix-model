@@ -1,0 +1,54 @@
+[
+  {
+    "rank": 2,
+    "nonzero_fourier_coefficient_count": 10,
+    "haar_integral_chi_rho_16": 1430,
+    "fermion_singlet_multiplicity": 366080,
+    "mean_c_plus": "32/5",
+    "variance_c_plus": "9408/325",
+    "variance_c_plus_over_N2_d": "784/325",
+    "mean_A": "-153/5",
+    "variance_A": "127008/325",
+    "variance_A_over_d": "42336/325",
+    "variance_A_over_d_decimal": 130.26461538461538
+  },
+  {
+    "rank": 3,
+    "nonzero_fourier_coefficient_count": 246,
+    "haar_integral_chi_rho_16": 5233650530,
+    "fermion_singlet_multiplicity": 342992521134080,
+    "mean_c_plus": "128/5",
+    "variance_c_plus": "2256521463168/13084126325",
+    "variance_c_plus_over_N2_d": "94021727632/39252378975",
+    "mean_A": "-408/5",
+    "variance_A": "13539128779008/13084126325",
+    "variance_A_over_d": "1692391097376/13084126325",
+    "variance_A_over_d_decimal": 129.34689373506947
+  },
+  {
+    "rank": 4,
+    "nonzero_fourier_coefficient_count": 11016,
+    "haar_integral_chi_rho_16": 57427791647039185944,
+    "fermion_singlet_multiplicity": 963478464865372183046651904,
+    "mean_c_plus": "64",
+    "variance_c_plus": "124732768286573974912/217529513814542371",
+    "variance_c_plus_over_N2_d": "7795798017910873432/3262942707218135565",
+    "mean_A": "-153",
+    "variance_A": "420973092967187165328/217529513814542371",
+    "variance_A_over_d": "140324364322395721776/1087647569072711855",
+    "variance_A_over_d_decimal": 129.01639125809024
+  },
+  {
+    "rank": 5,
+    "nonzero_fourier_coefficient_count": 723960,
+    "haar_integral_chi_rho_16": 1984476737434933493026545693225160,
+    "fermion_singlet_multiplicity": 8523262686955818280484057812251710964367360,
+    "mean_c_plus": "128",
+    "variance_c_plus": "71034136396422221899961727390018432/49611918435873337325663642330629",
+    "variance_c_plus_over_N2_d": "2959755683184259245831738641250768/1240297960896833433141591058265725",
+    "mean_A": "-1224/5",
+    "variance_A": "3835843365406799982597933279060995328/1240297960896833433141591058265725",
+    "variance_A_over_d": "159826806891949999274913886627541472/1240297960896833433141591058265725",
+    "variance_A_over_d_decimal": 128.8616219092891
+  }
+]

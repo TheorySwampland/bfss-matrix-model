@@ -373,22 +373,15 @@ For exactly two blocks, the fermionic kinetic contribution with scalar longitudi
 
 This removes a possible rank obstruction in the fermionic orbit cost. It does not solve the physical charge compatibility of a block reset: the neutral fast vacuum can accompany only a \(K\)-singlet slow vector. A general physical input may have a nontrivial slow \(K\) representation compensated by its fast representation, and its slow partial trace need not be a singlet. Resetting that input to the neutral fast vacuum would violate the constraint. A physical channel must preserve the matching representations or otherwise control their mandatory energy.
 
-## Next target
+## Macroscopic block continuation
 
-An unproved route to the missing macroscopic-block upper compression is to retain the same exact spectral chart, group consecutive eigenvalues into separated clusters, and reset only inter-block roots. The slow Hilbert space then retains all intra-block transverse matrices and fermions. Use the actual longitudinal gaps in the Gaussian frequencies, so no longitudinal internal-matrix remainder is introduced.
-
-For an intra-block gauge generator, mixing two inter-block Gaussian coordinates produces a factor \(\Omega_{ik}-\Omega_{jk}\). The elementary estimate \(|\Omega_{ik}-\Omega_{jk}|\le|\lambda_i-\lambda_j|\) cancels its possibly small intra-block angular denominator. The collinear fast fermion vacuum is invariant under each block group because its occupied spin subspace is constant on each ordered block pair. For a cross-block generator, the remaining bosonic action is a matrix version of the slow-fast differential expression in (7).
-
-These observations suggest an upper error of the form \(CR^{-3}T_{\rm slow}+CN^2[R^{-2}+s/R+(a^2+B^2)/R]\), where \(a\) bounds retained internal matrix operator norms and \(B\) bounds transverse block-center differences. This estimate has not been proved here: the complete contraction of the slow-fast bosonic differential terms and the exact spectral-density identification still need to be written down. Even such an upper bound would apply directly only to slow states that can be paired with the neutral fast vacuum; the matching nonabelian charge sectors remain a separate requirement for an actual general-input reset.
-
-Two pieces of that next target can already be stated exactly. If \(L_t=P_{\rm fast}\,i[t,\cdot]\vert_{\rm slow}\) is the real color map for a cross-block generator, the slow-fast bosonic orbit form is
+The upper-compression target proposed in the preceding continuation is now proved in [macroblock vacuum compression](macroblock-vacuum-compression.md). The complete metric uses the actual longitudinal eigenvalue gaps and all retained internal variables. Its weighted orbit-position term satisfies
 
 \[
-\frac1{4N^2}\sum_{t\ \mathrm{cross},r}\delta_t^{-2}
-\left\|\Omega^{-1/2}L_t\nabla_{Y_r}\phi
-+N\Omega^{1/2}L_tY_r\,\phi\right\|^2.
+P_{\rm pos}\le R^{-3}V_{{\rm int},1}
++CN^2(a_\perp^2+B^2)/R.
 \]
 
-Here the sum notation means cross-block generators. Its derivative part, after splitting the square, is at most \(2R^{-3}\langle T_Y\rangle\), using \(\sum_t\|L_tU\|^2\le2N\|U\|^2\). The remaining position bound involves \(\tfrac12\sum_{t,r}\delta_t^{-2}\|\Omega^{1/2}L_tY_r\|^2\) and has not been controlled here at the proposed scale.
+This relative slow-potential term removes the need to bound longitudinal block width. The proof also gives an exact weighted position functional and the alternative bound \(CN^2(a_\perp^2+B^2)(R^{-1}+a_1R^{-2})\). The partial spectral Jacobian is harmonic, so flattening the chart introduces no hidden scalar potential.
 
-For \(i,j\) in the same block \(A\), the fast Gaussian variance per real generator is exactly \(2\sum_{k\notin A}(\Omega_{ik}-\Omega_{jk})^2/(\Omega_{ik}\Omega_{jk})\). Its first moment is zero, so its cross term with the slow block Gauss generator vanishes. Dividing by the internal angular denominator and using the frequency-difference inequality above bounds the sum of these intra-block corrections by \(CN^2/R^2\), without a lower bound on internal eigenvalue gaps. These two partial estimates do not establish the full macroscopic-block upper compression.
+Combining that full upper compression with the actual-spectrum no-tube interaction lower bound proves a physical two-sided reset comparison on the neutral slow block sector. Arbitrary charged slow marginals still require a representation-compatible replacement; block invariance of a density is not sufficient to justify the neutral vacuum reset.

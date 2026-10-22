@@ -1,16 +1,17 @@
 # Large-mass effective fermion energy
 
-At every fixed rank and fixed positive inverse temperature, the first interaction correction to the actual ordinary singlet trace is explicit:
+At every fixed rank and fixed positive inverse temperature, the first two interaction terms in the actual ordinary singlet trace are explicit:
 
 \[
 \log Z_{N,m}(\beta)
 =-\frac92\beta m(N^2-1)+\log M_N
 +\frac{51}{5}\frac{\beta(N^2-1)}{m^2}
-+O_{N,\beta}(m^{-7/2}).
++\frac{\beta^2}{2m^4}\operatorname{Var}_s(A_N)
++O_{N,\beta}(m^{-5}).
 \tag{1}
 \]
 
-Here \(M_N\) is the full fermion-singlet multiplicity. The remainder is not asserted to be uniform in rank, so (1) does not establish the prescribed planar limit. The finite-dimensional effective operator producing this coefficient has spectral diameter at least \(16(N^2-1)\) on the fermion singlets.
+Here \(M_N\) is the full fermion-singlet multiplicity and \(A_N\) is the effective operator defined below. The remainder is not asserted to be uniform in rank, so (1) does not establish the prescribed planar limit. The finite-dimensional effective operator has spectral diameter at least \(16(N^2-1)\) on the fermion singlets. Its variance in the actual normalized singlet trace has the explicit extensive lower bound proved in [fermion Casimir character](fermion-casimir-character.md#actual-variance-lower-bound).
 
 The [entry](../ENTRY.md) was read in full. The Hamiltonian and normalization are those of the [problem](../input/21-bfss-low-temperature-energy.md). The exact zero-excitation susceptibility used below was already proved in the old [mixed Yukawa calculation](../../bfss-low-temperature-energy/work/mixed-yukawa-gain.md#exact-susceptibility); the new result here is its entry into the actual thermal asymptotic by a fixed-rank spectral argument. This derivation has not undergone independent review.
 
@@ -75,26 +76,27 @@ This argument uses finite-order polynomial Gaussian quasimodes, so it does not r
 Let \(u\in P\mathcal H\) be a normalized eigenvector of \(A_N\), with eigenvalue \(a\). Put
 
 \[
-u_1=-RFu,
-\qquad
-u_2=-R(Fu_1+Vu),
-\qquad
-u_\varepsilon=u+\varepsilon u_1+\varepsilon^2u_2.
+\begin{aligned}
+u_1&=-RFu,\\
+u_2&=-R(Fu_1+Vu),\\
+u_3&=-R(Fu_2+Vu_1-au_1),\\
+u_\varepsilon&=u+\varepsilon u_1+\varepsilon^2u_2+\varepsilon^3u_3.
+\end{aligned}
 \tag{7}
 \]
 
-Every vector in (7) is a finite sum of oscillator eigenvectors tensored with fermion vectors. All powers of the polynomial interaction act on them in \(L^2\). The terms of orders zero, one and two cancel exactly, leaving
+Every vector in (7) is a finite sum of oscillator eigenvectors tensored with fermion vectors. All powers of the polynomial interaction act on them in \(L^2\). The first and third corrections are odd under bosonic parity; the zeroth and second are even. In particular, \(Fu_2+Vu_1-au_1\) is odd and has zero projection onto \(P\), so the definition of \(u_3\) cancels the entire order-three source. The residual is
 
 \[
 \begin{aligned}
 (K_\varepsilon-e_0-\varepsilon^2a)u_\varepsilon
-={}&\varepsilon^3(Fu_2+Vu_1-au_1)\\
-&+\varepsilon^4(Vu_2-au_2).
+={}&\varepsilon^4(Fu_3+Vu_2-au_2)\\
+&+\varepsilon^5(Vu_3-au_3).
 \end{aligned}
 \tag{8}
 \]
 
-Because \(P\) has finite rank at fixed \(N\), the remainder is \(O_N(|\varepsilon|^3)\) in operator norm for this whole quasimode space, and its Gram matrix is \(1+O_N(\varepsilon^2)\).
+Because \(P\) has finite rank at fixed \(N\), the remainder is \(O_N(\varepsilon^4)\) in operator norm for this whole quasimode space, and its Gram matrix is \(1+O_N(\varepsilon^2)\).
 
 There are exactly \(M_N\) eigenvalues in the corresponding low cluster for small enough \(|\varepsilon|\). To see the exclusion of additional eigenvalues, use \(V\ge0\), the linear growth of \(F\), and, for every fixed \(0<\delta<1\),
 
@@ -108,7 +110,7 @@ On the trial space \(P\mathcal H\), the quadratic form is \(e_0+9d\varepsilon^2\
 
 \[
 \lambda_j(K_\varepsilon)
-=e_0+\varepsilon^2a_j+O_N(|\varepsilon|^3),
+=e_0+\varepsilon^2a_j+O_N(\varepsilon^4),
 \qquad 1\le j\le M_N,
 \tag{10}
 \]
@@ -141,7 +143,7 @@ Set \(\tau=\beta m\) in (10)–(12). The physical low eigenvalues are
 
 \[
 E_j(H_{N,m})
-=me_0+\frac{a_j}{m^2}+O_N(m^{-7/2}).
+=me_0+\frac{a_j}{m^2}+O_N(m^{-5}).
 \tag{13}
 \]
 
@@ -150,7 +152,8 @@ Therefore
 \[
 e^{\beta me_0}Z_{N,m}(\beta)
 =M_N-\frac\beta{m^2}\operatorname{Tr}_{\mathcal F_s}A_N
-+O_{N,\beta}(m^{-7/2}),
++\frac{\beta^2}{2m^4}\operatorname{Tr}_{\mathcal F_s}(A_N^2)
++O_{N,\beta}(m^{-5}),
 \tag{14}
 \]
 
@@ -161,12 +164,13 @@ which proves (1). Applying the same spectral expansion to the energy trace, rath
 E_{N,m}(\beta^{-1})
 =\frac d{N^2}
 \left(\frac92m-\frac{51}{5m^2}\right)
-+O_{N,\beta}(m^{-7/2}).
+-\frac{\beta}{N^2m^4}\operatorname{Var}_s(A_N)
++O_{N,\beta}(m^{-5}).
 \quad}
 \tag{15}
 \]
 
-The first algebraic interaction correction is independent of temperature at fixed rank. Temperature dependence already enters the weights of the different \(a_j\) at subsequent orders.
+The first algebraic interaction correction is independent of temperature at fixed rank. The next displayed term comes from the Gibbs weights of the different \(a_j\) and has a strictly negative energy coefficient. The [actual variance bound](fermion-casimir-character.md#actual-variance-lower-bound) proves that its magnitude after normalization by \(N^2\) is bounded away from zero as rank grows. This statement concerns the coefficient; the expansion remainder is still rank dependent.
 
 ## Nontrivial splitting
 
@@ -237,7 +241,7 @@ The finite-rank entropy makes this splitting visible without requiring the next 
 S_{N,m}(\beta)
 =\log M_N
 -\frac{\beta^2}{2m^4}\operatorname{Var}_s(A_N)
-+o_{N,\beta}(m^{-4}),
++O_{N,\beta}(m^{-5}),
 \qquad
 \operatorname{Var}_s(A_N)>0.
 \tag{18}
@@ -291,4 +295,4 @@ On fermion singlets the combined vector and four-form sum is scalar. The vector 
 
 ## Remaining issue
 
-The coefficient in (1) has an immediate planar limit after dividing by \(N^2\), but the expansion itself has only been proved at fixed rank. The non-scalar operator \(A_N\) can have extensive splittings, and a rank-uniform connected cumulant bound for it has not been established here. Thus neither (1) nor (15) permits exchanging \(m\to\infty\) and \(N\to\infty\), and neither establishes the required fixed-positive-mass planar energy limit. The generalized free-state Casimir identity and its rank-uniform small-occupation bound are recorded separately in [free fermion Casimir](free-fermion-casimir.md).
+The order-\(m^{-2}\) coefficient in (1) has an immediate planar limit after dividing by \(N^2\), but the expansion itself has only been proved at fixed rank. The subsequent [flavor variance reduction](fermion-effective-variance.md) and [character formula](fermion-casimir-character.md) identify the actual order-\(m^{-4}\) coefficient, compute it exactly at ranks two through five, and prove a positive extensive lower bound. A matching rank-uniform upper bound for that variance, its full-sequence limit, and higher connected cumulant bounds remain open. Thus neither (1) nor (15) permits exchanging \(m\to\infty\) and \(N\to\infty\), and neither establishes the required fixed-positive-mass planar energy limit. The generalized free-state Casimir identity and its rank-uniform small-occupation bound are recorded separately in [free fermion Casimir](free-fermion-casimir.md).

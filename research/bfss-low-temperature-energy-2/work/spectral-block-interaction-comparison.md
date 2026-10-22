@@ -383,6 +383,16 @@ P_0^\parallel(H-H_{\rm slow,kin}-T_{\rm orbit})P_0^\parallel
 
 Both sides use the same reference and preserve its positive regulator remainder. Thus the interaction contribution to the reset error decays whenever \(a,B=o(\sqrt R)\). The abelian moving-vacuum calculation supplies the omitted kinetic and orbit terms in its stated abelian scope; extension of that geometric calculation to charged nonabelian blocks is not claimed here.
 
+An actual-longitudinal-gap variant removes the longitudinal internal amplitude from the lower bound. In each block diagonalize the actual \(D=X_1\), use \(\Omega_{uv}=\sqrt{(\lambda_u-\lambda_v)^2+s}\) for every cross-root boson and the actual positive gap \(|\lambda_u-\lambda_v|\) for the \(\Gamma^1\)-band fermions, and assume all cross gaps are at least \(R\). The longitudinal quadratic remainder then disappears. Set \(a_\perp^2=\sum_{I>1}\|A_I\|_{\rm op}^2\). Equations (23b)–(23c) still hold with \(a_\perp\). The transverse fast-fermion perturbation has zero vacuum scalar by its spin trace even when frequencies vary within a rectangle; its pure pair block is bounded by (12). Together with (16), this gives
+
+\[
+H\ge H_{\rm slow}^{\rm actual}+(1-\epsilon)K^{\rm actual}
+-C_\epsilon N^2\left[\frac{a_\perp^2+B^2}{R}+\frac1{R^2}\right],
+\tag{23f}
+\]
+
+provided \(a_\perp/R\) is sufficiently small. No bound on the longitudinal internal amplitude is used. The positive scalar \(8\sum_{u<v\ {\rm cross}}(\Omega_{uv}-|\lambda_u-\lambda_v|)\) is retained in \(H_{\rm slow}^{\rm actual}\). The [macroblock moving-vacuum calculation](macroblock-vacuum-compression.md) develops the matching upper compression, including the weighted internal longitudinal potential. Equation (23f) is the interaction input; physical charge compatibility remains necessary for a reset.
+
 ## Support and physical reset
 
 A tube cutoff can be made compatible with the Gaussian reference. In the flat spectral coordinates, each matrix entry has Gaussian covariance at most \(1/(2NR)\). A fixed finite net of the complex unit sphere, followed by the scalar Gaussian tail bound, gives constants independent of rank such that
