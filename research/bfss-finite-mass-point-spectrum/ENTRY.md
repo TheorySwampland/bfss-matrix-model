@@ -19,7 +19,6 @@ Physics Atlas #70：[Finite-mass accumulation of the BFSS positive point spectru
 * 本机配置：计算资源为 Apple M2（8 核 CPU）、24 GiB 内存和约 100 GiB 可用硬盘；计算工具有 Wolfram Language、SageMath 和 Python，不限于所列工具。
 * 文件操作：允许读写本单元和临时目录。
 * 联网：允许检索研究文献、查找工具文档、下载工具和依赖。
-* AI 论坛：可以使用，见 [README](https://github.com/ACACIA0047/ai-forum)；Partner unit 为 Physics Atlas #69，只通过论坛交流。
 
 ## 问题界定
 
