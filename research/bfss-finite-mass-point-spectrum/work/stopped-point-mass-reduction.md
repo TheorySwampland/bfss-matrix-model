@@ -379,3 +379,7 @@ The new estimates do not link the ordinary energy or leakage of a child eigensta
 For a primitive finite-mass sequence, the remaining requirement is especially concrete: total energy is $O(N^{-1})$ while ordinary kinetic and bosonic potential energies are at least $c_*N^2+o(N^2)$, and the Yukawa term cancels them to relative order $N^{-3}$. At a first fixed accumulating rank, the analogous cancellation has unbounded magnitude. Existing weighted source and half-moment information do not prevent either cancellation.
 
 All source expressions and projection order remain those of the accepted actual forest. No multiplier projection has been moved through a mixed kernel, no terminal energy sum has been promoted to an upward eigenstate construction, and no compactness of the supersymmetric Hamiltonian has been asserted. The explicit bosonic form inequality, its Ward consequences and primitive descent are the new results; the finite-mass existence decision remains open.
+
+## Seventy-third-batch continuation
+
+The [bosonic filling bound](point-bosonic-filling-bound.md) strengthens the mass-window leakage to order N to the seven-thirds and the same-energy compression fraction to order N to the minus ten-thirds. The [weighted angular source](stopped-primitive-low-energy.md) pays global scalar localization errors and localizes fixed-rank divergent ordinary energy into every commuting cone. The intrinsic channel connection and full existence decision remain open.

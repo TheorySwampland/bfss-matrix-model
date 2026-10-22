@@ -1,5 +1,7 @@
 # Physical binary square column
 
+The seventy-third-batch [complete cubic coefficient calculation](binary-cubic-charge-factorization.md#sea-sign) corrects the sign of the axial Wick coefficient in (32), and the same positive-sign statement in the result paragraph below: its right side is **minus** $\frac1{4d^3}\sum_{r\ne e,q}\omega_q\theta_s^q(\Gamma^rv)\xi_{rq}$. The actual ground covariance is $(I-iJ_{\rm col}\otimes\Gamma^e)/2$ for the displayed $Y_z$ and $R_\partial$ conventions. The absolute bound (33), physical square, metric symbol, and normal-column size estimates are unchanged. This notice supersedes that coefficient's old sign; the new note gives the canonical-square sign check and the resulting complete cubic combination.
+
 The thirty-ninth-batch [complete response graph](binary-response-form.md) bounds the entire reconstructed metric form by $O(N^{-5/6})$. The fortieth-batch [connected-response theorem](binary-connected-response.md) additionally controls the actual moving quartic and orbit-square responses at $O(N^{-5/6})$, and the mixed $SM$ term and two corrections to the vacuum derivative at $O(N^{-7/12})$. The leading derivative, Laplacian, noncommuting curvature and odd column remain unresolved. The [axial contraction](binary-axial-contraction.md) retains its separate frozen scope; the exact moving intertwiner does not remove its slow denominator or transport defects.
 
 ## Result

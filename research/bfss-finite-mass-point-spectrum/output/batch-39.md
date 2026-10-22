@@ -1,5 +1,7 @@
 # Thirty-ninth research batch
 
+Batch-73 correction (2026-10-22): the signed axial Wick coefficient and resulting isotropy statement in this historical report are superseded by [the canonical sea-sign correction](../work/binary-cubic-charge-factorization.md#sea-sign). The affected primary notes identify the corrected formulas; their absolute norm and independent static/metric bounds retain their stated scope. The original report is preserved below.
+
 ## Outcome
 
 Physics Atlas #70 remains unresolved. The true full Dirichlet low packet now has scalar-potential and Yukawa polynomial images with form energy below the normalized radial scale. The binary calculation closes the complete ordered response graph and bounds the entire reconstructed metric form below the target charge error. Axial nonmetric Wick contractions give additional subtarget frozen coefficients, while the actual moving contraction remains open. The forest calculation advances transport through the original extraction and redundant-label grouping, retaining the later-suffix Clifford and stopped-current gaps.

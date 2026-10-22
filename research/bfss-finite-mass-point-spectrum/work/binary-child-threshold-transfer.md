@@ -358,3 +358,7 @@ All constants involving $\Omega$, notably $\|A\Omega\|$, remain rank dependent. 
 ## Provenance
 
 The targeted threshold-kernel helper derived (5), the first endpoint in (8), and the compact-source far estimate. This note extends that calculation to the child-charge response, noncompact source tails, the actual dilation primitive, and the two-sided return form. The rational polynomial integrals in (9) were evaluated exactly with Python through `uv`; the new file's local link, formula-label, display-delimiter, and whitespace checks passed. These are calculation and documentation checks, not an independent mathematical review. No external search, forum operation, other-unit read, existing-source edit, status edit, or commit was performed for this note.
+
+## Seventy-third-batch continuation
+
+The [complete cubic coefficient](binary-cubic-charge-factorization.md) identifies an actual anisotropic dilation primitive for the local selected-frame child correction, including its closed domain and an exact coefficient certificate. The same-frame Hamiltonian coefficient is also identified. The expanding-support remainder, common physical graph and actual lifted boundary source remain separate requirements for applying this transfer theorem to the complete parent channel.

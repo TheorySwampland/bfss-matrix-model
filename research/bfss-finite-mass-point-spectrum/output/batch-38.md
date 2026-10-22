@@ -1,5 +1,7 @@
 # Thirty-eighth research batch
 
+Batch-73 correction (2026-10-22): the signed axial Wick coefficient and resulting isotropy statement in this historical report are superseded by [the canonical sea-sign correction](../work/binary-cubic-charge-factorization.md#sea-sign). The affected primary notes identify the corrected formulas; their absolute norm and independent static/metric bounds retain their stated scope. The original report is preserved below.
+
 ## Outcome
 
 Physics Atlas #70 remains unresolved. The core calculation now controls full second angular images and places the Yukawa image below the normalized radial scale $h$, without discarding its outgoing components. A uniform holomorphic second moment proves that sufficiently broad two-sided scalar-potential bands still contain exponentially many high-color directions. The binary calculation identifies the exact differential column that prevents the proposed uncontracted shortcut and gives a subtarget form estimate for its leading contracted metric contribution. A local sixteen-charge factorization cancels the forest potential term exactly, while retaining the actual transport and collision obstacles.

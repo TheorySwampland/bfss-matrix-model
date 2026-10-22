@@ -1,5 +1,7 @@
 # Axial binary Wick contraction
 
+The seventy-third-batch [complete cubic coefficient calculation](binary-cubic-charge-factorization.md#sea-sign) corrects the ground covariance stated after (4) to $(I-iJ_{\rm col}\otimes\Gamma^e)/2$. Consequently the right side of (11) has a minus sign. The even overlap (9) and contribution (10) are unchanged, so (12) is corrected to $d^{-3}\sum_q\omega_q\bigl(a_{e,q}\xi_{e,q}+\frac12\sum_{r\ne e}a_{r,q}\xi_{r,q}\bigr)$. The old isotropy claim, including that wording in the scope below, is superseded. Its norm bound (13), the static calculation, and all statements leaving the moving Schur contraction open retain their scope. The new note keeps both odd cross terms and the slow denominator before obtaining the complete cubic result.
+
 ## Scope
 
 The scalar axial nonmetric column has two useful contracted rank gains. Its moving-vacuum first derivative, combined with the odd Yukawa row, gives a spatially isotropic frozen coefficient bounded by $C\sqrt N d^{-3}\|p_*u\|$. Its static frozen contraction is bounded by $CNM\sqrt N/d^4$. Both are $O(N^{-5/6})$ at the natural singleton separation under the stated kinetic premise. The complete moving Schur contraction remains open.

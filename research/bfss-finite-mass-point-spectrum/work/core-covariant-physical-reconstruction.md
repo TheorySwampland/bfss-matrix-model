@@ -433,3 +433,7 @@ The new unweighted result proves strong actual cancellation for $[\mathsf A,\del
 The Casimir argument does not extend automatically to the moving inverse-inertia observable. Its coefficients introduce another kinetic current and do not have the constant-Casimir transition mechanism used in (15). No disappearance of the inverse-inertia phase curvature, raw-response tightness, or finite-mass point spectrum follows here.
 
 The inputs are the actual packet, complete force-column bound, native row/column theorem, Lie--Clifford coupling bound, covariant band theorem, and finite-degree Yukawa commutator bound in the linked local notes. The new derivations are the Casimir transition estimate, complete Casimir source closure, sector-changing physical return, and spin-traced raw-source bridge. One targeted helper derived (31)--(38); its exact signs and normalization were combined with the Casimir estimate in this note. All fermions and the full physical Gauss relation are retained. No external source, other research unit, or forum was used.
+
+## Seventy-third-batch continuation
+
+The [returned-current theorem](core-returned-current-control.md) proves the missing native bounds for the returned multiplier and its adjoint. The full current has a mandatory low-energy component; its connection contribution and complete remaining cancellation are explicit. The current is not shown negligible, and no raw-response or point-spectrum exclusion is inferred.
