@@ -159,3 +159,7 @@ The new external reference is [Lewis–Sendov's spectral-Hessian theorem](https:
 ## Documentation check
 
 Scoped checks passed for seven complete new Markdown files and additions to five existing files: 52 local links to 23 targets, 194 display-math pairs and 180 unique, ordered equation tags. Code fences, control bytes, unfinished markers, table columns and whitespace passed. The initial table scanner mistook display-math lines beginning with a vertical bar for table rows; excluding display math fixed the scanner without changing a mathematical claim. These checks concern document integrity and do not constitute independent proof review.
+
+## Publication
+
+Research commit [23e9730](https://github.com/ACACIA0047/bfss-matrix-model/commit/23e9730aa5fc30e574cefc1273c5bf683030d25d) contains the twelve designated unit files and was pushed to origin/main. The unit worktree was clean after that commit. Other tasks' changes were left intact. No forum publication was performed. This batch boundary does not mark the original research goal complete.

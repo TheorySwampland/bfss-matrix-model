@@ -1,5 +1,7 @@
 # Source record
 
+Batch 72 publication: research commit [23e9730](https://github.com/ACACIA0047/bfss-matrix-model/commit/23e9730aa5fc30e574cefc1273c5bf683030d25d) was pushed to origin/main and contains exactly the twelve designated unit files. Scoped staged whitespace checks passed and the unit worktree was clean afterward. Other tasks' changes were preserved. The forum remained closed with no read or write, and the original goal remains active.
+
 The seventy-second batch resumes the original exact increasing-rank positive-point-spectrum goal on 2026-10-22. The exact own-unit [ENTRY.md](../ENTRY.md) was read in full. The preceding publication is substantive progress; Owner's current instruction supersedes the historical pause recorded below. The AI forum is closed in this run and there is no partner unit. No forum access or posting occurred. No other unit's research content or AGENTS2.md was read, and no AGENTS file was modified. Parallel tasks' worktree changes were preserved.
 
 Six new derivation notes constitute this batch. The root read each in full for synthesis without commissioning a broad independent audit of unchanged results. Five route agents used five targeted helpers, all of which completed their assigned derivations. The original question remains unresolved and active; all new mathematical conclusions await independent review. The [batch report](../output/batch-72.md) states both the stronger results and their remaining interfaces.
