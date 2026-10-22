@@ -568,3 +568,7 @@ The result removes a local quantum loss on a broad noncommuting class. It does n
 ## Seventy-first-batch continuation
 
 The seventy-first batch proves a quantitative full-nine pressure theorem near any commuting tuple, with an actual adjoint normal-slice application at each prescribed time. Its radius depends on gap and time. A separate exact general self-adjoint example refutes a stronger pointwise-spinor concave-function extension, without refuting the original pressure comparison. See [local pressure](core-nine-direction-local-pressure.md) and [the compression obstruction](core-nine-direction-compression-obstruction.md).
+
+## Seventy-second-batch continuation
+
+The [quadratic stability estimate](core-quadratic-pressure-stability.md) improves the omitted-spatial-direction error from linear to quadratic, retains the triality deficit and supplies a color-pinching bound. The separate [SU(5) obstruction](core-skew-pressure-comparison.md) rules out full pointwise concave majorization even for actual adjoints. It does not contradict the successful comparisons above or the still-open averaged pressure target.

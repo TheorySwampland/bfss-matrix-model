@@ -591,3 +591,7 @@ $M_I^{1/2}P(s-B_0\chi)+[T_I,M_I^{1/2}]P\chi$
 retains the complete $\chi$, and the angular orders
 $P\kappa_{\rm ang}F_c^*$ and $F_c\kappa_{\rm ang}P$
 are unchanged. No threshold projection has been moved through an actual mixed kernel. No external literature, forum source, numerical research calculation, or symbolic research calculation was used.
+
+## Seventy-second-batch continuation
+
+The [quantitative point-state derivation](stopped-point-mass-reduction.md) upgrades strict leakage to an explicit rank-dependent cubic inequality and an order-N-squared lower bound in the finite-moment mass window. It also proves fixed-rank ordinary-energy escape and refines terminal descent to primitive atoms whose whole eigenspaces have finite half moment and finite multiplicity. The original accumulation decision remains open.

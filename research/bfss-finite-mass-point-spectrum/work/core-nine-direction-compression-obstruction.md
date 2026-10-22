@@ -306,3 +306,7 @@ $$
 The first is the principal-minor expansion and the skew determinant–Pfaffian identity; the second is Cauchy–Binet. Formula (12) gives an actual-adjoint algebraic route: a coefficientwise comparison of these sums would prove (11), hence the desired logcosh comparison by its positive determinant product. No such comparison is proved here. In particular pairing of the eigenvalues alone is insufficient to infer every partial-sum inequality for a rectangular compression.
 
 The counterexample above relies on a nonpaired top spectrum, so its first-partial-sum mechanism cannot transfer directly to (9): there $\lambda_1(A^2)=\lambda_2(A^2)$ and $\lambda_1(B_v^*B_v)\le\lambda_1(A^2)$ by compression. Higher partial sums and the determinant comparison remain genuinely open in this note.
+
+## Seventy-second-batch continuation
+
+The [actual-adjoint extension](core-skew-pressure-comparison.md) now gives an exact full-nine SU(5) pointwise concave-majorization counterexample with capped-function defect greater than 264. It also proves realification and adjoint spectator-amplification reductions. Thus actual-adjoint structure does not rescue the stronger pointwise concave proposal; logarithmic-determinant, logcosh and averaged-M comparisons are still distinct open questions.
