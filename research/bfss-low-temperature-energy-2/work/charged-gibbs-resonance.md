@@ -2,7 +2,7 @@
 
 The canonical thermal multiplier estimate for a free neutral fast pair does not follow from a small relative interaction bound when the slow charge sector is unrestricted. This note gives an exact joint physical Gibbs counterexample. Its interaction satisfies \(\lvert V\rvert\le\varepsilon K\) with arbitrarily small \(\varepsilon\), with no additive form error. The Hamiltonian remains positive, and the positive zero-point term is retained.
 
-The construction uses the oscillator and source from [fast singlet resonance](fast-singlet-resonance.md), but places the pair in a joint singlet space with a three-state charged slow system. It makes the charge-floor issue in [thermal reset](fast-thermal-reset.md#charge-compatible-reset) explicit. This is an obstruction to a proposed abstract inference, not a counterexample to BFSS or its target coefficient.
+The construction uses the oscillator and source from [fast singlet resonance](fast-singlet-resonance.md), but places the pair in a joint singlet space with a three-state charged slow system. It makes the charge-floor issue in [thermal reset](fast-thermal-reset.md#charge-compatible-reset) explicit; the [charge-preserving reset theorem](charge-preserving-gibbs-reset.md) controls the surplus above that floor while retaining the actual charge distribution. This is an obstruction to a proposed abstract inference, not a counterexample to BFSS or its target coefficient.
 
 ## Joint physical model
 
