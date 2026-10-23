@@ -1,5 +1,7 @@
 # Actual balance graph coefficient and current transport
 
+**Batch 86 continuation.** The [graph-excess calibration](core-balance-graph-excess-calibration.md) gives a quantitative actual Gaussian variance-mixture comparison from excess above the coefficient $192$. The [endpoint theorem](core-balance-endpoint-rigidity.md) gives native form and output-energy rigidity if that coefficient is attained, and exhibits free physical monogenics preventing a scalar-oscillator contradiction. The actual matching upper coefficient remains unproved.
+
 ## Result
 
 The original physical source satisfies two further quantitative constraints. First, the balance variance threshold at $r^2=3$, $U=4$ forces an explicit lower coefficient for its actual balance-image energy:

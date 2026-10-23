@@ -1,5 +1,7 @@
 # Normal curvature error at the threshold
 
+**Batch 86 update.** The [rank-two energy-column theorem](rank-two-curvature-energy-column.md#result) improves the full rank-two compression to $O(E)$, including the whole zero kernel and positive continuum, using an energy-form bound for the complete rank-two remainder. The [dimer current consequence](dimer-mass-current-column.md#necessary-high-rank-current) then places the leading massive point-state current in leaves of rank at least three. The general-rank $O(E^{3/4})$ remainder estimate below is unchanged.
+
 Batch 78 continuation: [paired first-cut contraction](paired-first-cut-curvature.md) removes redundant dyadic curvature and its scalar source at $O(E)$, retaining the finite different-cut/axis connection. [Spectral-moment descent](spectral-moment-curvature-descent.md) identifies a sufficient higher graph premise without asserting it for the actual map.
 
 The complete one-refinement curvature error is smaller than the charge scale on the entire reduced low-energy interval. The critical inverse-radius term in the previous budget came from bounding the quadratic fast remainder by a constant on the original hard tube. The actual oscillator moment removes that loss. Weighted versions of the same physical tube estimate then control the complete normal block, removed common band, original fast tail, cutoff current and scalar patch together.

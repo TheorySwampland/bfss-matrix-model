@@ -1,5 +1,7 @@
 # Bounded-child curvature in the massive window
 
+**Batch 86 update.** The [actual rank-two energy column](rank-two-curvature-energy-column.md#result) proves the missing positive-input estimate for $n=2$ and improves full compression to $O(e)$. The [all-dimer current theorem](dimer-mass-current-column.md#necessary-high-rank-current) makes every dimer-leaf contribution $O(N^{-1})$ at the original sufficient floor, so leaves of rank at least three must carry any leading massive point-state current. Columns for larger children and signed high-rank current capture remain unresolved.
+
 ## Result and scope
 
 Graded anticommutation improves the curvature bound for $p$ retained interacting children from a sum of child norms to their Euclidean sum. From the available child spectral compression alone, the resulting factor $\sqrt p$ is optimal, even with a total-energy cutoff and purely continuous child spectra. The full BFSS zero-mode couplings are better: their aggregate contribution is $O_m(\sqrt p\,E^{3/2})$ when all child ranks are at most a fixed $m$.

@@ -1,5 +1,7 @@
 # Quantitative decay of the invisible rank-two kernel
 
+Batch 86 continuation: [actual exponential transfer](binary-invisible-exponential-transfer.md) proves every strict subcritical native weight $e^{a r^{3/2}}$, $0<a<2k/3$, on the complete invisible kernel, with $k=2\cdot2^{1/4}$. Its invisible Dirichlet poles obey the corresponding exponential upper bound. The inverse-weighted boundary residue and amplitude injectivity remain unresolved.
+
 Batch 81 continuation: the [formal completion](binary-evanescent-formal-completion.md) extends the separately constructed evanescent branch through every order without logarithms and realizes it by an actual physical section with a flat charge residual. Its radial-cutoff energy cost is asymptotic to $2\sqrt2\,R_0$; exact exterior existence and global matching remain open.
 
 **Batch 80 update.** The [actual sixteen-charge evanescent first jet](binary-evanescent-common-charge.md) is Weyl even and has explicit nonzero open-fast feedback while retaining exponential radial decay and zero algebraic amplitude. It is an exterior test section with a quantified residual, not an exact common zero mode. Compatibility through this first transport does not remove the exact boundary-matching obstruction below.

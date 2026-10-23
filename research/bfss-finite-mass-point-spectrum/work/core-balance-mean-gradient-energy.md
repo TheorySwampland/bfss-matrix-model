@@ -1,5 +1,7 @@
 # Energy cost of resolving the actual conditional balance mean
 
+**Batch 86 continuation.** The [regressed calibration](core-balance-regressed-calibration.md) uses the controlled actual balance-observation bank without a scalar mean partition. The [graph-excess theorem](core-balance-graph-excess-calibration.md) gives a separate spectral variance-mixture constraint. Neither controls the actual conditional residual susceptibility or supplies the missing graph upper coefficient; the localization debit below remains valid.
+
 A scalar observation that sorts the actual conditional balance mean into bins of width $\sqrt h$ has an exact form-energy debit proportional to $h$ times its weighted gradient energy. At the scalar well, when a small connected fourth-moment defect forces the mean roughness proved in the preceding batch, this debit has a strictly positive coefficient at scale $h$. It cannot be omitted while reusing the hypothesis $q_L=o(h)$ after that observation.
 
 The original source energy is not bounded below by this observation cost. At native heat time $\tau/h$, a fixed $O(h)$ debit is an order-one source cost, so a heat comparison may still pay it. The result identifies the cost of a concrete mean-resolving construction, not a general prohibition on every heat route.

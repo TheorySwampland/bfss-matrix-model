@@ -1,5 +1,7 @@
 # Rank cost of logarithmic cluster stopping
 
+**Batch 86 update.** The [rank-two energy column](rank-two-curvature-energy-column.md#result) now closes the dimer spectral input. Its [original massive-band consequence](dimer-mass-current-column.md#original-massive-band) bounds all dimer-leaf currents by $O(N^{-1})$, including dimers alongside larger cores. The logarithmic source costs and signed high-rank capture gaps below remain unresolved.
+
 ## Result and scope
 
 The qualitative fixed-rank induction has two quantitative costs that must be kept separate: the logarithmic source on an actual cluster product, and capture by the original child maps at the radii that this source estimate permits. This note improves the whole-product kernel constant, solves the source-length optimization exactly, and gives explicit original-gap configurations showing why a large parent radius does not by itself force small terminal ranks.

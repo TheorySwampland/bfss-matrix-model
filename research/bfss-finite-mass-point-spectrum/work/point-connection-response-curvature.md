@@ -1,5 +1,7 @@
 # Curvature of the complete connection response
 
+**Batch 86 continuation.** The [compatible-image current](point-compatible-image-angular-current.md) cancels explicit connection terms in the returned angular form and controls the compatible curvature trace and bounded radial response at $R=N^{16}$; the original unbounded coordinate input and its Gram term remain uncontrolled. The [bounded-probe core comparison](point-bounded-probe-core-capture.md) preserves the whole atom and approximates compact-probe output in the untouched root core, without proving exterior capture.
+
 ## Result and scope
 
 The complete regularized connection response has an exact covariant angular expression with an explicit defect of the corrected charge algebra. That defect can be decomposed into the corrected anticommutators and the differences of the corrected charge squares. The decomposition uses bounded spectral functions and form sandwiches; it does not differentiate the retained connection.

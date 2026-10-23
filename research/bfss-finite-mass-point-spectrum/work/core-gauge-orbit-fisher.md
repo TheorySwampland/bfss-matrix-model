@@ -1,5 +1,7 @@
 # Gauge-density Fisher cost and an ambient matrix comparison
 
+**Batch 86 continuation.** The [buffered Casimir observation](core-low-casimir-buffered-observation.md) uses the actual adjoint propagation and force column to delete a fixed small color band with error $O(e)+O(e^{-cN})$ at the original source energy $e$, retaining an exact shell-supported Schur correction. The [joint well witness](core-joint-gauge-well-limitation.md) shows that the optimized multiplication potential below remains negative on an actual full-Fock density. A comparison retaining kinetic energy remains open.
+
 ## Result and scope
 
 Gauge covariance identifies a genuine part of the actual spatial density derivative with a fermionic unitary-orbit tangent. It therefore supplies a spatial application of nonthermal Bures coercivity without identifying an arbitrary force rotation with a coordinate derivative. The exact denominator is an inverse-inertia-weighted contraction of the actual fourth moment. The full scalar Fisher energy is retained.

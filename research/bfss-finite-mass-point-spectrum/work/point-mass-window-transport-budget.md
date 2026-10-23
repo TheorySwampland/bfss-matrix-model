@@ -1,5 +1,7 @@
 # Mass-window transport budget
 
+**Batch 86 continuation.** The [compatible-image current](point-compatible-image-angular-current.md) controls a compatible curvature trace and bounded radial response at $R=N^{16}$, while the original unbounded coordinate input remains uncontrolled. The [bounded-probe core comparison](point-bounded-probe-core-capture.md) gives an explicit approximation in the retained root core, without exterior capture. At this floor the radius-curvature bound below is absolute $O(N^{-1/2})=O(q)$ decay, not $o(q)$.
+
 ## Result and scope
 
 The complete connection has a substantially larger available rank bound than its geometric part alone. Retaining the common diagonal in the corrected charge, however, cancels the largest diagonal term from the all-form extraction error. The resulting explicit bookkeeping gives a corrected three-halves graph coefficient $CN^{21}$ and a sufficient fixed-width transport floor $R\gg N^{42}$ at the physical mass scale. That floor is sufficient for the stated estimates, not a necessary physical scale.

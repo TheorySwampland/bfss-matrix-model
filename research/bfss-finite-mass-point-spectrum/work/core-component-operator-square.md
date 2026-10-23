@@ -1,5 +1,7 @@
 # Operator square and induced component current
 
+**Batch 86 continuation.** The [singlet depletion](core-component-singlet-depletion.md) supplies sharp full and half-color-singlet columns and an energy-preserving Schur reduction on the physical Dirichlet space. The [nested-current bound](core-component-nested-current-bound.md) gives explicit rank-independent constants while retaining the derivative and zero-point tradeoff. Neither result proves a complementary well gap.
+
 ## Result
 
 The original component oscillator admits an exact operator-valued square completion. Its induced current counterterm remains a positive full-Fock matrix, and the remainder retains all current noncommutativity. The identity holds on the actual joint Dirichlet form without changing the retained kinetic energy, source Gram or covariance. It does not require a momentum translation.

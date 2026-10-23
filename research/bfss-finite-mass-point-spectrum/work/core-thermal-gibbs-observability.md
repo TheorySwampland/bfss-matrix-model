@@ -1,5 +1,7 @@
 # Integrated graph observability under the actual Gibbs weight
 
+**Batch 86 continuation.** The [actual future-filter example](core-thermal-filtered-force.md) shows that the prefix variance floor alone need not survive future Gibbs weighting; its shrinking domains have a divergent scalar-pressure debit and do not refute the integrated result below. The [frequency-curvature identity](core-thermal-frequency-curvature.md) removes the frequency cap and gives extensive well forcing while leaving actual drift and metric-derivative costs unpaid.
+
 ## Result
 
 The actual Gibbs midpoint law has a positive extensive chronological-entropy rate after an explicit startup debit. The proof combines the Gaussian graph's velocity noise with the integrated drift budget of every finite-entropy path tilt. It retains the complete scalar weight, both midpoint endpoints, Dirichlet killing and the full Fock trace. No exceptional-path contribution is added.

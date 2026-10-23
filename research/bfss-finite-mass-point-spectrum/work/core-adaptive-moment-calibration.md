@@ -1,5 +1,7 @@
 # Adaptive covariance calibration with the actual fourth moment
 
+**Batch 86 continuation.** The [balance-regressed calibration](core-balance-regressed-calibration.md) adds actual centered $B/\sqrt h$ and $B^2/h$ observations, exact positive finite-Gram optimization and a physical contracted charge-transport identity, retaining the full scalar Fisher term. The integrated observation bank is controlled; its remaining rank-uniform residual susceptibility is not.
+
 An actual conditional covariance can supply its own quadratic kinetic calibration. The coefficient is obtained from a one-particle Sylvester equation; no thermal comparison density, full trace-distance approximation or many-body modular inverse is needed. Centering on the actual covariance eliminates the covariance-error term and retains the entire scalar Fisher energy. The remaining debit is a signed contraction of the actual fourth moment.
 
 Optimizing one scalar amplitude turns the signed estimate into a positive gain: the same-covariance Gaussian geometry divided by its actual relative susceptibility. A separate sharp susceptibility theorem controls the possible loss by $m/2$ on the full Fock space, while the original physical Gauss covariance gives a rank-uniform geometric floor if that actual relative susceptibility is bounded. No such bound is asserted for the unresolved low-energy source.
