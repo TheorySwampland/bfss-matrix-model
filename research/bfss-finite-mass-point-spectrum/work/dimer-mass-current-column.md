@@ -1,5 +1,7 @@
 # Dimer current from the physical energy column
 
+**Batch 87 continuation.** The [rank-three channel analysis](rank-three-channel-zero-column.md) identifies a conditional obstruction to a pure higher-rank inverse column and formulates a bounded channel-zero square correction. Its natural $O(e^{3/2})$ debit would still be harmless for the massive-current product estimate. The actual all-dimer result below remains unchanged; the corrected rank-three square is unproved.
+
 ## Result and scope
 
 The actual rank-two positive-input energy column controls the sum of all dimer curvature terms by the total dimer energy. On a terminal product with $p$ dimers and total dimer energy at most $e$, the resulting bound is

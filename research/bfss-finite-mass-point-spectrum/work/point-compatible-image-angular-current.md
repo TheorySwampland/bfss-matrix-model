@@ -1,5 +1,7 @@
 # Angular current on the actual compatible image
 
+**Batch 87 continuation.** The [coordinate-error anticommutator](point-coordinate-error-anticommutator.md) eliminates the charge on the bounded coordinate defect after filtered return, but retains the complete coordinate-weighted error, symmetric-connection combination and Gram action. Its $O(N^{15})$ upper estimate at $R=N^{16}$ is inadequate, not a lower obstruction. The combined source keeps its separate whole-atom identity.
+
 ## Result and scope
 
 Returning the covariant angular current through the actual analysis cancels every explicit complete-connection term before norms are taken. The remaining identity contains the physical angular current, the actual Gram defect, the coordinate defect and the corrected extraction error. Physical charge intertwining kills the whole-atom part of one of these error commutators exactly.

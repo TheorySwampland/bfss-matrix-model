@@ -1,5 +1,7 @@
 # Buffered observation of the actual low color-Casimir source
 
+**Batch 87 continuation.** The [low-energy spectral deletion](core-low-casimir-spectral-deletion.md) observes both the removed band and its adjacent interaction shell. It compares the ordinary compressed eigenvalues with error $O(E^2)+O(e^{-cN})$, gives a native low-window heat comparison, and preserves the original form-only source with relative energy error tending to zero after an actual physical spectral observation. It does not estimate the surviving compressed heat.
+
 ## Result and scope
 
 A fixed sufficiently small color-Casimir band has negligible actual low-energy source mass and form energy on a bounded native cap. The estimate retains the original energy scale: its error is the source energy plus a term exponentially small in rank. It does not replace that error by an additive term of order $h$.

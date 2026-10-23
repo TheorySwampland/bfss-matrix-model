@@ -1,5 +1,7 @@
 # Rank-two curvature with an inverse-energy input
 
+**Batch 87 continuation.** The [proper-child zero-channel theorem](rank-three-channel-zero-column.md) proves that a nonzero low rank-two ground-to-continuum transition makes the pure rank-three inverse column unbounded on every input interval $(0,h]$. Such nonvanishing near zero is unproved. The rank-two theorem below divides only positive input; a bounded channel-zero correction remains a viable higher-rank target.
+
 ## Result
 
 The actual rank-two curvature has a vanishing positive-input energy column. The new ingredient is an ordered normal estimate obtained from the weak Hamiltonian equation with $Hu$ as its source. This supplies the missing orientation of the bounded squeeze pairing without a positive position weight on $Qu$, an inverse normal operator, or a point-spectrum premise.
