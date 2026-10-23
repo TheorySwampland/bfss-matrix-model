@@ -34,7 +34,9 @@ $$
 
 For the exact core dilation $h=M^{-3/4}$, the observation radius is $\asymp h^{-1}$, the captured fraction is $\asymp h^{16/3}$, the necessary relative height is $O(h^{22/3})$, and the necessary core residence time is $\Omega(h^{-19/3})$. These improve the preceding $h^{34/3}$ and $h^{-31/3}$ height/time powers. They remain necessary conditions for a successful full upper estimate, which has not been proved. Every growing child channel, unknown point branch and compact-core obstruction remains in that task.
 
-## Actual sixth configuration coefficient
+## Static sixth configuration coefficient
+
+Batch 086 scope correction: the following Green coefficients and their static fixed-action interpretation remain valid. Their identification with the canonical Hamiltonian coefficient is withdrawn. The [dynamical cubic reconstruction](../work/bfss-axial-port-dynamical-cubic-jet.md) contains a slow-acceleration response even at zero slow momentum; the full canonical sixth-order conversion remains open.
 
 The [exact BFSS factor](../work/bfss-axial-cubic-factor.md) contains the principal breathing orbit, axial shear and a mass-one cubic profile. Its original matrix equations close on three amplitudes with positive mass metric $\operatorname{diag}(4,1,2)$ and
 
@@ -44,13 +46,13 @@ $$
 
 The complete ambient force is tangent, and every bosonic Gauss and spatial charge vanishes identically. The full symmetry-fixed sector has one additional coordinate, identified exactly as a gauge phase; zero Gauss reduces it to the displayed factor. The new [symbolic source](../work/bfss-axial-cubic-factor.py) and [record](../work/bfss-axial-cubic-factor.json) verify these identities. Every finite-energy trajectory of this positive-kinetic subsystem exists globally. Its commuting affine escape lines are explicit, but no continuation from the selected normal source port to one of them is proved.
 
-Using that exact factor, the [sixth periodic cell](../work/core-axial-sixth-cell.md) computes the zero-slow-momentum scalar configuration coefficient in a specified kernel-orthogonal cell coordinate. At breathing amplitude one,
+Using that exact factor, the [sixth periodic cell](../work/core-axial-sixth-cell.md) computes the static scalar reduced-action coefficient with frozen slow coordinates in a specified kernel-orthogonal cell coordinate. At breathing amplitude one,
 
 $$
 \mathcal V_6(x,y)=a_6x^6+b_6x^4y^2+c_6x^2y^4+d_6y^6,
 $$
 
-with exact Jacobi Green-pairing expressions for all four coefficients. The fixed-fast-action transform adds no sixth-order correction: the quadratic cell vanishes and the quartic coefficient is amplitude independent. Exact vanishing of the classical group charges also retains the group-incidence condition. At general amplitude $A$, the coefficient scales as $A^{-2}$; the energy-one core has factor $\sqrt3$.
+with exact Jacobi Green-pairing expressions for all four coefficients. The static cell's fixed-fast-action transform adds no sixth-order correction: the quadratic cell vanishes and the quartic coefficient is amplitude independent. This does not perform the dynamical canonical conversion. Exact vanishing of the classical group charges also retains the group-incidence condition. At general amplitude $A$, the coefficient scales as $A^{-2}$; the energy-one core has factor $\sqrt3$.
 
 The pure cubic coefficient has the analytic formula
 
@@ -73,7 +75,7 @@ $$
 
 The symbolic identities passed exactly. The 12-, 20- and 28-mode Fourier/Galerkin evaluations agree at the displayed precision, but have no interval error certificate. The exact coefficient formulas and pure-cubic sign do not depend on treating those decimals as certified bounds. The new Fourier input was checked against the primary DLMF formulas linked in the note.
 
-This is not the complete sixth-weight symbol. The momentum terms, Clifford terms and quantum charge square remain. The cubic effective kinetic term is negative, so the positive $y^6$ term alone does not create a turning point even in its one-coordinate truncation. In a shrinking physical normal window the sixth term is lower order than the established quartic, while a finite-amplitude continuation requires the original dynamics. Neither regularization nor a quantum reducing subspace follows from the exact scalar factor.
+The canonical conversion of this static coefficient, the momentum terms, Clifford terms and quantum charge square remain. Its positive $y^6$ coefficient gives no dynamical turning theorem. Even a hypothetical one-coordinate truncation with the negative cubic kinetic term and this positive addition would have no outer turning point from that addition. The established shrinking-window comparison already retains a complete sixth-weight remainder and is unaffected by this scope correction; a finite-amplitude continuation requires the original dynamics. Neither regularization nor a quantum reducing subspace follows from the exact scalar factor.
 
 ## Exact periodic fast phase
 

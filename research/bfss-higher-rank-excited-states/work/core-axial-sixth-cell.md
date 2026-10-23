@@ -1,8 +1,8 @@
 # Core axial sixth cell
 
-Date: 2026-10-23. Batch: 084. Status: an explicit scalar sixth-order periodic-cell coefficient on the axial shear/cubic configuration plane, with exact classical charge and fixed-fast-action incidence. The unit [ENTRY](../ENTRY.md) was reread in full. The accepted [quartic cell](weighted-quartic-core-operator.md), [active cubic coefficient](active-spin-three-quartic.md), and [fifth-weight incidence](core-weight-five-charge-incidence.md) are inputs. The new [exact BFSS factor](bfss-axial-cubic-factor.md) supplies the full ambient closure and charge identities used here. Independent review is pending.
+Date: 2026-10-23. Batch: 084, scope corrected in 086. Status: an explicit static scalar sixth-order periodic-cell coefficient on the axial shear/cubic configuration plane, with exact classical charge and fixed-fast-action incidence for that variational cell. Its identification with a canonical Hamiltonian sixth coefficient is withdrawn: the [dynamical cubic jet](bfss-axial-port-dynamical-cubic-jet.md) contains an additional slow-acceleration response. The unit [ENTRY](../ENTRY.md) was reread in full. The accepted [quartic cell](weighted-quartic-core-operator.md), [active cubic coefficient](active-spin-three-quartic.md), and [fifth-weight incidence](core-weight-five-charge-incidence.md) are inputs. The new [exact BFSS factor](bfss-axial-cubic-factor.md) supplies the full ambient closure and charge identities used here. Independent review is pending.
 
-The result is a concrete sixth coefficient, not a further sufficient normal-form window. In the orthogonal periodic-cell coordinate specified below, at breathing amplitude one and zero slow momentum, the new scalar term is
+The result is a concrete static sixth coefficient, not a further sufficient normal-form window. In the orthogonal periodic-cell coordinate specified below, at breathing amplitude one and with the slow coordinates frozen, the reduced-action term is
 
 $$
 \mathcal V_6(x,y)=a_6x^6+b_6x^4y^2+c_6x^2y^4+d_6y^6,
@@ -19,7 +19,7 @@ $$
 
 The decimals are high-precision Fourier evaluations, without interval certification. The strict sign \(d_6>0\) follows analytically. At general breathing amplitude \(A\), (1) is multiplied by \(A^{-2}\); at principal energy one, \(A=3^{-1/4}\), so the factor is \(\sqrt3\).
 
-This is the pure-configuration part of weight six in the stated cell gauge. It does not compute the weight-six terms involving slow momentum, the matrix corrections on the complete Clifford module, or the physical \(\hbar^2\) charge square. Consequently it does not continue a chosen quantum source port to a commuting BFSS channel and does not prove regularization of the homogeneous normal escape.
+This is the static reduced-action coefficient at order six. It has not been converted into the pure-configuration part of the averaged canonical Hamiltonian: zero slow momentum still has nonzero slow acceleration. The missing response is computed in [the dynamical cubic jet](bfss-axial-port-dynamical-cubic-jet.md), while the conversion of (1) remains open. Nor does this calculation give the weight-six terms involving slow momentum, the matrix corrections on the complete Clifford module, or the physical \(\hbar^2\) charge square. Consequently it does not continue a chosen quantum source port to a commuting BFSS channel and does not prove regularization of the homogeneous normal escape.
 
 ## Actual constrained factor
 
@@ -120,9 +120,9 @@ $$
 \tag{12}
 $$
 
-All loops in this construction can be chosen even in time. Therefore their averaged slow one-form \(\langle X_t,\partial_{x,y}X\rangle\) vanishes exactly. In the canonical lift obtained by Legendre transformation of this averaged cell, zero slow velocity corresponds to zero slow momentum; no scalar multiplication gauge is needed to identify the value (1).
+All frozen loops in this construction can be chosen even in time. Therefore their averaged slow one-form \(\langle X_t,\partial_{x,y}X\rangle\) vanishes exactly. This removes a static term linear in slow velocity. It does not identify those frozen loops with the invariant canonical embedding at zero slow momentum: differentiating that embedding includes its momentum column multiplied by \(\dot P=-\nabla\mathcal V_4\). The earlier claim that the one-form argument alone identified (1) with the canonical potential is withdrawn.
 
-The quadratic on-shell cell Lagrangian vanishes for every breathing frequency. The cubic and fifth coefficients vanish by the accepted symmetry, and (12) is independent of the breathing amplitude. Thus the frequency-to-fixed-fast-action Legendre transform has no lower-order action shift whose product contributes at order six. The sixth energy coefficient is minus the sixth stationary loop-Lagrangian coefficient. This statement fixes fast action, rather than fixing amplitude while silently ignoring an earlier frequency correction.
+The quadratic on-shell cell Lagrangian vanishes for every breathing frequency. The cubic and fifth coefficients vanish by the accepted symmetry, and (12) is independent of the breathing amplitude. Thus the frequency-to-fixed-fast-action Legendre transform of this static cell has no lower-order action shift whose product contributes at order six. Its sixth reduced-energy coefficient is minus its sixth stationary loop-Lagrangian coefficient. This static action statement remains valid; it does not perform the additional dynamical canonical conversion.
 
 ## Sixth reduction
 
@@ -257,8 +257,8 @@ The [new source](core-axial-sixth-cell.py) verifies (18) and the unprojected sou
 
 ## Consequence and remaining continuation
 
-In the physical shrinking normal window, \(Q=\hbar^{1/3}y_{\rm normal}\), the quartic is order \(\delta^4\) and the new term is order \(\delta^6\), where \(\delta=\hbar^{1/3}L\ll1\). It therefore does not overturn the already established finite-scale quartic comparison. The core parameter \(\hbar\) remains distinct from the native normal-annulus parameter \(L^{-3}\).
+In the physical shrinking normal window, \(Q=\hbar^{1/3}y_{\rm normal}\), the quartic is order \(\delta^4\) and this static homogeneous term is order \(\delta^6\), where \(\delta=\hbar^{1/3}L\ll1\). The accepted finite-scale quartic comparison already retains the complete weight-six remainder and does not depend on identifying (1) with the canonical coefficient. The core parameter \(\hbar\) remains distinct from the native normal-annulus parameter \(L^{-3}\).
 
-Even the pure cubic configuration sign is not a turning mechanism: the cubic effective kinetic term is negative, \(-\mu p_y^2/2\). Adding the positive term \(A^{-2}d_6y^6\) to \(3y^4/4\) does not create an outer turning point in the corresponding truncated one-coordinate energy equation. An actual escaping phase orbit also has momentum of quadratic size, so omitted weight-six terms such as \(Q^2P^2\) occur at exactly the same order as (1). A conclusion at \(\delta=O(1)\) additionally requires the finite-amplitude BFSS dynamics, beyond this Taylor coefficient.
+The static pure cubic sign supplies no turning theorem for the canonical dynamics. Even a hypothetical one-coordinate truncation with negative kinetic term \(-\mu p_y^2/2\) and positive potential \(3y^4/4+A^{-2}d_6y^6\) would have no outer turning point from that addition. The canonical conversion of (1) remains uncomputed. An actual escaping phase orbit also has momentum of quadratic size, so omitted weight-six terms such as \(Q^2P^2\) occur at exactly the same order as (1). A conclusion at \(\delta=O(1)\) additionally requires the finite-amplitude BFSS dynamics, beyond this static Taylor coefficient.
 
 The companion exact positive-kinetic factor is globally complete at finite energy and has genuine commuting affine escape lines, including \(c=0\), \(b=\pm\sqrt2a\). This shows where unaveraged scalar continuation can be posed. It does not prove that the actual finite normal source port, with its rest component and full matrix-valued quantum transport, reaches one of those lines with nonzero outgoing current. That connection, the momentum-dependent sixth jet, and the original higher-rank positive-point-spectrum assertion remain open.
