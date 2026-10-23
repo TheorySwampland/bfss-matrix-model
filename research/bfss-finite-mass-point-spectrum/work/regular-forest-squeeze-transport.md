@@ -1,5 +1,7 @@
 # Polynomial regular-forest squeeze transport
 
+The later [gated forest budget](gated-forest-squeeze-budget.md) gives an $O(N)$ bound for the unchanged original-gate physical correction through its actual Gram defect. The [complete source-current theorem](forest-suffix-source-current.md) then gives an $N^2$ source-current cost and sufficient floor $R=C_0N^{227/14}$, including all fixed and mixed connections. These gains leave the signed stopped-child current open and do not supply the local capture or higher-rank paired-connection decay missing from the transport theorem below.
+
 ## Result
 
 On a fully separated commuting cone, the actual cross-tree vacuum–squeeze comparison admits polynomial rank constants. Normalized Gaussian integration and the partition of pairs among tree vertices avoid a count of binary trees or gauge-chart labels. The theorem retains its gap, original-gate and common-band requirements. Those requirements are substantial and do not supply capture of a finite-mass physical state.

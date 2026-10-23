@@ -1,5 +1,7 @@
 # Actual thermal entropy at every native time
 
+**Batch 82 update.** The [native-time commutator theorem](core-thermal-commutator-rate.md) proves a positive sufficient entropy loss linear in time after a fixed startup, with the actual exceptional scalar weight paid. Its explicit rate remains quantitatively insufficient for the scalar well. The [exact polar-loss identity and palindrome limitation](core-thermal-polar-loss.md) retain additional endpoint information; neither that deterministic limitation nor the insufficient entropy certificate upper-bounds the true stochastic entropy.
+
 ## Result
 
 On an actual bounded capped annulus, the complete chronological fermion entropy has an extensive lower threshold outside an exponentially small Brownian-loop event at every fixed native time. The proof uses the exact Gaussian covariance, its physical noise floor and the bounded variation of its transported memory. It does not use the bounded-generator Hessian factor $e^{-L}$ or the cubic polar-logarithm approximation.

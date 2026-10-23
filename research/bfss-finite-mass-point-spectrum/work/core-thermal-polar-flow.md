@@ -1,5 +1,7 @@
 # Exact thermal polar flow and actual covariance noise
 
+**Batch 82 update.** The [native-time commutator theorem](core-thermal-commutator-rate.md) uses this exact memory flow and force noise to prove a positive sufficient loss linear in time, although its explicit rate remains too small to overcome the scalar well. The [exact polar-loss theorem](core-thermal-polar-loss.md) adds a positive endpoint determinant and exhibits noncommuting palindrome paths with bounded total loss at fixed-rank large time. That deterministic limitation does not upper-bound the true entropy under the actual stochastic path measure.
+
 ## Result
 
 The Gaussian memory in [the chronological entropy identity](core-thermal-path-entropy.md) obeys an exact differential equation. It gives a polynomial bound on its covariance velocity without a small-time expansion. The actual BFSS covariance also has a non-exponential spatial-gradient lower bound, derived from the complete adjoint–Clifford Casimir. Its Laplacian has an explicit polynomial bound. These estimates apply at every finite native time and retain all soft modes.

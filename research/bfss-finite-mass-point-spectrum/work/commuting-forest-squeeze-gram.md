@@ -1,5 +1,7 @@
 # Pair squeeze covariance and rank growth
 
+The later [gated forest budget](gated-forest-squeeze-budget.md) proves the missing original-gate contraction result: the unchanged physical forest correction has norm at most $6\sqrt{N(N-1)}$, without a coisometry assumption. Its [complete source-current consequence](forest-suffix-source-current.md) reduces the rank cost to $N^2$ and the sufficient floor to $R=C_0N^{227/14}$, retaining all fixed and mixed connections. The signed stopped-child current remains unresolved.
+
 The Gaussian squeeze columns of different color pairs are orthogonal. At a commuting fully separated background this gives an exact total squeeze norm proportional to $N$, independent of the binary tree, rather than the $N^2$ obtained by summing node norms. A separate nested-coisometry estimate retains a linear-rank operator bound for sequential ungated completions. The actual gated adaptive forest does not automatically have that projection structure.
 
 The same pair calculation gives a rank-dependent physical consequence. The best constant in the global signed charge-form envelope is at least linear in rank. Actual kernel-orthogonal form vectors can have mean energy exactly $1/N$ and curvature of order $\sqrt N$. These are not spectral-window vectors or eigenvectors. This is a batch-81 derivation, pending independent review.

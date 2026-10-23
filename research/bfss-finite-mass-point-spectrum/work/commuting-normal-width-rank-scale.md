@@ -1,5 +1,7 @@
 # Rank scale of the actual commuting normal vacuum
 
+The later [broad relative-gate current theorem](broad-relative-gate-current.md) bounds the broadened gate's physical cutoff current and projected source on arbitrary input, with exponentially small Gaussian-leg tails at the balanced $N^{5/6}$ capture scale. The fixed Hilbert--Schmidt gate limitation below therefore does not apply to that new observation. Its complete nonlinear normal term, slow band contribution and scalar patch remain explicit; the broad-gate gain does not pay those remaining current terms.
+
 The fully broken physical fast vacuum has an unavoidable rank-dependent normal width. At the natural core radius $r\asymp N^{5/6}$, its normal root-mean-square displacement is at least a fixed fraction of the Cartan radius. The original fixed fast gates of any complete binary tree capture at most $\exp[-(4/3+o(1))N^2\log N]$ of that exact commuting vacuum. A nonvanishing frozen gate capture requires a Cartan radius at least of order $N^{3/2}$ when the gate radius is fixed.
 
 This is a concrete limitation of transferring the fixed-rank overlap and squeeze proof uniformly to the mass scale. It is an exact statement about the actual normalized fast vacuum at a commuting background, including its physical chart density. It is not an assertion that a low-energy BFSS state equals that vacuum, and it is not a point-spectrum exclusion. The new derivation is part of batch 81 and awaits independent review.

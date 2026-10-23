@@ -1,5 +1,7 @@
 # Formal completion of the common-charge evanescent branch
 
+The subsequent [exact boundary matching result](binary-exact-boundary-matching.md) constructs the actual exterior Poisson continuation and its exact common-charge defect, and identifies the full zero kernel through a boundary operator with positive matching gap at least $c_nR^{-5/2}$ at fixed rank. This branch has flat exterior boundary cost; vanishing of the exact defect, interior matching and the corrected continuation's open-channel asymptotic remain unresolved.
+
 ## Result
 
 The physical evanescent branch constructed in [the first transport note](binary-evanescent-common-charge.md) has no obstruction at any finite order of the full sixteen-charge expansion. Each new compatibility condition is one scalar on the same common vacuum line. Its coefficient is nonzero after the first transport step, so the next radial coefficient cancels it. No logarithmic term is required.

@@ -1,5 +1,7 @@
 # Actual transport of the angular Ward operator
 
+**Batch 82 continuation.** The [charge-scale theorem](point-ward-capture-scale.md) transfers the actual $q$-normalized physical source through a sufficiently slowly shrinking window, without proving positive capture. Identification with the original canonical connection source remains open; the transport defects displayed below remain explicit.
+
 ## Result and distinction
 
 The physical angular Ward operator has an exact transport formula through the original complete forest. The formula needs only the bounded coordinate-Clifford defect and the bounded Euler defect; it does not require a charge derivative of the omitted fast-position row. Its leading connection term remains explicit.

@@ -1,5 +1,7 @@
 # Canonical transfer of the actual Ward source
 
+**Batch 82 correction.** The later [charge-scale theorem](point-ward-capture-scale.md) bounds the low-window source by $O_N(q)$ along a fixed-rank primitive point sequence. The $\ell$-normalized transfer below remains valid, but its positive-fraction premise is impossible at fixed rank. The new $q$-normalized transfer uses a sufficiently slowly shrinking window and has no proved positive source capture. The [resonant conditional mean](point-resonant-conditional-mean.md) explains why positivity alone does not supply that capture.
+
 ## Result and scope
 
 At a fixed rank, the actual physical Ward source in a specified shrinking relative-energy shell can be transferred into the original exterior canonical resonance without an upper position-moment assumption. The transfer retains the source's norm relative to the full curvature leakage, including when that norm tends to zero. Thus the physical-to-canonical capture step is available for this source; a lower bound for its physical capture is still missing.

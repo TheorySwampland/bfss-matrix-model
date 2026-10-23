@@ -1,5 +1,7 @@
 # Actual spatial-component capture and conditional nonlinear heat
 
+Forward notice (batch 82): [The chronological component heat](core-component-chronological-heat.md) and [complete Wick influence](core-component-wick-influence.md) retain the full Fock chronology and actual killed-domain indicator. The sharp current variance is $320/3$; on this captured source, the order-$t^2d$ determinant gain exceeds the order-$t^3d$ fluctuation debit at sufficiently small fixed time. The remaining mean-path Fock trace and eight-component heat integral are not controlled at the required rate, so no total heat-rate or spectral conclusion follows.
+
 ## Result
 
 One whole spatial matrix component can be integrated in the moving-fermion scalar heat comparison without freezing the remaining tuple or weakening any quartic term. Conditional on the other eight matrix paths, all quartic couplings involving the chosen component are exactly quadratic. The full fermion free energy is even in that component, so its conditional expansion has no linear force. The resulting time-dependent Gaussian determinant is explicit, including every color kernel.
