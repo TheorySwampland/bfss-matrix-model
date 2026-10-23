@@ -1,0 +1,59 @@
+{
+  "all_assertions_passed": true,
+  "aperture_halfwidth": "1e-10",
+  "capd_commit": "37057e5899bccaa6cd5701057b7e6ea5e232ef8b",
+  "certificate_sha256": "7755b27abe7f0d0366497ed451cf7387ffcf105e1db294db2dc34c17c03f2350",
+  "coefficient_uncertainty_included": true,
+  "full_matrix_initial_weighted_radius": "1e-400",
+  "full_matrix_time_weighted_radius_upper": "1e-9 through the certified time",
+  "full_matrix_weight_lambda": 15,
+  "full_time_radius_upper": "4.837116",
+  "order": 22,
+  "outward_table": {
+    "inward_after_radius": [
+      "2.94560714482",
+      "2.95274987750"
+    ],
+    "inward_before_radius": [
+      "3.04162011695",
+      "3.04806294235"
+    ],
+    "inward_flux": [
+      "-2.98165167850",
+      "-2.77211561320"
+    ],
+    "inward_time": [
+      "59.3881249999",
+      "59.4877343751"
+    ],
+    "outward_after_radius": [
+      "3.01209626117",
+      "3.01213068581"
+    ],
+    "outward_before_radius": [
+      "2.97197787583",
+      "2.97201078171"
+    ],
+    "outward_flux": [
+      "2.28689881860",
+      "2.44077589912"
+    ],
+    "outward_time": [
+      "50.9174218749",
+      "50.9682031251"
+    ],
+    "radial_root": [
+      "0.7598201678950532",
+      "0.7598201678954858"
+    ]
+  },
+  "precision_bits": 192,
+  "scope": "Return of the specified physical canonical aperture, not containment of an unspecified averaged source",
+  "section": "p_r=0,H=1; canonical physical ds,db,dps,dpb aperture",
+  "source_sha256": "91c0d7de11d56dfc237cb35ca44e538b0442421da593e09a7ae331b16198b31b",
+  "status": "Validated new finite family; certificate extraction passed",
+  "step_control": "adaptive; TimeMap overrides the pre-call .01 solver maximum",
+  "step_count": 867,
+  "sympy_version": "1.14.0",
+  "undetermined_fifth_jet_example_shift": "3/1048576 at c=1,delta=1/16,A^4=1/3"
+}

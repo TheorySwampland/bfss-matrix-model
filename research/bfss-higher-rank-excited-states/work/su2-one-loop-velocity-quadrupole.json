@@ -1,0 +1,27 @@
+{
+  "all_assertions_passed": true,
+  "averaging_condition": "constant v and (Qdot(T)-Qdot(0))/T -> 0; denominator frozen",
+  "example": {
+    "a": "1/4",
+    "c": "2",
+    "child_energy": "129/64",
+    "full_coefficient": "-5/2",
+    "gauss": "P=0, so X.T*P=P.T*X exactly",
+    "potential_times_m7": "75/32",
+    "speed_squared": "127/64",
+    "static_coefficient": "11009/2048"
+  },
+  "family_coefficient": "2*(48*a**8 + 64*a**6*c**2 + 128*a**4*c**4 + 24*a**4*speed**2 - 48*a**2*c**2*speed**2 + 3*speed**4)/3",
+  "family_completed_square": "2*(speed^2-(2*t-u))^2+(8/3)*t*(4*u-t)",
+  "full_coefficient": "I_c+4*H_c*|v|^2+8*v.T*(P*P.T-L_B)*v+2*|v|^4",
+  "low_velocity_bound": "|v|^2<=H_c/12 implies I(v)>=H_c^2/9",
+  "new_checks": [
+    "Nine-direction mixed velocity coefficient",
+    "Nine-direction magnetic stress identity",
+    "Exact child acceleration incidence",
+    "Direct finite-color sign-changing family contraction"
+  ],
+  "quadrupole_identity": "Q=X*X.T; Qddot=2*(P*P.T-L_B)",
+  "scope": "Bosonic first-loop coefficient; instantaneous and frozen-parameter time average distinguished",
+  "sympy_version": "1.14.0"
+}
