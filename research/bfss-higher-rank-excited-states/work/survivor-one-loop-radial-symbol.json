@@ -1,0 +1,16 @@
+{
+  "all_assertions_passed": true,
+  "child_energy": "a**2 + b**2 + 4*d**2*v**2",
+  "field_convention": "F01=a*sigma3, F02=b*sigma1, F03=s*I2, F12=-2*v*d*sigma2",
+  "intrinsic_square_form": "80*d**4*v**4/3 + 2*(a**2 - b**2)**2/3 + 4*(a**2 + b**2 - 2*d**2*v**2)**2/3",
+  "intrinsic_tensor": "2*a**4 + 4*a**2*b**2/3 + 2*b**4 + 32*d**4*v**4 - 16*d**2*v**2*(a**2 + b**2)/3",
+  "lower_energy_remainder": "2*(a**2 - b**2)**2/3 + 6*(a**2 + b**2 - 16*d**2*v**2/3)**2/7",
+  "minkowski_signature": "-+++",
+  "potential_convention": "-15*I/(16*m**7), at first loop",
+  "scope": "prescribed bosonic background; no all-order quantum remainder or propagation bound",
+  "sharp_energy_bounds": "(10/21)*H_child**2 <= I_child <= 2*H_child**2",
+  "status": "exact symmetrized finite-color Lorentz contraction",
+  "tensor": "2*a**4 + 4*a**2*b**2/3 - 16*a**2*d**2*v**2/3 + 4*a**2*s**2 + 2*b**4 - 16*b**2*d**2*v**2/3 + 4*b**2*s**2 + 32*d**4*v**4 + 16*d**2*s**2*v**2 + 2*s**4",
+  "upper_energy_remainder": "8*a**2*b**2/3 + 64*d**2*v**2*(a**2 + b**2)/3",
+  "velocity_decomposition": "I_child + 4*H_child*s**2 + 2*s**4"
+}

@@ -1,0 +1,23 @@
+{
+  "K_binomial_term_count": 160,
+  "K_tail_upper_before_pi_over_2": "[2.71820526946900316126151735061165947279490791e-51 +/- 4.49e-96]",
+  "W_squared_series_tail_upper": "[3.36532164183903915812910841844943641795476479e-36 +/- 3.8e-84]",
+  "W_squared_series_term_count": 12,
+  "accepted_mu": "[0.45694658104 +/- 5.47e-12]",
+  "all_assertions_passed": true,
+  "analytic_parameter_free_bound": "3/2 < d_can < 3",
+  "d_canonical_A1": "[2.57522203923 +/- 1.55e-12]",
+  "d_canonical_energy_one": "[4.46041541272 +/- 3.05e-12]",
+  "elliptic_K": "[1.85407467730137191843385034719526004621759882 +/- 3.53e-45]",
+  "formula": "d_can = 3 - 9*mean(W^2)/mu, W'=q^2-mu and mean(W)=0",
+  "geometric_ratio_exp_minus_2pi": "[0.00186744273170798881443021293482703039342280500 +/- 2.48e-48]",
+  "mean_W_squared": "[0.0215667596529563731724955265628362 +/- 8.12e-35]",
+  "normalization": "Orthogonal dynamical configuration gauge; fixed fast action; zero classical charges; A=1",
+  "omega": "[1.19814023473559220743992249228032387822721266 +/- 3.22e-45]",
+  "poincare_lower_for_d_canonical": "[2.57284374198 +/- 7.60e-12]",
+  "poincare_upper_for_mean_W_squared": "[0.021687510186 +/- 3.40e-13]",
+  "precision_bits": 224,
+  "python_flint_version": "0.9.0",
+  "scope": "Complete y^6 coefficient of H6(Q,0); momentum-dependent H6 and quantum matrix terms are not computed",
+  "status": "Certified closed canonical pure-cubic sixth coefficient at zero slow momentum"
+}
