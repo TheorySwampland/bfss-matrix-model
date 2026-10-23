@@ -1,5 +1,7 @@
 # Weighted inverse for the physical child
 
+**Batch 79 update.** The [improved physical inverse](binary-improved-threshold-inverse.md) reconciles the stronger exterior coefficient already proved in global selection with the actual whole-kernel and domain arguments. It extends the weighted charge range to $a<5/2$, the inverse Hamiltonian power to $\nu<7/4$, and the complete compact positive-child response to every center moment below twelve. The statements below remain valid weaker estimates.
+
 ## Result
 
 The complete compact inner-collar source in the physical child equation has more threshold regularity than positive child graph norms alone imply. Spatial localization supplies an actual reduced child inverse. The resulting positive-child response has every center moment below ten, so it cannot change the leading binary amplitude.

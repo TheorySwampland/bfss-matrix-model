@@ -1,5 +1,7 @@
 # Weighted global selection and exterior improvement
 
+**Batch 79 update.** The [improved threshold inverse](binary-improved-threshold-inverse.md) propagates the stronger exterior coefficient proved here through the actual whole-kernel Hardy and inverse-domain arguments. The [invisible rank-two kernel](binary-invisible-logarithmic-decay.md) has quantitative logarithmic-squared decay, but no amplitude-injectivity conclusion is added.
+
 ## Result
 
 This forty-eighth-batch note uses the actual global $L^2$ problem and the accepted fixed-rank profile theorem. It improves the exterior constant, proves additional positive moments, and isolates the actual zero state for a weighted charge. It does not prove a uniform natural-radius capture theorem.
@@ -103,7 +105,7 @@ Indeed, expand the left charge output as $rQ_hI_hg+[Q_h,r]I_hg$. The first term 
 Let $\psi_j$ be unit physical vectors supported in a fixed annulus $a\le r\le b$, let $h_j\to\infty$, and suppose that $\|rQ_{h_j}\psi_j\|$ is bounded. Since $a>0$, the unweighted charge graph norms are bounded as well. The accepted profile theorem supplies all proper profiles $F_C$ and the norm exhaustion
 
 $$
-\sum_{C\ {m proper}}\|F_C\|^2=1.
+\sum_{C\ \mathrm{proper}}\|F_C\|^2=1.
 \tag{9}
 $$
 
@@ -124,7 +126,7 @@ Thus it is $Q_hr$, rather than $rQ_h$, that acts on the test. Equation (8) is pr
 
 $$
 \boxed{\qquad
-\sum_{C\ {m proper}}\|r_CQ_CF_C\|^2
+\sum_{C\ \mathrm{proper}}\|r_CQ_CF_C\|^2
 \le\liminf_j\|rQ_{h_j}\psi_j\|^2.
 \qquad}
 \tag{11}

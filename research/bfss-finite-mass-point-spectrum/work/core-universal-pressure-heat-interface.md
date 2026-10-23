@@ -1,5 +1,7 @@
 # Universal pressure in the actual local heat comparison
 
+**Batch 79 update.** The [sharp pressure deficit](core-sharp-universal-pressure-deficit.md) improves the native coefficient to four. The [actual wave source comparison](core-pressure-wave-source-transfer.md) reaches local heat without a differentiated-window energy debit, retaining explicit overlap and propagation costs. The [anisotropic Mehler weight](core-anisotropic-pressure-window.md) supplies a separate local refinement. These results do not claim global spectral exclusion or invalidate the specific shrinking-window obstruction below.
+
 ## Result
 
 The [universal determinant theorem](core-universal-fractional-determinant.md) removes the spatial-class restriction from the existing actual translated-tube heat estimate. Every BFSS center now has nonpositive averaged oscillator pressure. On the usual color cap, a nonzero quartic value supplies a rank-uniform extensive deficit.

@@ -1,5 +1,7 @@
 # Resonance of the actual quadratic position probe
 
+**Batch 79 update.** The [whole-energy-atom reduced response](point-reduced-quadratic-response.md) has squared norm at least order $N^{4/3}$ in the mass window, with a matching lower bound on radius-squared variance. Its centered and fully reduced residuals are kept distinct; relative resonant capture and canonical source defects remain.
+
 ## Result and scope
 
 The quadratic Ward primitive of an actual primitive point multiplet is almost entirely in the physical simultaneous resonant polarization and in a narrow relative energy shell. This conclusion has a quantitative version in the original rank-varying mass window and requires no upper position-moment bound.

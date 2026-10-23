@@ -1,5 +1,7 @@
 # Returned child quartic Gibbs bound
 
+**Batch 79 update.** The [matching bosonic heat lower bound](core-quartic-heat-sharpness.md) proves that the full reference at the stated entropy time intrinsically retains its positive order-$N^2\log L$ cost. A better classical free-energy constant alone cannot remove it. The [actual soft-spectrum criterion](core-quartic-soft-spectrum.md) identifies a sufficient determinant-weighted counting estimate for that constant, without claiming the estimate.
+
 The returned source admits a joint boson–fermion entropy bound that keeps the complete child energy and the bosonic quartic partition function. The Yukawa contribution is paid by its exact uniform Fock moment-generating function inside a relative-entropy argument. This is a single entropy comparison for the actual correlated state; no sharp fermion projection or independent-child covariance is introduced.
 
 The bosonic partition has two useful upper bounds. One is completely explicit and uniform in rank. The other retains the quartic scaling and halves the previous coefficient of $\log L$, at the cost of a precisely identified normalized classical matrix-integral constant. Finiteness of that constant is established for every rank, but its uniform large-rank free-energy bound is not supplied by the convergence theorem. The resulting source inequality retains the fallback and continuous label covariance and applies after a smooth restoration of the original mass-time heat.

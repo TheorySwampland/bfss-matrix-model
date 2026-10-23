@@ -1,5 +1,7 @@
 # Coherent-state cost of removing the quartic regulator
 
+**Batch 79 update.** The [heat sharpness theorem](core-quartic-heat-sharpness.md) combines the genuine lower trace here with a Gaussian classical lower bound, giving the matching rank-uniform time exponent and exact fixed-rank coefficient. The [soft-spectrum reduction](core-quartic-soft-spectrum.md) rewrites regulator removal through the actual eight-matrix determinant-weighted marginal.
+
 The explicit uniform quantum partition bound does not, through its direct coherent-state lower comparison, control the unregulated classical quartic free energy. The comparison produces a harmonic regulator whose removal has a quantified cost. Optimizing the coherent width and the heat time still leaves exactly the same regulator power as the elementary Gaussian bound obtained by discarding the quartic potential.
 
 This is a focused batch-78 extension of [the joint quartic Gibbs calculation](core-child-quartic-gibbs.md). It records the genuine lower-trace relation and isolates an additional uniform radius estimate that would suffice to close its remaining free-energy constant. The unit entry was read in full for this batch. No forum, other research unit, partner unit, or `AGENTS2.md` was accessed.

@@ -1,5 +1,7 @@
 # Weighted Hardy estimates and point-state inverse moments
 
+**Batch 79 update.** The [improved physical threshold theorem](binary-improved-threshold-inverse.md) uses the previously established stronger exterior coefficient to extend the complete reduced Hardy range to $s<7/2$, including the ordered low-window induction and actual point-state little-o consequence. Constants remain fixed-rank; the inherited order-one source obstruction is not removed.
+
 ## Result
 
 At each fixed rank $N$, the accepted exterior charge estimate gives a family of reduced Hardy inequalities. Put $\rho=(1+r^2)^{1/2}$, fix a real unit charge $Q$ with $Q^2=H_N$, and let $P_0=\mathbf1_{\{0\}}(H_N)$. For every $0<s<5/2$ there is a finite constant $C_{N,s}$ such that

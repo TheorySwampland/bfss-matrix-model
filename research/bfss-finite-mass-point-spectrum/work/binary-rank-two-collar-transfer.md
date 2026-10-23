@@ -1,5 +1,7 @@
 # Rank-two reconstruction and the moving collar
 
+**Batch 79 update.** The [quantitative invisible-kernel theorem](binary-invisible-logarithmic-decay.md) upgrades the zero-amplitude all-moment conclusion to a uniform positive logarithmic-squared exponential weight, including ordinary derivative bounds and finite-word physical collar consequences. The complete normal boundary response and amplitude injectivity remain open.
+
 ## Result
 
 Every actual physical $SU(2)$ common zero mode has every position moment strictly below nine. This improves the previously available moments below five for the **whole** rank-two state. Its component normal to the actual intrinsic pair column has every position moment below twelve. Consequently the accepted strong pair-coefficient asymptotic gives a full physical expansion, with a remainder of finite moment $q$ for every $9<q<19/2$.

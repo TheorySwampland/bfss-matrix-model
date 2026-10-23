@@ -1,5 +1,7 @@
 # Universal fractional determinant and BFSS pressure comparison
 
+**Batch 79 update.** The [sharp remainder theorem](core-sharp-universal-pressure-deficit.md) improves the logarithmic coefficient to four, proves the exact positive decomposition, and replaces the top frequency by a weighted sixth-moment ratio when useful. The universal function class and the original nonquantitative theorem remain unchanged.
+
 ## Result
 
 For every positive matrix $X$ on $\mathbb C^d\otimes\mathcal R$, with $d\ge2$, define spatial transpose $\tau$ and
