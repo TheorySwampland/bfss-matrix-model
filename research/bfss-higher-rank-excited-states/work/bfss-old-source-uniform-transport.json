@@ -1,0 +1,51 @@
+{
+  "scope": "new finite Weyl-factor algebra and anisotropic current ledger only",
+  "sympy_version": "1.14.0",
+  "all_assertions_passed": true,
+  "factorization": {
+    "symmetric_scalar_first_weyl_bracket_zero": true,
+    "heisenberg_bracket_order_chi_k": true,
+    "hermitian_matrix_residual_recursion": true,
+    "divided_difference_root_limit": true,
+    "factor_order": 3,
+    "normalized_remainder_order": 4
+  },
+  "commutator_and_current_scale": {
+    "scalar_fast_third_moyal": "delta*nu**2",
+    "scalar_slow_third_moyal": "delta**2*nu**2",
+    "matrix_first_fast_commutator": "nu",
+    "higher_factor_first_fast_commutator": "nu**2",
+    "principal_fast_barrier_correction": "delta",
+    "factor_current": "nu**3/delta",
+    "outer_norm_nu6_current": "nu**5/delta"
+  },
+  "overlap_h_power": {
+    "old_comparison": "1/9",
+    "fast_parameter": "1/9",
+    "slow_parameter": "1/3",
+    "factor_current_sum": "1/9",
+    "chart_current_sum": "7/9",
+    "outer_norm_nu6_current_sum": "1/3",
+    "rest_mass": "1/9",
+    "rest_norm": "1/18"
+  },
+  "geometric_constant": {
+    "1": "8/7",
+    "4": "4096/4095",
+    "13": "549755813888/549755813887",
+    "21": "9223372036854775808/9223372036854775807"
+  },
+  "outer_localization": {
+    "nested_mass_steps": 12,
+    "pseudolocal_remainder_order": 15,
+    "outer_mass_nu_power": 12,
+    "outer_norm_nu_power": 6,
+    "epsilon_at_least_nu_cubed_on_overlap": true
+  },
+  "not_checked": [
+    "old coefficient or trajectory",
+    "numerical symbol constant or terminal radius",
+    "global reinjection or endpoint-source cancellation",
+    "positive eigenvalue or minimal-domain claim"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "sympy_version": "1.14.0",
+  "checks": {
+    "exact_tangent_maurer_cartan": true,
+    "tangent_curvature_commutator": true,
+    "radial_curvature_commutator": true,
+    "strain_direction_commutator": true,
+    "differential_lie_sign": true,
+    "connection_leading_coefficient": true,
+    "radial_curvature_leading_coefficient": true
+  },
+  "scope": "Finite algebra and sign checks; not a full BFSS spectral proof."
+}

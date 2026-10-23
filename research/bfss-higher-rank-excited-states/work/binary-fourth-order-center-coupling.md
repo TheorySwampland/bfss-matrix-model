@@ -1,0 +1,162 @@
+# Binary fourth-order center coupling
+
+Date: 2026-10-23. Batch: 093. The [entry](../ENTRY.md) was reread in full and the current status inspected. This note completes the center-momentum sector of the order-$m^{-4}$ physical reduction, including its neutral Clifford and first-order ordering terms. It also excludes an independent Clifford-scalar Weyl multiplication term at this order. A pure-child two-fermion coefficient remains uncomputed, so the complete order-four Hamiltonian is not identified with a joint coordinate commutator.
+
+The frame and source class are the matched normalized true-normal graph and the bounded boosts of annular child-Schwartz profiles in [bounded center momentum](binary-bounded-center-momentum.md). Child outputs are unrestricted. All Clifford statements concern the full neutral fiber, not an expectation in a selected neutral state.
+
+## Known mixed principal
+
+Use $m=|\kappa C|$, $\kappa=\sqrt{3/2}$, $e=C/|C|$, and
+
+$$
+A_{ij}(C)=m^{-3}(\delta_{ij}-3e_ie_j),
+\qquad
+c_{ijk}=\partial_{C_k}A_{ij}.
+\tag{1}
+$$
+
+The actual mixed quadratic symbol found in the preceding batch is
+
+$$
+k_{CB}^{(4)}=\sum_{a,i,j,k}
+c_{ijk}p_{C_i}B_k^ap_{B_j^a}.
+\tag{2}
+$$
+
+Its derivation from the two physical root planes is accepted here and is not repeated. The tensor $c$ is real, fully symmetric in its spatial indices, and homogeneous of degree minus four in $C$.
+
+## Actual coefficient class
+
+The previously established [next charge jet](positive-threshold-next-charge-jet.md) supplies an actual finite-source statement, before external child compression: at radial order four the normalized charge has linear-Clifford coefficients of types $B^3$, $Bp_B$, $kB$, and $1$, together with a child-independent cubic-Clifford coefficient. The Hamiltonian coefficient is its exact ordered charge square, including the exterior derivative of the preceding charge jet. In particular the Hamiltonian has no Clifford-degree-four term at this radial order. These source classes are accepted inputs, not a new evaluation of that older recurrence.
+
+The same grading survives the matched true-normal chart. Indeed the next mean base-coordinate change has child degree two. Pairing its real fast-coordinate change with a momentum graph gives the same degree-two vector-field class. The first possible retained fermionic chart generator is obtained from the off-block gauge change crossed with the Yukawa graph; it is linear in $B$ and bilinear in neutral fermions. Commuting these generators with the bare charge produces precisely the classes just listed. Positive Gram normalization removes Hermitian overlap terms. No additional Clifford degree or child degree is introduced.
+
+It follows that the possible order-four terms involving center momentum, after fixing the mixed principal (2), are only
+
+$$
+k_{CB}^{(4)},\qquad
+\mathcal A_C^{\mathrm{sc}}(C,B)\cdot p_C,
+\qquad
+\mathcal A_C^{(2)}(C)\cdot p_C.
+\tag{3}
+$$
+
+Here the first independent scalar connection could have cubic child degree, while the independent Clifford-degree-two center connection is child-independent at this order. This distinction is essential: a calculation at $B=0$ alone would not exclude the scalar cubic-child term. Derivative ordering of (2) is retained separately below.
+
+## Scalar and Clifford connection
+
+The [new determinant calculation](binary-determinant-flat-connection.md) proves that the complete quadratic fast vacuum has exactly zero Berry connection in the actual positive-overlap frame, in every child and center direction. It therefore removes the entire cubic-child scalar candidate in (3), rather than only its value at a commuting or scalar child point.
+
+The remaining nonlinear graph contributions to a connection at this order have child-independent leading coefficients. Their scalar center part has no antisymmetric spin contraction; the Hermitian return with a real static bosonic source cancels its principal momentum coefficient. Positive Gram differentiation is retained. Thus there is no additional scalar vector potential in (3). The corresponding child scalar connection is also zero: its cubic-child candidate is the determinant connection already removed, while its remaining child-independent coefficient would be an invariant vector in the child adjoint. The real bosonic-return cancellation applies to that momentum as well.
+
+The [actual neutral Clifford calculation](binary-center-clifford-connection.md) evaluates the remaining coefficient at $B=0$. With $T_i=\Gamma_i\Gamma_e/2$, neutral color weight $S=2P_{\mathrm{child}}+6P_{\mathrm{center}}$, and neutral Majoranas $\eta$, its two Hamiltonian contributions are
+
+$$
+\mathcal A^{\mathrm{Berry}}_{C_i}p_{C_i}
+=\frac{i\kappa}{m^4}\eta^T(T_i\otimes S)\eta\,p_{C_i},
+\qquad
+\mathcal A^{\mathrm{gauge}}_{C_i}p_{C_i}
+=-\frac{i\kappa}{m^4}\eta^T(T_i\otimes S)\eta\,p_{C_i}.
+\tag{4}
+$$
+
+The first term includes the normalized first Yukawa graph, the second Yukawa graph, and the second graph generated by the physical gauge square. The second is the actual mixed-metric/Yukawa return. Their cancellation holds separately for the two color weights. It is an operator contraction on all neutral states.
+
+The grading in (3) now extends this scalar-point computation to the complete order-four center Clifford coefficient for bounded child coordinates. A further child jet of the Yukawa or gauge contribution carries another factor $B/m$. A child-Hamiltonian insertion in the momentum graph can produce a same-order two-fermion source, but its leading fast color is a child adjoint; its pairing with the center derivative is the zero child–center color trace. No omitted $B$-dependent center Clifford term can occur at order four. Hence
+
+$$
+\boxed{
+\mathcal A_C^{\mathrm{sc}}=0,
+\qquad \mathcal A_C^{(2)}=0
+\quad\text{at radial order }m^{-4}.
+}
+\tag{5}
+$$
+
+This conclusion uses both the actual coefficient grading and the new contractions. It is not an extrapolation of a scalar-point answer by itself.
+
+## Ordered mixed operator
+
+Keep the Weyl representative of the order-three center kinetic term fixed as in the preceding batch, including its existing ordering terms. With (5), the additional radial-order-four center-momentum coefficient is the Hermitian realization of (2):
+
+$$
+\boxed{
+K_{CB}^{(4)}
+=\operatorname{Op}^{\mathrm W}_{C,B}(k_{CB}^{(4)})
+=\frac14\sum_{a,i,j,k}
+\left\{p_{C_i},\ c_{ijk}\{B_k^a,p_{B_j^a}\}\right\}.
+}
+\tag{6}
+$$
+
+This display also retains the higher-order center derivatives that arise from this chosen ordered representative. Expanding it with all coordinate multipliers to the left gives
+
+$$
+\begin{aligned}
+K_{CB}^{(4)}={}&
+\sum_{a,i,j,k}c_{ijk}B_k^ap_{C_i}p_{B_j^a}
+-\frac{3i}{2}\sum_{i,j}(\partial_{C_j}A_{ij})p_{C_i}\\
+&-\frac i2\sum_{a,i,j,k}
+(\partial_{C_i}c_{ijk})B_k^ap_{B_j^a}
+-\frac34\sum_{i,j}\partial_{C_i}\partial_{C_j}A_{ij}.
+\end{aligned}
+\tag{7}
+$$
+
+The factor three counts child colors. In nine spatial dimensions,
+
+$$
+\sum_j\partial_{C_j}A_{ij}
+=-18\kappa m^{-4}e_i.
+\tag{8}
+$$
+
+Thus the forced first-order center term in this left-ordered expression is $27i\kappa m^{-4}p_{C,e}$. It is not an independent Hermitian potential or a spin coupling: it is the term required to make the mixed second-order operator Hermitian. The last line of (7) starts at radial order five. In particular Weyl ordering of the mixed tensor does not supply a scalar multiplication term of radial order four.
+
+## Scalar multiplication exclusion
+
+There is a separate source-class reason that the Clifford-degree-zero Weyl multiplication coefficient at order four vanishes. In the accepted charge grading, a child-independent linear-Clifford term cannot carry an internal SU(2) color: there is no invariant vector in the child adjoint. Its allowed center Clifford component has zero scalar Clifford contraction with the child potential charge. The cubic-Clifford term produces only Clifford degree two when anticommuted with a linear charge, and cannot produce a scalar.
+
+The remaining scalar part of the charge square is the symmetric Weyl product of its linear-Clifford coefficients. Its possible child-only multiplication term has degree five in $B$. There is no hidden degree-two scalar from differentiating $B^3$ or $Bp_B$: the scalar Clifford contraction selects the Moyal anticommutator, whose odd derivatives cancel. In the relevant pairs at most one momentum occurs in either factor and the bare kinetic coefficient is constant, so no even higher Moyal derivative creates an extra multiplication coefficient.
+
+Finally there is no degree-five SU(2)- and spatial-stabilizer-invariant real scalar made from $B$. Write $h=B_e$ and $v_\alpha=B_\alpha$ as color vectors. A rank-five SU(2) invariant uses one color epsilon tensor and one color dot product. The number of transverse spatial indices must be zero, two, or four; a spatial epsilon tensor would require at least eight. With zero or two transverse indices the color epsilon repeats a vector. With four, the only potentially nonzero pattern is proportional to
+
+$$
+\sum_{\alpha,\beta}
+\epsilon(h,v_\alpha,v_\beta)(v_\alpha\cdot v_\beta)=0,
+\tag{9}
+$$
+
+by antisymmetry in $\alpha,\beta$. This exhausts the invariant possibilities. Therefore
+
+$$
+\boxed{
+[m^{-4}]\,\sigma_{\mathrm{Weyl},\ p_B=p_C=0,\ \mathrm{Clifford\ degree}\ 0}
+H_{\mathrm{eff,true}}=0.
+}
+\tag{10}
+$$
+
+This is a consequence of the actual source grading and ordered charge identity. It does not assert that the full matrix multiplication coefficient is zero.
+
+## Remaining two-fermion term
+
+The charge grading also superficially allows a scalar $Bp_B^2$ term. This is not an additional physical class. Its three adjoint colors require the SU(2) epsilon tensor. Symmetry in the two composite momentum indices then forces antisymmetry in their spatial indices. At fixed $e$, the only available rank-three spatial tensor is proportional to $\delta_{ij}e_k-\delta_{ik}e_j$. Thus every such invariant is proportional to $\sum_cL^cp_{B,e}^c$, where $L^c=\sum_{i,a,b}\epsilon^{cab}B_i^ap_{B_i^b}$ is the orbital child color generator in a common scaled normalization. On physical columns, the full Gauss identity is $L^c+S^c=0$, with $S^c$ the correspondingly normalized neutral fermion color generator. Since $\sum_c[L^c,p_{B,e}^c]=0$, the invariant becomes $-\sum_cS^cp_{B,e}^c$, a Clifford-degree-two child momentum term retained below. The fermion color generator is not discarded. This also agrees with the even-in-$B$ diagonal quadratic representative calculated in the preceding bounded-momentum note.
+
+After (5), (6), and (10), the uncomputed local order-four coefficient can be confined to the pure-child Clifford-degree-two class
+
+$$
+\boxed{
+\mathcal R_{4,\mathrm{child}}^{(2)}
+=\frac12\sum_{i,a}
+\{\mathcal A_{B_i^a}^{(2)}(C),p_{B_i^a}\}
++\mathcal V_4^{(2)}(C,B),
+}
+\tag{11}
+$$
+
+where the first coefficient is child-independent and the second is homogeneous quadratic in $B$ at this radial order. Their values have not been calculated. The same actual charge grading excludes a four-fermion remainder here. A fermion-frame generator linear in $B$ could produce a pair of the form (11), but that possibility is not a proof that the actual pair is removable.
+
+The joint function $Q=-2/m+\sum_aB^a\cdot A B^a/2$ still gives exactly (6) in the mixed part of $-\frac12[H_2+T_C,[H_2+T_C,Q]]$. The calculations above now establish its center-momentum and scalar-multiplication implications through order four. Equality of the entire physical order-four operator with that coordinate completion would additionally require determining (11). The center-only order-five coefficient and all later coefficients remain separate.
+
+The source class is unchanged: bounded physical plane-wave carriers of smooth annular profiles with complete child Schwartz output. There is no child-gap division, unrestricted high-momentum assertion, or exponential-time propagation theorem. The new finite Clifford check belongs to the companion calculation; this note uses only new deductions from its result and the accepted source grading. No earlier coefficient or certificate was rerun. The new deductions await independent review.

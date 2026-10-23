@@ -1,0 +1,13 @@
+Scalar binary B=0; all eight transverse center directions checked.
+S = diag(2, 2, 2, 6); T_i = Gamma_i Gamma_e / 2.
+New color return sum_ab J_ab A_a^T J A_b = S.
+Angular connection coefficient in eta^T (T_i tensor S) eta / m^3:
+  first graph, fast spin:       0
+  first graph, neutral spin:   -1/2
+  second Yukawa graph:         -3/4
+  second gauge-square graph:   +1/4
+  normalized static band:      -1
+Center Berry Hamiltonian coefficient: +i sqrt(3/2) T_i tensor S / m^4.
+Metric/Yukawa Hamiltonian coefficient: -i sqrt(3/2) T_i tensor S / m^4.
+Complete scalar neutral-Clifford center-linear coefficient: 0.
+Maximum matrix-entry residual: 3.553e-15
