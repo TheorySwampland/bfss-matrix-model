@@ -4,7 +4,9 @@ Date: 2026-10-23. Batch: 082. The [entry](../ENTRY.md) was read in full. The new
 
 These are local fast-fiber statements for the actual SU(3) Yukawa coefficient. They show why the tiny classical off-block coefficient $u$ cannot stand in for quantum normal fluctuations. The corresponding absolute Duhamel budget grows over the survivor's exponentially long crossing windows. The calculation does not prove actual secular growth, a long-time force, or a BFSS spectral statement.
 
-The [full bosonic normal calculation](anisotropic-survivor-full-bosonic-normal.md), [fermion block](anisotropic-survivor-fermion-mixing.md), and [odd crossing](anisotropic-survivor-fast-polarization.md) supply the normalization and accepted geometric inputs. Their earlier calculations are not repeated. The new finite color coefficient is also computed by [the exact symbolic script](survivor-normal-yukawa-variance.py), with [its output](survivor-normal-yukawa-variance.txt).
+The [full bosonic normal calculation](anisotropic-survivor-full-bosonic-normal.md), [fermion block](anisotropic-survivor-fermion-mixing.md), and [odd crossing](anisotropic-survivor-fast-polarization.md) supply the normalization and accepted geometric inputs. Their earlier calculations are not repeated. The finite color contraction is also recovered by [the exact symbolic script](survivor-normal-yukawa-variance.py), with [its output](survivor-normal-yukawa-variance.txt).
+
+Provenance clarification, batch 083: the earlier [binary vacuum coefficient](binary-vacuum-coefficient.md) already records the scalar-point variance $192/r$, the quartic coefficient $42/r^2$, and the virtual Yukawa coefficient $-96/r^2$ at its unit semiclassical normalization. It also supplies the missing Born–Huang contribution $54/r^2$ and zero net gauge/density coefficient, giving complete static cancellation at the scalar child point. Thus the present color calculation recovers known coefficients; its use here is the neutral-state-independent contraction and the actual survivor-window source budget. With $m=r$ and unit Planck parameter the coefficients agree. The different nonunit semiclassical conventions must not be identified without rescaling. The earlier static result does not provide the noncommuting-child dynamical normal form needed at the end of this note.
 
 ## Normalized binary fast fiber
 
@@ -202,7 +204,7 @@ $$
 \tag{16b}
 $$
 
-Combining only (16) and (16b) would give $-54/m^2$. That incomplete sum is still not an effective potential: the horizontal kinetic operator, its density and slow/neutral derivatives have not been included. Equation (16b) quantifies one of the terms that an analysis based only on the central fermion matrix would miss.
+Combining only (16) and (16b) would give $-54/m^2$. That incomplete sum is still not an effective potential: the horizontal kinetic operator, its density and slow/neutral derivatives have not been included in this calculation. At the scalar child point the earlier binary-vacuum calculation supplies their net $+54/m^2$, so the full static coefficient vanishes there. Its extension to the actual moving noncommuting child remains separate. Equation (16b) quantifies one of the terms that an analysis based only on the central fermion matrix would miss.
 
 The dressed vector $\Omega-(2m)^{-1}V_Y\Omega$ differs from the ground product by only $O(m^{-3/2})$, but that small correction is essential to cancel the $O(m^{-1/2})$ off-diagonal Hamiltonian action. Small distance from a vacuum product does not justify dropping its interaction source.
 
