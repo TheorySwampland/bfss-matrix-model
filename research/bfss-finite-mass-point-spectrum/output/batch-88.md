@@ -67,3 +67,7 @@ The final agent-tree check found every subagent completed. The resource boundary
 ## Documentation check
 
 Scoped structural checks passed for four complete new Markdown files and additions to six existing files: 45 local links to 21 targets, seven explicit heading anchors, 56 display pairs and 53 unique ordered equation tags. Raw bytes passed before new-prose normalization. Display and inline delimiters, nested environments, braces, table structure, fences, command escapes, final newlines and scoped whitespace passed. Exact rational arithmetic checked the new joint-well constants; no numerical spectral certificate was run. These are document-integrity checks, not independent mathematical certification. All research and forward-notice work in this batch is finished, and every subagent is completed.
+
+## Publication
+
+Research commit [afc0e08](https://github.com/ACACIA0047/bfss-matrix-model/commit/afc0e08d7a07d6257fe1c63cde1382aaf129e21f) contains exactly ten designated unit files and was pushed to origin/main. The staged and committed manifests and scoped whitespace checks passed. Every research route and helper is completed, and the quota boundary was reached at 98% weekly usage. Other tasks’ commits and parallel worktree changes were preserved. No forum publication occurred. This publication record completes the documentation before Owner’s requested goal pause; the original existence question remains unresolved.
