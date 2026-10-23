@@ -114,3 +114,7 @@ Owner's latest resource instruction is to continue until about 2% of weekly quot
 ## Documentation check
 
 Scoped structural checks passed for fifteen complete new Markdown files and additions to fourteen existing Markdown files: 134 local links to 53 targets, 26 explicit heading anchors, 346 display pairs and 337 unique ordered equation tags. Raw bytes were checked before normalizing only new prose. Display and inline delimiters, nested environments, braces, table structure, fences, command escapes, final newlines and scoped whitespace passed. The new exact moment and rational checks are identified above; no numerical spectral certificate is claimed. These are document-integrity checks, not independent mathematical certification. All designated batch-86 research and forward notices are finished; a smaller batch-87 continuation is active.
+
+## Publication
+
+Research commit [c3d66a5](https://github.com/ACACIA0047/bfss-matrix-model/commit/c3d66a54bfd1520c4b8e00182f2413e04b5a0a02) contains exactly twenty-nine designated unit files and was pushed to origin/main. The staged and committed manifests and scoped whitespace checks passed. All designated batch-86 research and forward notices are finished; a smaller batch-87 continuation is active. Other tasks’ commits and parallel worktree changes were preserved. No forum publication occurred. The original existence question remains unresolved and the goal remains active under Owner’s revised 2%-remaining stopping instruction.
