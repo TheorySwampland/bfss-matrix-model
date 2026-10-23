@@ -1,0 +1,38 @@
+{
+  "scope": "new implicit-energy, anchored entrance-root, action and geometric identities only",
+  "sympy_version": "1.14.0",
+  "all_assertions_passed": true,
+  "energy_root": {
+    "J_delta4": "(energy - quartic)/omega",
+    "J_delta6": "-hom*(a2*(energy - quartic)/omega + r6)/omega",
+    "J_delta7": "-hom*(a3*(energy - quartic)/omega + r7)/omega",
+    "J_delta8": "(-curvature*(energy - quartic)**2/(2*omega**2) - hom*(-a2*hom*(a2*(energy - quartic)/omega + r6)/omega + a4*(energy - quartic)/omega + r8))/omega",
+    "energy_identity_through_weight8": true,
+    "homotopy_implicit_derivative_through_weight8": true,
+    "minus_dJds_delta6": "(a2*(energy - quartic) + omega*r6)/omega**2"
+  },
+  "entrance_root": {
+    "tangential_action_unchanged": true,
+    "normal_momentum_shift_delta4": "-defect*hom/momentum",
+    "exact_model_energy_identity": true
+  },
+  "action": {
+    "fixed_endpoint_hamilton_jacobi_sign": true,
+    "theta_and_physical_time_variation_agree": true,
+    "one_annulus_action_power": 5,
+    "one_annulus_matrix_integral_power": 1,
+    "real_phase_modulus": 1
+  },
+  "geometric_constant": {
+    "1": "8/7",
+    "2": "64/63",
+    "5": "32768/32767"
+  },
+  "stable_forcing_constant": "8/505",
+  "not_checked": [
+    "numerical radius or tube constant",
+    "old coefficient or trajectory",
+    "uniform quantum parametrix or same-source operator matching",
+    "selected output or endpoint current asymptotic"
+  ]
+}
