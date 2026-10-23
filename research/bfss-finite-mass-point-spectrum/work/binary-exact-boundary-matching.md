@@ -1,5 +1,7 @@
 # Exact physical boundary matching
 
+The subsequent [evanescent boundary-pole result](binary-evanescent-boundary-pole.md) retains an explicit nonzero inward open-channel component and shows that only the Dirichlet pole cluster converging to the whole zero kernel can cancel the leading $\sqrt R$ interior cost. Cauchy uniqueness makes both exact common-charge defects strictly positive for the literal normal-gated datum; pole cancellation and an ungated invisible branch remain unresolved.
+
 ## Result
 
 The common sixteen-charge zero equation has an exact boundary reduction at every sufficiently large fixed physical radius. The exterior construction below uses the complete physical Hamiltonian and its actual zero-Dirichlet energy space. It retains the free open channel, every normal excitation and their coupling. Its solvability condition is a positive projection defect, rather than another coefficient condition for the formal evanescent branch.

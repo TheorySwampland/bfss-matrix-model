@@ -1,5 +1,7 @@
 # Exact thermal polar flow and actual covariance noise
 
+**Batch 83 update.** The [sharp force Casimir](core-sharp-force-casimir.md) improves the valid coarse $8N$ bound below to the sharp $16N$ gap on the full matrix space orthogonal to the identity. The actual linear thermal field has Casimir eigenvalue $50N$; that eigenvalue is not assigned to the nonlinear thermal polarization. The [Bures calibration](core-thermal-bures-calibration.md) uses these constants to obtain a geometric floor, whose application still requires the actual density debit.
+
 **Batch 82 update.** The [native-time commutator theorem](core-thermal-commutator-rate.md) uses this exact memory flow and force noise to prove a positive sufficient loss linear in time, although its explicit rate remains too small to overcome the scalar well. The [exact polar-loss theorem](core-thermal-polar-loss.md) adds a positive endpoint determinant and exhibits noncommuting palindrome paths with bounded total loss at fixed-rank large time. That deterministic limitation does not upper-bound the true entropy under the actual stochastic path measure.
 
 ## Result

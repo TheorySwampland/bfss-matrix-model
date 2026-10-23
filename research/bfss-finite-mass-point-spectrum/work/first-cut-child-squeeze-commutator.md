@@ -1,5 +1,7 @@
 # Child squeeze in the actual first-cut connection
 
+The batch-83 [rank-four assembly](rank-four-curvature-threshold.md) uses the weighted squeeze graph and regular three-center row below in a compatible two-stage refinement. Its [coherent cover](rank-four-coherent-cover.md) and [cluster connection comparison](rank-four-cluster-connection.md) keep mixed terminal patterns explicit: on a shared deep child module the center-reference paired commutator cancels before either leg is assigned a fully broken vacuum. The resulting rank-four whole-window theorem remains a fixed-rank statement pending independent review.
+
 ## Result
 
 At rank three, the bounded rank-two squeeze has a sub-charge paired commutator with the complete grouped first-cut connection on the actual shrinking parent interval. The proof uses different mechanisms in a deep two-block region and in a regular three-center region. It localizes only a bounded commutator form, so no new inverse-radius source is added to a charge equation.

@@ -1,5 +1,7 @@
 # A linear native-time entropy rate from the actual fermion commutator
 
+**Batch 83 update.** The [scalar Gibbs Dirichlet representation](core-thermal-gibbs-dirichlet.md) keeps the actual scalar weight and identifies the limitation of a single scalar Poincaré gap. The [exact weighted midpoint identity](core-thermal-gibbs-midpoint.md) reduces the full heat-trace ratio to conditional mean half-path operators, retaining chronological entropy and endpoint cancellation. The [terminal-frame theorem](core-thermal-polar-terminal-frame.md) rules out a positive polar-only asymptotic decay rate at fixed rank; it neither limits the true chronological entropy proved here nor settles increasing rank at fixed native time.
+
 ## Result
 
 The full chronological fermion entropy has a positive rate proportional to native time on every bounded capped annulus, outside an event whose unweighted bridge probability is exponentially small in that same time. The proof tracks the commutator of the current linear generator with its transported polarization. Its quadratic variation is controlled by the complete adjoint–Clifford Casimir, so the argument never differentiates the current fermion sea or a low-temperature covariance. This removes the large-time deterioration in the earlier [covariance estimate](core-thermal-entropy-anti-concentration.md).

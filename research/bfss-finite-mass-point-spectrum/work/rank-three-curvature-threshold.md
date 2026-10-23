@@ -4,6 +4,8 @@ The full physical rank-three curvature compression is smaller than the charge sc
 
 These are batch-80 results, pending independent review. The constants and the compression modulus are not controlled uniformly in rank. Neither result decides whether exact positive eigenvalues at increasing rank can have $2N E$ converge to a positive finite limit.
 
+The batch-83 [rank-four curvature theorem](rank-four-curvature-threshold.md) advances the next continuous step to $\omega_4(E)=o(\sqrt E)$ on the whole physical interval and gives the corresponding rank-five positive point gap. Its [coherent cluster cover](rank-four-coherent-cover.md), [logarithmic source partition](logarithmic-child-source-partition.md), and [deep-cluster transfer](deep-cluster-curvature-transfer.md) retain the full child modules and actual current feedback. These later fixed-rank conclusions remain pending independent review and have no rank-uniform implication.
+
 ## Result
 
 Let $H_n=h_n$ be the prescribed physical relative operator, and let $M_{n,\alpha}$ be the signed weak quadratic part of its physical charge. With the entire zero eigenspace included, define

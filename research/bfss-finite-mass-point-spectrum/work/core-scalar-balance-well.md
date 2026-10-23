@@ -1,5 +1,7 @@
 # A negative well in the balance-scalar heat reference
 
+Batch 83 continuation: [physical balance uncertainty](core-balance-graph-uncertainty.md) imposes the necessary variance coefficient $8\sqrt6$ on a normalized $q_L=o(h)$ source in the well limit $r^2\to3$, $U\to4$, and supplies a genuine physical penalty gap of order $h$. The [conditional Gaussian defect](core-balance-gaussian-defect.md) proves the energy floor $(7-2\sqrt6+o(1))h$ for arbitrary quasifree conditional sections whose local balance mean-square is $o(h)$. A general low-energy well source must instead retain conditional mean-square or connected fourth-moment contribution at least $(8\sqrt6-8)h+o(h)$. The accepted balance upper coefficient remains unspecified; actual capture and the required conditional-moment control are unproved. These results therefore do not establish actual source avoidance of the scalar well.
+
 ## Result
 
 The instantaneous scalar free-energy reference has a negative well even after adding the actual balance penalty. The well lies in a bounded capped annulus with quartic energy near four and strictly negative Yukawa ground offset. A complete finite-Fock level can meet the balance constraint to within one mode spacing at every point of this region. Consequently, a penalty growing more slowly than the square of the color dimension cannot remove this scalar well.

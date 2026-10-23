@@ -1,5 +1,7 @@
 # Exact positive polar loss and its accumulation obstruction
 
+**Batch 83 update.** The [actual Gibbs terminal-frame theorem](core-thermal-polar-terminal-frame.md) strengthens the deterministic palindrome limitation: at fixed rank, the scalar-weighted expectation of the polar factor has zero asymptotic decay rate, including the complete endpoint distribution. Its constants have no useful rank control, so it does not settle increasing rank or upper-bound true chronological entropy. The [exact weighted midpoint identity](core-thermal-gibbs-midpoint.md) retains the full endpoint trace through conditional operator means, while the [Gibbs Dirichlet formulation](core-thermal-gibbs-dirichlet.md) identifies the additional spatial information a quantitative bound must retain.
+
 ## Result
 
 The full quadratic-Majorana trace has an additional exact positive loss beyond [the chronological relative entropy](core-thermal-path-entropy.md). A contraction on the complete one-particle space gives this loss as a positive log determinant. Its hard-band bound has no exponential deterioration, and keeps the possibility of a loss proportional to native heat time when the relevant cross-band singular values approach one exponentially.

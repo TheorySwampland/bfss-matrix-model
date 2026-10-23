@@ -1,5 +1,7 @@
 # The charge scale of physical Ward capture
 
+**Batch 83 continuation.** The [angular flux theorem](point-resonant-angular-flux.md) localizes the original angular input beyond an expanding wavelength radius before physical filtering, retains the local whole-atom correction, and bounds the canonical free kinetic fraction by the charge residual and its critical position weight. The [angular connection limit](point-angular-connection-limit.md) isolates the surviving complete connection column. Comparing the ordered physical shrinking filter with the analysis remains open.
+
 ## Result and scope
 
 At a fixed rank, the actual low-energy Ward source cannot retain a positive fraction of the full curvature leakage of a primitive point sequence. The signed physical form envelope already forces that fraction to zero. This is a forward correction to the interpretation of [the preceding canonical transfer](point-ward-source-canonical-transfer.md): its norm-transfer theorem remains valid, but the positive-fraction premise discussed there is impossible at that normalization.

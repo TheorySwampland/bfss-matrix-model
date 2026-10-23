@@ -1,5 +1,7 @@
 # Actual transport of the angular Ward operator
 
+**Batch 83 continuation.** The [point-limit theorem](point-angular-connection-limit.md) makes the scalar and discard remainders vanish while retaining the complete angular connection column and the ordered physical-filter defect. The [angular flux theorem](point-resonant-angular-flux.md) supplies the outer angular input before filtering, its local whole-atom correction, and the exact free-center mean with a critical weighted-residual bound. These results do not identify the filtered physical source with the canonical connection source.
+
 **Batch 82 continuation.** The [charge-scale theorem](point-ward-capture-scale.md) transfers the actual $q$-normalized physical source through a sufficiently slowly shrinking window, without proving positive capture. Identification with the original canonical connection source remains open; the transport defects displayed below remain explicit.
 
 ## Result and distinction

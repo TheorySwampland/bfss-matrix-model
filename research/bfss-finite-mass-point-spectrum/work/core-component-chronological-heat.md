@@ -1,5 +1,7 @@
 # Conditional component heat with the complete fermion chronology
 
+Forward notice (batch 83): [Adaptive spatial-block heat](core-spatial-block-chronological-heat.md) gives a common positive block gain on an actual source observation with at most $126$ channels and one chronological Fock factor per channel. The remaining coupled heat integral is not controlled at the required rate. [The induced-action calculation](core-component-induced-action.md) shows why naive Gaussian iteration cannot freeze the earlier determinant or background: the next component acquires a negative induced quartic term and changes the earlier conditional mean.
+
 ## Result
 
 A spatial matrix component can be integrated while retaining the complete chronological Fock evolution. The original quartic couplings in that component give a positive Gaussian path measure, with no inverted thermal oscillator and no restriction on the native time. The remaining fermion propagator follows the deterministic mean path of that Gaussian. Its fluctuation influence is bounded by the exact component-current variance and a convergent, fully ordered Wick expansion.
