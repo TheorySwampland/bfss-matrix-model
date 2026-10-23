@@ -1,0 +1,66 @@
+{
+  "method": "Centered discrete energy minimization by damped Newton iteration",
+  "scope": "Equilibrium approximations, not exact finite-rank trace variances; the discretization error is not certified.",
+  "records": [
+    {
+      "number_of_equilibrium_points": 32,
+      "newton_iterations": 4,
+      "max_newton_step": 5.727588605854409e-16,
+      "gradient_infinity_norm": 1.1368683772161603e-13,
+      "outer_angle": 0.8267086886260933,
+      "second_moment": 0.21151058747255497,
+      "cycle_integral": 1.265592111396701,
+      "variance_coefficient_estimate": 127.57168482878745
+    },
+    {
+      "number_of_equilibrium_points": 64,
+      "newton_iterations": 4,
+      "max_newton_step": 2.0825102730248563e-15,
+      "gradient_infinity_norm": 8.100187187665142e-13,
+      "outer_angle": 0.86153889605324,
+      "second_moment": 0.21450955639271285,
+      "cycle_integral": 1.2705975209828568,
+      "variance_coefficient_estimate": 128.07623011507195
+    },
+    {
+      "number_of_equilibrium_points": 128,
+      "newton_iterations": 5,
+      "max_newton_step": 7.936671172395364e-16,
+      "gradient_infinity_norm": 2.3590018827235326e-12,
+      "outer_angle": 0.8837709367399522,
+      "second_moment": 0.2160041751740078,
+      "cycle_integral": 1.2731103968822963,
+      "variance_coefficient_estimate": 128.32952800573545
+    },
+    {
+      "number_of_equilibrium_points": 256,
+      "newton_iterations": 4,
+      "max_newton_step": 5.673051438696739e-15,
+      "gradient_infinity_norm": 1.312372432948905e-11,
+      "outer_angle": 0.897944107771773,
+      "second_moment": 0.2167502682073636,
+      "cycle_integral": 1.2743693916627263,
+      "variance_coefficient_estimate": 128.4564346796028
+    },
+    {
+      "number_of_equilibrium_points": 512,
+      "newton_iterations": 4,
+      "max_newton_step": 2.196145467998401e-16,
+      "gradient_infinity_norm": 7.389644451905042e-11,
+      "outer_angle": 0.9069660229128396,
+      "second_moment": 0.21712301064108436,
+      "cycle_integral": 1.2749995300343562,
+      "variance_coefficient_estimate": 128.5199526274631
+    },
+    {
+      "number_of_equilibrium_points": 1024,
+      "newton_iterations": 6,
+      "max_newton_step": 2.3759583609611144e-14,
+      "gradient_infinity_norm": 2.994511305587366e-10,
+      "outer_angle": 0.9127000579856939,
+      "second_moment": 0.21730930583790983,
+      "cycle_integral": 1.275314759688319,
+      "variance_coefficient_estimate": 128.55172777658254
+    }
+  ]
+}
