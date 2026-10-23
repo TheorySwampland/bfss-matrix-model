@@ -1,0 +1,45 @@
+{
+  "all_assertions_passed": true,
+  "arb_precision_bits": 224,
+  "bound_input": {
+    "ell": "[0.6 +/- 0.0533]",
+    "h_Green": "[+/- 2.84e-3]",
+    "mean_U2": "[0.221 +/- 7.36e-4]",
+    "static_pure_shear_a": "[+/- 0.113]"
+  },
+  "coarse_rigorous_bound": {
+    "x2_Pc2": "[-2.4 +/- 0.0964]",
+    "x2_Ps2": "[1.0 +/- 5.80e-3]",
+    "xy_PsPc": "[1.6e+1 +/- 0.699]",
+    "y2_Pc2": "[5.9574917804 +/- 1.41e-11]",
+    "y2_Ps2": "[-4.1666666666666666666666666666666667 +/- 3.34e-35]"
+  },
+  "coarse_rigorous_port_eta_minus_93_over_100": "[-6e+0 +/- 0.524]",
+  "decimal_guide": {
+    "x2_Pc2": "-2.4097754080880544081077681537",
+    "x2_Ps2": "0.995806585653994096585991385697",
+    "xy_PsPc": "16.3194021167951690114888683089",
+    "y2_Pc2": "5.95749178040083935694207787922",
+    "y2_Ps2": "-4.16666666666666666666666666667"
+  },
+  "decimal_guide_port_eta_minus_93_over_100": "-5.52409284671167046028976910433",
+  "decimal_guide_status": "Arithmetic combinations of archived uncertified values; no old solver rerun",
+  "ell_definition": "ell=mean(g^2)-mean(C*Jb_dagger*C)=2/3-2*B/mu-9*mean(h*Jb_dagger*h)",
+  "exact_coefficient": {
+    "x2_Pc2": "-9*B*mu - 18*ell*mu**2 - 5*k0/2 - 9*mu**2 + 29/12",
+    "x2_Ps2": "9*U2/2",
+    "xy_PsPc": "36*ell*mu + 5*k0/mu + 25*mu/3",
+    "y2_Pc2": "-9*B/2 + 53*mu/4",
+    "y2_Ps2": "-25/6"
+  },
+  "new_exact_checks": [
+    "Quadratic momentum column solves physical Jacobi/homological equation",
+    "Pointwise first-order symplectic normalization including radial action/phase column",
+    "Second-order averaged symplectic projection gives all five coefficients",
+    "Effective kinetic matrix is symmetric"
+  ],
+  "port_definition": "a_cell+(9/2 mean(U^2))*eta^2+B_xx*(eta^2+kappa/2)/mu; multiply by A^-2 delta^6",
+  "python_flint_version": "0.9.0",
+  "scope": "Complete axial canonical weight-six momentum polynomial, orthogonal dynamic gauge, fixed fast action, A=1",
+  "symbolic_version": "1.14.0"
+}

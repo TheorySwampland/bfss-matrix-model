@@ -1,0 +1,22 @@
+{
+  "checks": [
+    "Lorentz identity",
+    "sphere fourth moment",
+    "Gauss pair identity",
+    "complete coercive square identity",
+    "physical Gauss incidence",
+    "unconstrained null example"
+  ],
+  "child_matrix_size": 2,
+  "child_spatial_dimension": 9,
+  "energy_bound_with_bosonic_gauss": "4*H_child**2/9 <= I_child <= 2*H_child**2",
+  "lorentz_dimension": 10,
+  "lower_constant_claimed_sharp": false,
+  "lower_remainder_terms": 5,
+  "scope": "bosonic classical background coefficient; no quantum operator inequality",
+  "status": "exact symbolic identities passed",
+  "unconstrained_null_example": {
+    "energy": 8,
+    "tensor": 0
+  }
+}
