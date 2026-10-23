@@ -1,5 +1,7 @@
 # Actual Gibbs graph noise and the absolute-overlap ceiling
 
+**Batch 85 update.** The [integrated drift-entropy theorem](core-thermal-gibbs-drift-entropy.md) now controls the actual Gibbs drift under every variational path tilt. The resulting [weighted graph observability theorem](core-thermal-gibbs-observability.md) proves a purely multiplicative heat bound with a positive extensive time rate, keeping the original killing and endpoints. Its explicit coefficient is still too small for the scalar well. The proof uses integrated prefix entropy; it neither identifies a future-kernel gradient with an instantaneous force nor removes the absolute-overlap limitation below.
+
 ## Result
 
 The exact midpoint Gaussian overlap is the principal-angle determinant of two graph subspaces. Their projectors follow a first-order flow, while their velocities have nondegenerate noise under the actual scalar Gibbs bridge: the trace quadratic variation is at least $512d$ per native-time unit, with noise operator norm at most $16$. These bounds are global and retain every soft mode. The actual Gibbs drift remains explicit.

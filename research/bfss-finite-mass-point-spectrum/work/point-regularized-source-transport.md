@@ -2,6 +2,8 @@
 
 **Contemporaneous batch 84 scope.** The formulas below are conditional on a hypothetical fixed-rank primitive point sequence. The separate [fixed-rank curvature induction](fixed-rank-curvature-induction.md#point-spectrum-and-rank-dependence) now derives a qualitative near-zero positive point gap at every fixed rank, pending independent review. The present transport formulas provide no rank-uniform source capture and do not resolve the original increasing-rank finite-mass question.
 
+**Batch 85 continuation.** For varying rank, the [complete response curvature](point-connection-response-curvature.md) retains the symmetric coordinate-connection correction that vanishes in the fixed-rank limit below and derives the full ordered algebra defect. The [mass-window transport budget](point-mass-window-transport-budget.md) gives the sufficient floor $R\gg N^{42}$ at fixed filter width. These transport results do not supply exterior capture.
+
 ## Result and scope
 
 The actual shrinking-window Ward source admits an ordered canonical formula with an explicit first variation in the complete retained connection. A weighted estimate for a filter with one extra charge factor pays the unbounded coordinate input. The unfiltered angular vector is never assigned a uniform norm or charge graph. The resulting connection response is bounded at radius order zero and is not proved to vanish.

@@ -1,5 +1,7 @@
 # Thermal calibration by actual fermion moments
 
+Batch 85 continuation: the [adaptive covariance calibration](core-adaptive-moment-calibration.md) centers the quadratic test on the actual covariance and retains full scalar Fisher energy with a positive susceptibility-rescaled gain. The [pressure-gradient test](core-pressure-gradient-calibration.md) uses actual force means and variances, while the [gauge-density theorem](core-gauge-orbit-fisher.md) converts genuine gauge covariance into an unconditional spatial metric and ambient matrix comparison. These give distinct actual-moment interfaces; none establishes the needed fourth-moment control, scalar-well avoidance or original mass-window conclusion.
+
 ## Result
 
 The exact thermal kinetic calibration depends only on actual fermion moments through degree four. Full trace-distance proximity to a thermal density is unnecessary. Its comparison error can instead be written as a normalized one-particle covariance difference and a signed contraction of the connected fourth moment. The same calculation retains the scalar Fisher energy, with an explicit covariance debit.

@@ -1,5 +1,7 @@
 # Full inertia coercivity for the actual vacuum source
 
+Batch 85 continuation: the [gauge-density Fisher calculation](core-gauge-orbit-fisher.md) uses the color-column and radial-removal algebra below in a conditional Bures inequality with the actual centered fourth-force denominator. It applies to covariant mixed densities, including the exact heat diagonal. Gauge averaging then gives an ambient matrix form comparison without imposing the Gauss condition on each input vector. The present physical-vector estimates remain unchanged; no sufficient well exclusion or heat exponent is inferred from the extension.
+
 ## Result
 
 Retaining the complete color inertia strengthens the actual forbidden region of the preceding batch. Use

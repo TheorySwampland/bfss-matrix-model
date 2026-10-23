@@ -1,5 +1,7 @@
 # Logarithmic source for a whole interacting cluster product
 
+The batch-85 [rank-cost analysis](rank-cost-logarithmic-stopping.md) replaces the product kernel-moment bound used below by an additive bound and optimizes the logarithmic source majorant with its actual rank-dependent constants retained. The companion [bounded-child mass current](bounded-child-mass-current.md) gives the graded $\sqrt p$ bound and conditional dimer-count consequence. Neither supplies the missing positive-to-positive energy column or high-rank signed-current capture needed for a mass-window exclusion.
+
 ## Result
 
 A single logarithmic cutoff of the aggregate internal radius has a small strong charge source on a finite product of complete physical children. The cutoff can stop all children simultaneously. Its estimate retains the entire product zero kernel and permits arbitrary correlations with every spectator and free center.

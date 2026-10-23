@@ -1,5 +1,7 @@
 # Visible pole observation and invisible residue
 
+The subsequent [invisible pole flux result](binary-invisible-pole-flux.md) gives an exact matrix boundary-resistance law; matching at every sufficiently large radius would require $-\log\det\mathsf L_R\ge(4k/3+o(1))R^{3/2}$. The companion [charge-partner result](binary-invisible-charge-partner.md) shows that near matching would require capture in an $O(\log R/\sqrt R)$ boundary layer. These necessary conditions leave the invisible residue unresolved.
+
 ## Result
 
 The amplitude-visible Dirichlet pole cannot cancel the leading interior cost of the evanescent boundary datum. Only poles converging to the amplitude-invisible zero kernel remain capable of that cancellation. The separation uses the actual full-state tail expansion, the reduced physical Hardy estimate and the complete collar source from [the boundary-pole construction](binary-evanescent-boundary-pole.md).

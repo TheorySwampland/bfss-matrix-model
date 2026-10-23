@@ -1,5 +1,7 @@
 # Nonthermal force Fisher coercivity
 
+The batch-85 [pressure-gradient calibration](core-pressure-gradient-calibration.md) gives an actual spatial bound through constant-force Bures duality and retained second/fourth moments. The [gauge-orbit Fisher theorem](core-gauge-orbit-fisher.md) instead uses exact color covariance to identify spatial tangents. Neither result identifies the full force-orbit tangent below with an arbitrary actual density derivative.
+
 ## Result and scope
 
 Every full-Fock density with a nonzero actual Yukawa mean has a quantitative force-orbit Bures cost. On a fixed native color cap this cost is of order $Nd$, including densities that are highly non-Gaussian, singular, or correlated with an arbitrary spectator environment. No commutation of the density with the Yukawa field, small balance variance, thermal approximation or fermion-sector selection is required.

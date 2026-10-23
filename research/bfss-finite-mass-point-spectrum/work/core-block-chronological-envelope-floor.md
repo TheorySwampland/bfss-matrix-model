@@ -1,5 +1,7 @@
 # An all-time floor for the complete chronological block envelope
 
+Forward notice (batch 85): [The operator square](core-component-operator-square.md) and [killed chronological response](core-killed-chronological-response.md) provide cancellation-preserving matrix interfaces that retain the actual boundary and full current interactions. They leave the original envelope floor below unchanged and establish no new uniform gain or source capture.
+
 ## Result
 
 The complete four-component block upper envelope has an extensive positive lower bound on a canonical capped radius-two domain, at every native time. This lower bound concerns the proposed upper estimate, not the original fermionic heat trace. It shows that integrating the remaining endpoint and retained-path variables more accurately cannot close that particular estimate on these domains.

@@ -1,5 +1,7 @@
 # Exact Gibbs operator innovation and a Gaussian prefix floor
 
+**Batch 85 update.** The [integrated Gibbs drift identity](core-thermal-gibbs-drift-entropy.md) charges the drift cost of every finite-entropy path tilt. Combined with graph observability, it proves an [actual weighted multiplicative heat bound](core-thermal-gibbs-observability.md) with a positive extensive time rate, retaining killing and endpoint integration without an exceptional-path remainder. The explicit rate remains too small to overcome the scalar well. This integrated result does not identify the local future-kernel gradient with the bare force in the innovation formula below.
+
 ## Result
 
 The conditional mean in the [actual Gibbs midpoint identity](core-thermal-gibbs-midpoint.md) has an exact full-Fock martingale. Its quadratic variation is a weighted Dirichlet integral of the actual future matrix kernel. This identifies the spatial derivatives that must transmit path noise into cancellation of the conditional operator mean, without dropping the scalar Gibbs weight, killing, endpoints or Fock phase.

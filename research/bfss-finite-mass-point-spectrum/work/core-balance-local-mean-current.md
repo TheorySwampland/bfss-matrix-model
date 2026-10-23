@@ -1,5 +1,7 @@
 # The actual local balance mean as a covariance current
 
+Batch 85 continuation: the [mean-observation energy calculation](core-balance-mean-gradient-energy.md) pays the exact $h$-scale cost of sorting the required rough mean into natural-scale scalar bins, and gives an actual mean-tail bound under the established fourth-balance-moment premise. This cost cannot be omitted when retaining $q_L=o(h)$, but is not a universal heat barrier. The [current-transport theorem](core-balance-current-transport.md) adds the necessary graph coefficient $192$ and retains the full current in its cumulant identity. No competing sharp upper coefficient, small actual current fluctuation or well avoidance has been proved.
+
 The complete charge equation controls the conditional balance mean in a negative Sobolev norm, with respect to the actual bosonic density. It does not directly control that mean in $L^2$. The missing part can be located quantitatively: at energy $o(h)$, every component below weighted spatial frequency $o(h^{-1})$ has mean-square $o(h)$.
 
 Combining this identity with [the conditional Gaussian defect](core-balance-gaussian-defect.md) gives a necessary property of any low-energy well source whose connected fourth-moment defect is $o(h)$. Its conditional balance mean must have a nonzero component at weighted frequency of order $h^{-1}$, and its weighted gradient energy is at least $32(7-2\sqrt6)+o(1)$. A separate exact radial test relates this mean to the actual radial variance and normal-spin polarization.

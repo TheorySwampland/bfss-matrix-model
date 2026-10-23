@@ -1,5 +1,7 @@
 # Balance fourth moment and angular fermion current
 
+Batch 85 continuation: the [actual current-transport theorem](core-balance-current-transport.md) derives the necessary graph coefficient $192$, exact potential-image energy compensation, and a non-Gaussian characteristic/cumulant identity with the angular current retained. The coefficient is a necessary lower bound, not a contradiction with the existing unspecified upper bound. The [mean-observation calculation](core-balance-mean-gradient-energy.md) separately pays an $h$-scale scalar sorting cost; at native heat time this may be only an order-one debit. Actual current control and source avoidance remain unresolved.
+
 ## Result
 
 The complete physical charge equations give an exact identity for the balance second moment, which is fourth order in the fermions. After the physical Gauss cancellation and the sum over all sixteen charges, the remaining differential term is an explicit quadratic fermion current. Its principal coefficient is angular and does not cancel. On a normalized component near $r^2=3$, $U=4$, with complete energy $o(h)$ and balance variance $O(h)$, the identity forces

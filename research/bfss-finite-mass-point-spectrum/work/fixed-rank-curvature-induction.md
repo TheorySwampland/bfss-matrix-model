@@ -1,5 +1,7 @@
 # Fixed-rank curvature induction
 
+The batch-85 [bounded-child mass current](bounded-child-mass-current.md) proves a graded $\sqrt p$ product bound and a conditional requirement of order $\sqrt N$ terminal dimers at the massive scale. The [rank cost of logarithmic stopping](rank-cost-logarithmic-stopping.md) improves the whole-kernel moment bound and quantifies the source-length and core-capture costs. The qualitative theorem below is unchanged; positive-to-positive energy-column control and high-rank signed-current capture remain unproved, so these refinements do not give a uniform mass-window theorem.
+
 ## Result
 
 For every fixed finite rank, the full physical curvature compression is smaller than the charge scale at zero energy. All physical rotation types, both fermion parities, the continuous spectrum and the entire zero eigenspace are included.

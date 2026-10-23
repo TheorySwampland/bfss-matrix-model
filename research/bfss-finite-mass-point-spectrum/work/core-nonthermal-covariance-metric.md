@@ -4,6 +4,8 @@ The covariance of an arbitrary finite-Fock density gives a valid lower bound on 
 
 These are batch-84 results, pending independent review. They concern allowed full-Fock densities at a fixed configuration. They neither construct an actual spatial source nor claim that the counterexample density satisfies the BFSS charge or balance equations. All zero modes and the complete Clifford module remain present.
 
+The subsequent [adaptive covariance calibration](core-adaptive-moment-calibration.md) proves the sharp relative bound $V_\rho(A,A)\le(m/2)V_{\rho_K}(A,A)$ and uses coefficients centered on the actual density to obtain the positive gain $\mathcal E_K^2/(\mathcal E_K+\mathcal W_K)$ while retaining the full scalar Fisher energy. A rank-uniform bound on the required actual fourth-moment ratio remains unproved.
+
 ## Actual covariance and quadratic susceptibility
 
 Let $m$ be even, let $\{c_a,c_b\}=2\delta_{ab}$, and let $\rho$ be any normalized density on the full irreducible Fock module. In the BFSS application $d=N^2-1$ and $m=16d$. Define
