@@ -1,5 +1,7 @@
 # Low-energy spectral deletion of the color band
 
+**Batch 88 continuation.** The [surviving joint well](core-surviving-joint-well.md) keeps the tested optimized joint multiplication potential negative after sufficiently small color deletion, including an explicit larger interval of cuts. The [soft-component example](core-component-surviving-soft-current.md) independently retains a divergent current counterterm. These fiber witnesses do not negate the spectral/source comparison below or estimate the actual compressed heat; its kinetic contribution remains essential.
+
 ## Result and scope
 
 The low color-Casimir band can be deleted directly from the actual native Hamiltonian with a quadratic low-energy error. The exact Schur correction need not be replaced by a favorable local potential: on the true low-energy spectral space, both its incident color band and its adjacent output shell already have small norm. This improves the preceding form-only deletion to a relative energy error tending to zero after a controlled physical spectral observation.

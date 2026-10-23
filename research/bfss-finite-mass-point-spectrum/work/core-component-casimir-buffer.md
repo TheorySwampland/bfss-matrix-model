@@ -1,5 +1,7 @@
 # Buffered component-current deletion on the physical source
 
+**Batch 88 continuation.** The [surviving soft-current witness](core-component-surviving-soft-current.md) has positive variance on the color complement but retains a nonzero current in an exact soft bosonic direction. Its explicit capped $U=4$ point has negative compressed multiplication potential and an inverse-regularization counterterm. This limits dropping the counterterm or boundary, without asserting source occupation or a physical heat lower bound.
+
 ## Result
 
 The component-current variance has a sharp lower bound by the full fermion color Casimir. Its low spectral band can therefore be removed from the actual physical source with the original form-energy scale, using a buffer with exponentially small rank error. There is also direct finite propagation in the component variance itself, which confines the exact Schur correction to a narrow component-current shell.

@@ -1,5 +1,7 @@
 # A realizable well limitation of the joint gauge comparison
 
+**Batch 88 continuation.** The [projected well theorem](core-surviving-joint-well.md) shows that this actual witness survives sufficiently small color-Casimir deletion. Exact projected first and second Yukawa moments give strict negativity on an explicit interval without assuming the projected density is quasifree. The true physical compressed heat and source occupation remain open.
+
 The joint color-Casimir and Yukawa-square potential in the [ambient gauge comparison](core-gauge-orbit-fisher.md), equations (27)--(28), remains strictly negative on an actual full-Fock density at the scalar well scale. The witness retains the actual inertia, and the optimization allows every real scalar calibration parameter. The two fermion operators are never assumed to commute.
 
 More precisely, there are native tuples and normalized pure quasifree vectors with $|y_N|^2\to3$, $U_N(y_N)\to4$, and $\Phi_N(y_N)\psi_N=(-2U_N+O(h_N))\psi_N$, for which the optimized joint comparison potential has expectation at most $-139477/112640+o(1)$. Thus positivity of that multiplication potential cannot supply the missing well exclusion. This does not rule out a spectral or heat gain from the full comparison operator with its retained kinetic energy, and it does not construct a low-energy BFSS source. These batch-86 conclusions await independent review.

@@ -1,5 +1,7 @@
 # Proper-child zero channels and the rank-three energy column
 
+**Batch 88 continuation.** The [regularized-column reduction](rank-three-regularized-column-reduction.md) proves an $O(\sqrt e)$ inverse-energy column for the complete rank-three parent remainder after retaining $F^*M_2F$. Its child cutoff has a compatible $2/3<\alpha<1$ diagonal range; the remaining mixed current is an explicit correlated physical observable/connection expression, with complete source terms $O(e^{1/4})$. The full regularized column is still unproved.
+
 ## Result and scope
 
 A proper-child zero channel creates an obstruction to a pure rank-three inverse-energy column. The obstruction is conditional on an actual rank-two ground-to-continuum transition below the chosen output energy. It uses physical rank-three spectral packets, not an independently prescribed product Hamiltonian.
