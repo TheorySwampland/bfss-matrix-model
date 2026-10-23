@@ -1,0 +1,230 @@
+{
+  "certificate": "casimir_ellipse_trace",
+  "arithmetic": "Python standard-library fractions.Fraction; exact rational comparisons",
+  "parameter": {
+    "r": {
+      "numerator": "3",
+      "denominator": "4"
+    },
+    "h": {
+      "numerator": "1",
+      "denominator": "20"
+    },
+    "c": {
+      "numerator": "2",
+      "denominator": "5"
+    },
+    "d": {
+      "numerator": "7",
+      "denominator": "20"
+    },
+    "cutoff": 20
+  },
+  "finite_sum": {
+    "numerator": "723585607418914246282974613563",
+    "denominator": "2384185791015625000000000000000"
+  },
+  "tail_bound": {
+    "numerator": "114269897649676073800599",
+    "denominator": "92558383064245046188441600"
+  },
+  "total_upper_bound": {
+    "numerator": "82087835080043291601067430389013910993554623824699",
+    "denominator": "269380348805120000000000000000000000000000000000000"
+  },
+  "strict_check": [
+    {
+      "quantity": "finite_sum",
+      "relation": "strictly_less_than",
+      "bound": {
+        "numerator": "151747",
+        "denominator": "500000"
+      },
+      "positive_margin": {
+        "numerator": "475039581847467025386437",
+        "denominator": "2384185791015625000000000000000"
+      },
+      "passed": true
+    },
+    {
+      "quantity": "tail_bound",
+      "relation": "strictly_less_than",
+      "bound": {
+        "numerator": "247",
+        "denominator": "200000"
+      },
+      "positive_margin": {
+        "numerator": "4963179333319780265797",
+        "denominator": "11569797883030630773555200000"
+      },
+      "passed": true
+    },
+    {
+      "quantity": "total_upper_bound",
+      "relation": "strictly_less_than",
+      "bound": {
+        "numerator": "61",
+        "denominator": "200"
+      },
+      "positive_margin": {
+        "numerator": "73171305518308398932569610986089006445376175301",
+        "denominator": "269380348805120000000000000000000000000000000000000"
+      },
+      "passed": true
+    }
+  ],
+  "term": [
+    {
+      "n": 2,
+      "polynomial_component": "imaginary",
+      "trace_term": {
+        "numerator": "6",
+        "denominator": "125"
+      }
+    },
+    {
+      "n": 3,
+      "polynomial_component": "real",
+      "trace_term": {
+        "numerator": "612",
+        "denominator": "3125"
+      }
+    },
+    {
+      "n": 4,
+      "polynomial_component": "imaginary",
+      "trace_term": {
+        "numerator": "303",
+        "denominator": "31250"
+      }
+    },
+    {
+      "n": 5,
+      "polynomial_component": "real",
+      "trace_term": {
+        "numerator": "13983",
+        "denominator": "390625"
+      }
+    },
+    {
+      "n": 6,
+      "polynomial_component": "imaginary",
+      "trace_term": {
+        "numerator": "241947",
+        "denominator": "97656250"
+      }
+    },
+    {
+      "n": 7,
+      "polynomial_component": "real",
+      "trace_term": {
+        "numerator": "19619001",
+        "denominator": "2441406250"
+      }
+    },
+    {
+      "n": 8,
+      "polynomial_component": "imaginary",
+      "trace_term": {
+        "numerator": "665947467",
+        "denominator": "976562500000"
+      }
+    },
+    {
+      "n": 9,
+      "polynomial_component": "real",
+      "trace_term": {
+        "numerator": "4840161183",
+        "denominator": "2441406250000"
+      }
+    },
+    {
+      "n": 10,
+      "polynomial_component": "imaginary",
+      "trace_term": {
+        "numerator": "23767968039",
+        "denominator": "122070312500000"
+      }
+    },
+    {
+      "n": 11,
+      "polynomial_component": "real",
+      "trace_term": {
+        "numerator": "3939236559417",
+        "denominator": "7629394531250000"
+      }
+    },
+    {
+      "n": 12,
+      "polynomial_component": "imaginary",
+      "trace_term": {
+        "numerator": "86696228928483",
+        "denominator": "1525878906250000000"
+      }
+    },
+    {
+      "n": 13,
+      "polynomial_component": "real",
+      "trace_term": {
+        "numerator": "2656413532859763",
+        "denominator": "19073486328125000000"
+      }
+    },
+    {
+      "n": 14,
+      "polynomial_component": "imaginary",
+      "trace_term": {
+        "numerator": "3208141000985019",
+        "denominator": "190734863281250000000"
+      }
+    },
+    {
+      "n": 15,
+      "polynomial_component": "real",
+      "trace_term": {
+        "numerator": "29374468163499519",
+        "denominator": "762939453125000000000"
+      }
+    },
+    {
+      "n": 16,
+      "polynomial_component": "imaginary",
+      "trace_term": {
+        "numerator": "38377563701821783119",
+        "denominator": "7629394531250000000000000"
+      }
+    },
+    {
+      "n": 17,
+      "polynomial_component": "real",
+      "trace_term": {
+        "numerator": "1033658108513417825631",
+        "denominator": "95367431640625000000000000"
+      }
+    },
+    {
+      "n": 18,
+      "polynomial_component": "imaginary",
+      "trace_term": {
+        "numerator": "7227833054419473193359",
+        "denominator": "4768371582031250000000000000"
+      }
+    },
+    {
+      "n": 19,
+      "polynomial_component": "real",
+      "trace_term": {
+        "numerator": "36884280873111308748009",
+        "denominator": "11920928955078125000000000000"
+      }
+    },
+    {
+      "n": 20,
+      "polynomial_component": "imaginary",
+      "trace_term": {
+        "numerator": "1095376990348234887869763",
+        "denominator": "2384185791015625000000000000000"
+      }
+    }
+  ]
+}
