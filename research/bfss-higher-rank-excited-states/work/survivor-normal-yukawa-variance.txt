@@ -1,0 +1,9 @@
+Neutral color order: S12, A12, D, E (all trace norm one)
+Sum of transverse-color adjoint squares on the neutral color space:
+Matrix([[2, 0, 0, 0], [0, 2, 0, 0], [0, 0, 2, 0], [0, 0, 0, 6]])
+Polarized color contraction N sum(ad(t) ad(E/sqrt(3)) ad(t)) N:
+Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])
+Eight transverse spatial directions, sixteen spin components: trace = 1536
+Vacuum Yukawa variance = 192/m
+First massive dressing norm squared = 48/m^3
+Isolated second-order Yukawa Schur term = -96/m^2
