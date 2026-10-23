@@ -1,6 +1,6 @@
 # Fermion antipodal moment
 
-The actual maximally mixed fermion-singlet variance is \(O(N^{5/2})\). Consequently, \(A_N/N^2\to-51/5\) in the normalized singlet-trace \(L^2\) norm. The proof combines an exact geometric reduction with a bound on the actual conditional pair density.
+The geometric estimate in this note reduces the actual maximally mixed fermion-singlet variance to a single pair moment. The later [global antipodal bound](fermion-global-antipodal-bound.md) proves that moment is rank-uniform, giving \(\operatorname{Var}_s(A_N)=\Theta(N^2)\) and normalized singlet-trace squared \(L^2\) error \(O(N^{-2})\). The conditional-density argument retained below gives the earlier, weaker upper bound \(O(N^{5/2})\).
 
 For the actual singlet angular law, define
 
@@ -28,7 +28,7 @@ C_8=\left[\frac{24}{\sin^2(\pi/8)\cos^{16}(\pi/8)}\right]^{1/4}
 \approx4.911.
 \]
 
-Consequently, the actual singlet variance is \(O(N^{5/2})\). A rank-uniform bound on the single pair moment would improve this to the desired extensive variance. All expectations here use the actual \(\nu_N\) law: replacing the density by a reference ensemble or conditioning on one angular cell does not suffice.
+Consequently, this conditional-density argument gives an actual singlet variance bound \(O(N^{5/2})\). The rank-uniform single pair bound needed for the extensive variance is now established in the linked global comparison. All expectations here use the actual \(\nu_N\) law: replacing the density by a reference ensemble or conditioning on one angular cell does not suffice.
 
 The [entry](../ENTRY.md) was read in full. The normalization and the relation to the physical operator are those of the [fermion Casimir character](fermion-casimir-character.md). The result has not undergone independent review.
 
@@ -483,4 +483,4 @@ Likewise, the exact mean \(\tau_s(C_+)=16N(N^2-1)/15\) and variance relation \(\
 \tag{31}
 \]
 
-These are concentration statements for the actual normalized singlet trace. They do not establish collapse of the full spectral width or a finite-source pressure limit.
+These are concentration statements for the actual normalized singlet trace. The later [global bound](fermion-global-antipodal-bound.md) improves both squared \(L^2\) rates to \(O(N^{-2})\). Neither argument establishes collapse of the full spectral width or a finite-source pressure limit.

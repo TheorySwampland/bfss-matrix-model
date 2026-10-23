@@ -1,8 +1,8 @@
 # Fermion cubic-score Ward identity
 
-The actual angular singlet law satisfies an exact fourth-moment identity that separates triples contained in a semicircle from triples that surround the circle. The identity also holds on the properly defined clustered angular chamber, whose boundary lies in the zero set of the density. It does not improve the established actual variance bound \(O(N^{5/2})\).
+The actual angular singlet law satisfies an exact fourth-moment identity that separates triples contained in a semicircle from triples that surround the circle. The identity also holds on the properly defined clustered angular chamber, whose boundary lies in the zero set of the density. This Ward argument does not itself improve the earlier \(O(N^{5/2})\) variance estimate; the subsequent [global antipodal argument](fermion-global-antipodal-bound.md) proves the extensive bound by a different comparison.
 
-The [entry](../ENTRY.md) was read in full. All normalization follows [fermion Casimir character](fermion-casimir-character.md); the existing upper bound and the remaining uniform pair-moment target are in [fermion antipodal moment](fermion-antipodal-moment.md). These deductions have not undergone independent review.
+The [entry](../ENTRY.md) was read in full. All normalization follows [fermion Casimir character](fermion-casimir-character.md); the geometric reduction to a uniform pair moment is in [fermion antipodal moment](fermion-antipodal-moment.md). These deductions have not undergone independent review.
 
 ## Definition
 
@@ -180,4 +180,4 @@ Also, (9) gives \(T_2\le2R\) there. Thus
 \tag{15}
 \]
 
-These chamber estimates have an \(O(N^3)\) summed scale, so they do not prove the required \(O(N^2)\) sum or improve the global conditional-density result. Neither (12) nor (15) supplies the missing actual marginal weight of the other chambers, or the stronger cancellations needed for a uniform pair fourth moment. The established actual variance upper bound remains \(O(N^{5/2})\).
+These chamber estimates have an \(O(N^3)\) summed scale, so they do not prove the required \(O(N^2)\) sum or improve the earlier global conditional-density estimate. Neither (12) nor (15) controls the actual marginal weight of the other chambers or supplies the stronger cancellations needed for a uniform pair fourth moment. The subsequent [global antipodal bound](fermion-global-antipodal-bound.md) avoids that chamber-weight problem and proves the actual variance bound \(O(N^2)\).

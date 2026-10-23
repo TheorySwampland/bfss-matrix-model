@@ -7,7 +7,7 @@ The actual maximally mixed fermion-singlet variance obeys the rank-uniform lower
 \ge\frac{2688}{25}(N^2-1)+\frac{63}{5}(N-1).
 \]
 
-It also has an exact positive coefficient formula at every rank, involving a polynomial in \(N\) variables rather than a matrix on the \(2^{8(N^2-1)}\)-dimensional fermion space. Exact calculations at ranks two through five give \(\operatorname{Var}_s(A_N)/(N^2-1)\) between approximately \(128.86\) and \(130.27\). The subsequent [antipodal-moment estimate](fermion-antipodal-moment.md) proves the actual upper bound \(O(N^{5/2})\) and normalized-trace concentration. A matching extensive upper bound and a limiting variance constant remain unproved.
+It also has an exact positive coefficient formula at every rank, involving a polynomial in \(N\) variables rather than a matrix on the \(2^{8(N^2-1)}\)-dimensional fermion space. Exact calculations at ranks two through five give \(\operatorname{Var}_s(A_N)/(N^2-1)\) between approximately \(128.86\) and \(130.27\). The subsequent [global antipodal bound](fermion-global-antipodal-bound.md) supplies the matching \(O(N^2)\) upper bound, so the actual variance has order \(\Theta(N^2)\). A limiting normalized variance constant remains unproved.
 
 The [entry](../ENTRY.md) was read in full. This continues the exact [flavor variance reduction](fermion-effective-variance.md) and uses the actual singlet density and the effective operator of [large-mass effective fermion energy](large-mass-effective-fermion.md). No additional state or thermal prescription is substituted. The derivations below have not undergone independent review.
 
@@ -234,7 +234,7 @@ d\nu_N(\theta)&\propto
 \tag{18}
 \]
 
-This is an explicit positive measure. It identifies the remaining all-rank estimate as \(\operatorname{Var}_{\nu_N}(R)=O(N^4)\).
+This is an explicit positive measure. The required all-rank estimate is \(\operatorname{Var}_{\nu_N}(R)=O(N^4)\); the later [global antipodal bound](fermion-global-antipodal-bound.md) establishes it through the exact root reduction.
 
 ## Actual variance lower bound
 
@@ -389,6 +389,6 @@ This is a valid but uninformative inequality. It does not disprove the usefulnes
 
 ## Remaining estimate
 
-The new coefficient law (3) and the angular identity (17) both use the actual singlet weights. Either a uniform variance estimate for the quadratic Fourier weight \(\mathcal K_N\), or a uniform \(O(N^4)\) bound for the angular score variance, would establish the desired \(O(N^2)\) effective variance.
+The new coefficient law (3) and the angular identity (17) both use the actual singlet weights. The later [global antipodal estimate](fermion-global-antipodal-bound.md) proves the uniform \(O(N^4)\) angular score variance and hence the desired \(O(N^2)\) effective variance. The normalized full-sequence variance limit and higher connected cumulant bounds remain open.
 
 The explicit [flavor-invariant singlet counterfamily](fermion-effective-variance.md#state-uniform-obstruction) has effective variance of order \(N^4\), so its existence excludes an argument based only on flavor symmetry and Gauss' law. The precise coefficient weights in (3), or an equally specific feature of the maximally mixed trace, must enter. No fixed-mass planar heat limit or uniform interacting remainder follows from the finite-rank computations recorded here.

@@ -1,6 +1,6 @@
 # Fermion effective variance
 
-Status: exact algebraic reduction of the effective fermion variance in the maximally mixed fermion gauge-singlet state to one intermediate gauge-Casimir variance. The reduction uses a single irreducible flavor tensor and includes all normalization factors. It does not by itself prove the desired rank-uniform \(O(N^2)\) bound for the effective variance.
+Status: exact algebraic reduction of the effective fermion variance in the maximally mixed fermion gauge-singlet state to one intermediate gauge-Casimir variance. The reduction uses a single irreducible flavor tensor and includes all normalization factors. The subsequent [global antipodal estimate](fermion-global-antipodal-bound.md) proves the required rank-uniform \(O(N^2)\) bound for this actual trace; the algebraic reduction here does not assert that bound for arbitrary invariant singlet densities.
 
 ## Definition
 
