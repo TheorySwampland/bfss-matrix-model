@@ -1,0 +1,99 @@
+# Binary fifth-order neutral quartic ledger
+
+Date: 2026-10-24. Batch: 095. This bounded scoping deduction records an explicit small-excitation formula for the static neutral Clifford-degree-four candidate at $B=0$. The formula combines the four-Yukawa return, mixed gauge return, gauge-square return and positive normalization in the frozen fast core. Its Clifford contraction and its completeness in the full physical differential reduction remain open. No cancellation is claimed.
+
+## Frozen fast core
+
+Use the actual Yukawa and off-block physical Gauss operators of the [static coefficient calculation](binary-child-static-clifford.md#actual-static-sources). At $B=0$, rescale the normal coordinate by $y=m^{-1/2}z$ and divide the fast oscillator by $m$. Write its vacuum projection as $P$, its complement as $Q$, and
+
+$$
+h_0P=0,\qquad R=Qh_0^{-1}Q,\qquad
+W=m^{1/2}V_Y,\qquad G=m^2V_g,\qquad
+\lambda=m^{-3/2}.
+\tag{1}
+$$
+
+The frozen core is $m(h_0+\lambda W+\lambda^2G)$. Here $W$ has neutral Clifford degree one and creates one boson and one fast fermion from the vacuum. The physical gauge operator $G$ has neutral degree at most two and is the sum of the actual off-block Gauss squares with their factor $1/2$. Both are Hermitian. In particular
+
+$$
+PWP=0,\qquad RWP=\frac12WP.
+\tag{2}
+$$
+
+The full neutral fiber is retained. $P$ acts only on the fast oscillator and fast fermions. The physical residual child Gauss condition is not replaced by a choice of neutral occupation.
+
+Let $K_2,K_4$ denote the second and fourth coefficients of the positively normalized retained operator of this frozen core. The second coefficient and reconstruction metric are
+
+$$
+K_2=PGP-PWRWP,\qquad M_2=PWR^2WP.
+\tag{3}
+$$
+
+The accepted leading Yukawa reconstruction metric is $M_2=48I$ in these conventions; see the [normalized Clifford-source calculation](binary-center-clifford-connection.md). This scalar fact was already computed and is not rerun here.
+
+## Normalized fourth return
+
+Expanding the graph equation through degree three in $\lambda$ and then conjugating the Bloch operator by the positive graph metric gives
+
+$$
+\begin{aligned}
+K_4={}&-PWRWRWRWP
++PWRWRGP+PWRGRWP+PGRWRWP\\
+&-PGRGP-\frac12\{M_2,K_2\}.
+\end{aligned}
+\tag{4}
+$$
+
+The three mixed words in (4) have different positions of $G$ and all must be kept. In particular a four-Yukawa calculation alone cannot determine this coefficient. The term $-PGRGP$ has exactly the same physical order: each gauge vertex has size $m^{-2}$ and its intermediate inverse supplies $m^{-1}$.
+
+For clarity, the first two graph coefficients are $X_1=-RWP$ and $X_2=RWRWP-RGP$. The third is $X_3=-RWRWRWP+RWRGP+RGRWP-R^2WP K_2$. The unnormalized fourth coefficient is $PWX_3+PGX_2$. Positive normalization adds $\tfrac12[M_2,K_2]$, producing the anticommutator in (4). This derivation keeps operator order on the neutral Clifford factor.
+
+Define the connected second source
+
+$$
+Z=Q(G-WRW)P
+=Q\left(G-\frac12W^2\right)P.
+\tag{5}
+$$
+
+Completing the four noncentral words in (4) into one quadratic form, and using (2) in its central mixed word, yields the shorter exact identity
+
+$$
+\boxed{
+K_4=-Z^*RZ+\frac14PWGWP-\frac12\{M_2,K_2\}.
+}
+\tag{6}
+$$
+
+The neutral degree of $K_2$ is at most two. Because $M_2$ is scalar, the positive-normalization term in (6) has no Clifford-degree-four component. Therefore the frozen-core candidate at the physical order $m\lambda^4=m^{-5}$ is
+
+$$
+\boxed{
+[K_4]_{\mathrm{Cl}\,4}
+=\left[-Z^*RZ+\frac14PWGWP\right]_{\mathrm{Cl}\,4}.
+}
+\tag{7}
+$$
+
+Equation (7) is an explicit contraction problem, not a vanishing theorem. A cancellation would require evaluating the actual color and Spin(8) tensors in these two terms.
+
+## Small excitation support
+
+No full fast Fock matrix is needed to evaluate (7). Acting on the vacuum, $Z$ is supported only in the sectors with $(N_b,N_f)=(2,0),(0,2),(2,2)$; the $(0,0)$ component is removed by $Q$. Their inverse energies are respectively $1/2,1/2,1/4$. If $Z_{n_b,n_f}$ is the corresponding component, then
+
+$$
+Z^*RZ
+=\frac12Z_{2,0}^*Z_{2,0}
++\frac12Z_{0,2}^*Z_{0,2}
++\frac14Z_{2,2}^*Z_{2,2}.
+\tag{8}
+$$
+
+The second term of (7) is evaluated between the one-boson/one-fast-fermion states $WP$. Thus the open contraction can be performed with pair tensors and Wick rules, preserving the actual neutral anticommutators. No large Fock-space build or new numerical certificate has been started.
+
+## Outstanding completion
+
+Before identifying (7) with the complete physical static coefficient, the next calculation must audit the order-five differential source ledger in the matched true-normal frame. In particular the slow derivative terms, normal connection, full physical Gauss substitution, and normalization with the remaining fast scalar perturbations must be counted at Clifford degree four. The fact that the original sources are at most quadratic in fermions does not by itself eliminate quartic terms generated by elimination or physical Gauss substitution.
+
+The current result is the exact frozen-core formula (7) with the finite support (8). Neither its Clifford-degree-four tensor nor the full physical coefficient has been evaluated. The established order-five residual bound is unchanged, and no supersymmetry or nonrenormalization statement is used to replace these missing contractions.
+

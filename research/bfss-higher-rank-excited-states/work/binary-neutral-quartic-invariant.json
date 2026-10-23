@@ -1,0 +1,48 @@
+{
+  "representation": "(8s + 8c) tensor (3 + 1)",
+  "method": "exact exterior weight character and D4 x A1 Weyl numerator",
+  "weyl_order": 384,
+  "exterior_dimension": {
+    "0": 1,
+    "1": 64,
+    "2": 2016,
+    "3": 41664,
+    "4": 635376
+  },
+  "invariant_multiplicity": {
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 16
+  },
+  "invariant_by_center_degree": {
+    "0": [
+      1
+    ],
+    "1": [
+      0,
+      0
+    ],
+    "2": [
+      0,
+      0,
+      0
+    ],
+    "3": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "4": [
+      5,
+      4,
+      6,
+      0,
+      1
+    ]
+  },
+  "scope": "Spin(8) x SU(2) invariant neutral grades only; no physical coefficient",
+  "checks": "all exact dimension and nonnegative multiplicity checks passed"
+}
