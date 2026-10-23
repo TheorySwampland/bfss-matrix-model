@@ -128,3 +128,7 @@ The root, eight route leads and focused helpers produced fifteen derivation note
 ## Documentation check
 
 Scoped structural checks passed for sixteen complete new Markdown files and additions to fifteen existing Markdown files: 143 local links to 58 targets, 22 explicit heading anchors, 387 display pairs and 378 unique ordered equation tags. Raw bytes were checked before normalizing only new prose. Display and inline delimiters, nested environments, braces, table structure, fences, command escapes, final newlines and scoped whitespace passed. No new numerical certificate was needed and no unchanged certificate was rerun. These are document-integrity checks, not independent mathematical certification. All designated research and forward-notice tasks in this batch are finished; the original goal remains active.
+
+## Publication
+
+Research commit [66232cf](https://github.com/ACACIA0047/bfss-matrix-model/commit/66232cf1e564fcf6bfcc82aa16267d6d018b98dc) contains exactly thirty-one designated unit files and was pushed to origin/main. The staged and committed manifests and scoped whitespace checks passed. All designated batch research and forward notices are finished. Other tasks' commits and parallel worktree changes were preserved. No forum publication occurred. The original existence question remains unresolved and the goal remains active.
