@@ -1,0 +1,20 @@
+{
+  "all_assertions_passed": true,
+  "canonical_generator": "tau*(h0(I)-h0(I0))",
+  "chain_comparison_ratio": "C*(Delta^5/h+Delta+h/delta_start)",
+  "geometric_fifth_power_constant": "59049/59048",
+  "geometric_first_power_constant": "9/8",
+  "new_fast_angle": "theta+omega(I)*tau",
+  "new_slow_energy": "H4_new=H4_old+h0(I)-h0(I0)",
+  "no_trajectory_or_old_coefficient_evaluation": true,
+  "old_fast_kernel": "U=I on D_theta a=0",
+  "one_annulus_comparison_ratio": "delta**5/h + delta + h/delta",
+  "product_identity": "U* (Efhat-h*D_tau-B_h) U=-h*D_tau-B_h",
+  "relative_amplitude_fast_angle_derivative": "-omega*tfrak/(Lambda**2*delta)",
+  "relative_slow_displacement": "O(abs(Ef)/delta^4)",
+  "scope": "Exact averaged product identity and actual transferred-source budget; no homogeneous fixed-distance BFSS bridge",
+  "status": "New same-source clock/product and comparison-budget identities checked",
+  "sympy_version": "1.14.0",
+  "unchanged_sufficient_window": "Delta=o(h^(1/5)); h/delta_start -> 0",
+  "unitary": "exp(i*tau*Efhat/h)"
+}

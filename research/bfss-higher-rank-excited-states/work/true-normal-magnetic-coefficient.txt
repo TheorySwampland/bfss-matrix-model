@@ -1,0 +1,7 @@
+active normal boson coefficient: b**2*(-12*a**2 - b**2)/4
+seven inactive spatial pairs: 7*b**2*(4*a**2 - b**2)/4
+total normal boson coefficient: 2*b**2*(2*a**2 - b**2)
+fast fermion coefficient: 2*b**4
+combined coefficient: 4*a**2*b**2
+one half longitudinal curvature norm: 4*a**2*b**2
+exact residual: 0
