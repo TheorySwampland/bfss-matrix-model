@@ -1,5 +1,7 @@
 # Quantitative decay of the invisible rank-two kernel
 
+**Batch 80 update.** The [actual sixteen-charge evanescent first jet](binary-evanescent-common-charge.md) is Weyl even and has explicit nonzero open-fast feedback while retaining exponential radial decay and zero algebraic amplitude. It is an exterior test section with a quantified residual, not an exact common zero mode. Compatibility through this first transport does not remove the exact boundary-matching obstruction below.
+
 ## Result
 
 The zero-amplitude conclusion in [rank-two reconstruction](binary-rank-two-collar-transfer.md) can be made quantitative without iterating constants that depend on the moment exponent. There is a fixed $\alpha_*>0$ such that

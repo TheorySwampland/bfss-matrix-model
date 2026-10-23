@@ -1,5 +1,7 @@
 # A positive point gap at rank three
 
+**Batch 80 update.** The formerly missing rank-three continuous premise is proved in [the full threshold theorem](rank-three-curvature-threshold.md): $\omega_3(E)=o(\sqrt E)$ on $[0,E]$. The actual source argument consequently yields a positive point gap at rank four. Higher-rank continuous compression and massive-window uniformity remain open.
+
 ## Result and scope
 
 The relative $\mathrm{SU}(3)$ BFSS Hamiltonian has a positive gap below its positive point spectrum:

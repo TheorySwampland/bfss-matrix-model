@@ -1,5 +1,7 @@
 # Paired first-cut curvature at the threshold
 
+**Batch 80 update.** The [complete positive-child current](positive-child-squeeze-current.md) retains the polar-contracted connection used here. Its [paired squeeze commutator](first-cut-child-squeeze-commutator.md) is $o(\sqrt E)$, closing [whole rank-three curvature compression](rank-three-curvature-threshold.md). Different fast kernels and complete partition errors are retained.
+
 **Batch 79 update.** The [actual bounded-current transfer](first-cut-ground-current.md), using [finite-column cross-axis transport](first-cut-finite-column-transport.md), controls the entire ground-to-positive child curvature by $O(E^{3/4})$ on the full positive rank-three low interval. The positive-to-positive forced child block remains. Different fast kernels and every center derivative are retained.
 
 The redundant dyadic decoration of the original root partition can be removed from its actual retained child curvature at an energy-order cost on the full positive low-energy interval. The key is an exact orthogonality of the signed multiplication form after polar contraction. It eliminates both low-discard cross terms before any estimate. The same contraction removes the decoration part of the canonical geometric source up to a right-weighted order-$5/2$ operator, again of energy order on this interval.

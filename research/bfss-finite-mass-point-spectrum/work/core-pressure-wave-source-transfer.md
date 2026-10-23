@@ -1,5 +1,7 @@
 # Pressure heat through the actual source without a spatial derivative debit
 
+**Batch 80 update.** The [assembly obstruction](core-pressure-assembly-obstruction.md) shows that the stated ball-wave sufficient certificate fails for every parameter choice even with the exact weakened pressure. This does not bound the true heat from below. The [selective balance source bridge](core-penalized-source-wave-bridge.md) extends the actual comparison through spectral Jensen and keeps a subexponential Gram for $\kappa_N=o(d)$ under the actual balance premise, with propagation, overlap and relative depletion costs retained.
+
 ## Result
 
 The local oscillator heat can be inserted into an actual native low-form source without multiplying that source by a differentiable small-ball partition. A sharp endpoint observation is applied after the original heat evolution, and the whole center-valued row is retained. The accepted interior wave comparison then replaces the heat by genuine local Dirichlet heat. The new cost is an explicit overlap and propagation remainder, rather than the Fisher energy of a translation window.

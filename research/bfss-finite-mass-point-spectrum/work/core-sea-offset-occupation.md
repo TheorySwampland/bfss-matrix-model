@@ -1,5 +1,7 @@
 # Actual sea occupation and the ground-energy offset
 
+**Batch 80 update.** The [observed Gibbs theorem](core-observed-yukawa-gibbs.md) converts the high-excitation alternative into a gap-free thermal probability bound. The [balance-penalized heat](core-balance-penalized-heat.md) uses the actual $\langle(\Phi+2U)^2\rangle=O(d^{-1})$ observation and supplies an offset barrier, with an [actual source bridge](core-penalized-source-wave-bridge.md). Complete heat, near-offset geometry and fallback remain unresolved.
+
 ## Result
 
 The actual small-$B$ condition controls excitation energy relative to a moving scalar offset. It does not force proximity to the Yukawa ground state. Combining that exact offset with the complete second and fourth frequency moments and the [actual packet-width theorem](core-pauli-packet-width.md) gives a quantitative broad-region occupation constraint.

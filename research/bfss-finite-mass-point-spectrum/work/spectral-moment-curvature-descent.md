@@ -1,5 +1,7 @@
 # Curvature descent from a canonical spectral moment
 
+**Batch 80 update.** The rank-three forced-child step is now closed by [an actual paired squeeze current](rank-three-curvature-threshold.md), without assuming the higher graph premise below. Genuine [positive-child form packets](positive-child-form-saturation.md) show that a uniform strict mean-energy form bound is false even after removing the whole zero kernel. The conditional higher-moment theorem here remains useful at larger rank.
+
 ## Result
 
 A canonical graph moment stronger than the ordinary form moment transfers a strict low-energy child curvature bound to the complete forced coefficient. It need not improve the unweighted canonical residual to little-oh of the charge. A dyadic use of the entire compressed child operator preserves its exponent when the supplied graph power is sufficiently strong.

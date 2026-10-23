@@ -1,5 +1,7 @@
 # The reduced quadratic response of a positive point multiplet
 
+**Batch 80 update.** The [angular Ward source](point-angular-ward-source.md) replaces the quadratic primitive in the physical source by an explicit local angular/cubic operator. Its weighted, fully polarized filtered estimate shows that any retained order-one leakage fraction escapes every $o(N^{3/2})$ radius, allowing widths $\delta_N\gtrsim N^{-1/3}$. A lower resonant capture fraction and canonical identification remain open.
+
 ## Result and scope
 
 The quadratic response of an actual primitive positive point multiplet has a quantitatively nonzero component outside its entire physical energy eigenspace. This is stronger than merely subtracting its scalar mean. In the original finite-mass window, the squared norm of that reduced response and the variance of the squared radius are both at least order $N^{4/3}$.

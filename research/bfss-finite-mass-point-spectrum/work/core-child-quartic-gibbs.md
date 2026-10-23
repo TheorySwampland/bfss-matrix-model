@@ -1,5 +1,7 @@
 # Returned child quartic Gibbs bound
 
+**Batch 80 update.** A [bounded observation can enter as a dual matrix potential](core-observed-yukawa-gibbs.md), preserving full covariance and environment entropy. Its gain uses the tilted thermal probability and does not count the same rank saving twice. The [joint balance penalty](core-balance-penalized-heat.md) gives a more selective reference where its actual small-balance premise is available; it is not automatically inherited by an arbitrary returned child.
+
 **Batch 79 update.** The [matching bosonic heat lower bound](core-quartic-heat-sharpness.md) proves that the full reference at the stated entropy time intrinsically retains its positive order-$N^2\log L$ cost. A better classical free-energy constant alone cannot remove it. The [actual soft-spectrum criterion](core-quartic-soft-spectrum.md) identifies a sufficient determinant-weighted counting estimate for that constant, without claiming the estimate.
 
 The returned source admits a joint boson–fermion entropy bound that keeps the complete child energy and the bosonic quartic partition function. The Yukawa contribution is paid by its exact uniform Fock moment-generating function inside a relative-entropy argument. This is a single entropy comparison for the actual correlated state; no sharp fermion projection or independent-child covariance is introduced.

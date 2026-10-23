@@ -1,5 +1,7 @@
 # Uniform sharpness of the quartic heat cost
 
+**Batch 80 update.** The [observed Gibbs comparison](core-observed-yukawa-gibbs.md) and [joint balance reference](core-balance-penalized-heat.md) retain additional actual fermionic information absent from the unconditioned bosonic reference below. The [penalized source bridge](core-penalized-source-wave-bridge.md) supplies actual Gram transfer. Their complete spatial heat and branch coverage remain open; the sharpness result here is unchanged.
+
 The quartic exponent in the returned-child Gibbs reference is sharp. A Gaussian lower bound on the regulated classical integral and the actual coherent-state lower trace prove a rank-uniform lower bound with the same time exponent as the quartic upper bound. Consequently, a uniform upper bound on the remaining classical free-energy constant would improve its remainder, but would not remove the positive order-$N^2\log L$ bosonic cost at the times used by that entropy comparison.
 
 At every fixed rank the same argument also gives the exact leading bosonic heat-trace coefficient. This statement concerns the full bosonic reference used for possibly charged returned children, not the supersymmetric physical heat trace or a positive point eigenvalue.

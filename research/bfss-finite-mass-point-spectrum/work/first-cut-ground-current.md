@@ -1,5 +1,7 @@
 # Actual first-cut ground curvature as a bounded current
 
+**Batch 80 update.** The [positive-child current](positive-child-squeeze-current.md) and [actual paired squeeze commutator](first-cut-child-squeeze-commutator.md) now control the remaining positive-to-positive block. Together with the whole ground block proved here, they give [full rank-three compression and a rank-four point gap](rank-three-curvature-threshold.md). The actual connection remains essential.
+
 The ground-to-positive part of the retained rank-two child curvature is below the parent charge scale on the complete positive rank-three low-energy interval. Its leading different-axis connection is retained. The argument expresses that curvature block as a bounded current, transfers the current through the actual grouped first-cut map, and uses the actual cross-axis comparison only in a paired commutator. In particular, no derivative-free estimate on an arbitrary ambient coefficient row is required.
 
 This is a batch-79 derivation, pending independent review. The positive-to-positive child block remains. Thus the result removes one specific obstruction to a rank-three continuous compression theorem, without asserting that theorem or a rank-uniform exclusion.

@@ -1,5 +1,7 @@
 # Anisotropic pressure window and affine localization cost
 
+**Batch 80 update.** The [moving-fermion comparison](core-moving-fermion-heat.md) keeps the complete thermal force and stiffness debit, and [temporal entropy](core-thermal-path-entropy.md) supplies an extensive improvement relative to its scalar heat. The [assembly obstruction](core-pressure-assembly-obstruction.md) rules out the stated direct homothetic-ellipsoid certificate on its low-quartic region and quantifies broad-axis coverage loss. Clipped geometry with a smaller actual displacement radius remains outside that obstruction.
+
 ## Result
 
 The actual local oscillator comparison admits an exact frequency-dependent spatial weight smaller than the earlier isotropic Gaussian weight. The new heat bound retains every zero mode, the negative affine-shift factor and the complete nonlinear error. A corresponding fixed-matrix translation-frame benchmark depends on an effective number of soft directions instead of the full dimension $9d$.
