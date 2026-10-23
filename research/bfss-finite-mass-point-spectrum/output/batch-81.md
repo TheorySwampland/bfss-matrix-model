@@ -210,3 +210,7 @@ Six continuing route leads, the root, a Gaussian-moment helper and focused desce
 ## Documentation check
 
 Scoped structural checks passed for fourteen complete new Markdown files, one Python script and additions to thirteen existing Markdown files: 135 local links to 42 targets, fourteen explicit heading anchors, 341 display pairs and 325 unique ordered equation tags. Raw control bytes were checked before normalizing only new prose. Delimiters, nested environments, braces, table structure, fences, command escapes, terminal backslashes, final newlines, Python syntax and whitespace passed. The exact moment certificate had already passed its author's arithmetic run and was not rerun unchanged. These are document-integrity checks, not independent mathematical certification. Every route lead and descendant had completed, including publication edits. The original goal remains active.
+
+## Publication
+
+Research commit [22bf0b5](https://github.com/ACACIA0047/bfss-matrix-model/commit/22bf0b55bdce5ba53710f875216f6b3bf92b146b) contains exactly twenty-eight designated unit files and was pushed to origin/main. The staged and committed manifests and scoped whitespace checks passed. Other tasks' commits and parallel worktree changes were preserved. Every route lead and descendant had completed, including publication edits. No forum publication occurred. The original existence question remains unresolved and the goal remains active.
