@@ -132,4 +132,3 @@ $$
 $$
 
 This is a statement about a specified homogeneous coefficient in the fixed frame. It does not improve the full residual estimate $\|\mathcal E_5f_{R,k}\|\le C_PR^{-5}p(F)$: the other physical order-five child, Clifford and multiplication terms remain uncomputed. No invariant prepared child window, unrestricted high-momentum estimate, long-window propagation or point-spectrum conclusion follows. The new coefficient and its removal await independent review.
-
