@@ -1,5 +1,7 @@
 # Exact scalar Gibbs diffusion and the one-gap limitation
 
+**Batch 84 update.** The [Gibbs innovation theorem](core-thermal-gibbs-innovation.md) supplies an exact weighted Dirichlet identity and caloric-amplitude equation. Its actual prefix density is Gaussian, while the mean-kernel density entering the spatial metric need not be. The [replica curvature comparison](core-thermal-gibbs-curvature.md) makes the remaining killed-boundary cost explicit, and the [graph theorem](core-thermal-gibbs-graph.md) distinguishes local stochastic noise from terminal suppression. Its absolute-overlap floor limits that comparison quantity; neither it nor the local noise bounds determine the true integrated heat-decay rate.
+
 ## Result
 
 The actual scalar-weighted killed loop has an exact reversible diffusion representation after a scalar ground-state transform. In that representation, the full fermion problem is a positive matrix potential plus the weighted diffusion Dirichlet form. This retains the endpoint Fock trace and every soft mode. It supplies a direct variational formulation of the spatial cost omitted by instantaneous scalarization.

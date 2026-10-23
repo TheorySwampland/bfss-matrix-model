@@ -1,5 +1,7 @@
 # Rank-four curvature compression at zero energy
 
+The batch-84 [fixed-rank induction](fixed-rank-curvature-induction.md) extends the whole-window estimate to every fixed $N$ and gives a positive point gap near zero at every fixed rank. Its [coherent cover](fixed-rank-coherent-cover.md), [whole-product source](cluster-logarithmic-source.md), [common-cluster comparison](fixed-partition-cluster-connection.md), and [finite current recurrence](finite-coherent-forest-current.md) retain the original maps and mixed patterns. These later conclusions remain pending independent review; no quantitative growing-rank modulus or gap bound is proved.
+
 ## Result
 
 The original physical rank-four curvature has a strict charge-scale compression estimate on its whole low-energy spectral interval. The proof includes the continuous spectrum, every proper-child zero mode, both fermion parities and every physical rotation type. It uses no parent point-state premise.

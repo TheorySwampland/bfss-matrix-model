@@ -1,5 +1,7 @@
 # A conditional Gaussian balance defect at the scalar well
 
+Batch 84 continuation: for a low-energy well source with the actual $O(h)$ balance bound, the [local mean-current identity](core-balance-local-mean-current.md) shows that a small connected defect requires conditional mean-square at weighted frequency of order $h^{-1}$, with a quantified gradient cost. The [fourth-moment identity](core-balance-fourth-moment-current.md) retains that defect through the actual covariance, angular fermion current and force term. The unsmoothed mean-square, connected defect and actual well capture remain uncontrolled. The weighted spectral statement uses the actual density's specified gradient realization and assumes no unproved Poincaré bound.
+
 A physical source at the actual mass scale cannot follow a locally balanced quasifree fermion state throughout the scalar-reference well. The obstruction does not require thermal calibration: it holds for arbitrary conditional quasifree covariances, including pure states and covariances that do not commute with the instantaneous Yukawa field.
 
 Near $r^2=3$ and $U=4$, the actual charge equations require balance variance at least $8\sqrt6\,h$ at energy $o(h)$. An arbitrary quasifree conditional state whose local balance mean is $o(\sqrt h)$ has variance at most $8h+o(h)$. In fact such a Gaussian balance ansatz has physical form energy at least $(7-2\sqrt6+o(1))h$. A general actual source must instead retain a conditional mean-square or a connected fourth-moment contribution of order $h$.

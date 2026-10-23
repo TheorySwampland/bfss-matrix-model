@@ -1,5 +1,7 @@
 # Zero-kernel pole in evanescent boundary matching
 
+The subsequent [visible pole observation](binary-visible-pole-observation.md) bounds the amplitude-visible pole contribution by $O(R^{-1})$, leaving only the invisible-zero poles capable of cancelling the leading $\sqrt R$ interior cost. The same separation holds for an explicitly constructed ungated analytic boundary datum; the invisible-pole cancellation remains unresolved.
+
 ## Result
 
 The positive interior boundary cost of the rank-two evanescent datum can be cancelled only by the Dirichlet eigenmodes converging to the actual global zero kernel. The complete complementary spectrum contributes a lower-order amount. This follows from an actual inward Hamiltonian collar construction whose open-channel component is retained explicitly.

@@ -1,5 +1,7 @@
 # Balance uncertainty and conditional capture of the scalar well
 
+Batch 84 continuation: the [local balance current](core-balance-local-mean-current.md) controls the coarse conditional mean in the actual density's weighted gradient space and gives necessary mean-roughness and radial-width conditions. The [fourth-moment current](core-balance-fourth-moment-current.md) expresses the balance variance through an explicit angular fermion current and force term. These identities retain the actual transport information; they do not prove small unsmoothed conditional mean-square or connected defect, a sharper source coefficient, or actual well capture. No Poincaré inequality for an arbitrary actual weight is assumed.
+
 ## Result
 
 The actual low-energy equations impose a quantitative balance variance on a component supported near the negative scalar-reference well. At radius squared three and quartic energy four, the necessary coefficient is $8\sqrt6$: a normalized physical sequence with $q_L[\psi]=o(h)$ in a shrinking copy of that well satisfies

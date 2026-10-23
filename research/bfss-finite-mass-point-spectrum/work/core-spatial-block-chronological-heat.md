@@ -1,5 +1,7 @@
 # Adaptive spatial-block heat with one chronological Fock factor
 
+Forward notice (batch 84): [The chronological envelope floor](core-block-chronological-envelope-floor.md) proves an all-time positive lower rate for this complete upper envelope on the stated canonical radius-two capped channels. It does not lower-bound the physical heat or apply the canonical-domain conclusion to every actual source domain. [Endpoint quartic control](core-block-endpoint-quartic.md) gives a constructive endpoint estimate with an explicit Gaussian debit and killed-survival bounds, but does not evade the floor while this same envelope is retained.
+
 ## Result
 
 Several spatial matrix components can be integrated together with one full-Fock chronological propagator and one fluctuation estimate. Their quartic interactions with the retained components define a product positive Gaussian measure. Their mutual quartic interactions remain inside the actual killed-path weight. The Gaussian mean is the same completely positive map on every removed component; its matrix Schwarz inequality controls their aggregate color cap without a factor equal to the number of removed components.

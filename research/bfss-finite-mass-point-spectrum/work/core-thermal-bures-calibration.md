@@ -1,5 +1,7 @@
 # Thermal Bures geometry and actual source calibration
 
+Batch 84 continuation: the [moment calibration](core-thermal-moment-calibration.md) replaces full-density proximity by explicit actual second- and fourth-moment debits and retains scalar Fisher energy. A polynomial-rank pointwise density can match every required moment while remaining far in trace norm; no such matching is assumed for the actual source. The [nonthermal covariance metric](core-nonthermal-covariance-metric.md) shows why covariance alone is insufficient, while the [force-orbit Fisher bound](core-nonthermal-force-fisher.md) gives a separate actual nonthermal coercivity whose spatial or Gibbs transport remains unpaid. The missing addition sign before the metric in (24) is repaired; the preceding trace-distance estimate remains valid.
+
 ## Result
 
 The full finite-Fock thermal field has a strictly positive native kinetic cost arising from its spatially changing fermion density. The cost has a rank-uniform lower bound without differentiating a sharp spectral band, assuming a one-particle gap, or paying an exponential condition number. The sharper complete force Casimir is the essential input.
@@ -300,7 +302,7 @@ $$
 \langle\Psi,\mathscr H_D\Psi\rangle
 \ge{}&\int_Dp\left[
 2U+\operatorname{Tr}(\sigma\,2\Phi)
-h^2\sum_\mu\mathfrak g_\sigma(\partial_\mu\sigma)
++h^2\sum_\mu\mathfrak g_\sigma(\partial_\mu\sigma)
 \right]\\
 &-(\mathcal C_\tau+8\sqrt2R)
 \int_Dp\|\rho-\sigma\|_1.

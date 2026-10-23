@@ -1,5 +1,7 @@
 # Point limit of the complete angular connection
 
+**Batch 84 continuation.** The [regularized transport theorem](point-regularized-source-transport.md) identifies the actual shrinking-window source with a canonical formula containing the surviving angular correction and an explicit first variation in the full connection. The [radial charge graph bound](point-radial-charge-graph.md) controls the inverse-radius angular operator at fixed rank. The first connection response is retained, without a rank-uniform capture conclusion; the source note records the separately derived fixed-rank gap.
+
 ## Result and scope
 
 At a fixed rank, the exact angular transport has a sharper limit on an actual primitive point sequence. Its Euler defect and its complete symmetric coordinate-connection defect tend to zero. The surviving angular correction is the commutator with the full retained connection, including every inherited mixed kernel. This is a bounded operator of radius order zero; its norm on the actual sequence is not proved to vanish.

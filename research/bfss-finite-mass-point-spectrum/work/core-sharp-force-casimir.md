@@ -1,5 +1,7 @@
 # Sharp adjoint Clifford force Casimir
 
+The batch-84 [nonthermal force Fisher theorem](core-nonthermal-force-fisher.md) combines the actual $50N$ identity with a quadratic-row Fourier bound to give an $Nd$-scale, mean-dependent force-orbit Bures cost for arbitrary full-Fock densities on a fixed native cap. This requires no thermal approximation, but transfer from the force-orbit tangent to actual spatial or Gibbs derivatives remains necessary.
+
 The full adjoint–Clifford double commutator has sharp gap $16N$ away from the scalar matrix, improving the earlier sufficient constant $8N$. The same gap holds on the physical imaginary skew one-particle space, where no scalar subtraction is needed. The actual linear BFSS thermal generator belongs to a more strongly damped eigenspace with exact eigenvalue $50N$.
 
 These are batch-83 forward results, pending independent review. The proof retains every spin and color component and treats $N=2$ as well as larger ranks. Its representation bounds are derived below; no external decomposition table, numerical spectrum or re-audit of an unchanged argument is used.

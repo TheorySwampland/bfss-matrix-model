@@ -1,5 +1,7 @@
 # Logarithmic child partition in the actual source equation
 
+The batch-84 [whole-product logarithmic source](cluster-logarithmic-source.md) extends this estimate to the aggregate internal radius of any fixed finite product, retaining its entire joint kernel. The [coherent cover](fixed-rank-coherent-cover.md) and [finite source/current recurrence](finite-coherent-forest-current.md) use it in the [all-fixed-rank curvature induction](fixed-rank-curvature-induction.md). No quantitative control of the source constants or curvature modulus as rank grows is claimed.
+
 ## Result
 
 A quadratic scalar partition across a logarithmically wide child-to-parent radius ratio has a small **strong canonical source** on the actual low-energy coefficient. The estimate uses the full positive child space and the entire zero kernel. It does not assign a spectral window to a forced child or assume uniqueness of its ground state.

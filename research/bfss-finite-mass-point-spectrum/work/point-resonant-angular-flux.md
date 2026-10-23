@@ -1,5 +1,7 @@
 # Resonant angular flux and its localization defect
 
+**Batch 84 continuation.** The [ordered source formula](point-regularized-source-transport.md) now transports the actual filtered Ward source through moving original floors while retaining the first response of the complete connection, the full canonical angular input and the whole physical atom. The [radial charge graph bound](point-radial-charge-graph.md) supplies fixed-rank weighted angular estimates. These transport bounds provide no rank-uniform source capture or resolution of the original increasing-rank question; the source note records the separately derived fixed-rank gap.
+
 ## Result and scope
 
 The normalized-charge conditional mean of the actual angular Ward operator is a double commutator with $\sqrt H$. Radial localization produces an additional derivative term. That term carries an explicit component at the whole physical energy atom, so a nonzero localized angular flux does not by itself give capture by the original Ward source, which annihilates that atom.

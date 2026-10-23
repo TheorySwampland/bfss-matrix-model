@@ -1,5 +1,7 @@
 # Exact Gibbs midpoint Gram identity
 
+**Batch 84 update.** The [exact operator innovation theorem](core-thermal-gibbs-innovation.md) identifies this conditional variance with an actual Gibbs Dirichlet integral and proves a force-variance floor for the Gaussian prefix density; the conditional mean-kernel density need not be Gaussian. The [graph theorem](core-thermal-gibbs-graph.md) gives local velocity noise and a sharp floor on the absolute-overlap comparison quantity, not on the true heat ratio. The [replica curvature theorem](core-thermal-gibbs-curvature.md) retains the killed-path constraint and its boundary obstruction. These local estimates do not yet give the required integrated decay rate.
+
 ## Result
 
 The ratio of the complete matrix heat trace to its instantaneous scalar comparison is exactly an average of squared Hilbert–Schmidt norms of conditional mean half-path propagators. The conditioning uses the actual killed scalar Gibbs bridge, with its endpoint distribution kept explicitly. A variance identity separates half-path chronological entropy from conditional amplitude variation and full-Fock directional cancellation.
