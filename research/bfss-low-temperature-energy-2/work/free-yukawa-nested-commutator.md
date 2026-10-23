@@ -414,4 +414,6 @@ As a normalization check, the unrestricted maximally mixed fermion density has \
 
 The identities concern the Majorana operator \(K\) itself. The finite-occupation formulas (28)–(29) apply to its unweighted expectation; they do not replace the mixed boson–fermion insertions in a general thermal Dyson coefficient. The full fourth coefficient must retain those correlations.
 
+The subsequent [thermal nested bound](free-yukawa-thermal-nested-bound.md) retains them and proves that the full boson–fermion nested expectation is \(5952N^2d/5+O(qN^2d)\), uniformly in rank for \(0\le q\le1/4\). Its separate connected-contraction argument uses the exact free holonomy law and is not an inference from the unweighted formula (28) alone.
+
 The zero-occupation coefficient also contains the connected variance of the effective fermion operator. The present cancellation controls the nested term but does not bound that variance, higher connected coefficients, or an expansion remainder uniformly in rank. The interacting Gibbs density has only the physical \(\operatorname{Spin}(9)\) flavor symmetry, so the \(SO(16)\) expectation formulas cannot be applied to that density without a separate argument.
