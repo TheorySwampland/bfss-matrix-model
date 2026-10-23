@@ -1,0 +1,44 @@
+{
+  "scope": "new period and full-matrix Gronwall/radial-flux bounds only",
+  "arithmetic": {
+    "library": "python-flint Arb",
+    "precision_bits": 224
+  },
+  "all_assertions_passed": true,
+  "breathing_bound": {
+    "amplitude": "[0.759835685651592547331187750654545335396773448887310318611288653700 +/- 4.16e-67]",
+    "radius_max": "[1.86120971820419919788243749396646817550240845135530475018795302216 +/- 2.56e-66]",
+    "elliptic_integral_chord_upper": "[1.89611889793703987136963109333504914570294777218769901101508504982 +/- 4.41e-66]",
+    "radius_period_upper": "[3.52907491971105471879510226783884336719248150917062069399684532734 +/- 3.03e-66]",
+    "window_minimum_speed_squared": "[1.59309895833333333333333333333333333333333333333333333333333333333 +/- 3.38e-66]",
+    "window_minimum_flux_squared": "1.09533691406250000000000000000000000000000000000000000000000000000",
+    "window_duration_upper": "[0.396139936390041144120276278313696176702270838692183392821842609173 +/- 4.22e-67]",
+    "window_end_upper_after_quarter_time_delay": "[4.17521485610109586291537854615253954389475234786280408681868793651 +/- 6.51e-66]",
+    "core_radial_guard": "[0.000100000000000000000000000000000000000000000000000000000000000000000 +/- 2.30e-72]",
+    "complete_core_passage_duration_upper": "[1.42693848004626304997237496205669288647707311427119410740010918187 +/- 4.95e-66]",
+    "complete_core_passage_end_upper": "[4.95611339975731776876747722989553625366955462344181480139695450921 +/- 5.15e-66]",
+    "core_guard_minimum_flux_squared": "[1.83303332833666641667666650000000000000000000000000000000000000000 +/- 4.12e-67]"
+  },
+  "matrix_corridor": {
+    "weighted_input_distance": "1e-24",
+    "configuration_bootstrap_radius": 3,
+    "time_horizon": 5,
+    "differential_growth_bound": "7.37500000000000000000000000000000000000000000000000000000000000000",
+    "phase_distance_at_time5_upper": "[2.35385266837019985407899910749034804508871617254555467236651251189e-7 +/- 3.01e-73]",
+    "radius_error_upper": "[2.94231583546274981759874888436293505636089521568194334045814063987e-8 +/- 4.25e-74]",
+    "flux_error_upper": "[4.79711982677893630255583400651551713933667110008235648207096808918e-7 +/- 4.45e-73]",
+    "coarse_phase_distance_bound": "2.4e-7",
+    "coarse_radius_error_bound": "3e-8",
+    "coarse_flux_error_bound": "5e-7",
+    "inward_radius_one_speed_upper": "-0.999999",
+    "full_flight_radius_upper": 2
+  },
+  "not_computed": [
+    "old trajectory or normal coefficient",
+    "numerical canonical-chart constant C_gr or selected fixed Delta",
+    "return to the shrinking normal extractor",
+    "return to the original unscaled unit ball",
+    "large-valley incidence or radiation",
+    "cancellation of the new radial endpoint source"
+  ]
+}

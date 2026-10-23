@@ -1,0 +1,4 @@
+parallel-transverse, same color: Yukawa/gauge/residual nonzero entries = (0, 0, 0)
+parallel-transverse, orthogonal color: Yukawa/gauge/residual nonzero entries = (32, 32, 0)
+two transverse, orthogonal color: Yukawa/gauge/residual nonzero entries = (32, 32, 0)
+Exact quadratic-child Clifford coefficient: Yukawa plus gauge square = 0 in all three invariant representatives.

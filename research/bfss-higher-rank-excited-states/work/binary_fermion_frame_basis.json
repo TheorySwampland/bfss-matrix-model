@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "sympy_version": "1.14.0",
+  "sample_rank": [
+    {
+      "frame": 7,
+      "potential": 8
+    },
+    {
+      "frame": 7,
+      "potential": 8
+    }
+  ],
+  "commutator_rank": 6,
+  "commutator_map": [
+    [
+      0,
+      -2,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "scope": "Exact integer tensor checks, not a computation of the physical coefficients."
+}

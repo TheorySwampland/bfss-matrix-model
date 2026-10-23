@@ -1,0 +1,13 @@
+New child directions only: 3 colors x 8 transverse directions.
+Exact color tensor S_q = sqrt(6) (|q><E| + |E><q|).
+Normalized Berry ledger in eta^T (Gamma_i Gamma_e/2 tensor S_q) eta / m^4:
+  first Yukawa graph:       -1/2
+  second Yukawa graph:      -3/4
+  second gauge-square graph:+1/4
+  gauge-metric return:      +1
+  total:                     0
+Full 27-direction scalar quantum metric: 2 I / m^2, real symmetric.
+Common child-VF momentumgraph insertion: first-order coefficient 0.
+Common child-VF first-Yukawa-graph derivative: Hermitian overlap only.
+Longitudinal child connection: zero by the real breathing-source identity in the note.
+Maximum matrix-entry residual: 4.441e-16
