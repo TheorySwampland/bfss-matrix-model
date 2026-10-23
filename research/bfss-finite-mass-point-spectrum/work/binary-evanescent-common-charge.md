@@ -1,5 +1,7 @@
 # An evanescent normal branch of all sixteen charges
 
+Batch 81 continuation: the [formal completion](binary-evanescent-formal-completion.md) extends this branch through every order without logarithms and realizes it by an actual physical section with a flat charge residual. Its radial-cutoff energy cost is asymptotic to $2\sqrt2\,R_0$; exact exterior existence and global matching remain open.
+
 ## Result
 
 The complete rank-two charge system has an even, gauge-compatible and Spin(9)-invariant evanescent formal branch through its first physical transport equation. An actual exterior test section realizes this first jet with the explicit residual below. Its leading fast level is the actual lowest positive residual-neutral oscillator level. All sixteen leading equations have one common solution, the complete first transport obstruction is canceled by a definite radial power, and the first correction has a nonzero open-fast component.

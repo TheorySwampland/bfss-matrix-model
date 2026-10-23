@@ -1,5 +1,7 @@
 # Physical charge-scale form envelope
 
+The later [pair-squeeze rank calculation](commuting-forest-squeeze-gram.md#prescribed-mean-energy-and-rank-lower-bound) proves that every constant in this envelope satisfies $C_N\ge2\sqrt2\cot(\pi/(2N))$, so rank-independent control is impossible. Its actual kernel-orthogonal packets have mean energy exactly $1/N$ and curvature $\gtrsim\sqrt N$; no spectral-window support is claimed. Actual source control and a rank-uniform spectral exclusion remain open. The [commuting normal-width estimate](commuting-normal-width-rank-scale.md) separately quantifies the original fixed-gate limitation without invalidating the available broad relative gates.
+
 At each fixed rank, the signed quadratic part of a physical charge satisfies a global form estimate with a charge-scale term and an energy term. Consequently its expectation is $O(\sqrt e)$ on normalized vectors of mean physical energy $e\le1$. This is the form estimate needed for forced ordinary child coefficients, which need not occupy a spectral interval.
 
 The proof restores the inverse physical radius in the actual common-frame allocation and in the complete current error. It does so by exact radial plateau identities and finite overlap, without commuting a radial multiplier through the fast extraction. The original frame, both physical children, the original fast tail, and every term of the current are retained. This is a batch-77 derivation, pending independent review.

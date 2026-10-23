@@ -1,5 +1,7 @@
 # Penalized heat with retained source Gram
 
+Batch 81 continuation: on the capped annulus, the [two-temperature scalar cover](core-balance-temperature-cover.md) and its [actual source transfer](core-balance-temperature-source.md) retain the full Gram at two different heat times without small-ball propagation or volume-overlap costs. Arbitrary spectator environments remain in the operator-norm comparison, while geometric fallback still needs actual capture. The [scalar-balance well](core-scalar-balance-well.md) survives all source-compatible penalties in the scalar upper reference, so a complete genuine joint heat estimate remains necessary.
+
 The balance-penalized heat can retain an actual source without being close to the identity on that source. Scalar spectral Jensen gives a strictly positive Gram lower bound after heat. Combining this lower bound with the unchanged interior wave comparison transfers the source directly to genuine local penalized heat. The earlier sufficient norm-closeness estimate is unnecessary for this transfer.
 
 At time $\beta=\tau d$, a fixed balance penalty costs only a fixed factor in the retained Gram. More generally, an actual balance estimate $B^2=O(d^{-1})$ allows $\kappa_N=o(d)$ while the Gram remains $e^{-o(d)}$. Strictly negative local-heat and propagation exponents would still dominate that loss. The required heat exponents remain unproved. A depleted-covariance version keeps its full covariance and states the additional depletion-error requirement explicitly.

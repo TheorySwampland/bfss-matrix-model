@@ -1,5 +1,7 @@
 # Thermal memory in the actual fermion heat path
 
+**Batch 81 update.** The [exact polar-flow theorem](core-thermal-polar-flow.md) and [actual entropy anti-concentration theorem](core-thermal-entropy-anti-concentration.md) extend the extensive entropy estimate to every fixed native time without the small-time polar expansion. The [actual scalar balance well](core-scalar-balance-well.md) shows that their stated explicit $\epsilon_*$ certificate is too small to overcome the scalar heat exponent on that well. This limits that proved certificate, not the true chronological entropy or its additional polar loss.
+
 ## Result
 
 The chronological full-fermion trace has an exact entropy loss relative to the instantaneous scalar free-energy bound. The loss survives arbitrarily fine time subdivision. It compares each instantaneous Gibbs state with a positive Gaussian state determined by the preceding part of the actual path, rather than comparing neighboring time slices and losing the estimate as their separation tends to zero.

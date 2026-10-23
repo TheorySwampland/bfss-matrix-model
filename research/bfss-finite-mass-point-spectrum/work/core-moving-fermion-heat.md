@@ -1,5 +1,7 @@
 # Heat comparison with the moving fermion free energy
 
+Batch 81 continuation: [actual spatial-component capture and conditional heat](core-spatial-component-heat-transfer.md) integrates one matrix component against its exact nonlinear couplings, retaining the endpoint fiber and complete eight-component heat. The [capped scalar well](core-scalar-balance-well.md) shows a genuine negative well in this scalar reference, including the stated balance-penalty regime. That loss belongs to scalarization; it does not imply negative energy for the true matrix Hamiltonian.
+
 ## Result
 
 The full fermion trace can be retained as a position-dependent free-energy potential before any local oscillator estimate is made. This gives an actual heat upper bound with no operator-norm replacement of the varying Yukawa term. Its local quadratic consequence keeps the thermal fermion force, together with an explicit thermal reduction of bosonic stiffness. Every fermion mode and every scalar nonlinear error remain.

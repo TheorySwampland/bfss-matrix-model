@@ -1,5 +1,7 @@
 # Complete pressure assembly obstruction and hard-direction coverage
 
+Batch 81 continuation: the [conditional nonlinear component heat](core-spatial-component-heat-transfer.md) supplies an actual source comparison outside the window construction below, with its endpoint fiber and complete remaining heat retained. The [negative well in the capped scalar reference](core-scalar-balance-well.md) also identifies a structural loss after scalarization, beyond the particular certificate obstructions here. It is not a negative-energy statement about the true BFSS Hamiltonian.
+
 ## Result
 
 The ball-wave source criterion from [the actual endpoint transfer](core-pressure-wave-source-transfer.md) cannot be closed by improving only its frozen pressure input. Even inserting the exact full-Fock pressure of the weakened oscillator leaves its displayed local upper-bound certificate positive at every set of parameters permitted by the propagation criterion. This conclusion retains the original quartic remainder and allows arbitrary center radius, heat time and stiffness weakening.

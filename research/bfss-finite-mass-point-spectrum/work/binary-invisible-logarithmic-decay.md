@@ -1,5 +1,7 @@
 # Quantitative decay of the invisible rank-two kernel
 
+Batch 81 continuation: the [formal completion](binary-evanescent-formal-completion.md) extends the separately constructed evanescent branch through every order without logarithms and realizes it by an actual physical section with a flat charge residual. Its radial-cutoff energy cost is asymptotic to $2\sqrt2\,R_0$; exact exterior existence and global matching remain open.
+
 **Batch 80 update.** The [actual sixteen-charge evanescent first jet](binary-evanescent-common-charge.md) is Weyl even and has explicit nonzero open-fast feedback while retaining exponential radial decay and zero algebraic amplitude. It is an exterior test section with a quantified residual, not an exact common zero mode. Compatibility through this first transport does not remove the exact boundary-matching obstruction below.
 
 ## Result

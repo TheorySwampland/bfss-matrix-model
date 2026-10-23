@@ -1,5 +1,7 @@
 # Balance-constrained joint heat reference
 
+Batch 81 continuation: the [two-temperature cover](core-balance-temperature-cover.md) covers the capped annulus, including thermal matching, by two scalar observations with an extensive finite-Fock penalty gain. The [actual source construction](core-balance-temperature-source.md) retains the complete Gram and covariance with only $O(h^2)$ scalar form cost. The [scalar-balance well](core-scalar-balance-well.md) nevertheless survives every $\kappa_N=o(d^2)$ in the scalar upper reference, including the source-compatible $\kappa_N=o(d)$ range; the remaining heat target is the genuine joint operator.
+
 The actual small-balance condition supplies a selective joint boson–fermion reference with no extensive source-energy debit. Add the nonnegative matrix potential $\kappa B^2$ to the complete native Hamiltonian. At time $t=\tau d$, the established actual bound $\langle B^2\rangle=O(d^{-1})$ costs only order one in the Gibbs inequality. The reference keeps the kinetic operator and the full fermion field together; no projected source is assigned an energy.
 
 Its exact finite-Fock normalization creates a positive scalar free-energy barrier on every sufficiently negative ground-offset region. This barrier follows from a thermal excitation bound with all soft and zero modes retained. The remaining full spatial heat, near-offset region and environment are explicit. Neither a global heat bound nor massive-window exclusion is claimed.

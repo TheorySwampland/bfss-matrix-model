@@ -1,5 +1,7 @@
 # The angular Ward source in the mass window
 
+Batch 81 continuation: [the actual filtered Ward source](point-ward-source-canonical-transfer.md) now transfers into the original exterior canonical resonance at fixed rank, with relative width $E_j^{1/4}$ and every connection retained. The [angular transport identity](point-angular-source-transport.md) separates the exact scalar-copy cancellation from its remaining fast and discard terms. A nonvanishing physical resonant fraction and useful rank-uniform control remain unproved.
+
 ## Result and scope
 
 The physical resonant Ward source has an exact expression through a local angular differential and cubic multiplication operator. Its inverse-radius norm, after a smooth relative-energy restriction, has a rank-uniform upper bound requiring no upper position moment. Consequently a nonvanishing fraction of low-energy physical resonant leakage must occur at radii at least of order $N^{3/2}$, rather than inside the natural radius $N^{5/6}$.

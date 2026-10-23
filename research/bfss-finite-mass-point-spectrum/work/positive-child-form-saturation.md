@@ -1,5 +1,7 @@
 # Positive-child saturation of the charge-scale form bound
 
+The later [pair-squeeze rank calculation](commuting-forest-squeeze-gram.md#prescribed-mean-energy-and-rank-lower-bound) extends this mechanism to every fixed rank and gives actual kernel-orthogonal packets with mean energy exactly $1/N$ and curvature $\gtrsim\sqrt N$. It also proves the necessary envelope growth $C_N\ge2\sqrt2\cot(\pi/(2N))$, linear in rank. These are mean-energy form vectors, not spectral-window vectors. Actual source control and a rank-uniform spectral exclusion remain open; the [regular-forest transport estimate](regular-forest-squeeze-transport.md) retains explicit gap and gate costs.
+
 Removing the entire zero eigenspace does not make the rank-two curvature form smaller than the charge scale on arbitrary vectors of small mean energy. Actual physical packets escaping down a commuting valley give a counterexample. A small normal excitation, with no ground-state component required, supplies a curvature expectation of order the square root of the complete physical energy.
 
 This is a batch-80 forward derivation, pending independent review. The packets are form vectors, not eigenvectors or vectors confined to a shrinking spectral interval. They do not contradict the established rank-two low-window compression theorem. They show why the remaining positive-to-positive forced child block cannot be controlled from its mean energy alone.
