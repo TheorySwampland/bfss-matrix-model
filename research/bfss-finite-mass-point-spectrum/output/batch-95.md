@@ -262,3 +262,7 @@ Focused diagnostics support the written calculations: twelve small thermal matri
 ## Documentation check
 
 Scoped checks passed for eight complete new Markdown files and additions to nine existing files: 79 local links to 35 targets, ten explicit heading anchors, 222 display pairs and 203 unique ordered equation tags. Raw UTF-8/control-byte and final-newline checks preceded normalization of only new prose joins. Scoped whitespace, math delimiters and braces, nested environments, paired delimiter commands, tables and command escapes passed. Every new derivation was read by root for synthesis. These are document-integrity checks, not independent mathematical certification or a numerical spectral certificate.
+
+## Publication
+
+Research commit [265c371](https://github.com/ACACIA0047/bfss-matrix-model/commit/265c37133105f27c5da7ba01794768c995357602) contains exactly seventeen designated unit files. Its staged and committed manifests and scoped whitespace checks passed. It was pushed to origin/main and verified as an ancestor of the freshly fetched remote branch; the own-unit worktree was clean before this publication record. Every route lead and helper completed. Parallel changes were preserved, and no forum publication occurred. Publication metadata is checked separately. The original existence question remains unresolved and the research goal remains active.
