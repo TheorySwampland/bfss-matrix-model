@@ -202,8 +202,8 @@ The squared left side is exactly the sum of the intrinsic compressed-block commu
 
 The estimate also proves that exact cancellation of all ambient commutators cannot leave a noncommuting compressed block in the actual-nearest class. This last fact follows directly from \(X=C\) when \(X\) itself commutes, but (17) extends it quantitatively to a fixed-rank neighborhood.
 
-## Remaining uniform question
+## Uniform obstruction
 
-The constant \((1+9N^4)^2\) is unsuitable for an \(N^2\)-normalized thermal estimate. It does not establish a uniform compression inequality, nor does it exclude one. The certified rank-three example excludes only the contractive constant one. A rank-independent constant, or a sequence of globally nearest examples with diverging compression ratio, remains to be found.
+The constant \((1+9N^4)^2\) is unsuitable for an \(N^2\)-normalized thermal estimate. The later [random spectral compression](random-spectral-compression.md) construction now proves that no rank-independent constant can replace it in general. For the spin family, every globally nearest commuting approximation has a spectral block of codimension \(q\asymp N/\log N\) whose compression ratio is at least \(cN^{2/3}/(\log N)^2\). The estimate (1) remains valid. The counterexample does not impose spatial concentration or a gap between the retained block and its complement.
 
 The pinching identity (4) and the normal-force inequality \(D_CV=2V_2+V_3\ge0\) impose distinct constraints. The proof above uses the former and a general fixed-rank distance estimate; it does not control the cubic cancellation sharply enough to remove its rank dependence.
