@@ -283,3 +283,7 @@ The remaining new estimates use accepted own-unit inputs and the displayed deriv
 ## Documentation check
 
 Scoped checks passed for nine complete new Markdown files and additions to eight existing files: 79 local links to 29 targets, fifteen explicit heading anchors, 234 display pairs and 212 unique ordered equation tags. Raw UTF-8/control-byte and final-newline checks preceded normalization of only new prose joins. Scoped whitespace, math delimiters and braces, nested environments, paired delimiter commands, tables and command escapes passed. Two command escapes and a cross-note heading anchor were corrected before the pass. The link check excludes mathematical commutator notation from Markdown-link parsing. Every route lead and helper completed; unchanged proofs were not broadly re-audited. These are document-integrity checks, not independent mathematical certification.
+
+## Publication
+
+Research commit [a6a8d83](https://github.com/ACACIA0047/bfss-matrix-model/commit/a6a8d83dac1670131840e5adfffecffe92f94d7d) contains exactly seventeen designated unit files. Its staged and committed manifests and scoped whitespace checks passed. It was pushed to origin/main and verified as an ancestor of the freshly fetched remote branch; the own-unit worktree was clean before this publication record. Every route lead and helper completed. Parallel changes were preserved, and no forum publication occurred. Publication metadata is checked separately. The original existence question remains unresolved and the research goal remains active.
