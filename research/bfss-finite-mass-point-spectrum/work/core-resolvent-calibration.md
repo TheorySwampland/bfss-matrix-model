@@ -1,5 +1,7 @@
 # Physical core capacity for the intrinsic calibration
 
+Batch-93 update: the [finite-core zero-resolvent certificate](core-zero-resolvent-certificate.md) supplies a positive $2^{14}(R/L)^4$ Dirichlet approximation error for the compact Birman--Schwinger alternative below. The complete zero kernel remains its eigenvalue-one channel, and an actual next core level gives a sufficient gap bound. Exterior onset and core-level rank growth remain open; this operator-norm result does not establish the stronger all-time trace-capacity integral.
+
 ## Result
 
 The reduced Hardy constant in the growing-rank current calibration can be bounded by a genuine compactly supported observation of the global physical resolvent, with the whole zero kernel removed. That observation is an inverse-energy integral of the physical core spectral capacity. A further finite-propagation comparison expresses a sufficient bound through the actual Dirichlet core heat operator, retaining the local zero operator and an explicit boundary error.

@@ -1,5 +1,7 @@
 # Actual orbit displacement in the interacting phase
 
+Batch-93 update: the [invariant-moment theorem](core-thermal-invariant-moment.md#joint-physical-heat-at-the-unchanged-time) combines the same scalar displacement with actual clipped mixedness in one moment estimate. The [minimum-inertia phase floor](core-minimum-inertia-phase-floor.md) proves that the complete resulting comparison still has a positive extensive floor on one explicit large-radius patch for every fixed time and oscillator parameter. That limitation concerns the least-inertia scalar family, not the exact gauge integral or full inertia spectrum.
+
 ## Result and scope
 
 The bosonic displacement and the thermal color character can be estimated in the same gauge integral. The resulting coefficient depends on the actual orbit inertia. Its Haar integral has an explicit large-rank rate at every positive coefficient, including the regime beyond the earlier moment estimate. This gives a configuration-dependent correction to the complete scalar and fermion phase, without changing the Yukawa time or spending another kinetic share.

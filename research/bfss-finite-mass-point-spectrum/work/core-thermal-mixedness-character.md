@@ -1,5 +1,7 @@
 # Thermal mixedness and the physical gauge average
 
+Batch-93 update: [positive invariant moments](core-thermal-invariant-moment.md) replace the concentration coefficient by a clipped, spectrum-retaining Haar estimate, improve the radius-only exponent at least eightfold at leading order and combine displacement without a Hölder loss. The [retained determinant](core-thermal-determinant-refinement.md) adds a conditional quadratic gain and exact Gaussian-Haar limitations. The present determinant and frequency identities remain inputs; its original coefficient is no longer the strongest available.
+
 ## Result and scope
 
 The full quadratic thermal multiplier has an extensive gauge-character deficit controlled by its total Majorana mixedness. Unlike the preceding maximum-covariance estimate, this bound needs only a native radius bound, with no matrix operator-norm cap. Its proof retains the orientation of the covariance relative to the gauge rotation and then uses a dimension-dependent concentration estimate on the actual color group.

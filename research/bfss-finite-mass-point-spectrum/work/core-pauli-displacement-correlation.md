@@ -1,5 +1,7 @@
 # Pauli displacement and the retained ground overlap
 
+Batch-93 update: the actual seed below now extends to a positive-volume neighborhood through the [coherent spatial theorem](core-coherent-spatial-phase-lower.md), with the original exponential, displacement and quartic retained. It gives a large-time floor for the uncompressed comparison at fixed oscillator parameter and for $\ell=o(t)$, taking rank first. It does not give a physical heat or arbitrary compressed lower bound. The [thermal moment theorem](core-thermal-invariant-moment.md#exact-pauli-specialization) also evaluates the exact Pauli mixedness spectrum.
+
 ## Result and scope
 
 The actual Pauli ground contribution to the physical gauge diagonal has a logarithmic displacement cost with coefficient $3/8$ per $N^2$. This coefficient is half the dimension of the Pauli gauge orbit, divided by $N^2$. Both sides are proved: a lower bound retains the genuine ground Slater overlap and bosonic displacement in one group integral, while an upper bound uses the actual Pauli commutant and finite-dimensional Haar volume. The previous linear displacement debit is therefore replaced by the correct logarithmic scale for this concrete fiber.

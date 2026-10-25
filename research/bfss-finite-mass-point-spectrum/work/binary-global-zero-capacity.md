@@ -1,5 +1,7 @@
 # Global zero-mode capacity and the Dirichlet pole
 
+Batch-93 update: the [capacity shape-flow theorem](binary-capacity-shape-flow.md) differentiates this exact whole-zero minimum and identifies a nonzero angular resistance correction on every radius interval when the kernel is nonzero. Its paid scalar observation flow makes vanishing integrated datum-transverse leakage necessary for sustained leading cancellation. Qualitative nonzero resistance is not a uniform strict coefficient, and the actual datum and true-trace complements remain distinct.
+
 ## Result
 
 The remaining pole-energy factor has an exact global constrained-capacity description. It uses the whole true zero kernel and the original physical Dirichlet form. Its positive extension defect is explicit, and the complete low-pole cluster is identified by this capacity with a relative error $O(R^{-9})$. Thus this particular positive defect cannot by itself provide an order-$\sqrt R$ exclusion. The unresolved coefficient is a definite capacity-normalized observation of the actual boundary datum.

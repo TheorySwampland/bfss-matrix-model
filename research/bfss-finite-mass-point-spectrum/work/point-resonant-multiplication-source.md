@@ -1,5 +1,7 @@
 # A multiplication formula for the physical resonant source
 
+Batch-93 update: the [bounded spin-source theorem](point-bounded-spin-source.md) evaluates the whole-atom constants and proves exact proportionality of the cubic and fermion resonant responses. The full source consequently has an $O(N^2)$ norm bound without any upper position or weighted potential moment. The mixed multiplication identity below remains valid, but its cubic-moment budget is no longer required for that upper estimate. Near-energy decay and exterior capture remain open.
+
 ## Result and scope
 
 The actual physical resonant Ward source can be obtained from a multiplication operator on the point multiplet. Its coefficients are a bounded physical fermion bilinear and the bosonic cubic tensor $\tau_{ijk}=\langle[X_i,X_j],X_k\rangle$. There is no angular derivative in this input. The total-rotation contribution is removed by the whole physical energy-atom complement, without assuming that the point multiplet is a Spin(9) singlet.
