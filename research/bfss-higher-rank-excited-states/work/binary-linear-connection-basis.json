@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "tensor_rank": {
+    "full": 28,
+    "symmetric": 8,
+    "antisymmetric": 20
+  },
+  "block_rank": [
+    14,
+    10,
+    4
+  ],
+  "basis_label": [
+    "child_E_Le_I",
+    "child_E_Lp_I",
+    "child_E_Le_e",
+    "child_E_Lp_e",
+    "child_E_hw_a",
+    "child_E_vu_a",
+    "child_trace_hw_ea",
+    "child_trace_vu_ea",
+    "child_trace_vw_ab",
+    "child_trace_vw_eab",
+    "child_symmetric_hw_ea",
+    "child_symmetric_vu_ea",
+    "child_symmetric_vw_ab",
+    "child_symmetric_vw_eab",
+    "cross_Le_I",
+    "cross_Lp_I",
+    "cross_Le_e",
+    "cross_Lp_e",
+    "cross_hw_a",
+    "cross_vu_a",
+    "cross_hw_ea",
+    "cross_vu_ea",
+    "cross_vw_ab",
+    "cross_vw_eab",
+    "center_hw_ea",
+    "center_vu_ea",
+    "center_vw_ab",
+    "center_vw_eab"
+  ],
+  "force_scalar_parallel": "24",
+  "force_scalar_perpendicular": "192",
+  "matched_stress_scalar": "21/2",
+  "weyl_Le_shift": "3/2",
+  "weyl_Lperp_shift": "12",
+  "metric_weyl_shift": "-33/4",
+  "gauss_quartic_scalar": "-15/2",
+  "conditional_cartesian_scalar_target": "105/4",
+  "scope": "Exact tensor and ordering algebra; no actual connection or scalar coefficient is computed."
+}

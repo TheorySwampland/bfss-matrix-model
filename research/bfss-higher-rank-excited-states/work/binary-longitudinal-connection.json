@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-25",
+  "batch": 97,
+  "slice": "B_i=h delta_i,e; p_i=u delta_i,e; h=q3,u=q1",
+  "normal_frame": "fixed; true Y_e=0",
+  "basis": [
+    "J dot (h cross u)",
+    "J_chiral dot (h cross u)",
+    "cross I",
+    "cross Gamma_e"
+  ],
+  "coefficient_in_m^-5": {
+    "first_static_graph": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "second_static_graph": [
+      "-1",
+      "0",
+      "0",
+      "0"
+    ],
+    "static_Berry_sum": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "two_common_Yukawa_insertions": [
+      "1/2",
+      "0",
+      "0",
+      "0"
+    ],
+    "canonical_force_frame": [
+      "1/2",
+      "0",
+      "0",
+      "0"
+    ],
+    "sum": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "all_full_neutral_matrix_residuals": 0,
+  "scope": "longitudinal slice only; other spatial tensor sectors and full source inventory separate",
+  "previous_coefficient_calculations_rerun": false
+}

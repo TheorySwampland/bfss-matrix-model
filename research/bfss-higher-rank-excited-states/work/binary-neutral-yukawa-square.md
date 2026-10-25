@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Batch: 096. This exact contraction expresses the longitudinal and transverse child-Yukawa force squares in the complete neutral quartic basis. It also evaluates the constant quartic map for all seven child-linear fermionic coordinate functions. The calculation is a comparison map for the actual frozen coefficient; it does not replace the outstanding physical source sum.
 
+Batch-097 convention correction: this script uses the globally plus-Yukawa convention and codes the first three coordinate functions with minus the literal $A_r$ sign. Equation (4) and the map labels below now state those signs. The exact arrays, rank and image conclusions are unchanged; see [the sign-convention record](binary-yukawa-sign-convention.md).
+
 ## Force square
 
 Use the actual trace-orthonormal child Yukawa operator and its constant derivatives
@@ -48,7 +50,8 @@ In particular the frozen result does not belong to the two-dimensional span of t
 Let $A_0(B),\ldots,A_6(B)$ be the seven explicit real antisymmetric matrices of the [fermion-frame basis](binary-fermion-frame-basis.md#linear-frame), and set
 
 $$
-Q_r(B)=\mathfrak f(A_r(B)),
+\widehat Q_r(B)=\epsilon_r\mathfrak f(A_r(B)),
+\qquad (\epsilon_0,\ldots,\epsilon_6)=(-1,-1,-1,1,1,1,1),
 \qquad
 \mathfrak f(A)=\frac i2\eta^{\mathsf T}A\eta.
 \tag{4}
@@ -57,10 +60,10 @@ $$
 These functions include the three child-block and four child–center cross-block tensors; the full neutral carrier is retained. The [exact fermionic stress identity](binary-fermionic-stress-identity.md) identifies the constant quartic part of the corresponding double commutator as the map
 
 $$
-\mathcal C(Q_r)
+\mathcal C(\widehat Q_r)
 =-\frac12\left[
 \sum_{i,a}
-(\partial_{B_i^a}Q_r)F_{ia}
+(\partial_{B_i^a}\widehat Q_r)F_{ia}
 \right]_4.
 \tag{5}
 $$
@@ -70,7 +73,7 @@ The new script evaluates (5) directly; it does not infer it from the frozen coef
 $$
 \boxed{
 \begin{array}{c|l}
-r&(2/\sqrt2)\,\mathcal C(Q_r)\\ \hline
+r&(2/\sqrt2)\,\mathcal C(\widehat Q_r)\\ \hline
 0&-A_s+A_c\\
 1&-A_s-A_c+2C\\
 2&2C+\tfrac13V-\tfrac12T\\
@@ -86,7 +89,7 @@ The map has exact rank seven. Its first three columns are independent in the pur
 
 $$
 K_{4,\mathrm{frozen}}^{(4)}
-\notin\operatorname{span}\{\mathcal C(Q_0),\ldots,\mathcal C(Q_6)\}
+\notin\operatorname{span}\{\mathcal C(\widehat Q_0),\ldots,\mathcal C(\widehat Q_6)\}
 \tag{7}
 $$
 

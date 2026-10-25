@@ -1,0 +1,18 @@
+Exact determining determinant: -2
+Sample 01: direct=0, boson=-1/2, fermion=0, total=-1/2
+Sample 02: direct=0, boson=-3, fermion=0, total=-3
+Sample 03: direct=3/2, boson=0, fermion=0, total=3/2
+Sample 04: direct=9/2, boson=0, fermion=-3, total=3/2
+Sample 05: direct=3/4, boson=1, fermion=0, total=7/4
+Sample 06: direct=3/4, boson=5/4, fermion=-1/2, total=3/2
+Sample 07: direct=3/8, boson=1, fermion=-1/4, total=9/8
+Sample 08: direct=27/8, boson=1, fermion=5/4, total=45/8
+Sample 09: direct=51/8, boson=3/4, fermion=-23/4, total=11/8
+Sample 10: direct=-9/8, boson=-1/2, fermion=5/4, total=-3/8
+Sample 11: direct=-9/8, boson=0, fermion=3/4, total=-3/8
+Sample 12: direct=-15/8, boson=0, fermion=3/4, total=-9/8
+Sample 13: direct=-15/8, boson=-1/2, fermion=5/4, total=-9/8
+Sample 14: direct=-21/2, boson=-4, fermion=10, total=-9/2
+Exact total coefficients: -1/2, -5/2, 3/2, 0, 7/4, -1/4, -1/2, 13/2, 0, -3/8, 0, -3/4, -3/4, 3/4
+All fourteen coefficients equal the preceding rational table exactly.
+Elapsed author calculation: 1.880 seconds

@@ -99,11 +99,12 @@ print(json.dumps({
         for label, a, b in zip(v.labels, *vectors)
     ],
     "frozen_core_in_longitudinal_transverse_span": str(solution),
-    "seven_frame_definition": "Q_r=f(A_r) with f(A)=(i/2) eta^T A eta; A_0,...,A_6 from binary-fermion-frame-basis.md",
-    "constant_quartic_map": "-(1/2) sum_ia [(d_ia Q_r) F_ia]_Cl4",
+    "seven_frame_definition": "Qhat_r=epsilon_r f(A_r), epsilon=(-1,-1,-1,1,1,1,1), f(A)=(i/2) eta^T A eta; literal A_r from binary-fermion-frame-basis.md",
+    "yukawa_convention": "Globally plus-Yukawa; batch097 label clarification in binary-yukawa-sign-convention.md; coefficient arrays unchanged",
+    "constant_quartic_map": "-(1/2) sum_ia [(d_ia Qhat_r) F_ia]_Cl4",
     "seven_frame_map_rank": frame_matrix.rank(),
     "seven_frame_map": [
-        {"basis": label, "A_0_to_A_6": [str(frame_matrix[row, col]) for col in range(7)]}
+        {"basis": label, "coded_Q_0_to_Q_6": [str(frame_matrix[row, col]) for col in range(7)]}
         for row, label in enumerate(v.labels)
     ],
     "frozen_core_in_seven_frame_image_before_Gauss": str(frame_solution),

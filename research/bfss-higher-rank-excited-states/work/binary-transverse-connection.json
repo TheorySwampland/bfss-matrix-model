@@ -1,0 +1,59 @@
+{
+  "date": "2026-10-25",
+  "batch": 97,
+  "slice": "B_1=q3,p_1=q1; all other child components zero",
+  "convention": "globally plus-Yukawa matrices; ad(q)=+i sqrt(2) E(q); J=f(E)",
+  "basis": [
+    "J dot L_perp",
+    "J_chiral dot L_perp",
+    "cross I",
+    "cross Gamma_e"
+  ],
+  "coefficient_in_m^-5": {
+    "first_static_graph": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "second_static_graph": [
+      "-5/8",
+      "0",
+      "0",
+      "0"
+    ],
+    "gauge_metric_cross": [
+      "-3/2",
+      "0",
+      "0",
+      "0"
+    ],
+    "static_geometric_sum": [
+      "-9/8",
+      "0",
+      "0",
+      "0"
+    ],
+    "two_common_Yukawa_insertions": [
+      "1/2",
+      "0",
+      "0",
+      "0"
+    ],
+    "canonical_force_frame": [
+      "5/8",
+      "0",
+      "0",
+      "0"
+    ],
+    "sum": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "normal_connection_retained": true,
+  "all_full_neutral_matrix_residuals": 0,
+  "previous_coefficient_calculations_rerun": false
+}

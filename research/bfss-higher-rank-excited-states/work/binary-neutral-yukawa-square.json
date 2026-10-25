@@ -86,13 +86,13 @@
     }
   ],
   "frozen_core_in_longitudinal_transverse_span": "EmptySet",
-  "seven_frame_definition": "Q_r=f(A_r) with f(A)=(i/2) eta^T A eta; A_0,...,A_6 from binary-fermion-frame-basis.md",
-  "constant_quartic_map": "-(1/2) sum_ia [(d_ia Q_r) F_ia]_Cl4",
+  "seven_frame_definition": "Qhat_r=epsilon_r f(A_r), epsilon=(-1,-1,-1,1,1,1,1), f(A)=(i/2) eta^T A eta; literal A_r from binary-fermion-frame-basis.md",
+  "constant_quartic_map": "-(1/2) sum_ia [(d_ia Qhat_r) F_ia]_Cl4",
   "seven_frame_map_rank": 7,
   "seven_frame_map": [
     {
       "basis": "ys.ys",
-      "A_0_to_A_6": [
+      "coded_Q_0_to_Q_6": [
         "-sqrt(2)/2",
         "-sqrt(2)/2",
         "0",
@@ -104,7 +104,7 @@
     },
     {
       "basis": "xs.ys",
-      "A_0_to_A_6": [
+      "coded_Q_0_to_Q_6": [
         "0",
         "0",
         "0",
@@ -116,7 +116,7 @@
     },
     {
       "basis": "xs.xs",
-      "A_0_to_A_6": [
+      "coded_Q_0_to_Q_6": [
         "0",
         "0",
         "0",
@@ -128,7 +128,7 @@
     },
     {
       "basis": "yc.yc",
-      "A_0_to_A_6": [
+      "coded_Q_0_to_Q_6": [
         "sqrt(2)/2",
         "-sqrt(2)/2",
         "0",
@@ -140,7 +140,7 @@
     },
     {
       "basis": "xc.yc",
-      "A_0_to_A_6": [
+      "coded_Q_0_to_Q_6": [
         "0",
         "0",
         "0",
@@ -152,7 +152,7 @@
     },
     {
       "basis": "xc.xc",
-      "A_0_to_A_6": [
+      "coded_Q_0_to_Q_6": [
         "0",
         "0",
         "0",
@@ -164,7 +164,7 @@
     },
     {
       "basis": "ys.yc",
-      "A_0_to_A_6": [
+      "coded_Q_0_to_Q_6": [
         "0",
         "sqrt(2)",
         "sqrt(2)",
@@ -176,7 +176,7 @@
     },
     {
       "basis": "xs.yc",
-      "A_0_to_A_6": [
+      "coded_Q_0_to_Q_6": [
         "0",
         "0",
         "0",
@@ -188,7 +188,7 @@
     },
     {
       "basis": "ys.xc",
-      "A_0_to_A_6": [
+      "coded_Q_0_to_Q_6": [
         "0",
         "0",
         "0",
@@ -200,7 +200,7 @@
     },
     {
       "basis": "xs.xc",
-      "A_0_to_A_6": [
+      "coded_Q_0_to_Q_6": [
         "0",
         "0",
         "0",
@@ -212,7 +212,7 @@
     },
     {
       "basis": "us:uc",
-      "A_0_to_A_6": [
+      "coded_Q_0_to_Q_6": [
         "0",
         "0",
         "0",
@@ -224,7 +224,7 @@
     },
     {
       "basis": "us:vc",
-      "A_0_to_A_6": [
+      "coded_Q_0_to_Q_6": [
         "0",
         "0",
         "0",
@@ -236,7 +236,7 @@
     },
     {
       "basis": "vs:uc",
-      "A_0_to_A_6": [
+      "coded_Q_0_to_Q_6": [
         "0",
         "0",
         "0",
@@ -248,7 +248,7 @@
     },
     {
       "basis": "vs:vc",
-      "A_0_to_A_6": [
+      "coded_Q_0_to_Q_6": [
         "0",
         "0",
         "sqrt(2)/6",
@@ -260,7 +260,7 @@
     },
     {
       "basis": "sum zs:zc",
-      "A_0_to_A_6": [
+      "coded_Q_0_to_Q_6": [
         "0",
         "0",
         "0",
@@ -272,7 +272,7 @@
     },
     {
       "basis": "3 sum ts:tc",
-      "A_0_to_A_6": [
+      "coded_Q_0_to_Q_6": [
         "0",
         "0",
         "-sqrt(2)/12",
@@ -284,5 +284,6 @@
     }
   ],
   "frozen_core_in_seven_frame_image_before_Gauss": "EmptySet",
-  "previous_frozen_calculation_rerun": false
+  "previous_frozen_calculation_rerun": false,
+  "yukawa_convention": "Globally plus-Yukawa; batch097 label clarification in binary-yukawa-sign-convention.md; coefficient arrays unchanged"
 }
