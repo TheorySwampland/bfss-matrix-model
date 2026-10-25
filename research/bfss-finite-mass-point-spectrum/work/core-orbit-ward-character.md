@@ -1,5 +1,7 @@
 # Full-displacement Ward bound and thermal character
 
+Batch-95 update: the [thermal inertia correlation](core-thermal-inertia-correlation.md) evaluates the double map $\mathfrak L(\Lambda_y)$ and uses weighted Jensen to lower-bound $\mathfrak L(M_y)$. It yields a direct original-time joint displacement bound with no clipping debit, together with a sharp free-energy/mixedness coupling and full-spectrum curvature deficit. The complete interacting phase and source capacity remain distinct.
+
 ## Result and scope
 
 The actual bosonic displacement and the Gaussian thermal character admit a joint Haar comparison using the largest eigenvalue of a positive commutator operator. This requires no lower inertia gap, no replacement of the tuple by a scalar color displacement, and no change of the physical Yukawa time. The estimate has no additional exponential normalization constant.

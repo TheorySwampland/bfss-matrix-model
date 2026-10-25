@@ -1,5 +1,7 @@
 # The physical gauge diagonal inside the interacting heat trace
 
+Batch-95 update: the [polynomial Pauli theorem](core-compressed-pauli-polynomial.md) proves an actual rank-one Loewner lower bound for this coherent diagonal after a proper color projection, with a paid coefficient norm and the original compressed exponential. Its spatial consequence obstructs the isotropic harmonic comparison on a specified interior patch. The [physical parameter analysis](core-chronological-compressed-phase.md) also derives and exactly optimizes a full scalar compressed certificate. These statements retain their distinct scopes and do not lower-bound physical heat.
+
 Batch 92 continuation: [actual orbit displacement](core-orbit-displacement-phase.md) now remains inside the same interacting gauge integral, with a full Haar rate, a genuine spectator correction and a fixed-width anchored estimate. Group Hölder combines it with [total thermal mixedness](core-thermal-mixedness-character.md) without changing interaction time. The complete scalar/Yukawa phase and summed capacity remain.
 
 ## Result

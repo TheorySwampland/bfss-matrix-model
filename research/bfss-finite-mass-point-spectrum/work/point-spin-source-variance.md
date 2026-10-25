@@ -1,5 +1,7 @@
 # Spectral variance and kinetic polarization of the spin source
 
+Batch-95 update: the [actual multiplet spin gap](point-multiplet-spin-gap.md) shows that the compact kernel columns below cannot be complete positive-energy point multiplets. The point charge equations force right-$44$ mass $11/64$, where $|\mathcal C|\ge1/8$, hence $\|\mathcal C\Psi\|^2\ge11/4096$. The resonant part can still cancel against the retained nonresonant and zero responses; no near-energy capture follows without the complete charge-normal residual estimate.
+
 ## Result and scope
 
 The bounded spin source has an explicit Yukawa torque, an exact zero-energy response and a positive defect from free kinetic polarization on every actual primitive point multiplet. These give quantitative spectral information, while retaining the distinction between physical source capture and a different polarization defect.

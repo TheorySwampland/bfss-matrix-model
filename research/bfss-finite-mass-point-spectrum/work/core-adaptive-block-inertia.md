@@ -1,5 +1,7 @@
 # Adaptive block decomposition and the integrated full inertia
 
+Batch-95 update: the [physical parameter theorem](core-chronological-compressed-phase.md) retains the dependence of $a_{\rm h}$ and the Gaussian radius on heat time. In its fixed-$\ell$ small-time application, the paid flag-volume condition forces $a_{\rm h}\epsilon\to0$; at fixed oscillator frequency and large time, $a_{\rm h}\to0$. The complete variational polar certificate also has an explicit clipping region. The integrated theorem below remains valid, but its fixed-radius strong-parameter limit is not by itself a physical heat gain.
+
 ## Result and scope
 
 Every tuple in a fixed native matrix cap admits a block decomposition whose discarded off-block part is small and whose retained blocks have a quantified internal inertia gap. The threshold scales with the squared relative block rank. This scaling makes the total pinching error proportional to the actual flag dimension, without a logarithmic rank loss.

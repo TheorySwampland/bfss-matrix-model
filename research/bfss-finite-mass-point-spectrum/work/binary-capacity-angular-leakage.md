@@ -1,5 +1,7 @@
 # Angular capacity leakage on the natural layer
 
+Batch-95 update: the [subleading matching theorem](binary-capacity-subleading-matching.md) pays a second inner jet and macroscopic open continuation, identifies the actual transverse regular current, and sharpens the leakage to an asymptotic under sustained strong matching. The exact sixteen-row flow cancels its angular forcing; the resulting normalized-capacity correction is integrable and compatible with invisibility. A strict leading coefficient still requires additional global information.
+
 ## Result
 
 The qualitative flux-creation mechanism in [capacity shape flow](binary-capacity-shape-flow.md) admits a quantitative estimate in the actual datum-transverse direction. The new ingredient is a bound for the complete interior Dirichlet-to-Neumann map on the derivative of the physical evanescent datum after its exact capacity pole is removed. The fast-ground component of that derivative is included.

@@ -1,5 +1,7 @@
 # A spatial lower bound for the actual coherent gauge comparison
 
+Batch-95 update: an [unbalanced Pauli seed](core-anisotropic-harmonic-phase-floor.md) now gives a positive full-volume comparison floor uniformly over all gauge-invariant anisotropic harmonic potentials on the stated interior domains, resolving the $\ell\asymp t$ gap below. A separate [equivariant polynomial](core-compressed-pauli-polynomial.md) retains an actual two-sided color window and gives a uniform isotropic compressed-comparison floor. Neither is a physical heat lower bound or a source-occupation statement.
+
 ## Result and scope
 
 The actual Pauli ground contribution extends from its zero-volume orbit to a full-dimensional neighborhood with only an exponential cost in $d=N^2-1$. The extension keeps the bosonic displacement, the original matrix exponential, the scalar quartic potential and the neighborhood volume inside the same comparison. Its main tool is a center-value inequality for Hilbert-valued polynomials on a centrally symmetric star body. Truncation of the positive coherent expansion and of the matrix exponential reduces the problem to that inequality without a Fock-dimension loss.

@@ -1,5 +1,7 @@
 # Massive-band separation of the soft core cluster
 
+Batch-95 update: the [stopped-current theorem](stopped-soft-current-cancellation.md) now controls all whole-zero legs and a quantified large-child soft cluster in the original canonical current through a bounded charge commutator. It retains every state and every soft/complement cross leg, and pays the complete source by an enlarged original floor. The remaining hard complementary inputs have a weighted form gap but still carry an explicit $R_n^2/N$ core cost.
+
 ## Result
 
 The compact core directions that can make the global calibration gap small lie quantitatively below the massive physical band. Their actual whole-zero-subtracted image has overlap $O(n^{-2/3})$ with that band, uniformly over the entire cluster and without a dimension factor. This uses the proved necessary lower bound on the exterior onset, rather than an unproved upper bound.
