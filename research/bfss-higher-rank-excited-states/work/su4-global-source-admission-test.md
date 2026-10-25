@@ -262,6 +262,8 @@ N_R\ge cR^\sigma.
 
 The same conclusion holds after any correction whose paired complete product residual is \(o(1)\). This is the useful matching condition for a separately constructed physical upper-cone cutoff or coherent chart realization; the present note does not assert such a realization without verifying that condition.
 
+The companion [upper-cone current admission](su4-upper-cone-current-admission.md) verifies this placement using the admitted larger scalar chart padding and a literal upper-cone recut. It retains the complete residual error and the unchanged capped current. That padding is distinct from an individual physical partition or potential-gate amplitude.
+
 The rescaling used to strengthen the raw-row obstruction multiplies the family by \(R^{-(1-t)}\), \(1/2<t<1\). Its source pairing is then of order \(R^{t-1}\). The corresponding global cost is
 
 \[
