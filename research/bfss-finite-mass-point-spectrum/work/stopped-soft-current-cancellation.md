@@ -1,5 +1,7 @@
 # Whole-zero and soft cancellation in the stopped current
 
+Batch-96 update: the [hard-current theorem](stopped-hard-current-energy.md) removes the intrinsic onset radius from the weighted core observation and proves an exponential inner barrier for the entire compact soft space. It transfers that barrier through the noncommuting hard complement and pays the actual natural inner hard current for ranks above a sufficiently large multiple of the square root of $\log N$. The outer hard current, annular flux and unweighted full intrinsic core remain distinct unresolved terms.
+
 ## Result
 
 Every stopped-child curvature term with at least one exact whole-zero leg is a bounded charge commutator on the actual canonical product. Its contribution to an actual massive eigenmultiplet is controlled by the complete original forest source. This holds simultaneously for every child rank, after a deterministic enlargement of the original floor.

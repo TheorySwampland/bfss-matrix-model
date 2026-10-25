@@ -1,5 +1,7 @@
 # A spin gap on actual complete point multiplets
 
+Batch-96 update: the [complete spin correlation](point-resonant-spin-correlation.md) evaluates the physical/right residual cross term and isolates its unsigned off-atom wrong-polarization covariance. The adopted zero-state singlet property prevents absorption of the right-44 lower bound into the zero atom outside diagonal rotation type 44. Positive resonant capture and the required small full residual remain unproved.
+
 ## Result and scope
 
 An actual complete positive-energy point multiplet cannot lie in the kernel of the bounded spin-source operator. The charge equations force a fixed amount of its column norm into the right Spin(9) representation $44$, and the spin-source operator has a uniform gap on that representation for every possible physical spin type. This gives a rank-independent positive full variance. The resonant part of that variance can still cancel; its other positive summands must be retained.

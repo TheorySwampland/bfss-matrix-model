@@ -1,5 +1,7 @@
 # A polynomial Pauli seed after actual color compression
 
+Batch-96 update: [adaptive frequency alignment](core-compressed-anisotropic-seed.md) extends this actual proper-color floor to every spatial harmonic reference on the full rotated patch, with the same positive slope above $0.0885$. The [balanced pair family](core-balanced-pauli-polynomial.md) separately retains exact fiber balance and the original compressed balance-square cost. The [actual tube-source theorem](core-actual-heat-source-bridge.md) explains why these static fibers do not force physical occupation.
+
 ## Result and scope
 
 A genuine Pauli ground vector can be represented by a gauge-equivariant polynomial of degree at most $2N^2$. Its weighted coefficient norm is only exponential in $N^2$ at fixed native parameters. Cauchy--Schwarz against the positive coherent gauge diagonal then gives a rank-one operator lower bound after an actual constant color compression. This pays the gauge weight directly; it does not transfer an exponentially small diagonal contribution from a small ordinary norm loss.

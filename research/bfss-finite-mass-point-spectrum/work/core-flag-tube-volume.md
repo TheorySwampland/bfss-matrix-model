@@ -1,5 +1,7 @@
 # Block tube volume with the complete flag entropy
 
+Batch-96 update: the [actual Dirichlet bridge](core-actual-heat-source-bridge.md) applies the complete volume bound to the original kinetic operator. An explicit union containing the capped repeated-Pauli neighborhoods has gap greater than $20$, exponentially small low-window occupation on a bounded domain, a separate global margin estimate, and a true heat comparison after domain restriction. This is additional physical input beyond the geometric estimates below.
+
 ## Result and scope
 
 An arbitrary block profile has a rank-uniform covering estimate with its actual flag dimension. After paying that covering entropy, a neighborhood of the orbit-saturated block-diagonal locus retains eight transverse dimensions per broken color direction. The estimate is finite-rank, applies both to Euclidean volume and to an isotropic Gaussian, and includes the relative scalar centers of all blocks.

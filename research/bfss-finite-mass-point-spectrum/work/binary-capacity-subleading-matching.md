@@ -1,5 +1,7 @@
 # Subleading capacity matching and the complete open lift
 
+Batch-96 update: the [global capacity theorem](binary-global-capacity-flow.md) combines the interior and exterior maps into a homogeneous full matching flow and an exact whole-kernel isometric capacity identity. It also constructs a compact physical source whose zero projection is the binary amplitude. The growing-domain Fredholm count permits both visible and invisible alternatives, so nonzero source coupling remains the missing global condition.
+
 ## Result
 
 The full physical inward lift can be improved enough to separate the $R^{-5/2}$ matching scale from its regular resolvent error. The resulting regular boundary response has a definite transverse coefficient and a universal scalar correction. The exact sixteen-charge matching flow shows how this response can be canceled by the actual capacity pole. Thus the quantitative leakage from [the preceding batch](binary-capacity-angular-leakage.md) does not by itself force a positive matching cost at the same order.

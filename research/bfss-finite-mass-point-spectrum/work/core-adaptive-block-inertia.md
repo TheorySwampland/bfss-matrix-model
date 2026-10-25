@@ -1,5 +1,7 @@
 # Adaptive block decomposition and the integrated full inertia
 
+Batch-96 update: the [actual heat/source bridge](core-actual-heat-source-bridge.md) turns the paid tube volume into a genuine local Dirichlet gap and a source restriction. Its retained domain has an actual compression of rank greater than $N/4$ with full gap at least $2^{-28}$, and the corresponding original-inertia eigenvalue count. The global spectral statement retains the native cap margin; the remaining heat capacity is still open.
+
 Batch-95 update: the [physical parameter theorem](core-chronological-compressed-phase.md) retains the dependence of $a_{\rm h}$ and the Gaussian radius on heat time. In its fixed-$\ell$ small-time application, the paid flag-volume condition forces $a_{\rm h}\epsilon\to0$; at fixed oscillator frequency and large time, $a_{\rm h}\to0$. The complete variational polar certificate also has an explicit clipping region. The integrated theorem below remains valid, but its fixed-radius strong-parameter limit is not by itself a physical heat gain.
 
 ## Result and scope
