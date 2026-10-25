@@ -1,0 +1,41 @@
+{
+  "batch": 99,
+  "accepted_inputs": {
+    "quartic_mean": "42",
+    "yukawa_variance": "192",
+    "first_graph_gram": "48",
+    "quartic_second_chaos_coefficient": "21/4",
+    "quartic_self_return": "-945/4"
+  },
+  "quartic_yukawa_connected_pairing": "1008",
+  "two_outer_mixed_words": "504",
+  "central_mixed_word": "2268",
+  "quartic_fold_increment": "-2016",
+  "normalized_frozen_linear_quartic_increment": "756",
+  "quartic_gauge_cross": "0",
+  "born_huang": {
+    "child_longitudinal": {
+      "pair_quadratic_square_mean": "2",
+      "new_pair_eighth_moment": "13",
+      "pair_covariance": "7",
+      "full_covariance": "98",
+      "second_chaos_pairing": "84",
+      "fourth_chaos_pairing": "14",
+      "coefficient": "-189/8"
+    },
+    "center_longitudinal": {
+      "pair_quadratic_square_mean": "6",
+      "new_pair_eighth_moment": "45",
+      "pair_covariance": "27",
+      "full_covariance": "378",
+      "second_chaos_pairing": "252",
+      "fourth_chaos_pairing": "126",
+      "coefficient": "-693/8"
+    }
+  },
+  "transverse_born_huang_cross": "0",
+  "born_huang_sum": "-315/2",
+  "specified_linear_quartic_subtotal": "1197/2",
+  "specified_subtotal_with_accepted_self_return": "1449/4",
+  "scope": "Specified frozen and ordinary Born-Huang contributions only; full c0 and other physical geometric/differential sources remain open."
+}

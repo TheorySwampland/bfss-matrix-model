@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "six_dimensional_characteristic_polynomial": "(lambda**3 - lambda*sigma_1**2 - lambda*sigma_2**2 - lambda*sigma_3**2 + 2*sigma_1*sigma_2*sigma_3)**2",
+  "universal_contraction_for_n_spinors": {
+    "sum_K_alpha_squared": "(n/2+1) J_squared",
+    "sum_A_alpha_squared": "n |force|^2/2",
+    "sum_A_K_anticommutator": "2 f(D(force))"
+  },
+  "small_clifford_calibration": {
+    "spinor_count": 2,
+    "fermion_count": 6,
+    "matrix_dimension": 8,
+    "force": [
+      [
+        1,
+        2,
+        -1
+      ],
+      [
+        2,
+        -1,
+        3
+      ]
+    ],
+    "all_residuals_zero": true
+  },
+  "physical_sixteen_spinor_completion": "|force|^2/4 + k force_dot_W + 144 k^2 J_squared = sum_alpha (A_alpha+16 sqrt(2) s k K_alpha)^2/32",
+  "sharp_force_yukawa_norm_bound": "16 sqrt(2/3) |force|",
+  "sharp_pointwise_lower_bound": "-512 k^2/3",
+  "scope": "Clifford identity and norm bound; actual V3 is supplied by separate physical calculation; c0 remains uncomputed."
+}

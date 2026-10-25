@@ -1,0 +1,641 @@
+{
+  "batch": 99,
+  "physical_coordinate": "B=sqrt(2)*integer_fixture",
+  "normalization": "V3=s sqrt(2) f(A), f(A)=i eta^T A eta/2; s=+1",
+  "sample": [
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  ],
+  "basis_rank": 36,
+  "gram_determinant": "5835780777039777447138712096364320434459241389200459483340813659150203933560931276702718361600",
+  "full_matrix_residual": "0",
+  "coefficient": [
+    {
+      "basis": "child_E_h_a_I",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "child_E_h_t_I",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "child_E_Qh_I",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "child_E_h_a_e",
+      "static_yukawa": "0",
+      "direct_gauge": "1",
+      "canonical_scalar_force": "0",
+      "total": "1"
+    },
+    {
+      "basis": "child_E_h_t_e",
+      "static_yukawa": "-3/4",
+      "direct_gauge": "-5/4",
+      "canonical_scalar_force": "1/2",
+      "total": "-3/2"
+    },
+    {
+      "basis": "child_E_Qh_e",
+      "static_yukawa": "-1/4",
+      "direct_gauge": "1/4",
+      "canonical_scalar_force": "-1/2",
+      "total": "-1/2"
+    },
+    {
+      "basis": "child_E_v_a_i",
+      "static_yukawa": "-17/8",
+      "direct_gauge": "3/4",
+      "canonical_scalar_force": "5/8",
+      "total": "-3/4"
+    },
+    {
+      "basis": "child_E_h_hv_i",
+      "static_yukawa": "5/8",
+      "direct_gauge": "-1/4",
+      "canonical_scalar_force": "-5/8",
+      "total": "-1/4"
+    },
+    {
+      "basis": "child_E_v_t_i",
+      "static_yukawa": "1",
+      "direct_gauge": "-5/8",
+      "canonical_scalar_force": "5/8",
+      "total": "1"
+    },
+    {
+      "basis": "child_E_Qv_i",
+      "static_yukawa": "-1/4",
+      "direct_gauge": "1/4",
+      "canonical_scalar_force": "-5/8",
+      "total": "-5/8"
+    },
+    {
+      "basis": "child_S_h_hcrossv_ei",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "child_S_v_vcrossv_ei",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "child_trace_det_hvv_ij",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "child_S_h_vcrossv_ij",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "child_trace_det_hvv_eij",
+      "static_yukawa": "1/4",
+      "direct_gauge": "-1/2",
+      "canonical_scalar_force": "0",
+      "total": "-1/4"
+    },
+    {
+      "basis": "child_S_h_vcrossv_eij",
+      "static_yukawa": "-1/8",
+      "direct_gauge": "1/2",
+      "canonical_scalar_force": "0",
+      "total": "3/8"
+    },
+    {
+      "basis": "child_trace_det_vvv_ijk",
+      "static_yukawa": "3/4",
+      "direct_gauge": "-3/4",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "cross_h_a_I",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "cross_h_t_I",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "cross_Qh_I",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "cross_h_a_e",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "cross_h_t_e",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "cross_Qh_e",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "cross_v_a_i",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "cross_h_hv_i",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "cross_v_t_i",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "cross_Qv_i",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "cross_v_a_ei",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "cross_h_hv_ei",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "cross_v_t_ei",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "cross_Qv_ei",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "cross_v_hv_ij",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "cross_v_hv_eij",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "center_det_hvv_ij",
+      "static_yukawa": "0",
+      "direct_gauge": "0",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "center_det_hvv_eij",
+      "static_yukawa": "-3/2",
+      "direct_gauge": "3/2",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    },
+    {
+      "basis": "center_det_vvv_ijk",
+      "static_yukawa": "9/4",
+      "direct_gauge": "-9/4",
+      "canonical_scalar_force": "0",
+      "total": "0"
+    }
+  ],
+  "elapsed_seconds": 178.79099670803407
+}
