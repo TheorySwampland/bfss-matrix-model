@@ -1,0 +1,613 @@
+{
+  "status": "PASS",
+  "invariant": [
+    "a^3",
+    "a^2 t",
+    "a t^2",
+    "t^3",
+    "a b",
+    "a c",
+    "t b",
+    "t c",
+    "d",
+    "e"
+  ],
+  "determining_determinant": "576",
+  "sample": [
+    {
+      "child_tuple": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "bosonic": "1/8",
+      "fermionic": "-1/8",
+      "total": "0"
+    },
+    {
+      "child_tuple": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "bosonic": "9",
+      "fermionic": "-4",
+      "total": "5"
+    },
+    {
+      "child_tuple": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "bosonic": "387/8",
+      "fermionic": "-183/8",
+      "total": "51/2"
+    },
+    {
+      "child_tuple": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "bosonic": "0",
+      "fermionic": "0",
+      "total": "0"
+    },
+    {
+      "child_tuple": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "bosonic": "-3/8",
+      "fermionic": "3/8",
+      "total": "0"
+    },
+    {
+      "child_tuple": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "bosonic": "-13/8",
+      "fermionic": "-1/8",
+      "total": "-7/4"
+    },
+    {
+      "child_tuple": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "bosonic": "-2",
+      "fermionic": "-1",
+      "total": "-3"
+    },
+    {
+      "child_tuple": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "bosonic": "-3",
+      "fermionic": "3",
+      "total": "0"
+    },
+    {
+      "child_tuple": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "bosonic": "257/8",
+      "fermionic": "-281/8",
+      "total": "-3"
+    },
+    {
+      "child_tuple": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "bosonic": "171/8",
+      "fermionic": "-139/8",
+      "total": "4"
+    }
+  ],
+  "coefficient": [
+    {
+      "bosonic": "0",
+      "fermionic": "0",
+      "total": "0",
+      "coordinate_target": "0",
+      "difference": "0"
+    },
+    {
+      "bosonic": "0",
+      "fermionic": "0",
+      "total": "0",
+      "coordinate_target": "-1",
+      "difference": "1"
+    },
+    {
+      "bosonic": "-11/4",
+      "fermionic": "0",
+      "total": "-11/4",
+      "coordinate_target": "-23/4",
+      "difference": "3"
+    },
+    {
+      "bosonic": "29/8",
+      "fermionic": "-15/8",
+      "total": "7/4",
+      "coordinate_target": "3/4",
+      "difference": "1"
+    },
+    {
+      "bosonic": "1",
+      "fermionic": "-1",
+      "total": "0",
+      "coordinate_target": "1",
+      "difference": "-1"
+    },
+    {
+      "bosonic": "1",
+      "fermionic": "0",
+      "total": "1",
+      "coordinate_target": "3",
+      "difference": "-2"
+    },
+    {
+      "bosonic": "-13/4",
+      "fermionic": "5/2",
+      "total": "-3/4",
+      "coordinate_target": "13/4",
+      "difference": "-4"
+    },
+    {
+      "bosonic": "-13/2",
+      "fermionic": "15/4",
+      "total": "-11/4",
+      "coordinate_target": "-3/4",
+      "difference": "-2"
+    },
+    {
+      "bosonic": "7/2",
+      "fermionic": "-1",
+      "total": "5/2",
+      "coordinate_target": "-1/2",
+      "difference": "3"
+    },
+    {
+      "bosonic": "3",
+      "fermionic": "-2",
+      "total": "1",
+      "coordinate_target": "0",
+      "difference": "1"
+    }
+  ],
+  "matches_coordinate_target": false,
+  "elapsed_seconds": 0.956,
+  "scope": "Exact quadratic-fast supertrace; physical scalar B^6 completeness uses the separate homogeneous source inventory."
+}

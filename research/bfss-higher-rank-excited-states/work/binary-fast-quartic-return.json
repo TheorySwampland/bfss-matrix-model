@@ -1,0 +1,38 @@
+{
+  "batch": 98,
+  "color_metric": [
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "2",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1/2",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1/2"
+    ]
+  ],
+  "same_pair_second_moment": "27",
+  "shared_pair_covariance": "9/2",
+  "connected_quartic_norm_squared": "504",
+  "two_boson_norm_squared": "441",
+  "four_boson_norm_squared": "63",
+  "pure_quartic_self_return": "-945/4",
+  "single_force_square_scalar": "8",
+  "canonical_force_frame_scalar_contribution": "66",
+  "scope": "Separate actual contributions only; omitted static and differential cross terms remain explicit. This is not the full c0."
+}

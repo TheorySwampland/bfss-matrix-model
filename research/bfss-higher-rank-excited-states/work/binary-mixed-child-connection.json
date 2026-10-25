@@ -1,0 +1,281 @@
+{
+  "date": "2026-10-25",
+  "batch": 98,
+  "convention": "Globally plus-Yukawa; literal root28 matrices with f(A)=i eta^T A eta/2; ad(q)=+i sqrt(2) E",
+  "new_configuration": [
+    [
+      8,
+      2,
+      0,
+      0
+    ],
+    [
+      8,
+      2,
+      0,
+      2
+    ],
+    [
+      0,
+      2,
+      8,
+      0
+    ],
+    [
+      0,
+      2,
+      8,
+      2
+    ],
+    [
+      0,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      1,
+      2
+    ]
+  ],
+  "determining_gram_rank": 20,
+  "determining_gram_determinant": "10813142705316560896",
+  "full_64_by_64_component_residuals": "exactly zero",
+  "coefficient": [
+    {
+      "basis": "child_E_hw_a",
+      "component": {
+        "first_static_graph": "0",
+        "second_static_graph": "0",
+        "gauge_metric_cross": "0",
+        "two_common_Yukawa_insertions": "0",
+        "canonical_force_frame": "0"
+      },
+      "total": "0"
+    },
+    {
+      "basis": "child_E_vu_a",
+      "component": {
+        "first_static_graph": "0",
+        "second_static_graph": "0",
+        "gauge_metric_cross": "0",
+        "two_common_Yukawa_insertions": "0",
+        "canonical_force_frame": "0"
+      },
+      "total": "0"
+    },
+    {
+      "basis": "child_trace_hw_ea",
+      "component": {
+        "first_static_graph": "1/4",
+        "second_static_graph": "7/2",
+        "gauge_metric_cross": "-2",
+        "two_common_Yukawa_insertions": "-1",
+        "canonical_force_frame": "-5/4"
+      },
+      "total": "-1/2"
+    },
+    {
+      "basis": "child_trace_vu_ea",
+      "component": {
+        "first_static_graph": "1",
+        "second_static_graph": "-5/2",
+        "gauge_metric_cross": "-1",
+        "two_common_Yukawa_insertions": "1",
+        "canonical_force_frame": "1"
+      },
+      "total": "-1/2"
+    },
+    {
+      "basis": "child_trace_vw_ab",
+      "component": {
+        "first_static_graph": "-3/4",
+        "second_static_graph": "11/4",
+        "gauge_metric_cross": "0",
+        "two_common_Yukawa_insertions": "-1",
+        "canonical_force_frame": "-5/4"
+      },
+      "total": "-1/4"
+    },
+    {
+      "basis": "child_trace_vw_eab",
+      "component": {
+        "first_static_graph": "0",
+        "second_static_graph": "0",
+        "gauge_metric_cross": "0",
+        "two_common_Yukawa_insertions": "0",
+        "canonical_force_frame": "0"
+      },
+      "total": "0"
+    },
+    {
+      "basis": "child_symmetric_hw_ea",
+      "component": {
+        "first_static_graph": "7/8",
+        "second_static_graph": "-3/4",
+        "gauge_metric_cross": "-1",
+        "two_common_Yukawa_insertions": "1/2",
+        "canonical_force_frame": "5/8"
+      },
+      "total": "1/4"
+    },
+    {
+      "basis": "child_symmetric_vu_ea",
+      "component": {
+        "first_static_graph": "-1/4",
+        "second_static_graph": "3/2",
+        "gauge_metric_cross": "0",
+        "two_common_Yukawa_insertions": "-1/2",
+        "canonical_force_frame": "-1/2"
+      },
+      "total": "1/4"
+    },
+    {
+      "basis": "child_symmetric_vw_ab",
+      "component": {
+        "first_static_graph": "1/8",
+        "second_static_graph": "-13/8",
+        "gauge_metric_cross": "1/2",
+        "two_common_Yukawa_insertions": "1/2",
+        "canonical_force_frame": "5/8"
+      },
+      "total": "1/8"
+    },
+    {
+      "basis": "child_symmetric_vw_eab",
+      "component": {
+        "first_static_graph": "0",
+        "second_static_graph": "0",
+        "gauge_metric_cross": "0",
+        "two_common_Yukawa_insertions": "0",
+        "canonical_force_frame": "0"
+      },
+      "total": "0"
+    },
+    {
+      "basis": "cross_hw_a",
+      "component": {
+        "first_static_graph": "0",
+        "second_static_graph": "0",
+        "gauge_metric_cross": "0",
+        "two_common_Yukawa_insertions": "0",
+        "canonical_force_frame": "0"
+      },
+      "total": "0"
+    },
+    {
+      "basis": "cross_vu_a",
+      "component": {
+        "first_static_graph": "0",
+        "second_static_graph": "0",
+        "gauge_metric_cross": "0",
+        "two_common_Yukawa_insertions": "0",
+        "canonical_force_frame": "0"
+      },
+      "total": "0"
+    },
+    {
+      "basis": "cross_hw_ea",
+      "component": {
+        "first_static_graph": "0",
+        "second_static_graph": "0",
+        "gauge_metric_cross": "0",
+        "two_common_Yukawa_insertions": "0",
+        "canonical_force_frame": "0"
+      },
+      "total": "0"
+    },
+    {
+      "basis": "cross_vu_ea",
+      "component": {
+        "first_static_graph": "0",
+        "second_static_graph": "0",
+        "gauge_metric_cross": "0",
+        "two_common_Yukawa_insertions": "0",
+        "canonical_force_frame": "0"
+      },
+      "total": "0"
+    },
+    {
+      "basis": "cross_vw_ab",
+      "component": {
+        "first_static_graph": "0",
+        "second_static_graph": "0",
+        "gauge_metric_cross": "0",
+        "two_common_Yukawa_insertions": "0",
+        "canonical_force_frame": "0"
+      },
+      "total": "0"
+    },
+    {
+      "basis": "cross_vw_eab",
+      "component": {
+        "first_static_graph": "0",
+        "second_static_graph": "0",
+        "gauge_metric_cross": "0",
+        "two_common_Yukawa_insertions": "0",
+        "canonical_force_frame": "0"
+      },
+      "total": "0"
+    },
+    {
+      "basis": "center_hw_ea",
+      "component": {
+        "first_static_graph": "6",
+        "second_static_graph": "6",
+        "gauge_metric_cross": "-12",
+        "two_common_Yukawa_insertions": "0",
+        "canonical_force_frame": "0"
+      },
+      "total": "0"
+    },
+    {
+      "basis": "center_vu_ea",
+      "component": {
+        "first_static_graph": "3/2",
+        "second_static_graph": "3/2",
+        "gauge_metric_cross": "-3",
+        "two_common_Yukawa_insertions": "0",
+        "canonical_force_frame": "0"
+      },
+      "total": "0"
+    },
+    {
+      "basis": "center_vw_ab",
+      "component": {
+        "first_static_graph": "-3/2",
+        "second_static_graph": "-3/2",
+        "gauge_metric_cross": "3",
+        "two_common_Yukawa_insertions": "0",
+        "canonical_force_frame": "0"
+      },
+      "total": "0"
+    },
+    {
+      "basis": "center_vw_eab",
+      "component": {
+        "first_static_graph": "0",
+        "second_static_graph": "0",
+        "gauge_metric_cross": "0",
+        "two_common_Yukawa_insertions": "0",
+        "canonical_force_frame": "0"
+      },
+      "total": "0"
+    }
+  ],
+  "inherited_coefficients_not_rerun": {
+    "child_E_Le_I": "1",
+    "child_E_Le_e": "0",
+    "child_E_Lp_I": "0",
+    "child_E_Lp_e": "0",
+    "cross_Le_I": "0",
+    "cross_Le_e": "0",
+    "cross_Lp_I": "0",
+    "cross_Lp_e": "0"
+  },
+  "largest_matrix_dimension": 64,
+  "elapsed_seconds": 8.549,
+  "previous_slice_or_coefficient_calculations_rerun": false
+}

@@ -1,0 +1,28 @@
+New mixed configuration 1/6 completed in 1.328s
+New mixed configuration 2/6 completed in 2.847s
+New mixed configuration 3/6 completed in 4.054s
+New mixed configuration 4/6 completed in 5.405s
+New mixed configuration 5/6 completed in 6.695s
+New mixed configuration 6/6 completed in 8.002s
+Exact new coefficient rank:20; Gram determinant:10813142705316560896
+child_E_hw_a: 0
+child_E_vu_a: 0
+child_trace_hw_ea: -1/2
+child_trace_vu_ea: -1/2
+child_trace_vw_ab: -1/4
+child_trace_vw_eab: 0
+child_symmetric_hw_ea: 1/4
+child_symmetric_vu_ea: 1/4
+child_symmetric_vw_ab: 1/8
+child_symmetric_vw_eab: 0
+cross_hw_a: 0
+cross_vu_a: 0
+cross_hw_ea: 0
+cross_vu_ea: 0
+cross_vw_ab: 0
+cross_vw_eab: 0
+center_hw_ea: 0
+center_vu_ea: 0
+center_vw_ab: 0
+center_vw_eab: 0
+All new full-matrix component residuals vanish exactly.
