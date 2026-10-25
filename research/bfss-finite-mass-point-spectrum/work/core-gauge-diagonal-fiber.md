@@ -1,5 +1,7 @@
 # The physical gauge diagonal at a Pauli fiber
 
+Batch 92 continuation: the [Pauli displacement calculation](core-pauli-displacement-correlation.md) retains the actual nonnegative ground overlap and bosonic displacement with matching logarithmic coefficient $3/8$ per $N^2$. Positivity and stabilizer support give a valid joint displacement/thermal upper comparison after a constant Casimir cut. The lower result remains pointwise and uncompressed; no physical heat lower bound or neighborhood integral follows.
+
 ## Result and scope
 
 At an actual two-component Pauli tuple, the stabilizer projection and the complete Yukawa thermal factor can be evaluated together. Their normalized correlation is one positive Weyl integral with an explicit temperature-dependent pair kernel. This gives an extensive stabilizer saving in the physical diagonal estimate, without a Hölder split. The estimate also applies as an upper comparison after any constant full-color Casimir compression.

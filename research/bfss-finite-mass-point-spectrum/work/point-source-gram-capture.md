@@ -1,5 +1,7 @@
 # Gram decomposition and capture of the complete coordinate source
 
+Batch 92 continuation: the [multiplication-source theorem](point-resonant-multiplication-source.md) rewrites the actual resonant response as the full sixteen-charge projection of an explicit fermion-bilinear and cubic-matrix multiplier, after removing the entire point-energy atom. It gives a specified weighted-potential norm budget. The filtered off-atom correlation and outside-core mass remain unknown.
+
 ## Result and scope
 
 The complete canonical coordinate source has a norm equivalent to the norm of the actual filtered physical Ward source once the global weighted transport error is small. Its component orthogonal to the analysis image is bounded by that transport error alone. The remaining Gram defect is controlled by the original observation estimate on the genuine physical source band. Neither conclusion makes the physical source itself small.

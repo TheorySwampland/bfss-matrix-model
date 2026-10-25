@@ -1,5 +1,7 @@
 # The physical gauge diagonal inside the interacting heat trace
 
+Batch 92 continuation: [actual orbit displacement](core-orbit-displacement-phase.md) now remains inside the same interacting gauge integral, with a full Haar rate, a genuine spectator correction and a fixed-width anchored estimate. Group Hölder combines it with [total thermal mixedness](core-thermal-mixedness-character.md) without changing interaction time. The complete scalar/Yukawa phase and summed capacity remain.
+
 ## Result
 
 There is an explicit positive physical gauge diagonal that can be retained inside the actual interacting heat bound before Hölder is applied. It has a Poisson expansion in bosonic tensor degree. Every coefficient is a true invariant projection compressed against the original configuration, with an exact Schur formula on each fermion color type.

@@ -1,5 +1,7 @@
 # Rank-calibrated massive current
 
+Batch 92 continuation: the [physical core-resolvent bridge](core-resolvent-calibration.md) bounds the intrinsic reduced Hardy constant through a whole-zero-subtracted growing-core heat-capacity integral, or through a compact Birman--Schwinger gap. It retains the exterior onset, complete local zero operator and integrated boundary error. The original forest has an explicit positive-scale resolvent source debit, which is not uniform at zero energy. Useful rank bounds remain unproved.
+
 ## Result
 
 The fixed-rank normal form gives a quantitative calibration that can be kept inside the actual terminal energy budget. This avoids replacing every child by the largest observed rank. The resulting positive observable includes all large cores and must stay bounded away from zero on any massive positive point sequence.

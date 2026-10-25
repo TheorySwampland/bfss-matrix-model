@@ -1,5 +1,7 @@
 # Critical observation of the true binary tail
 
+Batch 92 continuation: the [global capacity theorem](binary-global-zero-capacity.md) replaces the remaining pole frame by the exact whole-zero constrained capacity $A_R=(J_R^*D_R^{-1}J_R)^{-1}$. Its leading boundary observation retains the complete source error. The positive extension excess is relatively $O(R^{-9})$ on the complete low-pole cluster and supplies no uniform strict contraction. The capacity coefficient remains unproved.
+
 ## Result
 
 The boundary-to-tail comparison left in [the Cauchy-observation note](binary-zero-tail-cauchy-observation.md) can be proved on the actual evanescent trace direction at its critical scale. The error in the complete inward source can also be transferred through the true tail metric without bounding the full boundary-to-tail operator.

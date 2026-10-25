@@ -1,5 +1,7 @@
 # Thermal gauge character at the original interaction time
 
+Batch 92 continuation: the [total-mixedness theorem](core-thermal-mixedness-character.md) replaces the worst-mode bound by an orientation-sensitive Gaussian determinant estimate and a radius-only extensive gauge deficit. Its thermal low-color consequence and original-time physical heat comparison need no matrix operator-norm cap. The [joint displacement estimate](core-orbit-displacement-phase.md) combines it with actual orbit geometry in one group integral. The complete spatial capacity remains open.
+
 ## Result and scope
 
 The actual full-Fock thermal density has a uniform gauge-character deficit on a fixed native matrix cap. The proof uses a completely positive Clifford attenuation channel as an auxiliary comparison; it does not change the physical state, representation or Hamiltonian. The resulting character bound enters the physical Golden--Thompson formula before Hölder. Thus its extensive saving retains the original Yukawa time and spends no extra fraction of kinetic energy.
