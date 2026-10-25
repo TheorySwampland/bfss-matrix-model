@@ -4,6 +4,8 @@ A complete separated-block chart with bounded internal and normal operator width
 
 The only large-center cost is the explicit weighted sum of pair gaps multiplied by the small metric loss. If that weighted sum is \(O(N^2D)\) and the squared minimum gap is at least a constant times \(D\), the local trace is at most \(e^{C_{K,\beta}N^2}\). The theorem applies to one fixed reference-center patch. Global center variation is handled by a separate patch count and localization budget, not by factorizing a varying fermion operator.
 
+The later [fixed affine cold atlas](fixed-affine-cold-atlas.md) eliminates this metric loss for the same complete separated-block geometry. Its oscillator comparison has only the additive-width vacuum debt and requires no weighted-gap bound. The calculation below records the earlier moving-chart estimate.
+
 The [entry](../ENTRY.md), [input authority](../input/README.md), and [question](../input/21-bfss-low-temperature-energy.md) were read in full. The Markdown style skill was applied. Inputs are [cold block potential](cold-block-potential.md), the actual geometry of [moving core Coulomb chart](moving-core-coulomb-chart.md), [moving graph density Hessian](moving-graph-density-hessian.md), [graph metric density reduction](graph-metric-density-reduction.md), and [chart fiber compression](chart-fiber-compression.md). Their established statements are used in their stated chart domains. This new deduction has not undergone independent review.
 
 ## Actual bounded chart

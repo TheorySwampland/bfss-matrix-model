@@ -2,6 +2,8 @@
 
 The cold oscillator comparison and the variable-width atlas give an actual physical heat theorem for a bounded number of separated clusters with bounded internal and offcell row widths. Cluster ranks may be extensive. The center radius contributes only through the finite number of center coordinates; the internal matrix coordinates cost an extensive exponential.
 
+The later [fixed affine cold atlas](fixed-affine-cold-atlas.md) strengthens this result by preserving the exact flat slice kinetic coefficient. Its theorem removes the condition \(g^2\ge cD\) below; the minimum gap need only exceed a fixed width and temperature threshold. The moving-chart theorem recorded here remains valid under its stated assumptions.
+
 The [entry](../ENTRY.md) was read in full, and the Markdown style skill was applied. This deduction composes [cold block potential](cold-block-potential.md), [cold separated block heat](cold-separated-block-heat.md), [variable width raw atlas](variable-width-raw-atlas.md), and the exact physical [chart fiber compression](chart-fiber-compression.md). It has not undergone independent review. No claim of global shell coverage is made.
 
 ## Physical target
