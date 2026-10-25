@@ -191,3 +191,7 @@ Root read the completed derivation notes for synthesis. Only affected earlier in
 ## Documentation check
 
 Scoped checks passed for seven complete new Markdown files and additions to eight existing files: 63 local links to 28 targets, eighteen explicit heading anchors, 161 display pairs and 146 unique ordered equation tags. Raw UTF-8 bytes and final newlines were checked before normalizing only new prose joins. Scoped whitespace, inline/display delimiters, braces, nested environments, paired delimiter commands, table structure and command escapes passed. A missing addition sign in the core-calibration IMS estimate and a missing command escape in the binary boundary-form notation were corrected before the final pass. Every route lead and helper completed. These are document-integrity checks, not a spectral certificate or independent mathematical review; unchanged proofs were not broadly re-audited.
+
+## Publication
+
+Research commit [adb1752](https://github.com/ACACIA0047/bfss-matrix-model/commit/adb17520e078af466b6aee2a023f3765d4c3caa9) contains exactly fifteen designated unit files. Its staged and committed manifests and scoped whitespace checks passed. It was pushed to origin/main and verified as an ancestor of the freshly fetched remote branch; the own-unit worktree was clean before this publication record. All route leads and helpers completed. Parallel changes were preserved, and no forum publication occurred. Publication metadata is checked separately. The original existence question remains unresolved and the research goal remains active.
