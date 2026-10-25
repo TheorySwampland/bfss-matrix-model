@@ -27,6 +27,7 @@ Use one of the completed local classes below, with all geometric parameters inde
 * The actual capped-moment regions of [capped collision logarithm](capped-collision-logarithm.md), with its stated residual, capped logarithmic moment, and scale conditions.
 * The bounded-width physical block regions of [fixed affine cold atlas](fixed-affine-cold-atlas.md): at most a fixed number \(s_0\) of complete separated blocks, the stated fixed internal and raw normal widths, no buffer, a fixed lower gap margin depending on those widths and temperature, and the center-radius bound. This strengthens [bounded cluster physical heat](bounded-cluster-physical-heat.md) by removing its radius-dependent gap condition. The center patch count and physical atlas cost are included.
 * The fixed-block-count regions of [intermediate block heat](intermediate-block-heat.md), and their variable-count union in [physical class warming](physical-class-warming.md). Their bounded raw operator widths, complete cross-block gap \(g\ge cM\), retained-dimension condition \(h\log(e+M)\le A_hN^2\), and center-radius bound are all required. The invariant coarse partition is performed on physical Dirichlet regions before choosing the intermediate time for each block count.
+* The bounded-core, arbitrary-buffer regions of [low rank buffer heat](low-rank-buffer-heat.md). A rank-\((N-q)\) core compression has fixed centered operator width, all buffer entries remain unrestricted within the total radius, and no gap condition is required. Its general constant is \(\exp[CN^2+CNq\log(e+D)]\); imposing \(q\log(e+D)\le A N\) gives an extensive constant compatible with (2).
 
 Denote the resulting original local heat constant by \(A_{N,D}(\beta)\). For the first two classes it has the form
 
@@ -95,6 +96,8 @@ e^{-\beta(H_\Omega\otimes1)}
 This is a consequence of the representation-independent physical comparison, rather than an inference from a singlet-only heat estimate. Its constants do not depend on the highest weight, dimension, or Casimir of \(\mathscr W\).
 
 For the variable-count union, the coarse cutoffs in [physical class warming](physical-class-warming.md) are scalar and gauge invariant. They therefore preserve joint equivariance with \(\mathscr W\), with the same IMS cost. Every resulting operator is the original nonnegative Dirichlet operator in that joint sector. Each piece may then be warmed to its own \(t_0/\sqrt M\), and the fixed-affine atlas again drops the complete positive Gauss square. The proof of (6) thus applies to this union with its stated sum over \(M\); no auxiliary charge enters the coarse or inner debt.
+
+The arbitrary-buffer class uses a different representation-independent transfer. Its single orbit-normalized ambient cutoff is an isometry for the complete jointly equivariant module and retains every original spatial derivative. The exact projected external supercharge is positive on that full ordinary target, so reducing its coefficient introduces no auxiliary generator. The final free comparison acts as the identity on \(\mathscr W\). This proves (6) with the buffer constant just stated; no gauge slice, auxiliary Casimir, or separately neutral buffer is used.
 
 The auxiliary energy can also be kept explicitly during the warm comparison. On a finite spectral cutoff of \(R\), the chart map \(T\) intertwines \(R\): all scalar cutoffs commute with it, and all auxiliary group unitaries commute with it. If the local massless comparison has debt \(E\), positivity gives the form inequality
 
@@ -193,6 +196,6 @@ There is no extra factor \(\dim\pi\) in this equality. Inserting (13) gives prec
 
 ## Scope of the induction input
 
-The theorem retains the actual joint charge and controls its local multiplicity uniformly. It applies only on the stated dense, capped, bounded-width cold, or intermediate-block regions and their proved physical union, with geometric constants fixed independently of the auxiliary sector. It does not supply missing global shell coverage or a heat bound on an unrestricted collision region.
+The theorem retains the actual joint charge and controls its local multiplicity uniformly. It applies only on the stated dense, capped, bounded-width cold, intermediate-block, or bounded-core arbitrary-buffer regions and their proved physical unions, with geometric constants fixed independently of the auxiliary sector. It does not supply missing global shell coverage or a heat bound on an unrestricted collision region.
 
 The auxiliary operator in (4) acts only on \(\mathscr V\) and is independent of the original coordinates. A varying auxiliary Hamiltonian, a connection that transports its weight, or additional mixed interactions requires a separate operator comparison. Nor does (13) bound the full unconstrained trace by summing it over all representations without a summable weight. These are distinct steps from the local weighted induction input proved here.
