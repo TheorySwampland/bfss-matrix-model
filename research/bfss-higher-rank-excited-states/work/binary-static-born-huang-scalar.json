@@ -1,0 +1,119 @@
+{
+  "batch": 100,
+  "source": "Ordinary static-column Born-Huang W/G graph only, all 36 slow directions",
+  "record": [
+    {
+      "color": "child",
+      "spatial": "longitudinal",
+      "multiplicity": 3,
+      "direction_factor_squared": "1/2",
+      "derivative_norm": "2",
+      "new_integer_contractions": {
+        "u_norm": 4587520,
+        "wprime_pairing": 0,
+        "w_u_pairing": -1835008
+      },
+      "maximum_u_source_terms": 544,
+      "term": {
+        "half_u_norm": "70",
+        "half_d_Hprime_RZ": "12",
+        "minus_half_d_Gprime": "0",
+        "minus_half_d_G_d": "-24",
+        "quarter_d_Wprime_Y": "0",
+        "minus_half_d_W_u": "112",
+        "E2_term": "-72",
+        "Gram_term": "-48"
+      },
+      "coefficient": "50",
+      "multiplicity_weighted_coefficient": "150"
+    },
+    {
+      "color": "child",
+      "spatial": "transverse",
+      "multiplicity": 24,
+      "direction_factor_squared": "1/2",
+      "derivative_norm": "2",
+      "new_integer_contractions": {
+        "u_norm": 3342336,
+        "wprime_pairing": 512,
+        "w_u_pairing": -1515520
+      },
+      "maximum_u_source_terms": 512,
+      "term": {
+        "half_u_norm": "51",
+        "half_d_Hprime_RZ": "0",
+        "minus_half_d_Gprime": "0",
+        "minus_half_d_G_d": "-24",
+        "quarter_d_Wprime_Y": "1/2",
+        "minus_half_d_W_u": "185/2",
+        "E2_term": "-72",
+        "Gram_term": "-48"
+      },
+      "coefficient": "0",
+      "multiplicity_weighted_coefficient": "0"
+    },
+    {
+      "color": "center",
+      "spatial": "longitudinal",
+      "multiplicity": 1,
+      "direction_factor_squared": "3/2",
+      "derivative_norm": "6",
+      "new_integer_contractions": {
+        "u_norm": 5111808,
+        "wprime_pairing": 0,
+        "w_u_pairing": -1966080
+      },
+      "maximum_u_source_terms": 1056,
+      "term": {
+        "half_u_norm": "234",
+        "half_d_Hprime_RZ": "36",
+        "minus_half_d_Gprime": "0",
+        "minus_half_d_G_d": "-72",
+        "quarter_d_Wprime_Y": "0",
+        "minus_half_d_W_u": "360",
+        "E2_term": "-216",
+        "Gram_term": "-144"
+      },
+      "coefficient": "198",
+      "multiplicity_weighted_coefficient": "198"
+    },
+    {
+      "color": "center",
+      "spatial": "transverse",
+      "multiplicity": 8,
+      "direction_factor_squared": "3/2",
+      "derivative_norm": "6",
+      "new_integer_contractions": {
+        "u_norm": 3145728,
+        "wprime_pairing": 1536,
+        "w_u_pairing": -1548288
+      },
+      "maximum_u_source_terms": 512,
+      "term": {
+        "half_u_norm": "144",
+        "half_d_Hprime_RZ": "0",
+        "minus_half_d_Gprime": "0",
+        "minus_half_d_G_d": "-72",
+        "quarter_d_Wprime_Y": "9/2",
+        "minus_half_d_W_u": "567/2",
+        "E2_term": "-216",
+        "Gram_term": "-144"
+      },
+      "coefficient": "0",
+      "multiplicity_weighted_coefficient": "0"
+    }
+  ],
+  "complete_ordinary_WG_Born_Huang_scalar": "348",
+  "elapsed_seconds": 1.244,
+  "old_coefficient_calculation_executed": false,
+  "full_Fock_matrix_constructed": false,
+  "excluded": [
+    "accepted U Born-Huang cross",
+    "direct Gbb metric correction",
+    "mixed gauge-momentum source",
+    "quadratic kinetic complementary return",
+    "direct higher geometric/density jet",
+    "Weyl lower terms",
+    "canonical force-frame scalar"
+  ]
+}

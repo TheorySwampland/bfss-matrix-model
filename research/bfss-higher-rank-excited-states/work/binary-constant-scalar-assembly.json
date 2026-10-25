@@ -1,0 +1,78 @@
+{
+  "batch": 100,
+  "representative": "single positive-Gram true-normal Cartesian Weyl scalar",
+  "new_source": [
+    {
+      "source": "frozen_WGU",
+      "coefficient": "-1665/4",
+      "record": "binary-frozen-scalar-contraction.json",
+      "key": "complete_frozen_WGU_scalar"
+    },
+    {
+      "source": "direct_density",
+      "coefficient": "-216",
+      "record": "binary-direct-density-gauge.json",
+      "key": "density_fifth_total"
+    },
+    {
+      "source": "next_gauge_square",
+      "coefficient": "864",
+      "record": "binary-direct-density-gauge.json",
+      "key": "next_inverse_orbit_gauge_fifth"
+    },
+    {
+      "source": "ordinary_WG_Born_Huang",
+      "coefficient": "348",
+      "record": "binary-static-born-huang-scalar.json",
+      "key": "complete_ordinary_WG_Born_Huang_scalar"
+    },
+    {
+      "source": "bare_metric_section_form",
+      "coefficient": "288",
+      "record": "binary-direct-section-metric.json",
+      "key": "bare_metric_born_huang"
+    },
+    {
+      "source": "metric_compression_divergence",
+      "coefficient": "270",
+      "record": "binary-metric-compression-divergence.json",
+      "key": "compression_scalar_correction"
+    },
+    {
+      "source": "mixed_gauge_Weyl_scalar",
+      "coefficient": "-672",
+      "record": "binary-direct-section-metric.json",
+      "key": "mixed_gauge_scalar_sum"
+    },
+    {
+      "source": "direct_metric_Weyl_scalar",
+      "coefficient": "-333",
+      "record": "binary-direct-metric-ordering.json",
+      "key": "weyl_scalar"
+    },
+    {
+      "source": "quadratic_kinetic_Weyl_scalar",
+      "coefficient": "-15",
+      "record": "binary-quadratic-kinetic-scalar.json",
+      "key": "constant_weyl_scalar"
+    }
+  ],
+  "accepted_input": [
+    {
+      "source": "ordinary_quartic_Born_Huang",
+      "coefficient": "-315/2",
+      "record": "binary-quartic-mixed-scalar.json",
+      "key": "born_huang_sum"
+    },
+    {
+      "source": "canonical_force_frame",
+      "coefficient": "66",
+      "record": "binary-fast-quartic-return.json",
+      "key": "canonical_force_frame_scalar_contribution"
+    }
+  ],
+  "leading_density_frozen_increment": "0",
+  "constant_c0": "105/4",
+  "nonconstant_child_residual": "(|grad U|^2 + grad U dot grad V_F)/4",
+  "scope": "Complete specified scalar and child-multiplier class; other center/differential monomials and full O(R^-5) remainder remain separate."
+}

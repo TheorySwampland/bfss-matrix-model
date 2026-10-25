@@ -1,0 +1,140 @@
+{
+  "batch": 100,
+  "physical_source": "-1/2 div <I,delta_G_ab nabla_b I>",
+  "mass_convention": "all displayed coefficients multiply m^-5",
+  "new_color_trace": [
+    {
+      "sector": "normal shape",
+      "one_spatial_sum": "-72"
+    },
+    {
+      "sector": "same transverse frequency",
+      "one_spatial_sum": "90"
+    },
+    {
+      "sector": "unequal transverse magnetic",
+      "one_ordered_pair_sum": "36"
+    }
+  ],
+  "color_pair": [
+    {
+      "color_a": 0,
+      "color_b": 0,
+      "shape_trace": "-3",
+      "same_spatial_frequency_trace": "3",
+      "unequal_spatial_magnetic_trace": "0"
+    },
+    {
+      "color_a": 0,
+      "color_b": 1,
+      "shape_trace": "3",
+      "same_spatial_frequency_trace": "0",
+      "unequal_spatial_magnetic_trace": "6"
+    },
+    {
+      "color_a": 0,
+      "color_b": 2,
+      "shape_trace": "3",
+      "same_spatial_frequency_trace": "0",
+      "unequal_spatial_magnetic_trace": "6"
+    },
+    {
+      "color_a": 0,
+      "color_b": 3,
+      "shape_trace": "-9",
+      "same_spatial_frequency_trace": "9",
+      "unequal_spatial_magnetic_trace": "0"
+    },
+    {
+      "color_a": 1,
+      "color_b": 0,
+      "shape_trace": "3",
+      "same_spatial_frequency_trace": "0",
+      "unequal_spatial_magnetic_trace": "6"
+    },
+    {
+      "color_a": 1,
+      "color_b": 1,
+      "shape_trace": "-3",
+      "same_spatial_frequency_trace": "3",
+      "unequal_spatial_magnetic_trace": "0"
+    },
+    {
+      "color_a": 1,
+      "color_b": 2,
+      "shape_trace": "3",
+      "same_spatial_frequency_trace": "0",
+      "unequal_spatial_magnetic_trace": "6"
+    },
+    {
+      "color_a": 1,
+      "color_b": 3,
+      "shape_trace": "-9",
+      "same_spatial_frequency_trace": "9",
+      "unequal_spatial_magnetic_trace": "0"
+    },
+    {
+      "color_a": 2,
+      "color_b": 0,
+      "shape_trace": "3",
+      "same_spatial_frequency_trace": "0",
+      "unequal_spatial_magnetic_trace": "6"
+    },
+    {
+      "color_a": 2,
+      "color_b": 1,
+      "shape_trace": "3",
+      "same_spatial_frequency_trace": "0",
+      "unequal_spatial_magnetic_trace": "6"
+    },
+    {
+      "color_a": 2,
+      "color_b": 2,
+      "shape_trace": "-3",
+      "same_spatial_frequency_trace": "3",
+      "unequal_spatial_magnetic_trace": "0"
+    },
+    {
+      "color_a": 2,
+      "color_b": 3,
+      "shape_trace": "-9",
+      "same_spatial_frequency_trace": "9",
+      "unequal_spatial_magnetic_trace": "0"
+    },
+    {
+      "color_a": 3,
+      "color_b": 0,
+      "shape_trace": "-9",
+      "same_spatial_frequency_trace": "9",
+      "unequal_spatial_magnetic_trace": "0"
+    },
+    {
+      "color_a": 3,
+      "color_b": 1,
+      "shape_trace": "-9",
+      "same_spatial_frequency_trace": "9",
+      "unequal_spatial_magnetic_trace": "0"
+    },
+    {
+      "color_a": 3,
+      "color_b": 2,
+      "shape_trace": "-9",
+      "same_spatial_frequency_trace": "9",
+      "unequal_spatial_magnetic_trace": "0"
+    },
+    {
+      "color_a": 3,
+      "color_b": 3,
+      "shape_trace": "-27",
+      "same_spatial_frequency_trace": "27",
+      "unequal_spatial_magnetic_trace": "0"
+    }
+  ],
+  "divergence_shape": "144",
+  "divergence_same_spatial": "-180",
+  "divergence_unequal_spatial": "-504",
+  "divergence_total": "-540",
+  "compression_scalar_correction": "270",
+  "leading_scalar_density_first_jet_complement": "0; leading density is fiberconstant S0(b)",
+  "scope": "Compression divergence only. Does not recompute the bare metric Born-Huang term or include the slow Weyl lower term."
+}

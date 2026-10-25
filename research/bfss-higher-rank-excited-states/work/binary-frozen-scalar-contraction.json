@@ -1,0 +1,53 @@
+{
+  "batch": 100,
+  "definition_source": "binary-neutral-quartic-contraction.py",
+  "definition_sha256": "54344e5929493d9b4e6a81598220ca6432dfce8d72bb4fc17bc9745617137631",
+  "old_coefficient_function_executed": false,
+  "neutral_pair_count": 2016,
+  "source_max_term_count": 1008,
+  "source_max_gaussian_integer_component": 8,
+  "scalar_source_support": [
+    0,
+    32,
+    1536
+  ],
+  "pair_integer_numerator": {
+    "four_yukawa": 20545536,
+    "outer_gauge_yukawa": 196608,
+    "gauge_square": 589824,
+    "central_gauge_yukawa": 1155072
+  },
+  "row": [
+    {
+      "name": "four_yukawa",
+      "neutral_scalar_source": "-288",
+      "neutral_pair_source": "-5016",
+      "total": "-5304"
+    },
+    {
+      "name": "outer_gauge_yukawa",
+      "neutral_scalar_source": "0",
+      "neutral_pair_source": "-96",
+      "total": "-96"
+    },
+    {
+      "name": "gauge_square",
+      "neutral_scalar_source": "0",
+      "neutral_pair_source": "-144",
+      "total": "-144"
+    },
+    {
+      "name": "central_gauge_yukawa",
+      "neutral_scalar_source": "24",
+      "neutral_pair_source": "1128",
+      "total": "1152"
+    }
+  ],
+  "accepted_normalization_fold": "3456",
+  "complete_frozen_WG_scalar": "-936",
+  "accepted_complete_quartic_frozen_increment": "2079/4",
+  "complete_frozen_WGU_scalar": "-1665/4",
+  "elapsed_seconds": 6.957,
+  "full_Fock_matrix_constructed": false,
+  "scope": "Complete frozen W/G/U scalar; scalar geometric operator S and differential/Born-Huang/direct higher geometric/Weyl sources are not counted here."
+}

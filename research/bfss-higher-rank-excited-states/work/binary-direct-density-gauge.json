@@ -1,0 +1,31 @@
+{
+  "batch": 100,
+  "accepted_inputs": {
+    "leading_gauss_scalar": "24",
+    "one_vector_trace_K_squared_over_radius_fourth": "9/2",
+    "first_yukawa_gram": "48",
+    "yukawa_variance": "192"
+  },
+  "color_matrix_identity_residual": "0",
+  "delta_S_inverse_coefficient": "-30",
+  "hessian_log_j0_longitudinal": [
+    "-2",
+    "-2",
+    "-2",
+    "-6"
+  ],
+  "hessian_log_j0_transverse": [
+    "2",
+    "2",
+    "2",
+    "6"
+  ],
+  "density_second": "-24",
+  "density_fifth_fast": "-648",
+  "density_fifth_slow": "432",
+  "density_fifth_total": "-216",
+  "next_inverse_orbit_gauge_fifth": "864",
+  "direct_density_plus_gauge_fifth": "648",
+  "constant_density_frozen_fourth_increment": "0",
+  "scope": "Direct half-density and next inverse-orbit gauge source only; section derivative metric and mixed gauge-momentum sources are separate."
+}

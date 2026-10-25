@@ -1,0 +1,31 @@
+{
+  "batch": 100,
+  "normalization": "single positive static graph; Weyl extraction before evaluation",
+  "new_mixed_gauge_contraction": [
+    {
+      "direction": "child transverse",
+      "multiplicity": 24,
+      "R_Wprime": "-12*I",
+      "R_W_d": "2*I",
+      "R_common_commutator": "8*I",
+      "Y_R_d": "-2*I",
+      "R_u": "7*I",
+      "mixed_gauge_scalar": "-16"
+    },
+    {
+      "direction": "center transverse",
+      "multiplicity": 8,
+      "R_Wprime": "-36*I",
+      "R_W_d": "18*I",
+      "R_common_commutator": "0",
+      "Y_R_d": "-18*I",
+      "R_u": "9*I",
+      "mixed_gauge_scalar": "-36"
+    }
+  ],
+  "mixed_gauge_scalar_sum": "-672",
+  "bare_metric_derivative_contraction": "192",
+  "bare_metric_born_huang": "288",
+  "sum_of_allocated_metric_terms": "-384",
+  "scope": "Direct metric terms on bare plus first Yukawa static section; excludes density, gauge-square, ordinary static Born-Huang, and complementary derivative return."
+}

@@ -1,0 +1,22 @@
+{
+  "batch": 100,
+  "fermionic_transverse_child_u_derivative": "-14",
+  "fermion_four_excitation_laplacian_norm": "1344",
+  "fermion_four_excitation_support": 672,
+  "frequency_third_jet_pairing": {
+    "parallel": "-8",
+    "orthogonal": "-4"
+  },
+  "bosonic_longitudinal_child_u_derivative": "-82",
+  "bosonic_transverse_child_u_derivative": "21",
+  "center_divergence_u": "252",
+  "total_divergence_u": "174",
+  "laplacian_boson_energy_weighted_norm": "909",
+  "laplacian_total_energy_weighted_norm": "1245",
+  "accepted_metric_double_divergence_child": "-675",
+  "metric_double_divergence_center": "-54",
+  "metric_double_divergence_mixed": "-108",
+  "total_metric_double_divergence": "-837",
+  "constant_weyl_scalar": "-15",
+  "scope": "Bare quadratic-band complementary kinetic return -D*R D only; no static dressing, direct metric, density, gauge or canonical force term."
+}

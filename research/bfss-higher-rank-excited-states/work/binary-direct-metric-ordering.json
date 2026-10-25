@@ -1,0 +1,27 @@
+{
+  "batch": 100,
+  "input": "Accepted exact direct component of all14 B^2 p_B^2 invariants; no old physical matrix jet rerun",
+  "new_four_derivative_invariant_weight": [
+    12,
+    24,
+    0,
+    0,
+    0,
+    0,
+    48,
+    144,
+    48,
+    96,
+    192,
+    432,
+    1200,
+    528
+  ],
+  "double_divergence_child": "-684",
+  "double_divergence_center": "-216",
+  "double_divergence_mixed": "-432",
+  "double_divergence_total": "-1332",
+  "weyl_scalar": "-333",
+  "ordering": "p_a K_ab p_b = OpW(K_ab p_a p_b) + (partial_a partial_b K_ab)/4",
+  "scope": "Only the direct scalar-principal ordering; the section compression divergence is separate."
+}
