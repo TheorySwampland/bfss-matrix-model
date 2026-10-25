@@ -257,6 +257,8 @@ Apply min--max and Golden--Thompson on the joint invariant space, then insert (2
 
 All operators in this argument act on the same residual representation. The scalar fiber estimate alone does not give (22); its stronger operator envelope is essential.
 
+The envelope in (19) is on the full normal fiber. A nonlinear lower comparison valid only inside a normal Dirichlet tube does not automatically satisfy this common-domain hypothesis. In fact, [Dirichlet oscillator envelope](dirichlet-oscillator-envelope.md) proves that the zero-extended Dirichlet heat cannot obey an exponential-number envelope, even for one oscillator. Its finite-wall construction gives a valid alternative: keep the full-fiber oscillator in the fast term, put the wall in the slow term, and prove the connected weighted estimate uniformly in the wall. The domain enlargements below concern a compatible slow domain and do not extend a tube-only nonlinear lower inequality to all normal coordinates.
+
 The whole-child comparison (11) can be used in every residual representation separately. Min--max in its multiplicity space bounds the multiplicity heat of \(A\) by \(e^{\beta E_s}\) times that of
 \(T_c+\sum_p(1-a_p)H_p\).
 For a product slow domain and independently bounded child multiplicities, this supplies (21) with the product of the child bounds at inverse temperatures \(\beta(1-a_p)\), the center heat, and the scalar factor \(e^{\beta E_s}\). A compatible invariant Dirichlet domain may first be enlarged. This is a conditional induction step; no child multiplicity theorem is inferred solely from the envelope.
