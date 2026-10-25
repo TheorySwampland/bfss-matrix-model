@@ -1,5 +1,7 @@
 # Rank-three correlated current and the corrected square
 
+**Batch 90 continuation.** The [fixed-rank regularized-square induction](rank-four-regularized-square.md) extends this mechanism to every fixed rank through an exact bounded-current normal form and the actual common-future connection. Complete terminal insertion now removes every fixed bounded-rank leaf set; the remaining growing-rank current is unproved.
+
 ## Result
 
 The actual rank-three regularized curvature column tends to zero. The positive-child observable has a stronger all-form squeeze estimate than the one used in the preceding reduction. The whole ground cross block has a second bounded primitive, which turns its physical charge commutator into a Hamiltonian commutator plus controlled terms. Finally, the actual mixed connection admits an asymmetric version of its deep/comparable-region argument. These three mechanisms control the complete correlated current; none replaces the original exterior map by an independent channel.

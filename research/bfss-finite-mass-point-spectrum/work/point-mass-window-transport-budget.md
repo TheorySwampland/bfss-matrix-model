@@ -1,5 +1,7 @@
 # Mass-window transport budget
 
+**Batch 90 continuation.** The [point-specific ledger and adjoint telescope](point-coordinate-correlated-source.md) retain the actual $O(q)$ prefix energy to obtain $\|\Omega^{3/2}EP_N\|\le C(N^{21}q+N^{19})$. The complete corrected charge has bounded radius velocity, giving explicit width cost $1+(\delta qR)^{-1}$ in the whole-atom return. The full first-response return is $o(q)$ at the stated larger radius, while the global off-band vector comparison and exterior capture remain separate.
+
 **Batch 86 continuation.** The [compatible-image current](point-compatible-image-angular-current.md) controls a compatible curvature trace and bounded radial response at $R=N^{16}$, while the original unbounded coordinate input remains uncontrolled. The [bounded-probe core comparison](point-bounded-probe-core-capture.md) gives an explicit approximation in the retained root core, without exterior capture. At this floor the radius-curvature bound below is absolute $O(N^{-1/2})=O(q)$ decay, not $o(q)$.
 
 ## Result and scope

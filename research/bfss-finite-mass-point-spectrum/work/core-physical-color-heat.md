@@ -1,5 +1,7 @@
 # A kinetic upper color barrier for the physical core
 
+**Batch 90 continuation.** The [joint color--potential observation](core-joint-color-potential-observation.md) applies this physical barrier to the original cap source by scalar localization, then reconstructs a finite physical patch row with its full Gram and form budget. The [collective gauge-angle estimate](core-color-window-kinetic-heat.md) improves the actual kinetic heat exponent without spending a new kinetic fraction. Strict interacting capacity remains unproved.
+
 ## Result
 
 The physical charge inequality and the Gauss angular kinetic bound give a positive gap on sufficiently high fermion color types in a genuine bounded well domain. This uses the actual kinetic energy and Yukawa interaction together. The gap survives arbitrary coupling strength to the lower color types: finite propagation in the square-root Casimir and a weighted Sylvester equation give exponentially small high-color content on the actual low-energy spectral space.

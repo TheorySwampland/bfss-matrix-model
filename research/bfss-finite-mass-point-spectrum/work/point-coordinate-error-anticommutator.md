@@ -1,5 +1,7 @@
 # The coordinate commutator of the extraction error
 
+**Batch 90 continuation.** The [whole-atom correlated-source theorem](point-coordinate-correlated-source.md) returns the complete ordered source through an adjoint telescope. Every physical prefix stays in the whole energy atom, so its physical source word vanishes exactly and no separate Gram error remains in that formulation. The sharpened actual weighted ledger gives an $o(q)$ returned atom for $R/N^{42}\to\infty$ at fixed width. The individual identities below and the unresolved full source norm/capture question retain their scope.
+
 ## Result and scope
 
 The principal Clifford identity controls the anticommutator of the coordinate and extraction error. The ordinary commutator needed in the returned angular response retains twice the coordinate-weighted error. Its filtered return can nevertheless be written without applying a charge to the bounded coordinate defect. This identifies the remaining weighted term precisely, while retaining the full symmetric connection and the actual Gram action.

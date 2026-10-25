@@ -1,5 +1,7 @@
 # Fixed-rank curvature induction
 
+**Batch 90 continuation.** The [regularized-square continuation](rank-four-regularized-square.md) strengthens the fixed-rank result to $B_n(e)^2\le\eta_n(e)^2(H_n+e^2)$ with $\eta_n(e)\to0$, including the entire zero kernel. Its exact bounded-current induction and actual terminal insertion force the necessary massive current to unbounded child rank, without a rank-uniform modulus.
+
 The batch-85 [bounded-child mass current](bounded-child-mass-current.md) proves a graded $\sqrt p$ product bound and a conditional requirement of order $\sqrt N$ terminal dimers at the massive scale. The [rank cost of logarithmic stopping](rank-cost-logarithmic-stopping.md) improves the whole-kernel moment bound and quantifies the source-length and core-capture costs. The qualitative theorem below is unchanged; positive-to-positive energy-column control and high-rank signed-current capture remain unproved, so these refinements do not give a uniform mass-window theorem.
 
 ## Result

@@ -1,5 +1,7 @@
 # Trimer current in the original massive window
 
+**Batch 90 continuation.** The [fixed-rank square and terminal insertion](rank-four-regularized-square.md#actual-terminal-insertion-at-fixed-child-rank) extend this actual-source argument to every fixed child cutoff. A deterministic slow cutoff tends to infinity, but its growth rate and the signed current above it remain uncontrolled.
+
 ## Result
 
 The corrected rank-three square controls every actual trimer-leaf current at the required strict charge scale, including trimers beside arbitrary higher-rank core spectators. No bounded-rank norm-capture premise is needed. For the original rank-$N$ terminal map $F_N$, the complete sum $M_{\le3,\alpha}$ of rank-two and rank-three leaf curvatures obeys

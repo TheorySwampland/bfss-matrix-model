@@ -1,5 +1,7 @@
 # Exponential color deletion on a fixed physical spectral window
 
+**Batch 90 continuation.** The [actual patch-row reconstruction](core-joint-color-potential-observation.md#physical-reconstruction-of-a-finite-patch-row) combines this spectral comparison with scalar IMS localization and the upper kinetic color barrier. It preserves the complete original source covariance and energy with only an additional $O(h^2)$ localization cost, without requiring one favored patch to capture every column.
+
 ## Result and scope
 
 The positive outer color block gives more than the earlier quadratic low-energy comparison. Its entire physical spectral subspace below a fixed positive threshold has exponentially small mass and scalar form energy in a smaller color band. The proof solves an operator Sylvester equation on the actual spectral subspace; it does not pay a global Hamiltonian residual of order the spectral energy.

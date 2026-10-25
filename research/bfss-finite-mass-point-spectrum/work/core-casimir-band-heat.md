@@ -1,5 +1,7 @@
 # Actual Casimir resolution and coupled Gauss heat
 
+**Batch 90 continuation.** The [collective color-angle theorem](core-color-window-kinetic-heat.md) improves this exact joint character beyond its independent pair maximum. Circle packing and a finite weighted graph argument give an explicit deficit $D_N=0.1624858513\ldots\,N^2-O(N)$ uniformly in oscillator fugacity. The gain applies to actual physical kinetic heat and enters the retained interacting trace interface with its proper Hölder coefficient.
+
 A continuous constant-fiber Casimir frame resolves every actual native form vector into shrinking relative Casimir bands with exact Gram and an additive error below mass order. The proof uses the true finite Yukawa bandwidth twice; it does not estimate a charge commutator by its first-order norm. Scalar source masks, joint support and all auxiliary factors are unchanged. The resulting band count can retain the joint Casimir--Yukawa trace without the additional fermionic Schatten split.
 
 A separate exact color-character calculation improves the physical free kinetic trace. Keeping the bosonic and fermionic characters in the same Weyl integral reduces the leading small-time logarithmic coefficient from nine to eight. Both results are genuine native inputs, but neither gives a negative complete interacting exponent or exact positive point-spectrum atoms. These sixty-seventh-batch derivations are pending independent review.

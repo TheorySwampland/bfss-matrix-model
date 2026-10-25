@@ -1,5 +1,7 @@
 # Relative invisible pole and the true zero-mode tail
 
+**Batch 90 continuation.** The [common-charge Cauchy observation](binary-zero-tail-cauchy-observation.md) removes the unknown zero-mode normal derivative from the exact source overlap and controls the error after normalization by the true boundary Gram. Its actual normal-gap estimate strengthens the spatial tail Gram by three powers of radius on the normal component. The remaining boundary-to-tail comparison and trace alignment are explicit and unproved.
+
 ## Result
 
 The actual invisible Dirichlet pole can be reduced to the global zero-mode projection with an error that remains small after division by its eigenvalue. This is stronger than separate exponential estimates for the finite-ball spectral projection and its energy. The reduced Hardy estimate and the already established escape of normalized charge partners supply the relative estimate.

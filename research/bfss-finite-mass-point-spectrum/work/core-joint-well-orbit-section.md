@@ -1,5 +1,7 @@
 # The balanced well as a physical orbit section
 
+**Batch 90 continuation.** The [quantitative inverse-inertia theorem](core-well-inverse-inertia.md) proves a rescaled active commutator gap for a sequence in the same Gaussian well family, bounds the complete inverse inertia and orbit kinetic cost, and gives an explicit tube radius proportional to $N^{-1/2}$. Its reach argument controls close orbit returns as well as curvature. The resulting tube source bound improves the energy coefficient by $N^{-1}$; it still supplies no global covering or low-energy trial state.
+
 ## Result and scope
 
 The negative joint-potential witness can be chosen invariant under its actual gauge stabilizer. Its color-cut projection then defines a genuine covariant section along the gauge orbit, with an exact inverse-inertia kinetic cost. This removes a compatibility issue that a fiber vector alone does not address. It does not make that section a low-energy physical source: localization transverse to the orbit still costs energy.
