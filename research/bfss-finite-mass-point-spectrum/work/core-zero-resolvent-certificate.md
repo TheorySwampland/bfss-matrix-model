@@ -1,5 +1,7 @@
 # A finite-core certificate for the zero resolvent
 
+Batch-94 update: [soft calibration separation](core-soft-calibration-separation.md) identifies the actual physical image of a near-unit compact cluster and proves that it has small overlap with the true massive band. In that band, the exact Green identity cancels inverse-gap poles and gives a rank-decaying augmented-inverse error. Bad compact eigenvalues still force genuine softer spectral capacity. The full gap and exterior onset bounds below remain open, and soft proper-child sectors cannot be removed by the band result.
+
 ## Result
 
 The augmented core operator from [the preceding calibration bridge](core-resolvent-calibration.md) admits an explicit approximation by the genuine physical Dirichlet operator on one bounded ball. The error is positive and at most $2^{14}(R/L)^4$. This replaces the unknown all-time boundary contribution in the Birman--Schwinger route by a finite-core spectral certificate with a quantitative remainder.

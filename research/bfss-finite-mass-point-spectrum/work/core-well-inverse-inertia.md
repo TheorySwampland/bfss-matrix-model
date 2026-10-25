@@ -1,5 +1,7 @@
 # Quantitative inverse inertia of the balanced well
 
+Batch-94 update: the [adaptive block theorem](core-adaptive-block-inertia.md) treats every tuple on a stated native matrix cap through controlled recursive pinching and a stiff compression of its original inertia. The [flag-volume theorem](core-flag-tube-volume.md) pays the complete orbit cover and transverse volume, producing an integrated determinant bound. This complements the selected-well gap and local tube geometry below without asserting a uniform irreducible gap or source capture.
+
 ## Result and scope
 
 The same eight-direction Gaussian well family can be chosen with a uniform positive active commutator gap after its natural rescaling. This bounds the full inverse inertia and the actual gauge-orbit kinetic cost of its balanced fermion section. The result concerns the original full-Fock witness, including its spectator color block and subsequent constant color deletion.

@@ -1,5 +1,7 @@
 # Invariant moments of the thermal gauge character
 
+Batch-94 update: the [direct orbital Ward estimate](core-orbit-ward-character.md) and [full-inertia determinant](core-full-inertia-determinant.md) keep the complete spatial displacement and the actual thermal commutator orientation in one comparison. The former has no extra normalization constant; the latter pays an explicit extensive constant while retaining every inertia eigenvalue. Positive tensor monotonicity also extends the clipping argument below to an arbitrary positive displacement background.
+
 ## Result and scope
 
 Positive tensor-invariant moments replace the group concentration estimate in the preceding batch. The resulting finite-rank bound retains the complete spectrum of the actual spin-averaged Majorana mixedness. It combines with the physical bosonic displacement inside one group integral, with no Hölder loss and no change of interaction time.

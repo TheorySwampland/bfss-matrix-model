@@ -1,5 +1,7 @@
 # Capacity shape flow and the critical residue
 
+Batch-94 update: [angular capacity leakage](binary-capacity-angular-leakage.md) proves a quantitative natural-layer dichotomy in the actual datum complement. A capacity ratio bounded below forces the integral of leakage plus interior matching cost to be at least $cR^{-3}$. Strong matching therefore forces leakage at that subleading scale, with full source, tangential and lift costs paid. This is compatible with the vanishing integral required for leading cancellation below and does not supply a strict leading coefficient.
+
 ## Result
 
 The actual global capacity has an exact radius evolution with a positive resistance correction. For the BFSS operator this correction cannot vanish on any radius interval. Its size is not uniformly bounded below. On the authorized single invisible zero line, the same global evolution gives a quantitative Riccati identity for the critical source coefficient. Sustained leading cancellation forces a new vanishing observation of the transverse capacitary flux on every natural decay layer.

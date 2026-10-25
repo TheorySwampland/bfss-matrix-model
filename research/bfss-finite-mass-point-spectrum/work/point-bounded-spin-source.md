@@ -1,5 +1,7 @@
 # A bounded spin representation of the physical Ward source
 
+Batch-94 update: the [spin-source variance theorem](point-spin-source-variance.md) derives the explicit Yukawa torque, exact zero-energy block, complete variance decomposition and a positive actual kinetic-polarization defect. It also realizes an exact kernel of the spin multiplier on compact physical columns, excluding a purely finite-spin lower-gap argument. The bounded representation below remains the input; near-energy resonant capture and exterior occupation are still unproved.
+
 ## Result and scope
 
 The full physical resonant Ward response is determined by a bounded, position-independent spin operator. Its norm has an explicit $O(N^2)$ bound that is uniform in the positive point energy and uses no upper position or potential moment. The cubic input from [the preceding multiplication formula](point-resonant-multiplication-source.md) remains present: its resonant off-atom component is exactly proportional to the bounded spin response.

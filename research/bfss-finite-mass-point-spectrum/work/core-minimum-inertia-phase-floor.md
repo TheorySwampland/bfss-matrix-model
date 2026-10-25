@@ -1,5 +1,7 @@
 # A spatial floor for the minimum-inertia heat comparison
 
+Batch-94 update: the [orbital Ward bound](core-orbit-ward-character.md) and [full-inertia determinant](core-full-inertia-determinant.md) use the actual complete displacement, so they are outside the scalar least-inertia family excluded below. The [adaptive block theorem](core-adaptive-block-inertia.md) supplies an integrated spectral gain with the full flag-volume cost. The present comparison floor remains valid at its original scope; no global physical heat or source-capacity conclusion is reversed.
+
 ## Result and scope
 
 The new joint thermal and displacement comparison has a rigorous positive extensive floor on a genuine positive-volume scalar patch. The obstruction is specific: replacing the complete orbit inertia by its smallest positive eigenvalue loses the stiff directions near an almost commuting Pauli tuple. Typical perturbations open soft directions while retaining a controlled quartic energy, full fermion pressure and spatial volume.
