@@ -1,5 +1,7 @@
 # Physical trial for the binary coupling
 
+Batch-99 update: the [quadratic core trial](binary-quadratic-core-trial.md) evaluates the next physical harmonic channel $(Y^2-(80/3)r^2)\phi$, its fourth moment and the complete three-channel radial form. Every three-profile trial has $q\ge(63/4)\|r^{-1}v\|^2$ and positive-test ratio at most $7/18$. This genuine additional fermion channel still cannot certify nonzero coupling.
+
 ## Result
 
 Batch 98 evaluates concrete families for the positive compact-source test from [global compact coupling](binary-compact-source-coupling.md). It does not obtain a positive residue. It does establish three strict limitations for actual physical trials, together with a successful fast correction whose remaining cost can be evaluated.

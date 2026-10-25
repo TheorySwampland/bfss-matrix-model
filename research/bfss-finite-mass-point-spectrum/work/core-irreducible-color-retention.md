@@ -1,5 +1,7 @@
 # Proper color retention of the irreducible balanced fiber
 
+Batch-99 update: the [horizontal metric theorem](core-irreducible-horizontal-metric.md) gives an actual pure-quasifree eigenoccupation cost at least $0.1735837032$ asymptotically at the center, and an explicit open-region bound $1/400$, after removing both gauge and radial directions. Arbitrary amplitude variation is retained. The proper projected vector below is generally non-Gaussian; its norm and field retention do not bound the discarded horizontal derivative, so the new metric is not automatically transferred to it.
+
 ## Result and scope
 
 The irreducible cap-two fiber from [batch 97](core-irreducible-fiber-inertia.md) survives a genuine two-sided color projection. Its normalized Casimir mean lies asymptotically between $1.19574225$ and $2.80425775$, so the fixed proper window $1<C_G/(Nd)<3$ loses only $O(h)$ of its norm, where $d=N^2-1$ and $h=d^{-1}$.

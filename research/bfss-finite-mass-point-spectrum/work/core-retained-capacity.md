@@ -1,5 +1,7 @@
 # Actual charge and entropy bound for retained capacity
 
+Batch-99 update: the [spatial radial completion](core-radial-charge-completion.md) retains actual angular and radial kinetic terms, quartic and field multipliers with exact cancellation of the dimension-dependent derivative error. A homogeneous radial comparison proves that the scalar envelopes alone cannot exclude the remaining annulus. Separately, the [polynomial-radius theorem](core-polynomial-radius-source.md#a-shrinking-inner-layer-for-the-exact-point-witness) uses the all-rank gap below for a shrinking-layer global observation near the previously established critical radius.
+
 ## Result and scope
 
 The original physical charges give a nonlinear coercive comparison for the actual interacting operator and its finite kinetic restriction. A separate joint-state entropy argument gives an explicit, evaluated upper bound on the actual heat trace. Both statements retain any already imposed constant color projection and ordinary Dirichlet domain. No matrix cap is needed.

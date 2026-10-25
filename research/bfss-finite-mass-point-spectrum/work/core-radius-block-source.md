@@ -1,5 +1,7 @@
 # Almost-full block restriction without a matrix cap
 
+Batch-99 update: the [polynomial-radius theorem](core-polynomial-radius-source.md) only requires the transition coefficient divided by the local gap to vanish. It preserves source and heat on polynomial radius windows, including a strict majority block through native radius $N$. A shrinking-layer inner observation gives the corresponding original point-witness occupation alternative. The almost-full rank and stronger geometric gap at slowly growing radii below remain complementary.
+
 ## Result and scope
 
 The actual low source and actual heat can be restricted to an almost-full active block throughout a native radius ball, without a separate matrix norm cutoff. The complete flag-volume estimate already permits the elementary cap implied by that ball. Its extra entropy costs one half of a logarithm of rank, which can be paid by a slightly narrower block tube.

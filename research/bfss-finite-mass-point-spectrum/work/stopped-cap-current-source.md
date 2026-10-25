@@ -1,5 +1,7 @@
 # Hard current without a matrix cap
 
+Batch-99 update: the [polynomial current theorem](stopped-polynomial-radius-current.md) extends the actual outer-current partition through native radius $\sqrt n$ with the original floor and child threshold $(\log N)^{3/2}$. A wider radius-$n$ alternative pays an explicitly enlarged floor. Both include the Ward gradient and complete source. The stronger almost-full rank and lower child threshold in the logarithmic window below are retained.
+
 ## Result
 
 The actual signed hard-child current and its localized Ward flux obey the outer tube estimate throughout a growing native radius window, with no matrix cap. In particular the observation may select the complement of the previous cap. Its derivative is paid while the original physical coefficient, hard projection and complete canonical source remain unchanged.

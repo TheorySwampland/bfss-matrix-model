@@ -1,5 +1,7 @@
 # Opposite-band commutator in the physical heat kernel
 
+Batch-99 update: the [fiber heat-volume theorem](core-irreducible-fiber-heat-volume.md) retains the exact linear-force projection and proves that extensive endpoint suppression survives removal of all gauge tangents. A full four-unitary parameter cover pays the fixed capped neighborhood of the good irreducible Haar family: its contribution to the original full-domain majorant is at most $e^{-(5.22-o(1))d}$. The ambient complement remains unevaluated.
+
 ## Result and scope
 
 The original-time two-slice Gaussian overlap gives an evaluated extensive heat gain without the exponentially small derivative of the covariance at the edge of the matrix cap. A finite-endpoint commutator bound converts the exact overlap metric into a quadratic form in the second spatial endpoint. The resulting anisotropic Gaussian integral is explicit and retains the physical gauge displacement.

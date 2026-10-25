@@ -1,5 +1,7 @@
 # Intermediate spin response and the surviving correlation
 
+Batch-99 update: the [exact grade-eight residual](point-grade-eight-residual.md) uses the whole-atom Ward identity to close the additional weighted coefficient as $\mathcal H_8=\mathcal B_8/4$. The physical and right grade-eight components have opposite coefficients and add in the full residual, yielding an exact orthogonal norm decomposition. The amplitude $\mathcal B_8$ itself and complementary response remain uncontrolled.
+
 ## Result and scope
 
 The actual point multiplet supplies a closed grade-eight channel at its whole energy atom, but the overlap of the original symmetric spin source with that channel is a separate weighted physical covariance. The established mean identities do not evaluate that overlap. A quantitative source restriction nevertheless holds: at least $1/512$ of the squared symmetric-source norm lies outside this entire grade-eight channel. The remaining part need not be resonant.
