@@ -1,5 +1,7 @@
 # Hard current on a polynomial radius window
 
+Batch-100 update: the [family current theorem](stopped-fiber-family-current.md) removes the fixed neighborhood of the entire rotated good irreducible four-unitary family from the actual large-child current. Its threshold is $\lceil(\log N)^{3/4}\rceil$, and the original source floor gives relative debit $O(N^{-10/3})$. Every prior scalar curvature weight is retained through multiplication by $1-\chi_n$; the localized Ward estimate does not assume an unpaid derivative bound for a steep product.
+
 ## Result
 
 The actual hard-child tube current and its Ward flux can be paid beyond the logarithmic radius of the preceding theorem. One explicit choice reaches physical radius $s_n\sqrt n\asymp n^{4/3}$ for child ranks $n\ge\lceil(\log N)^{3/2}\rceil$, using the original complete source bound. In this larger window, the remaining outer current has an actual compressed block whose rank fraction has asymptotic lower bound $(1+2/\sqrt{31})/2\approx0.680$.

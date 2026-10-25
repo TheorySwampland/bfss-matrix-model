@@ -1,5 +1,7 @@
 # Heat volume near the irreducible balanced fiber
 
+Batch-100 update: the [actual family-source theorem](core-fiber-family-source.md) adds all spatial rotations at subextensive covering cost and converts this whole-family volume bound into a genuine physical Dirichlet gap $>500$. The original global low source has $e^{-cN^{3/2}}$ occupation on the narrower fixed neighborhood. Scalar deletion preserves source, low spectrum and true heat. The [actual current transfer](stopped-fiber-family-current.md) removes its large-child current as well. The ambient complement remains unresolved.
+
 ## Result and scope
 
 The finite-endpoint determinant has a stronger coefficient when the actual linear-field correlation is retained. Its suppression remains extensive after every gauge tangent direction is removed. This is a statement about the endpoint commutator form, rather than a lower bound for the spatial kinetic operator.

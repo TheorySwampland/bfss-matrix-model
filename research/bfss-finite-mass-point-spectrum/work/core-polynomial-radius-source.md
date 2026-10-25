@@ -1,5 +1,7 @@
 # Block retention on a polynomial radius window
 
+Batch-100 update: the [whole-family source theorem](core-fiber-family-source.md#every-original-point-witness-avoids-the-family) further removes a fixed native-cap neighborhood of every spatially rotated good four-unitary center from this necessary point-witness annulus. Its actual physical gap is $>500$ and its additional probability loss is $e^{-cN^{3/2}}$. Other majority-block configurations and the exterior remain.
+
 ## Result and scope
 
 The actual source and heat restriction without a matrix cap extends from slowly growing radii to polynomial radii. The transition cost only needs to be small relative to the local gap. Requiring its absolute value to tend to zero was sufficient in the preceding theorem but is unnecessary.
