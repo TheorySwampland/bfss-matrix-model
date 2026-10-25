@@ -261,3 +261,7 @@ Focused checks include exact rational gap and phase margins, reversible polynomi
 ## Documentation check
 
 Scoped checks passed for nine complete new Markdown files and additions to ten existing files: 73 local links to 30 targets, five explicit heading anchors, 229 display pairs and 211 unique ordered equation tags. Raw UTF-8/control-byte and final-newline checks preceded normalization of only new prose joins. One escaped fraction was repaired. Scoped whitespace, mathematical delimiters and braces, nested environments, paired delimiter commands, tables and command escapes passed. Root read every new derivation for synthesis, and all route leads and helpers completed. These are document-integrity checks, not independent mathematical certification or a numerical spectral certificate.
+
+## Publication
+
+Research commit [469029a](https://github.com/ACACIA0047/bfss-matrix-model/commit/469029a021c50d7e175bc3d238ff74fa22387ab2) contains exactly nineteen designated unit files. Its staged and committed manifests and scoped whitespace checks passed. It was pushed to origin/main and verified as an ancestor of the freshly fetched remote branch; the own-unit worktree was clean before this publication record. Every route lead and helper completed. Parallel changes were preserved, and no forum publication occurred. Publication metadata is checked separately. The original existence question remains unresolved and the research goal remains active.
