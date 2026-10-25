@@ -1,5 +1,7 @@
 # Low-energy spectral deletion of the color band
 
+**Batch 89 continuation.** The [fixed-window Sylvester argument](core-fixed-window-color-deletion.md) improves the low spectral comparison below to an exponentially small eigenvalue error on a fixed positive window and gives fixed-threshold source Gram loss $O(e_N)+O(e^{-\eta N})$. At sufficiently large fixed native time it compares the two full heat traces. A [physical upper color barrier](core-physical-color-heat.md) additionally permits two-sided color deletion on a genuine well domain; strict capacity and well capture remain open.
+
 **Batch 88 continuation.** The [surviving joint well](core-surviving-joint-well.md) keeps the tested optimized joint multiplication potential negative after sufficiently small color deletion, including an explicit larger interval of cuts. The [soft-component example](core-component-surviving-soft-current.md) independently retains a divergent current counterterm. These fiber witnesses do not negate the spectral/source comparison below or estimate the actual compressed heat; its kinetic contribution remains essential.
 
 ## Result and scope

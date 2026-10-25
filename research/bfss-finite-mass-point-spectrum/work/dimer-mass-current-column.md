@@ -1,5 +1,7 @@
 # Dimer current from the physical energy column
 
+**Batch 89 continuation.** The [rank-three corrected square](rank-three-correlated-current.md) is now proved. Its [complete terminal insertion](trimer-mass-current-column.md) extends subleading massive-current control to every rank-two/three leaf, including patterns with higher-rank cores, and moves the necessary leading signed current to leaves of rank at least four. The sharper dimer-only $O(N^{-1})$ estimate below is unchanged.
+
 **Batch 87 continuation.** The [rank-three channel analysis](rank-three-channel-zero-column.md) identifies a conditional obstruction to a pure higher-rank inverse column and formulates a bounded channel-zero square correction. Its natural $O(e^{3/2})$ debit would still be harmless for the massive-current product estimate. The actual all-dimer result below remains unchanged; the corrected rank-three square is unproved.
 
 ## Result and scope

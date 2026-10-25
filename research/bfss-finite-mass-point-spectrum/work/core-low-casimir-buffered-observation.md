@@ -1,5 +1,7 @@
 # Buffered observation of the actual low color-Casimir source
 
+**Batch 89 continuation.** Retaining the right action of the physical low-window Hamiltonian in a [spectral Sylvester equation](core-fixed-window-color-deletion.md) makes the whole fixed-window forbidden-band mass and form norm exponentially small. The resulting eigenvalue and source comparison improves the residual-energy estimates below without changing the original positive buffer or physical domain.
+
 **Batch 87 continuation.** The [low-energy spectral deletion](core-low-casimir-spectral-deletion.md) observes both the removed band and its adjacent interaction shell. It compares the ordinary compressed eigenvalues with error $O(E^2)+O(e^{-cN})$, gives a native low-window heat comparison, and preserves the original form-only source with relative energy error tending to zero after an actual physical spectral observation. It does not estimate the surviving compressed heat.
 
 ## Result and scope

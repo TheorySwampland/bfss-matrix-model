@@ -1,5 +1,7 @@
 # The joint scalar well after low color deletion
 
+**Batch 89 continuation.** A [stabilizer-compatible occupation](core-joint-well-orbit-section.md) makes this well into a physical covariant orbit section and gives its exact projected orbit kinetic cost; a sufficiently narrow tube has an actual source-depletion bound. Separately, the [upper physical color barrier](core-physical-color-heat.md) applies to genuine low-energy well sources. The fiber mean bound $\langle C_G/(Nd)\rangle\le8$ alone does not prove that the present witness survives or is removed by that upper cut.
+
 ## Result and scope
 
 The actual negative joint-potential witness survives deletion of a sufficiently small fixed color-Casimir band. The projected witness is generally non-Gaussian, but its needed moments can be estimated directly without a Wick assumption. At the original scalar-well location $r^2\to3$, $U\to4$, the optimized joint comparison potential on the surviving fermion space still has expectation strictly below $-6/5$.

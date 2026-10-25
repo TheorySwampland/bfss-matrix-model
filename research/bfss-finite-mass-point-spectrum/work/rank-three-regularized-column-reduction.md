@@ -1,5 +1,7 @@
 # Rank-three regularized column and the retained mixed term
 
+**Batch 89 continuation.** The [correlated-current theorem](rank-three-correlated-current.md) closes the retained regularized term identified below, using a stronger positive-child squeeze, an odd whole-ground primitive and the asymmetric actual connection. It proves a corrected square with vanishing coefficient and an $e^2$ zero-channel debit. The [actual terminal insertion](trimer-mass-current-column.md) consequently makes all dimer/trimer currents subleading; a pure inverse column and high-rank current control remain unproved.
+
 ## Result
 
 The new normal estimate extends to the actual rank-three root, despite its nonzero child curvature and removed common band. It gives an inverse-energy column for the complete remainder after the actual rank-two child curvature is retained. The remaining regularized child problem has a compatible scalar cutoff range \(2/3<\alpha<1\); the unresolved contributions are its mixed energy pairings, rather than an incompatible choice of cutoff.

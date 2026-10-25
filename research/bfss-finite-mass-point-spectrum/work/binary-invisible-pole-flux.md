@@ -1,5 +1,7 @@
 # Invisible pole flux and boundary resistance
 
+**Batch 89 continuation.** The [relative invisible-pole theorem](binary-invisible-relative-flux.md) controls the positive-kernel projection defect after division by the actual Dirichlet energy. It reduces the complete collar residue to the true whole-zero-kernel overlap and bounds it above by a true exterior-tail Gram. The tail-normalized overlap and the finer matching scale remain unproved; the matrix resistance and flux identities below are retained.
+
 ## Result
 
 The unpaid invisible Dirichlet residue has an exact boundary-flux representation and an exact matrix resistance law. These identities retain the whole invisible zero kernel, including its internal crossings and noncommuting boundary coupling. They require no relative tail ansatz for a zero mode.
