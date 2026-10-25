@@ -1,5 +1,7 @@
 # Finite operator capacity on the retained core
 
+Batch-98 update: the [actual charge and entropy theorem](core-retained-capacity.md) gives a nonlinear kinetic eigenvalue comparison, finite-count bound and evaluated actual heat estimate. Radius-two time-two heat is below $e^{7.48d}$ but still above the needed threshold by this method; its moment relaxation has an all-parameter positive floor. The smaller radius-$7/5$ ball has actual gap $>9/16$ and heat below one, with a separate global inner occupation estimate.
+
 ## Result and scope
 
 The actual retained-domain problem admits a rank-controlled reduction to a finite kinetic matrix. No spatial source is replaced by a favorable fiber, and the original quartic and proper compressed Yukawa matrix remain in that finite operator. A cutoff of order $d^2/\varepsilon$ in the generator's kinetic energy gives low-spectral error at most $\varepsilon$, an explicit full-heat comparison, and a direct source map with energy loss at most $h\varepsilon$ times its squared norm. Taking $\varepsilon\to0$ preserves an actual $o(h)$ source without a spectral filter.

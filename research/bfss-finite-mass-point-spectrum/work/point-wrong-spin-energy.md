@@ -1,5 +1,7 @@
 # Physical energy control of wrong spin polarization
 
+Batch-98 update: the [intermediate response theorem](point-intermediate-spin-response.md) constructs a genuine grade-eight whole-atom channel across every intertwiner multiplicity and retains its actual weighted source coefficient. At least $1/512$ of squared symmetric-source norm lies outside that channel, but may remain in other wrong responses. Mandatory row components cancel from the full residual; the surviving physical principal coefficient depends on momentum Gram shape even on the Gauss constraint.
+
 ## Result and scope
 
 The complete all-minus charge sector has a genuine near-energy width gain and a moment-free graph bound for its quadratic-position response. The bounded pure wrong-polarization column has no off-atom response in that sector. The other fifteen wrong sectors remain present in an explicit matrix of physical energy measures. That matrix gives a quantitative conditional capture bound after optimizing one bounded spin representative; no unconditional resonant capture is obtained.

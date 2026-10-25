@@ -1,5 +1,7 @@
 # Almost-full block geometry of the actual low source
 
+Batch-98 update: the [radius-only theorem](core-radius-block-source.md) removes the matrix cap by paying its automatic value, and allows $R_N\ge2$ with $\log R_N=o(\log N)$. It preserves the actual source and heat, with full compressed gap one power of rank weaker. Combined with the [new inner-ball gap](core-retained-capacity.md), it gives a common occupation alternative for every original exact point witness. The fixed-cap result below retains its sharper geometric gap.
+
 ## Result and scope
 
 The actual block-tube gap admits a rank-dependent refinement. A low source in a bounded radius-two, matrix-cap-two domain can be restricted, with vanishing Gram loss and negligible energy error, to configurations with an actual compressed matrix block of rank $N-O(N/\log N)$. That block has a quantified full traceless commutator gap. For each fixed $0<p<2$, its gap is at least a constant times $N^{-4p}$. The corresponding number of stiff directions of the original full inertia is $N^2-O(N^2/\log N)$.

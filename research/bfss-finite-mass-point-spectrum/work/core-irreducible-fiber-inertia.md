@@ -1,5 +1,7 @@
 # An irreducible balanced fiber beyond every thin block tube
 
+Batch-98 update: the [proper-color retention theorem](core-irreducible-color-retention.md) retains this fiber in the actual window $1<C_G/(Nd)<3$. Selected constant boundaries yield field-mean and original balance-square errors $O(h/N)=o(h)$ after exact radial balancing. Its native finite-Fock contribution and negative joint potential survive. The full orbit kinetic cost is bounded away from zero, and a narrow physical orbit tube has gap of order $N$; a spatial source or heat contribution is still unproved.
+
 ## Result and scope
 
 There are actual native traceless Hermitian tuples inside radius and matrix cap two whose complete color inertia satisfies $N\Lambda_y\ge81/40$, yet whose full-Fock field has a balanced quasifree eigenvector with negative optimized joint gauge-comparison potential. Every nontrivial block profile has normalized distance at least $9/(4\sqrt5)>1$. These tuples therefore survive both the fixed block-tube deletion of batch 96 and deletions with any shrinking width, including the almost-full-block restriction of batch 97.

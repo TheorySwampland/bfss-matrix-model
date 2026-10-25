@@ -1,5 +1,7 @@
 # Chronological Gaussian overlap in the physical heat kernel
 
+Batch-98 update: the [finite-endpoint commutator theorem](core-opposite-band-heat.md) converts this exact Gaussian metric to an anisotropic endpoint determinant after legitimate potential symmetrization. The accepted sharp force gap and actual fourth moment give a deficit of at least $0.0149718676d$ at $t=M=r=2$, while retaining the original weighted spatial integral and gauge displacement. That integral still has no strict capacity evaluation.
+
 ## Result and scope
 
 The actual two-slice physical Dirichlet certificate has an upper bound containing the affinity of the two full Yukawa thermal densities. An exact noncommuting Gaussian determinant expresses that affinity as the distance between two orthogonal matrices built from the original-time covariance and mixedness. It retains changes of eigenvectors as well as changes of frequencies.

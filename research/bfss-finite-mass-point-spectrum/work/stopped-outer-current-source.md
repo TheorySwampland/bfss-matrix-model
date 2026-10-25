@@ -1,5 +1,7 @@
 # Outer block current and its complete source
 
+Batch-98 update: the [current theorem without a matrix cap](stopped-cap-current-source.md) pays the actual tube current and Ward flux throughout $r_n\le s_n\log(en)$ for $n\ge\lceil(\log N)^{8/15}\rceil$. The complete source and optional cap-complement observation are retained. The remaining current is supported on smaller children, almost-full stiff geometry at all matrix norms, and larger radii; the cap complement is no longer a separate exception.
+
 ## Result
 
 A genuine outer portion of the hard stopped-child current, together with its localized Ward flux, is negligible on the original massive point coefficient. The region is a thin union of actual block neighborhoods at the natural child radius, with explicit radius and matrix-cap margins. It lies beyond the inner radius treated in [the preceding batch](stopped-hard-current-energy.md).

@@ -1,5 +1,7 @@
 # Global coupling of the compact amplitude source
 
+Batch-98 update: the [physical trial calculation](binary-coupling-trial.md) proves fixed-factor failure of scalar origin-seed trials, the first Yukawa two-channel radial family and every sufficiently exterior trial. A positive test must cross a fixed core annulus with additional correlations. Compact fast correction lowers the outward source energy from $R^{10}$ to $R^7$, but its optimized weighted and regular continuum budgets remain of order $R^{11}$. Nonzero coupling remains open.
+
 ## Scope
 
 Batch 97 investigates a global nonvanishing mechanism for the compact physical source constructed in [global capacity flow](binary-global-capacity-flow.md). Two concrete results are obtained. First, a strict inequality for one compact physical trial vector would certify the missing coupling, with the regular continuum contribution explicitly subtracted. Second, the original operator has global, non-square-integrable, common-charge solutions with constant $44\oplus84$ asymptotic data. These solutions enter an exact sixteen-charge identity whose scalar term is the missing compact-source residue.
