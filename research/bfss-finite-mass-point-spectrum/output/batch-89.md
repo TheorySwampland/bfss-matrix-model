@@ -117,3 +117,7 @@ No AGENTS file was modified, AGENTS2.md was not read, and no other-unit research
 ## Documentation check
 
 Scoped checks passed for seven complete new Markdown files and additions to seven existing files: 76 local links to 37 targets, ten explicit heading anchors, 139 display pairs and 131 unique ordered equation tags. Raw bytes, final newlines, scoped whitespace, display and inline delimiters, math braces, nested environments and paired delimiter commands passed. One malformed command escape in the batch report and a missing addition sign in the new binary estimate were corrected before the final pass. The binary raw-source and intrinsic-flux bridge retains its exact lift correction. No numerical spectral certificate or broad audit of unchanged proofs was run. These checks establish document integrity, not independent mathematical certification.
+
+## Publication
+
+Research commit [3316436](https://github.com/ACACIA0047/bfss-matrix-model/commit/331643640a15017455d4039a5385b926cb51e563) contains exactly fourteen designated unit files and was pushed to origin/main. Its staged and committed manifests and scoped whitespace checks passed. Every route lead and helper completed the batch. Parallel worktree changes were preserved, and no forum publication occurred. Publication metadata is checked separately. The research goal remains active because the original existence question is unresolved.

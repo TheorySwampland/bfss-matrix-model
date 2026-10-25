@@ -449,6 +449,8 @@ The interior radius estimate is a constraint for both routes, not an additional 
 
 ## Navigation
 
+* [Eighty-ninth batch report](output/batch-89.md): corrected rank-three square and actual trimer current, fixed-window exponential color deletion, upper physical color barrier, orbit-section cost, and relative invisible flux. Published in [3316436](https://github.com/ACACIA0047/bfss-matrix-model/commit/331643640a15017455d4039a5385b926cb51e563).
+
 * [Eighty-eighth batch and resumption record](output/batch-88.md): actual rank-three remainder column and retained mixed current, surviving projected joint well, soft-component counterterm, and the quota-based research stop.
 
 * [Eighty-seventh batch report](output/batch-87.md): low-energy spectral deletion and compressed heat capacity, sharp component-current buffer, proper-child zero-channel obstruction, and the retained coordinate-error combination.
