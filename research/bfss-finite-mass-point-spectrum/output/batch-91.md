@@ -148,3 +148,7 @@ The own-unit entry and original problem were reread in full. The original physic
 ## Documentation check
 
 Scoped checks passed for seven complete new Markdown files and additions to seven existing files: 61 local links to 26 targets, fifteen explicit heading anchors, 145 display pairs and 135 unique ordered equation tags, including the point-source sublabels. Raw bytes were checked before normalizing only new prose. Final newlines, scoped whitespace, display and inline delimiters, math braces, nested environments, paired delimiter commands, table structure and command escapes passed. A missing addition sign in the new point-source transport estimate was corrected before the final pass. No numerical spectral certificate or broad audit of unchanged proofs was run. These checks establish document integrity, not independent mathematical certification.
+
+## Publication
+
+Research commit [20433c9](https://github.com/ACACIA0047/bfss-matrix-model/commit/20433c93aa7056bcd79a1b02b49e6ebf36ccb8fc) contains exactly fourteen designated unit files and was pushed to origin/main, then verified as an ancestor of the freshly fetched remote branch. Its staged and committed manifests and scoped whitespace checks passed. Every route lead and helper completed the batch. Parallel worktree changes were preserved, and no forum publication occurred. Publication metadata is checked separately. The original existence question remains unresolved and the research goal remains active.
