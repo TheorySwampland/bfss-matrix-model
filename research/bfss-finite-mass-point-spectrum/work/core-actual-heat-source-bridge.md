@@ -1,5 +1,7 @@
 # Actual Dirichlet heat after block-tube source depletion
 
+Batch-97 update: the [almost-full block theorem](core-almost-full-block-source.md) calibrates shrinking tube widths with the full profile count and uses transition-weighted IMS to preserve the actual form source for $0<p<2$. The retained compression has rank $N-O(N/\log N)$; its low eigenvalues and true heat are preserved. The [finite operator certificate](core-retained-block-heat.md) then gives a source-preserving kinetic matrix and explicit capacity errors on the same domain. Neither result evaluates the remaining capacity.
+
 ## Result and scope
 
 The paid flag-volume estimate yields an actual Dirichlet gap on a fixed thin neighborhood of every sufficiently split block profile. This is a statement about the original physical operator, including its kinetic energy and all fermions. It does not estimate a Golden--Thompson phase.

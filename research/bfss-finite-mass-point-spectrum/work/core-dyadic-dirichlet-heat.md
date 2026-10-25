@@ -1,5 +1,7 @@
 # Dyadic Dirichlet heat with an actual color compression
 
+Batch-97 update: the [finite operator theorem](core-retained-block-heat.md) improves the chronological approximation in operator norm using physical nonnegativity, with polynomial slice cost and explicit finite spectral-count certificates. This does not improve the displayed absolute full-trace error by itself. The [Gaussian overlap theorem](core-chronological-gaussian-overlap.md) inserts an exact noncommuting affinity into the actual two-slice endpoint formula and derives an extensive integrated gain, with proper color handled by a true-form lift.
+
 ## Result and scope
 
 The proper physical Dirichlet heat trace has a decreasing sequence of dyadic upper certificates that retains the kinetic operator and the actual compressed potential at every time slice. The first improvement over its Dirichlet Golden--Thompson bound is exactly one half of a Hilbert--Schmidt commutator square. The two-slice certificate also has a positive endpoint Gram formula, including the physical gauge kernel.

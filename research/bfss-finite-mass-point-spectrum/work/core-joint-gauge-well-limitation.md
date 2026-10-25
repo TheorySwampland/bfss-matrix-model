@@ -1,5 +1,7 @@
 # A realizable well limitation of the joint gauge comparison
 
+Batch-97 update: the [irreducible balanced-fiber construction](core-irreducible-fiber-inertia.md) gives an actual cap-two witness with full rescaled inertia gap at least $81/40$ and normalized distance greater than one from every nontrivial block profile. Its optimized joint multiplication potential is below $-8/5$, uniformly below $-3/2$ on a fixed native-cap neighborhood. The full orbit kinetic cost is retained, and neither proper-color retention nor a low-energy spatial source is inferred.
+
 **Batch 88 continuation.** The [projected well theorem](core-surviving-joint-well.md) shows that this actual witness survives sufficiently small color-Casimir deletion. Exact projected first and second Yukawa moments give strict negativity on an explicit interval without assuming the projected density is quasifree. The true physical compressed heat and source occupation remain open.
 
 The joint color-Casimir and Yukawa-square potential in the [ambient gauge comparison](core-gauge-orbit-fisher.md), equations (27)--(28), remains strictly negative on an actual full-Fock density at the scalar well scale. The witness retains the actual inertia, and the optimization allows every real scalar calibration parameter. The two fermion operators are never assumed to commute.

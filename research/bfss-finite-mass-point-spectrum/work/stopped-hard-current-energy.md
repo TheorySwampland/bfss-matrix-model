@@ -1,5 +1,7 @@
 # Hard child energy and radial current
 
+Batch-97 update: the [outer-current theorem](stopped-outer-current-source.md) transfers the actual block-tube gap to the compact soft space and the noncommuting hard complement, including local physical gradients. It pays an outer signed current and its annular Ward flux for child ranks above a multiple of $(\log N)^{2/3}$ with the complete source. In the displayed radius/cap window, the remaining current has almost-full-block geometry; the stiff, cap-complement, larger-radius and smaller-rank terms remain.
+
 ## Result
 
 The remaining hard child complement has an onset-independent weighted-core bound on the actual forced canonical coefficient. It follows from a global physical form inequality, rather than division by the intrinsic exterior radius or a child spectral lower endpoint. For children of rank at least $m$, the bound is $CNm^{-8/3}$ plus their actual energy term.

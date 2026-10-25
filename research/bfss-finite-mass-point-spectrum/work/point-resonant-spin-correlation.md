@@ -1,5 +1,7 @@
 # The complete spin residual and its curvature correlation
 
+Batch-97 update: the [wrong-spin energy theorem](point-wrong-spin-energy.md) evaluates the entire all-minus curvature covariance and gives moment-free graph bounds for its actual off-atom quadratic response. The pure-wrong column has only the whole energy atom in that sector. An explicit physical-energy Gram and a stronger symmetric spin variance retain every intermediate wrong sector; near-energy resonant capture remains open.
+
 ## Result and scope
 
 The physical and right-Clifford terms of the spin residual have an exact cross correlation. Its coefficient can be evaluated without a triangle inequality: the remaining observable is a specified spin--curvature covariance. Its resonant and zero-energy contributions are positive and explicit; only its off-atom wrong-polarization contribution has no known sign. A separate rotation selection rule shows exactly which point-multiplet component can send the right-$44$ spin gap into the physical zero atom.

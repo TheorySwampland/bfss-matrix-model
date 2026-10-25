@@ -1,5 +1,7 @@
 # Thermal mixedness and the physical gauge average
 
+Batch-97 update: the [chronological overlap theorem](core-chronological-gaussian-overlap.md) derives the exact two-density Gaussian affinity from this covariance convention. It retains both covariance and mixedness change, inserts their metric inside the actual physical two-slice kernel, and integrates a cap-dependent endpoint penalty. Its gain is not independently multiplied by the static character bound below.
+
 Batch-93 update: [positive invariant moments](core-thermal-invariant-moment.md) replace the concentration coefficient by a clipped, spectrum-retaining Haar estimate, improve the radius-only exponent at least eightfold at leading order and combine displacement without a Hölder loss. The [retained determinant](core-thermal-determinant-refinement.md) adds a conditional quadratic gain and exact Gaussian-Haar limitations. The present determinant and frequency identities remain inputs; its original coefficient is no longer the strongest available.
 
 ## Result and scope

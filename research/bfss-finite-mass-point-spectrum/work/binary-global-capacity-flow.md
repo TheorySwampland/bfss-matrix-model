@@ -1,5 +1,7 @@
 # Global capacity flow and the amplitude source
 
+Batch-97 update: the [compact-source coupling theorem](binary-compact-source-coupling.md) constructs actual global common-charge constant-tail solutions in the 44 and 84 and identifies the compact-source residue as the scalar term of a global charge extension. A finite-radius resolvent or compact-trial inequality is equivalent to positive coupling, but its sign is unevaluated. The existing constant endpoint explains why a terminating charge ladder does not exclude invisibility.
+
 ## Result
 
 The interior and exterior boundary maps have an exact homogeneous global matching flow. A conserved mixed Poisson pairing makes this statement meaningful without assuming a well-posed outward Cauchy evolution. The whole-zero capacity pole fills the matching kernel with an exactly normalized finite-rank projection. Neither positivity nor the rank of that projection supplies a strict capture margin.
