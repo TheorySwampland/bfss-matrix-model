@@ -1,5 +1,7 @@
 # A collective color-angle gain in physical kinetic heat
 
+**Batch 91 continuation.** The [correlated physical gauge diagonal](core-correlated-gauge-heat.md) retains stabilizer, degree and inverse-dimension weights in the interacting trace at the original Yukawa time. The [thermal-character theorem](core-thermal-gauge-character.md) supplies an extensive full thermal suppression through the same-time gauge correlation. These are alternative legitimate interfaces, not additional factors to multiply onto the kinetic gain here.
+
 ## Result
 
 The exact joint bosonic and fermionic character has a uniform extensive deficit beyond its preceding pairwise maximum bound. The gauge angles lie on one circle, so their pair distances cannot independently occupy the favorable region of the pair kernel. Four nested distance tests, with a finite graph argument, give

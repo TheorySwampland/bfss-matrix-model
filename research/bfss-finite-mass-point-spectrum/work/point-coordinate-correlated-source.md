@@ -1,5 +1,7 @@
 # Whole-atom return of the correlated coordinate source
 
+**Batch 91 continuation.** The [complete Gram and capture theorem](point-source-gram-capture.md) pays the actual image, physical band and polarization defects using the global source comparison. The surviving norm is the off-atom physical Ward response. Its exact exterior identity shows that larger floors can retain that response in the unchanged physical core.
+
 ## Result and scope
 
 The complete ordered coordinate source has a sharper whole-atom estimate than the global weighted-filter comparison gives. Return through the adjoint analysis first. Every physical factor on the left then stays in the exact energy atom, so the telescope uses only the actual coordinate-weighted extraction error on that atom. The physical source word vanishes there exactly. There is no separate Gram-observation error in this formulation.

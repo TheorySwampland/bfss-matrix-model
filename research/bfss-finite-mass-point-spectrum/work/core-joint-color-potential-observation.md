@@ -1,5 +1,7 @@
 # Joint color and potential observation on the original source
 
+**Batch 91 continuation.** The [correlated gauge heat](core-correlated-gauge-heat.md) and [thermal character](core-thermal-gauge-character.md) give stronger interacting estimates for the genuine physical patch row at the original Yukawa time. The latter uses ordinary form restriction before treating a proper color-compressed target by a full Gaussian thermal density. The strict summed capacity remains unproved.
+
 ## Result and scope
 
 The upper kinetic color barrier can be observed on an original physical source without first assuming that the whole source is captured by a well domain. Scalar localization in radius and quartic potential costs only $O(h^2)$ on the fixed native matrix cap. The true Dirichlet color barrier applies to each localized column, and a finite scalar cover turns these local estimates into a joint color--potential observation.

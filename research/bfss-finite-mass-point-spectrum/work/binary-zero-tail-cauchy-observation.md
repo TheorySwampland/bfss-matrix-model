@@ -1,5 +1,7 @@
 # Zero-tail Cauchy observation and the normal gap
 
+**Batch 91 continuation.** The [critical tail observation](binary-critical-tail-observation.md) now bounds the original tail-normalized boundary datum by $CR^{-1/4}$ and transfers the complete Cauchy error without bounding the whole boundary-to-tail operator. The resulting residue keeps the actual pole-energy ratio. Strict suppression and matching remain unresolved.
+
 ## Result
 
 The complete common-charge system turns the true zero-mode source into a known boundary observable, with a relative error that survives normalization by the exact boundary Gram. A second estimate replaces the preceding weak spatial tail Gram by one that also measures the actual positive-fast normal tail. Both statements retain the original physical operator, ambient sphere, entire zero kernel and complete inward source.

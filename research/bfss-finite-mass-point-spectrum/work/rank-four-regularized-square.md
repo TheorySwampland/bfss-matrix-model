@@ -1,5 +1,7 @@
 # Fixed-rank regularized curvature square
 
+**Batch 91 continuation.** The [rank-calibrated current](rank-calibrated-mass-current.md) keeps the actual finite-rank coefficients inside a heterogeneous child energy/count observable. Every massive point sequence must retain a positive value of that observable. External source costs can be paid by a larger forest floor; intrinsic calibration growth remains unproved.
+
 ## Result
 
 The rank-three mechanism extends to every fixed physical rank. The useful induction variable is an exact bounded-current normal form, rather than the corrected square alone. Its remainder is small with an inverse-energy input on the reduced space. The bounded current has a second decomposition that controls its regularized column, including every proper-child zero channel.
