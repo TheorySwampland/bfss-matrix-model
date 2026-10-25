@@ -1,0 +1,71 @@
+{
+  "date": "2026-10-25",
+  "batch": 96,
+  "source_formula": "kappa=Herm(Z*R^2 d)+Y*HprimeY/16-Herm(Y*WprimeP)/8-Herm(Y*Wd)/4+Herm(Y*[F,Y])/16+i(Y*c-c*Y)/8",
+  "source_formula_owner": "physical_kinetic_source; comparison of sequential and single normalized graphs",
+  "exact_coefficient": [
+    {
+      "direction": "transverse",
+      "term_in_units_F": [
+        {
+          "term": "Herm(Z* R^2 d)",
+          "coefficient": "1/4"
+        },
+        {
+          "term": "Y* Hprime Y /16",
+          "coefficient": "0"
+        },
+        {
+          "term": "-Herm(Y* Wprime P)/8",
+          "coefficient": "-1/16"
+        },
+        {
+          "term": "-Herm(Y* W d)/4",
+          "coefficient": "3/8"
+        },
+        {
+          "term": "Herm(Y* [F,Y])/16",
+          "coefficient": "-1/2"
+        },
+        {
+          "term": "i(Y*c-c*Y)/8",
+          "coefficient": "1/4"
+        }
+      ],
+      "kappa_over_F": "5/16",
+      "all_64_by_64_residual_entries": 0
+    },
+    {
+      "direction": "longitudinal",
+      "term_in_units_F": [
+        {
+          "term": "Herm(Z* R^2 d)",
+          "coefficient": "1/4"
+        },
+        {
+          "term": "Y* Hprime Y /16",
+          "coefficient": "0"
+        },
+        {
+          "term": "-Herm(Y* Wprime P)/8",
+          "coefficient": "0"
+        },
+        {
+          "term": "-Herm(Y* W d)/4",
+          "coefficient": "1/2"
+        },
+        {
+          "term": "Herm(Y* [F,Y])/16",
+          "coefficient": "-1/2"
+        },
+        {
+          "term": "i(Y*c-c*Y)/8",
+          "coefficient": "0"
+        }
+      ],
+      "kappa_over_F": "1/4",
+      "all_64_by_64_residual_entries": 0
+    }
+  ],
+  "previous_coefficient_calculations_rerun": false
+}

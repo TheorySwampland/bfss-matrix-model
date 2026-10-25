@@ -1,0 +1,34 @@
+{
+  "normalization": "{eta_i, eta_j}=delta_ij",
+  "neutral_dimension": 64,
+  "spin_components_per_chirality": 8,
+  "record": {
+    "total_y_dot_y_s": {
+      "scalar_part": -6,
+      "grade_four_terms": 276,
+      "other_grade_terms": 0,
+      "identity_residual_terms": 0
+    },
+    "total_y_dot_y_c": {
+      "scalar_part": -6,
+      "grade_four_terms": 276,
+      "other_grade_terms": 0,
+      "identity_residual_terms": 0
+    },
+    "total_y_dot_x_s": {
+      "scalar_part": 0,
+      "grade_four_terms": 368,
+      "other_grade_terms": 0,
+      "identity_residual_terms": 0
+    },
+    "total_y_dot_x_c": {
+      "scalar_part": 0,
+      "grade_four_terms": 368,
+      "other_grade_terms": 0,
+      "identity_residual_terms": 0
+    }
+  },
+  "total_y_square_scalar": -12,
+  "contracted_ordering_residual": 0,
+  "scope": "four exact graded Gauss identities; no effective coefficient evaluated"
+}

@@ -1,0 +1,288 @@
+{
+  "date": "2026-10-25",
+  "batch": 96,
+  "force_definition": "F_ia = d_(B_i^a) V_F = (1/2) eta^T (Gamma_i tensor ad(q_a)|neutral) eta",
+  "generator_normalization": "T_ij=Gamma_i Gamma_j",
+  "coefficient": [
+    {
+      "basis": "ys.ys",
+      "longitudinal_force_square": "-2",
+      "transverse_force_square": "0"
+    },
+    {
+      "basis": "xs.ys",
+      "longitudinal_force_square": "0",
+      "transverse_force_square": "0"
+    },
+    {
+      "basis": "xs.xs",
+      "longitudinal_force_square": "0",
+      "transverse_force_square": "0"
+    },
+    {
+      "basis": "yc.yc",
+      "longitudinal_force_square": "-2",
+      "transverse_force_square": "0"
+    },
+    {
+      "basis": "xc.yc",
+      "longitudinal_force_square": "0",
+      "transverse_force_square": "0"
+    },
+    {
+      "basis": "xc.xc",
+      "longitudinal_force_square": "0",
+      "transverse_force_square": "0"
+    },
+    {
+      "basis": "ys.yc",
+      "longitudinal_force_square": "4",
+      "transverse_force_square": "4"
+    },
+    {
+      "basis": "xs.yc",
+      "longitudinal_force_square": "0",
+      "transverse_force_square": "0"
+    },
+    {
+      "basis": "ys.xc",
+      "longitudinal_force_square": "0",
+      "transverse_force_square": "0"
+    },
+    {
+      "basis": "xs.xc",
+      "longitudinal_force_square": "0",
+      "transverse_force_square": "0"
+    },
+    {
+      "basis": "us:uc",
+      "longitudinal_force_square": "0",
+      "transverse_force_square": "0"
+    },
+    {
+      "basis": "us:vc",
+      "longitudinal_force_square": "0",
+      "transverse_force_square": "0"
+    },
+    {
+      "basis": "vs:uc",
+      "longitudinal_force_square": "0",
+      "transverse_force_square": "0"
+    },
+    {
+      "basis": "vs:vc",
+      "longitudinal_force_square": "0",
+      "transverse_force_square": "2/3"
+    },
+    {
+      "basis": "sum zs:zc",
+      "longitudinal_force_square": "0",
+      "transverse_force_square": "0"
+    },
+    {
+      "basis": "3 sum ts:tc",
+      "longitudinal_force_square": "0",
+      "transverse_force_square": "-1/3"
+    }
+  ],
+  "frozen_core_in_longitudinal_transverse_span": "EmptySet",
+  "seven_frame_definition": "Q_r=f(A_r) with f(A)=(i/2) eta^T A eta; A_0,...,A_6 from binary-fermion-frame-basis.md",
+  "constant_quartic_map": "-(1/2) sum_ia [(d_ia Q_r) F_ia]_Cl4",
+  "seven_frame_map_rank": 7,
+  "seven_frame_map": [
+    {
+      "basis": "ys.ys",
+      "A_0_to_A_6": [
+        "-sqrt(2)/2",
+        "-sqrt(2)/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "basis": "xs.ys",
+      "A_0_to_A_6": [
+        "0",
+        "0",
+        "0",
+        "sqrt(2)/2",
+        "sqrt(2)/2",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "basis": "xs.xs",
+      "A_0_to_A_6": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "basis": "yc.yc",
+      "A_0_to_A_6": [
+        "sqrt(2)/2",
+        "-sqrt(2)/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "basis": "xc.yc",
+      "A_0_to_A_6": [
+        "0",
+        "0",
+        "0",
+        "-sqrt(2)/2",
+        "sqrt(2)/2",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "basis": "xc.xc",
+      "A_0_to_A_6": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "basis": "ys.yc",
+      "A_0_to_A_6": [
+        "0",
+        "sqrt(2)",
+        "sqrt(2)",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "basis": "xs.yc",
+      "A_0_to_A_6": [
+        "0",
+        "0",
+        "0",
+        "-sqrt(2)/2",
+        "-sqrt(2)/2",
+        "sqrt(2)",
+        "-sqrt(2)"
+      ]
+    },
+    {
+      "basis": "ys.xc",
+      "A_0_to_A_6": [
+        "0",
+        "0",
+        "0",
+        "sqrt(2)/2",
+        "-sqrt(2)/2",
+        "sqrt(2)",
+        "sqrt(2)"
+      ]
+    },
+    {
+      "basis": "xs.xc",
+      "A_0_to_A_6": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "basis": "us:uc",
+      "A_0_to_A_6": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "basis": "us:vc",
+      "A_0_to_A_6": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "basis": "vs:uc",
+      "A_0_to_A_6": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "basis": "vs:vc",
+      "A_0_to_A_6": [
+        "0",
+        "0",
+        "sqrt(2)/6",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "basis": "sum zs:zc",
+      "A_0_to_A_6": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "basis": "3 sum ts:tc",
+      "A_0_to_A_6": [
+        "0",
+        "0",
+        "-sqrt(2)/12",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "frozen_core_in_seven_frame_image_before_Gauss": "EmptySet",
+  "previous_frozen_calculation_rerun": false
+}

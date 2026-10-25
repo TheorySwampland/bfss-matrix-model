@@ -1,0 +1,20 @@
+New scalar child second jet, coefficient of m^-5 B^2 p_B^2.
+h=B_e, u=p_e, v_i=B_i, w_i=p_i for i perpendicular to e.
+Columns: direct; bosonic virtual; fermionic virtual; total.
+h2 u2: 0; -1/2; 0; -1/2
+(h.u)^2: 0; -5/2; 0; -5/2
+h2 sum w2: 3/2; 0; 0; 3/2
+sum (h.w)^2: 3; 0; -3; 0
+u2 sum v2: 3/4; 1; 0; 7/4
+sum (u.v)^2: 0; 1/4; -1/2; -1/4
+sum (h.v)(u.w): 0; 1/2; -1; -1/2
+(h.u) sum(v.w): 3; 7/2; 0; 13/2
+sum(h.w)(u.v): 3; 0; -3; 0
+sum v2 sum w2: -9/8; -1/2; 5/4; -3/8
+sum_ij(v_i.w_j)^2: 0; 1/2; -1/2; 0
+sum_ij(v_i.v_j)(w_i.w_j): -3/4; 1/2; -1/2; -3/4
+(sum_i v_i.w_i)^2: -9/4; -1; 5/2; -3/4
+sum_ij(v_i.w_j)(v_j.w_i): 9/4; 0; -3/2; 3/4
+Determining invariant matrix rank: 14
+Author floating-point jet and polarization residual: 5.116e-13
+Fractions are inferred from the finite matrix jet; exact arithmetic certification is not claimed.

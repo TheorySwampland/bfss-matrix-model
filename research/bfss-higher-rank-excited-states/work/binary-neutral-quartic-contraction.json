@@ -1,0 +1,245 @@
+{
+  "batch": 96,
+  "date": "2026-10-25",
+  "scope": "frozen W/G fast core; full physical differential and Gauss completion separate",
+  "color_J_xy_over_i": -1,
+  "external_center_factor": "sqrt(3) per center-color Majorana",
+  "basis_generator": "T_ij = Gamma_i Gamma_j restricted to the indicated chirality",
+  "last_basis_normalization": "3 times sum_ab ts_ab:tc_ab",
+  "selected_monomial_rank": 16,
+  "selected_monomial_determinant": "-28311552",
+  "selected_monomial": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      1,
+      4,
+      5
+    ],
+    [
+      0,
+      1,
+      32,
+      33
+    ],
+    [
+      0,
+      1,
+      34,
+      35
+    ],
+    [
+      0,
+      3,
+      4,
+      7
+    ],
+    [
+      0,
+      3,
+      32,
+      35
+    ],
+    [
+      0,
+      3,
+      33,
+      34
+    ],
+    [
+      0,
+      4,
+      32,
+      36
+    ],
+    [
+      0,
+      4,
+      33,
+      37
+    ],
+    [
+      0,
+      4,
+      35,
+      39
+    ],
+    [
+      0,
+      7,
+      32,
+      39
+    ],
+    [
+      3,
+      7,
+      32,
+      36
+    ],
+    [
+      3,
+      7,
+      35,
+      39
+    ],
+    [
+      32,
+      33,
+      34,
+      35
+    ],
+    [
+      32,
+      33,
+      36,
+      37
+    ],
+    [
+      32,
+      35,
+      36,
+      39
+    ]
+  ],
+  "selected_negative_Z_norm": [
+    "0",
+    "0",
+    "-4",
+    "0",
+    "0",
+    "0",
+    "0",
+    "-1/2",
+    "-5/2",
+    "-3/2",
+    "-3/2",
+    "-3/2",
+    "-9/2",
+    "0",
+    "0",
+    "0"
+  ],
+  "selected_positive_gauge_norm": [
+    "0",
+    "0",
+    "1/2",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1/2",
+    "1/2",
+    "3/2",
+    "3/2",
+    "3/2",
+    "9/2",
+    "0",
+    "0",
+    "0"
+  ],
+  "basis_coefficient": [
+    {
+      "basis": "ys.ys",
+      "negative_Z_norm": "0",
+      "positive_gauge_norm": "0",
+      "total": "0"
+    },
+    {
+      "basis": "xs.ys",
+      "negative_Z_norm": "0",
+      "positive_gauge_norm": "0",
+      "total": "0"
+    },
+    {
+      "basis": "xs.xs",
+      "negative_Z_norm": "0",
+      "positive_gauge_norm": "0",
+      "total": "0"
+    },
+    {
+      "basis": "yc.yc",
+      "negative_Z_norm": "0",
+      "positive_gauge_norm": "0",
+      "total": "0"
+    },
+    {
+      "basis": "xc.yc",
+      "negative_Z_norm": "0",
+      "positive_gauge_norm": "0",
+      "total": "0"
+    },
+    {
+      "basis": "xc.xc",
+      "negative_Z_norm": "0",
+      "positive_gauge_norm": "0",
+      "total": "0"
+    },
+    {
+      "basis": "ys.yc",
+      "negative_Z_norm": "-4",
+      "positive_gauge_norm": "1/2",
+      "total": "-7/2"
+    },
+    {
+      "basis": "xs.yc",
+      "negative_Z_norm": "0",
+      "positive_gauge_norm": "0",
+      "total": "0"
+    },
+    {
+      "basis": "ys.xc",
+      "negative_Z_norm": "0",
+      "positive_gauge_norm": "0",
+      "total": "0"
+    },
+    {
+      "basis": "xs.xc",
+      "negative_Z_norm": "0",
+      "positive_gauge_norm": "0",
+      "total": "0"
+    },
+    {
+      "basis": "us:uc",
+      "negative_Z_norm": "-9/16",
+      "positive_gauge_norm": "9/16",
+      "total": "0"
+    },
+    {
+      "basis": "us:vc",
+      "negative_Z_norm": "-3/16",
+      "positive_gauge_norm": "3/16",
+      "total": "0"
+    },
+    {
+      "basis": "vs:uc",
+      "negative_Z_norm": "-3/16",
+      "positive_gauge_norm": "3/16",
+      "total": "0"
+    },
+    {
+      "basis": "vs:vc",
+      "negative_Z_norm": "-11/48",
+      "positive_gauge_norm": "1/16",
+      "total": "-1/6"
+    },
+    {
+      "basis": "sum zs:zc",
+      "negative_Z_norm": "-3/4",
+      "positive_gauge_norm": "3/4",
+      "total": "0"
+    },
+    {
+      "basis": "3 sum ts:tc",
+      "negative_Z_norm": "1/12",
+      "positive_gauge_norm": "0",
+      "total": "1/12"
+    }
+  ],
+  "cached_neutral_pair_count": 57,
+  "full_Fock_matrix_constructed": false
+}
