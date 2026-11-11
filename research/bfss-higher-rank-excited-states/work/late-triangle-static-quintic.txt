@@ -1,5 +1,5 @@
 Date: 2026-10-20
-Working directory: /Users/Reiko/Project/Research/bfss-matrix-model
+Working directory: /Users/Reiko/Project/Research/Topic/bfss-matrix-model
 
 Invocation:
 uv run --no-project --with numpy --with sympy python research/bfss-higher-rank-excited-states/work/late-triangle-static-quintic.py

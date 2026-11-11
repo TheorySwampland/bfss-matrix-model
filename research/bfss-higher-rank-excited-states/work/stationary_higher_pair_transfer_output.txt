@@ -1,5 +1,5 @@
 Command: uv run research/bfss-higher-rank-excited-states/work/stationary_higher_pair_transfer.py --source 12
-Working directory: /Users/Reiko/Project/Research/bfss-matrix-model
+Working directory: /Users/Reiko/Project/Research/Topic/bfss-matrix-model
 Provenance: original saved-script execution output retained from this session on 2026-10-14; the certificate was not rerun to create this file.
 Execution tool: exec_command
 Original output chunk: 7bd307

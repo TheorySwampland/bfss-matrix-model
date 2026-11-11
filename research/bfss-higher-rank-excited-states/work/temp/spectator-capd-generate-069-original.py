@@ -2,7 +2,7 @@ import importlib.util
 from pathlib import Path
 import sympy as s
 
-source=Path("/Users/Reiko/Project/Research/bfss-matrix-model/research/bfss-higher-rank-excited-states/work/spectator-planar-attachment-model.py")
+source=Path("/Users/Reiko/Project/Research/Topic/bfss-matrix-model/research/bfss-higher-rank-excited-states/work/spectator-planar-attachment-model.py")
 spec=importlib.util.spec_from_file_location("model",source)
 m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
 q=m.qs
