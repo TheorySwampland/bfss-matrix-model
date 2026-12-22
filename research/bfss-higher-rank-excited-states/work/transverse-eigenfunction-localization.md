@@ -30,7 +30,7 @@ More precisely, for normalized $\psi$,
 
 The estimate requires no prior separate kinetic, quartic, Yukawa, or radial moments. It is a transverse estimate: in a regular commuting valley it has the fast Gaussian scale $\exp(c r|Y|^2)$; on a cone uniformly separated from the commuting locus it gives $\exp(c r^3)$ integrability. It leaves the slow radial decay inside the valleys unresolved.
 
-The operator and closed physical form are those of the supplied threshold paper, [Section 1, equations `eq:model-charge` and `eq:model-form`](../input/openai/threshold-bound-state/sections/01-introduction.tex), with the square identity in [Section 2, Proposition `prop:square`](../input/openai/threshold-bound-state/sections/02-algebra.tex), at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`. The proof uses these accepted operator identifications, finite-dimensional polynomial bounds, and eigenfunction localization. It does not substitute a channel Hamiltonian for $H_N$.
+The operator and closed physical form are those of the supplied threshold paper, [Section 1, equations `eq:model-charge` and `eq:model-form`](../input/openai/threshold-bound-state/README.md), with the square identity in [Section 2, Proposition `prop:square`](../input/openai/threshold-bound-state/README.md), at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`. The proof uses these accepted operator identifications, finite-dimensional polynomial bounds, and eigenfunction localization. It does not substitute a channel Hamiltonian for $H_N$.
 
 ## Polynomial estimate
 

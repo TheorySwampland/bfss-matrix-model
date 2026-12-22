@@ -16,13 +16,13 @@ The accepted source is the September 24, 2026 threshold manuscript at source com
 
 ## Exterior estimate
 
-Let $D_{N,u}$ denote any one unit-spinor undeformed supercharge. The source's [domain lemma](../input/openai/threshold-bound-state/sections/02-algebra.tex), `lem:domains`, gives
+Let $D_{N,u}$ denote any one unit-spinor undeformed supercharge. The source's [domain lemma](../input/openai/threshold-bound-state/README.md), `lem:domains`, gives
 
 \[
 \|D_{N,u}\psi\|^2=q_N(\psi).
 \]
 
-Its [exterior-estimate proposition](../input/openai/threshold-bound-state/sections/06-profiles.tex), `prop:exterior-estimate`, states
+Its [exterior-estimate proposition](../input/openai/threshold-bound-state/README.md), `prop:exterior-estimate`, states
 
 \[
 \|rD_{N,u}F\|\ge c_N\|F\|,
@@ -125,7 +125,7 @@ Combining (2) and (5) controls a weighted exterior norm. The inverse-square weig
 
 ## Rotation and radius
 
-The source's [exact rotation anticommutator](../input/openai/threshold-bound-state/sections/02-algebra.tex), `alg:rotation-exact`, yields a second rank-independent inequality.
+The source's [exact rotation anticommutator](../input/openai/threshold-bound-state/README.md), `alg:rotation-exact`, yields a second rank-independent inequality.
 
 Let $J_{12}$ be a generator of a unit rotation in the $12$ plane, with the source's sign convention. Suppose an exact normalized eigenvector also satisfies
 

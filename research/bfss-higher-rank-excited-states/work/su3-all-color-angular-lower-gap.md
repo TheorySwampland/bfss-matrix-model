@@ -130,7 +130,7 @@ H_f^0=T_f+V_0+F_0=\omega(r_c)N,
 \tag{11}
 $$
 
-It has a unique vacuum $P_0$ on the unrestricted fast Fock space, and $N\ge1-P_0$. The diagonalization in [the supplied fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex) shows this directly: each real two-dimensional root plane has sixteen transverse bosonic coordinates with zero-point energy $8\omega$ and sixteen fermionic modes with minimum energy $-8\omega$; all excitations cost at least $\omega$. Neutrality strengthens the occupation gap to two, but is not required for (11). It is also unnecessary for
+It has a unique vacuum $P_0$ on the unrestricted fast Fock space, and $N\ge1-P_0$. The diagonalization in [the supplied fast analysis](../input/openai/threshold-bound-state/README.md) shows this directly: each real two-dimensional root plane has sixteen transverse bosonic coordinates with zero-point energy $8\omega$ and sixteen fermionic modes with minimum energy $-8\omega$; all excitations cost at least $\omega$. Neutrality strengthens the occupation gap to two, but is not required for (11). It is also unnecessary for
 
 $$
 T_f+V_0\le CR(N+1).

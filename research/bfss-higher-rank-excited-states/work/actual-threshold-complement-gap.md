@@ -33,7 +33,7 @@ The proof uses a scalar oscillator for comparison and the closeness of the covar
 
 ## Input and coordinate
 
-The source authority is [input README](../input/README.md). The accepted [fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex) supplies the scalar fast oscillator, the smooth one-charge line, and arbitrarily prescribed finite oscillator moments. The intrinsic slice and exact density are given in [positive-energy projection](positive-energy-projection.md). The covariant projection and its uniform moment bounds are given in [covariant fast moment](covariant-fast-moment.md).
+The source authority is [input README](../input/README.md). The accepted [fast analysis](../input/openai/threshold-bound-state/README.md) supplies the scalar fast oscillator, the smooth one-charge line, and arbitrarily prescribed finite oscillator moments. The intrinsic slice and exact density are given in [positive-energy projection](positive-energy-projection.md). The covariant projection and its uniform moment bounds are given in [covariant fast moment](covariant-fast-moment.md).
 
 Write the physical slice as
 

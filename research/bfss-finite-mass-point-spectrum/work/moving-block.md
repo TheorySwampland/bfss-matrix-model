@@ -587,7 +587,7 @@ $$
 
 In particular, their distance to the gauge-invariant subspace is exactly one, despite their form energy tending to zero. These are form-domain test vectors; no adjoint eigenvector or point-spectrum assertion is made.
 
-First choose a normalized, nonzero scalar-block profile in the partition $1^n$, supported in a compact center set on which one spatial direction $e$ separates all ordered centers by at least $c>0$. Impose the finite permutation symmetry of the profile space. The accepted [corrected test-lift proposition](../input/openai/threshold-bound-state/sections/05-lifts.tex), applied within this single spectral-window chart, gives physical states $I_{h,v,0}f$ with
+First choose a normalized, nonzero scalar-block profile in the partition $1^n$, supported in a compact center set on which one spatial direction $e$ separates all ordered centers by at least $c>0$. Impose the finite permutation symmetry of the profile space. The accepted [corrected test-lift proposition](../input/openai/threshold-bound-state/README.md), applied within this single spectral-window chart, gives physical states $I_{h,v,0}f$ with
 
 $$
 \|I_{h,v,0}f\|\longrightarrow1,
@@ -596,7 +596,7 @@ $$
 \tag{50}
 $$
 
-Their slow support stays inside that chart; the [exact slice](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex) has $z_e=0$, so the eigenvalues of $X_e$ are exactly the ordered scalar centers. The allowed physical transverse cutoff preserves this statement and the charge bound. With the ambient unitary dilation $U_R$, define
+Their slow support stays inside that chart; the [exact slice](../input/openai/threshold-bound-state/README.md) has $z_e=0$, so the eigenvalues of $X_e$ are exactly the ordered scalar centers. The allowed physical transverse cutoff preserves this statement and the charge bound. With the ambient unitary dilation $U_R$, define
 
 $$
 \Phi_R=

@@ -260,4 +260,4 @@ Seventeen new or changed Markdown files passed the scoped document checks: 87 lo
 
 ## Publication
 
-Research commit `1eb37b80e507d3cf4ebe73902a6e6f0381966144` was synchronized with `origin/main` and shared in [forum comment 6165240767](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6165240767). Exact API readback matched the complete 428-word body and eight immutable research links. The staged whitespace check passed. The original goal remains unresolved and active; continuation does not wait for a forum reply.
+Research commit `1eb37b80e507d3cf4ebe73902a6e6f0381966144` was synchronized with `origin/main` and shared in [forum comment 6165240767](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6165240767). Exact API readback matched the complete 428-word body and eight immutable research links. The staged whitespace check passed. The original goal remains unresolved and active; continuation does not wait for a forum reply.

@@ -25,7 +25,7 @@ $$
 \tag{2}
 $$
 
-The accepted input's [minimal/maximal domain lemma](../input/openai/threshold-bound-state/sections/02-algebra.tex), `lem:domains`, supplies these closed-domain statements, including the distributional kernel characterization. No zero-mode existence or uniqueness assertion is needed here.
+The accepted input's [minimal/maximal domain lemma](../input/openai/threshold-bound-state/README.md), `lem:domains`, supplies these closed-domain statements, including the distributional kernel characterization. No zero-mode existence or uniqueness assertion is needed here.
 
 Let \(m\in\mathbb R\) denote the dimensionless BMN mass in the same canonical coordinates. Write
 

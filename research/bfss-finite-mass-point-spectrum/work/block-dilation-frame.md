@@ -8,7 +8,7 @@ A chart-adapted anisotropic dilation preserves the fast line exactly. Its commut
 
 The useful ambient-frame identity is stronger than an operator-norm obstruction alone: after including its diagonal scalar connection, the slow dilation intertwining error acts only on the actual off-line component. Its norm is bounded by the fast capture defect times an explicit Gaussian dilation variance. No number of charts appears in that bound.
 
-This note uses the exact one-axis slice of [the accepted fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), the selected fast line of [Ordered block fast line](block-fast-line.md), and the full slow-coordinate identification in [Moving block energy](moving-block.md). The argument is a direct calculation; it has not received a separate independent review.
+This note uses the exact one-axis slice of [the accepted fast analysis](../input/openai/threshold-bound-state/README.md), the selected fast line of [Ordered block fast line](block-fast-line.md), and the full slow-coordinate identification in [Moving block energy](moving-block.md). The argument is a direct calculation; it has not received a separate independent review.
 
 ## Slice dilation
 

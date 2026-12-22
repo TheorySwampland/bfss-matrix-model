@@ -20,7 +20,7 @@ Q_v=\sum_{a,I}\psi^a(\Gamma^Iv)p_I^a
 \tag{1}
 \]
 
-This is the massless charge in the supplied [charge-algebra section](../input/openai/threshold-bound-state/sections/02-algebra.tex), equation labelled “deformed-charge”; on the physical Hilbert space \(Q_v^2=h_N\). The multiplier in (1) is Hermitian. The constant principal matrices
+This is the massless charge in the supplied [charge-algebra section](../input/openai/threshold-bound-state/README.md), equation labelled “deformed-charge”; on the physical Hilbert space \(Q_v^2=h_N\). The multiplier in (1) is Hermitian. The constant principal matrices
 
 \[
 A_I^a=\psi^a(\Gamma^Iv)
@@ -81,7 +81,7 @@ F_s\cong\mathbb C^{2^{8r}},
 \tag{6}
 \]
 
-The fast-line assertion and its residual gauge neutrality are those of the supplied [fast-analysis section](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), lemma labelled “fast-line”. Here it is used only to identify the instantaneous normal fiber, not to assert an invariant subspace of the exact Hamiltonian.
+The fast-line assertion and its residual gauge neutrality are those of the supplied [fast-analysis section](../input/openai/threshold-bound-state/README.md), lemma labelled “fast-line”. Here it is used only to identify the instantaneous normal fiber, not to assert an invariant subspace of the exact Hamiltonian.
 
 For a conormal \(n=(n_I^a)\) tangent to the Cartan configuration space, the restriction of the exact principal coefficient to this band is
 

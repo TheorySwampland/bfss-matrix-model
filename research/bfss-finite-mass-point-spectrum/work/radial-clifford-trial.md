@@ -72,7 +72,7 @@ is sufficient for the scaling discussion below. The constants are not optimized.
 
 ## Convention and domain
 
-Use the charge normalization in [the accepted threshold manuscript, section 2](../input/openai/threshold-bound-state/sections/02-algebra.tex), particularly `prop:square`, `alg:symbol`, `lem:domains`, and `prop:singlet-parity`. Its authority is fixed by [the input register](../input/README.md). The color space is the real Euclidean space of traceless Hermitian matrices, with inner product $\langle X,Y\rangle=\operatorname{Tr}(XY)$ and real bracket $[X,Y]=(XY-YX)/i$. A color index $A$ refers to an orthonormal basis of this space. Write
+Use the charge normalization in [the accepted threshold manuscript, section 2](../input/openai/threshold-bound-state/README.md), particularly `prop:square`, `alg:symbol`, `lem:domains`, and `prop:singlet-parity`. Its authority is fixed by [the input register](../input/README.md). The color space is the real Euclidean space of traceless Hermitian matrices, with inner product $\langle X,Y\rangle=\operatorname{Tr}(XY)$ and real bracket $[X,Y]=(XY-YX)/i$. A color index $A$ refers to an orthonormal basis of this space. Write
 
 $$
 \{\theta_\alpha^A,\theta_\beta^B\}

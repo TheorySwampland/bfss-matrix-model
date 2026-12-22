@@ -22,10 +22,10 @@ No uniform normalized-charge estimate is inferred from the scalar graph comparis
 
 The authority convention is [the input guide](../input/README.md). The supplied threshold manuscript is the 2026-09-24 version at OpenAI/math commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`.
 
-* [Section 2](../input/openai/threshold-bound-state/sections/02-algebra.tex) supplies the closed charges, their common square, and their domains.
-* [Section 4](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), especially `lem:fast-line`, `fast:projected-remainder`, and the proof of `lem:fast-projection`, supplies the exact charge-dependent fast projection and its projected charge identity.
-* [Section 5](../input/openai/threshold-bound-state/sections/05-lifts.tex), `prop:test-lifts`, supplies corrected test lifts whose charge outputs converge in norm.
-* [Section 6](../input/openai/threshold-bound-state/sections/06-profiles.tex), `prop:profile-compactness`, `lem:collision-removal`, `lem:intermediate-scales`, and `prof:full-exhaustion`, supplies proper profiles, full-space center graph domains, exclusion of intermediate collapse, and the full-collapse profile. Its fixed-annulus estimate also gives the optional quantitative Hardy bound below.
+* [Section 2](../input/openai/threshold-bound-state/README.md) supplies the closed charges, their common square, and their domains.
+* [Section 4](../input/openai/threshold-bound-state/README.md), especially `lem:fast-line`, `fast:projected-remainder`, and the proof of `lem:fast-projection`, supplies the exact charge-dependent fast projection and its projected charge identity.
+* [Section 5](../input/openai/threshold-bound-state/README.md), `prop:test-lifts`, supplies corrected test lifts whose charge outputs converge in norm.
+* [Section 6](../input/openai/threshold-bound-state/README.md), `prop:profile-compactness`, `lem:collision-removal`, `lem:intermediate-scales`, and `prof:full-exhaustion`, supplies proper profiles, full-space center graph domains, exclusion of intermediate collapse, and the full-collapse profile. Its fixed-annulus estimate also gives the optional quantitative Hardy bound below.
 * [Positive-energy fast projection](positive-energy-projection.md) supplies quantitative fast concentration and the intrinsic rotation-equivariant SU(3) slice. The charge-dependent version of its projection is used below.
 * [Low-rank superspin channel](low-rank-superspin-channel.md) identifies the exact channel superspin multiplicity and proves $\mu_2\ge\lambda_3$ for an internal ordinary SU(2) type $\mu$ contributing to superspin $\lambda$.
 * [The SU(3) exterior argument](su3-exterior-threshold.md), its annular partition and positivity section, supplies the invariant two-stratum localization and the strictly positive gap $\gamma_2$ of the full SU(2) ordinary subspace $\mu_2>2$.

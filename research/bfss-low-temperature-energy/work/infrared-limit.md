@@ -4,7 +4,7 @@ This investigation keeps the scalar mass, complete singlet trace, coupling, and 
 
 ## Source
 
-[Catterall–Wiseman, arXiv:0909.4947v1](https://arxiv.org/abs/0909.4947v1), especially §3.3, considers the same type of positive scalar mass and proposes taking large \(N\) before removing it. The local [source](../input/arxiv/0909.4947v1/source/paperV1.tex) at lines 403–431 gives a schematic separation between a term proportional to \(N\log r\) and a finite term proportional to \(N^2\). This is an argument for the prescription, not an estimate uniform in \(N\) proving it. The same source at lines 648–650 explains that smaller regulator masses require larger \(N\) in the numerical extrapolation.
+[Catterall–Wiseman, arXiv:0909.4947v1](https://arxiv.org/abs/0909.4947v1), especially §3.3, considers the same type of positive scalar mass and proposes taking large \(N\) before removing it. The local [source](../input/arxiv/0909.4947v1/README.md) at lines 403–431 gives a schematic separation between a term proportional to \(N\log r\) and a finite term proportional to \(N^2\). This is an argument for the prescription, not an estimate uniform in \(N\) proving it. The same source at lines 648–650 explains that smaller regulator masses require larger \(N\) in the numerical extrapolation.
 
 The calculations below are independent algebraic or geometric results. Whenever a result concerns an auxiliary model, that restriction is stated explicitly.
 

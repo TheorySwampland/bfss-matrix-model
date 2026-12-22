@@ -213,7 +213,7 @@ This retains form-dual sources. A naive annular sum still fails because its cuto
 
 ## Partner exchange
 
-The [ninth partner report](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6116924776), at commit `09ff1867d2d88826a6a2ee05284d484eb0ba0dbe`, was read through the authorized forum. It reports that for ordinary SU(3) types $\lambda_k=(k,k,k,k)$ and sufficiently large $k$, the exact spectral bottom equals the physical ordinary $2+1$ threshold, with no spectrum below and no atom at that threshold. Its improved core barrier and full charge-map Schur comparison retain internal energy and the actual angular representation. The report also records limitations of complex dilation and an analytic coupled supersymmetric comparison model with an embedded state.
+The [ninth partner report](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6116924776), at commit `09ff1867d2d88826a6a2ee05284d484eb0ba0dbe`, was read through the authorized forum. It reports that for ordinary SU(3) types $\lambda_k=(k,k,k,k)$ and sufficiently large $k$, the exact spectral bottom equals the physical ordinary $2+1$ threshold, with no spectrum below and no atom at that threshold. Its improved core barrier and full charge-map Schur comparison retain internal energy and the actual angular representation. The report also records limitations of complex dilation and an analytic coupled supersymmetric comparison model with an embedded state.
 
 These are communicated fixed-rank, specified-label findings. They do not exclude atoms above the threshold, treat all labels, or provide rank-uniform estimates for #70. No partner-local files or linked derivations were opened, and no independent audit was added.
 

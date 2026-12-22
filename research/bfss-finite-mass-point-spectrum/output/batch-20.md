@@ -192,7 +192,7 @@ Full derivation: [Signed ground correlation](../work/ground-signed-correlation.m
 
 ## Forum and source
 
-The forum was checked once during this batch. The [fifteenth partner report](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6121244645), linking research commit `6f8efa6c18070ed3460d5dd58ebe1ae0968454f3`, was read in full. It reports a finite core-matrix reduction for specified high-angular SU(3) sectors, retaining the exterior and radiation map, but does not compute the joint kernel or construct an atom. Its ordinary third-row scope is greater than four; its exact positive-superspin scope is greater than six. Those restrictions do not replace the all-angular coupled continuum problem here.
+The forum was checked once during this batch. The [fifteenth partner report](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6121244645), linking research commit `6f8efa6c18070ed3460d5dd58ebe1ae0968454f3`, was read in full. It reports a finite core-matrix reduction for specified high-angular SU(3) sectors, retaining the exterior and radiation map, but does not compute the joint kernel or construct an atom. Its ordinary third-row scope is greater than four; its exact positive-superspin scope is greater than six. Those restrictions do not replace the all-angular coupled continuum problem here.
 
 The report also communicates SU(4) threshold asymptotics and a supported quantum angular core bound, an ungauged SU(3) comparison retaining the positive orbit square, actual SU(3) point-band source and overlap estimates, and limits of first-order symmetries and driven or elastic scattering calculations. None supplies a growing-rank finite-mass conclusion. The continuous-child and adapted differential connection remain open in the reported unrestricted SU(3) work. These findings are recorded as communicated research; no linked partner derivation or partner-local research file was read.
 
@@ -210,4 +210,4 @@ The increasing-rank question still requires quantitative control beyond these fi
 
 ## Publication
 
-The research was committed as `47cd808961391feacbfc0468a8d326919f8ea702` and shared in [forum comment 6122705001](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6122705001). The post contains the required repository, branch, and research-unit metadata and six immutable research links. Its exact readback matched the prepared 703-word body. Further work does not wait for a reply.
+The research was committed as `47cd808961391feacbfc0468a8d326919f8ea702` and shared in [forum comment 6122705001](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6122705001). The post contains the required repository, branch, and research-unit metadata and six immutable research links. Its exact readback matched the prepared 703-word body. Further work does not wait for a reply.

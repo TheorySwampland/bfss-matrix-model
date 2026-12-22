@@ -4,7 +4,7 @@
 
 This note proves polynomial-rank bounds for the first scalar-channel dressing and its actual test-lift remainder. It also gives a lower bound showing that the first dressing need not be small near the natural matrix-radius scale. These are operator estimates for a specified lift; they do not establish an exact Schur reduction of an arbitrary BFSS eigenvector.
 
-The setting, normalization, exact slice charge, and neutral fast-vacuum line are those of the accepted [threshold manuscript](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), at the authority specified in [input/README.md](../input/README.md). The charge decomposition and leading cancellation were recorded in [window-exclusion.md](window-exclusion.md). All constants denoted by $C$ are absolute for the fixed spatial dimension nine. Constants $C_L$ may additionally depend on a fixed bosonic excitation cutoff $L$, but not on $N$, the center configuration, or the slow spinor.
+The setting, normalization, exact slice charge, and neutral fast-vacuum line are those of the accepted [threshold manuscript](../input/openai/threshold-bound-state/README.md), at the authority specified in [input/README.md](../input/README.md). The charge decomposition and leading cancellation were recorded in [window-exclusion.md](window-exclusion.md). All constants denoted by $C$ are absolute for the fixed spatial dimension nine. Constants $C_L$ may additionally depend on a fixed bosonic excitation cutoff $L$, but not on $N$, the center configuration, or the slow spinor.
 
 The main upper bounds are
 

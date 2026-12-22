@@ -86,7 +86,7 @@ The virial premise is substantive. A formal differential commutator does not by 
 
 Work on an all-scalar, separated-center slice of the accepted source, in its flat slice measure. Write $c$ for the traceless scalar centers and $z$ for the off-diagonal slice coordinates. The slice is defined using a fixed spatial direction $e$ in which the scalar center projections are distinct. The identities below hold on compactly supported test sections in a conical subchart; cutoffs and gluing are not yet included.
 
-Set the coupling to one and the mass to zero in the source's [exact slice formula](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), `fast:E-coordinate`, `fast:R-coordinate`, and `fast:density-term`. Denote its charge by $D$. It decomposes exactly as
+Set the coupling to one and the mass to zero in the source's [exact slice formula](../input/openai/threshold-bound-state/README.md), `fast:E-coordinate`, `fast:R-coordinate`, and `fast:density-term`. Denote its charge by $D$. It decomposes exactly as
 
 $$
 D=E+B+C.
@@ -143,7 +143,7 @@ Equation (10) includes the gauge and density terms. It is not yet a positive est
 
 ## Leading cancellation
 
-Let $P$ project onto the neutral fast vacuum of $E$, and put $Q=1-P$. The source's fast-line lemma supplies this line and the inverse of $E$ on its complement on each fixed compact separated-center chart. Its [diagonal-compression lemma](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), `lem:diagonal-compression`, identifies $PBP$ with $D_s$ in the normalized vacuum section.
+Let $P$ project onto the neutral fast vacuum of $E$, and put $Q=1-P$. The source's fast-line lemma supplies this line and the inverse of $E$ on its complement on each fixed compact separated-center chart. Its [diagonal-compression lemma](../input/openai/threshold-bound-state/README.md), `lem:diagonal-compression`, identifies $PBP$ with $D_s$ in the normalized vacuum section.
 
 The leading fast Hamiltonian and its first coupling to the vacuum are
 
@@ -188,7 +188,7 @@ $$
 [E,S]=-PBQ-QBP,
 $$
 
-which cancels the leading off-diagonal part of $B$ in $U^*DU$. The corrected conjugate is $A_{\mathrm{dr}}=UAU^*$. Remaining charge terms begin at weight $-5/2$. The source's [corrected test lift](../input/openai/threshold-bound-state/sections/05-lifts.tex), `lift:correction`, uses the same reduced-fast-inverse mechanism. Its result is convergence for each fixed finite family of tests at fixed rank, not the uniform operator estimate (3).
+which cancels the leading off-diagonal part of $B$ in $U^*DU$. The corrected conjugate is $A_{\mathrm{dr}}=UAU^*$. Remaining charge terms begin at weight $-5/2$. The source's [corrected test lift](../input/openai/threshold-bound-state/README.md), `lift:correction`, uses the same reduced-fast-inverse mechanism. Its result is convergence for each fixed finite family of tests at fixed rank, not the uniform operator estimate (3).
 
 ## Quantitative target
 

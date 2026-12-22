@@ -173,7 +173,7 @@ The commutator collection \(\mathcal C(B)=([B_i,B_j])_{i<j}\), in any fixed comp
 
 ## Fast-section derivative
 
-The accepted [neutral fast-line lemma](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), `lem:fast-line`, supplies parameter derivatives and oscillator moments through every prescribed finite order, after choosing a sufficiently small fixed normalized tube. The covariant average and its isolated spectral projection preserve these finite-order bounds, as established in [covariant-fast-moment.md](covariant-fast-moment.md) and [weighted-covariant-charge-defect.md](weighted-covariant-charge-defect.md).
+The accepted [neutral fast-line lemma](../input/openai/threshold-bound-state/README.md), `lem:fast-line`, supplies parameter derivatives and oscillator moments through every prescribed finite order, after choosing a sufficiently small fixed normalized tube. The covariant average and its isolated spectral projection preserve these finite-order bounds, as established in [covariant-fast-moment.md](covariant-fast-moment.md) and [weighted-covariant-charge-defect.md](weighted-covariant-charge-defect.md).
 
 Choose the tube once for the finitely many derivatives needed in the comparison. Let \(z=(B,y)\), \(r=|y|\), \(b=B/r\), and \(e=y/r\), outside a fixed inner region. With the unitary fast dilation \(\mathcal D_r\), the physical section has the form
 

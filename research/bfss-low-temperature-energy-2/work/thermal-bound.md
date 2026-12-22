@@ -4,7 +4,7 @@ This note uses the exact scalar-regulated ordinary singlet trace in the [problem
 
 ## Confined rotation sector
 
-The accepted source is OpenAI, *Positive eigenvalues of the relative SU(2) BFSS Hamiltonian*, 2026-10-05, repository commit `1581d4c`, [Proposition “Confinement in a rotation sector”](../input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex). Use its constants \(C,M\), and fix an integer \(k\ge0\) such that
+The accepted source is OpenAI, *Positive eigenvalues of the relative SU(2) BFSS Hamiltonian*, 2026-10-05, repository commit `1581d4c`, [Proposition “Confinement in a rotation sector”](../input/openai/positive-eigenvalues/README.md). Use its constants \(C,M\), and fix an integer \(k\ge0\) such that
 
 \[
 c=\frac{k+9}{3}-C>0.

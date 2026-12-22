@@ -28,7 +28,7 @@ This is thirty-eighth-batch exploration, pending independent review. [ENTRY.md](
 
 ## Exact reduced Hamiltonian
 
-Use the Hermitian bracket and trace metric of [the accepted charge algebra](../input/openai/threshold-bound-state/sections/02-algebra.tex). The binary slice and all signs are those of [the exact slice formula](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). Let $(n_A)$ be a real orthonormal off-block color basis and set
+Use the Hermitian bracket and trace metric of [the accepted charge algebra](../input/openai/threshold-bound-state/README.md). The binary slice and all signs are those of [the exact slice formula](../input/openai/threshold-bound-state/README.md). Let $(n_A)$ be a real orthonormal off-block color basis and set
 
 $$
 w_A=-K_e^{-1}n_A,\qquad [w_A,b_e]=n_A,

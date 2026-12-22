@@ -21,7 +21,7 @@ F_m\simeq F_1^{\widehat\otimes m},\qquad
 F_1\simeq \mathbf{44}\oplus\mathbf{84}\oplus\mathbf{128}.
 \]
 
-The first two summands are tensorial Spin(9) representations; the last is spinorial. Their highest weights in orthonormal $B_4$ coordinates are $(2,0,0,0)$, $(1,1,1,0)$, and $(3/2,1/2,1/2,1/2)$. The underlying 256 polarizations are described in the [original BFSS paper, §3](https://arxiv.org/html/hep-th/9610043v3). The precise profile module and simultaneous coordinate/fiber permutation action are fixed by Definition `def:profile-space` in [the accepted lift source](../input/openai/threshold-bound-state/sections/05-lifts.tex).
+The first two summands are tensorial Spin(9) representations; the last is spinorial. Their highest weights in orthonormal $B_4$ coordinates are $(2,0,0,0)$, $(1,1,1,0)$, and $(3/2,1/2,1/2,1/2)$. The underlying 256 polarizations are described in the [original BFSS paper, §3](https://arxiv.org/html/hep-th/9610043v3). The precise profile module and simultaneous coordinate/fiber permutation action are fixed by Definition `def:profile-space` in [the accepted lift source](../input/openai/threshold-bound-state/README.md).
 
 In particular, $F_m$ has nonzero subspaces of both central characters for every $m\geq1$. The scalar-block profile Hilbert space is
 
@@ -91,7 +91,7 @@ This is stronger than the generic-frame argument using eight independent center 
 
 ## Escaping sequence in a fixed rotation sector
 
-Let $H_N(h,0)$ denote the accepted paper's Hamiltonian with commutator coupling $h$, and let $D_v(h,0)$ be a charge for a unit real spinor $v$. At zero mass, Proposition `prop:square` and the domain argument in [the accepted algebra source](../input/openai/threshold-bound-state/sections/02-algebra.tex) imply
+Let $H_N(h,0)$ denote the accepted paper's Hamiltonian with commutator coupling $h$, and let $D_v(h,0)$ be a charge for a unit real spinor $v$. At zero mass, Proposition `prop:square` and the domain argument in [the accepted algebra source](../input/openai/threshold-bound-state/README.md) imply
 
 \[
 q_{N,h}(\Phi)=\|D_v(h,0)\Phi\|^2
@@ -119,7 +119,7 @@ In particular,
 
 The test-lift proposition states leading equivariance under Spin(3) × Spin(6). The following additional observation supplies what is needed here at zero mass.
 
-In the proof of Lemma `lem:fast-line`, under “A compatible phase,” [the accepted fast-analysis source](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex) explicitly constructs a Spin(9)-equivariant unit section for a single oriented color pair. The stabilizer Spin(8) fixes its one-dimensional ground line. The normalized Gaussian transforms naturally as well. For scalar blocks, the leading identification is the product of these pair sections and the slow Clifford vector. Each pair vacuum is even, so reordering pair factors contributes no sign. The same source establishes compatibility with block permutation.
+In the proof of Lemma `lem:fast-line`, under “A compatible phase,” [the accepted fast-analysis source](../input/openai/threshold-bound-state/README.md) explicitly constructs a Spin(9)-equivariant unit section for a single oriented color pair. The stabilizer Spin(8) fixes its one-dimensional ground line. The normalized Gaussian transforms naturally as well. For scalar blocks, the leading identification is the product of these pair sections and the slow Clifford vector. Each pair vacuum is even, so reordering pair factors contributes no sign. The same source establishes compatibility with block permutation.
 
 Spatial rotations carry a spectral slice to the corresponding rotated slice, with the same positive unitary density factor. The chart-compatibility argument in Lemma `lem:chart-compatibility` applies unchanged to a fixed element of Spin(9) when the mass term is zero: the coordinate change and pair section do not use the distinguished 3 + 6 split. Thus, for each fixed $g\in\mathrm{Spin}(9)$,
 
@@ -223,7 +223,7 @@ q_2(\Psi)\geq\tfrac14\|\nabla\Psi\|^2+b_\lambda\langle r\rangle,
 \qquad b_\lambda\sim\lambda_2/3
 \]
 
-as $\lambda_2\to\infty$, by taking the excluded oscillator level $m$ just below $\lambda_2-M$ in Proposition `prop:confinement` of [the positive-eigenvalue source](../input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex). Here $r=|x|$, and the fermionic constants are fixed because the rank is two.
+as $\lambda_2\to\infty$, by taking the excluded oscillator level $m$ just below $\lambda_2-M$ in Proposition `prop:confinement` of [the positive-eigenvalue source](../input/openai/positive-eigenvalues/README.md). Here $r=|x|$, and the fermionic constants are fixed because the rank is two.
 
 Let
 

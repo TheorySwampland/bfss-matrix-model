@@ -70,7 +70,7 @@ The existing [threshold channel decay theorem](threshold-channel-decay.md) and [
 
 ## Actual coupling covariance
 
-For a real unit spinor $v$, write the supplied physical charge as $Q_v=K_v+B_v$. The accepted [charge algebra and domain theorem](../input/openai/threshold-bound-state/sections/02-algebra.tex), `prop:square` and `lem:domains`, gives
+For a real unit spinor $v$, write the supplied physical charge as $Q_v=K_v+B_v$. The accepted [charge algebra and domain theorem](../input/openai/threshold-bound-state/README.md), `prop:square` and `lem:domains`, gives
 
 $$
 H_g=(K_v+gB_v)^2
@@ -300,7 +300,7 @@ The coupling derivative cannot turn the optical nonnegativity $T^*T\ge0$ into st
 
 ## A transverse mass deformation
 
-The mass-deformed charges supplied in the same [algebra source](../input/openai/threshold-bound-state/sections/02-algebra.tex), equation `eq:deformed-charge`, do introduce a parameter beyond (18). Write them as
+The mass-deformed charges supplied in the same [algebra source](../input/openai/threshold-bound-state/README.md), equation `eq:deformed-charge`, do introduce a parameter beyond (18). Write them as
 
 $$
 Q_{g,m,v}=K_v+gB_v+mL_v(X),

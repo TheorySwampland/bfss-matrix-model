@@ -162,4 +162,4 @@ Scoped checks passed for seven complete new Markdown files and additions to five
 
 ## Publication
 
-Research commit [23e9730](https://github.com/ACACIA0047/bfss-matrix-model/commit/23e9730aa5fc30e574cefc1273c5bf683030d25d) contains the twelve designated unit files and was pushed to origin/main. The unit worktree was clean after that commit. Other tasks' changes were left intact. No forum publication was performed. This batch boundary does not mark the original research goal complete.
+Research commit [23e9730](https://github.com/TheorySwampland/bfss-matrix-model/commit/23e9730aa5fc30e574cefc1273c5bf683030d25d) contains the twelve designated unit files and was pushed to origin/main. The unit worktree was clean after that commit. Other tasks' changes were left intact. No forum publication was performed. This batch boundary does not mark the original research goal complete.

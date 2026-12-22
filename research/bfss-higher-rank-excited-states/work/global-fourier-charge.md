@@ -40,7 +40,7 @@ W_7=v^\perp\cap\ker(\Gamma^9-1),
 
 put \(C_A^a=\psi^a(w_A)\). The \(8d+d+7d=16d\) matrices \(A_i^a,B^a,C_A^a\) are an orthonormal Majorana system: their anticommutators are the corresponding Kronecker deltas.
 
-The exact charge from the supplied [charge algebra](../input/openai/threshold-bound-state/sections/02-algebra.tex) is
+The exact charge from the supplied [charge algebra](../input/openai/threshold-bound-state/README.md) is
 
 \[
 Q_v=B\cdot p_9

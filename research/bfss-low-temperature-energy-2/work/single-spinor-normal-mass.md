@@ -2,7 +2,7 @@
 
 A single original BFSS supercharge has an exact Spin(7) decomposition into eight gauge-connection components and seven Higgs components. Its linear mass map at every commuting stratum has a gap-free Gram identity. The physical Gauss constraint, rather than an extra rootwise neutrality assumption, removes the mixed kinetic–mass term. The associated quadratic normal ground line has zero Berry curvature and an explicit additive derivative metric.
 
-These are local algebraic and geometric inputs for an ordinary angular heat estimate. They do not control the nonlinear chart remainder, moving gauge-slice Jacobian, or all excited normal levels uniformly across collisions. The [entry](../ENTRY.md) was read in full. Conventions are those of [normalization](normalization.md), [polar supercharge form](polar-supercharge-form.md), and the accepted [charge-square calculation](../input/openai/threshold-bound-state/sections/02-algebra.tex). The Markdown style skill is applied. This deduction has not undergone independent review.
+These are local algebraic and geometric inputs for an ordinary angular heat estimate. They do not control the nonlinear chart remainder, moving gauge-slice Jacobian, or all excited normal levels uniformly across collisions. The [entry](../ENTRY.md) was read in full. Conventions are those of [normalization](normalization.md), [polar supercharge form](polar-supercharge-form.md), and the accepted [charge-square calculation](../input/openai/threshold-bound-state/README.md). The Markdown style skill is applied. This deduction has not undergone independent review.
 
 ## Spinor decomposition
 

@@ -405,7 +405,7 @@ Moreover, the ambient cutoff coefficient in (38) is of order $N/\theta^2$ at a b
 
 ## Source and scope
 
-The accepted inputs are the actual corrected lifts and neutral fast line from the supplied manuscript's [lift construction](../input/openai/threshold-bound-state/sections/05-lifts.tex) and [fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), the weighted essential lower bound from [the forty-eighth batch](binary-global-selection.md), and the explicit collar recipe from [the fiftieth batch](binary-global-onset.md). The matching essential upper construction, balanced reach calculation, Gaussian operator capture and relative-gap slice estimates are the new derivations recorded here. No external literature search, source modification, or numerical test is used in this batch.
+The accepted inputs are the actual corrected lifts and neutral fast line from the supplied manuscript's [lift construction](../input/openai/threshold-bound-state/README.md) and [fast analysis](../input/openai/threshold-bound-state/README.md), the weighted essential lower bound from [the forty-eighth batch](binary-global-selection.md), and the explicit collar recipe from [the fiftieth batch](binary-global-onset.md). The matching essential upper construction, balanced reach calculation, Gaussian operator capture and relative-gap slice estimates are the new derivations recorded here. No external literature search, source modification, or numerical test is used in this batch.
 
 ## Fifty-second-batch continuation
 

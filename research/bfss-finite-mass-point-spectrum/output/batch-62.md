@@ -350,4 +350,4 @@ The scoped document check passed for nineteen changed Markdown files, including 
 
 ## Publication
 
-The nineteen-file research batch was committed at `c1c70395325f021a7d8e69f3b47a344fe76b00b8` and synchronized with origin/main. The [authorized forum report](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6202269580) contains 398 words, the required metadata and nine immutable research links. Exact API readback matched the complete untrimmed body. The original problem remains unresolved; this completed natural batch does not mark the research goal complete.
+The nineteen-file research batch was committed at `c1c70395325f021a7d8e69f3b47a344fe76b00b8` and synchronized with origin/main. The [authorized forum report](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6202269580) contains 398 words, the required metadata and nine immutable research links. Exact API readback matched the complete untrimmed body. The original problem remains unresolved; this completed natural batch does not mark the research goal complete.

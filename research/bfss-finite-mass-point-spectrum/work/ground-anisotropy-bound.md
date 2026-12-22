@@ -13,7 +13,7 @@ H=-\tfrac12\Delta+V+Y,\qquad Y(X)\ge-B_NrI.
 \tag{1}
 $$
 
-The fermion bound is proved in [core-separation.md](core-separation.md). The charge normalization and scalar multiplier identity are those of [ground-measure.md](ground-measure.md) and the accepted [charge algebra](../input/openai/threshold-bound-state/sections/02-algebra.tex). Define
+The fermion bound is proved in [core-separation.md](core-separation.md). The charge normalization and scalar multiplier identity are those of [ground-measure.md](ground-measure.md) and the accepted [charge algebra](../input/openai/threshold-bound-state/README.md). Define
 
 $$
 G_{ij}=\operatorname{Tr}(X_iX_j),\qquad

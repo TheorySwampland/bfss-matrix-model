@@ -56,7 +56,7 @@ The cutoff comes from the unprojected extraction, which is used before any nonlo
 
 ## Source and geometry
 
-The inputs are the accepted [fast-slice and scalar-line identities](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), particularly Lemmas `lem:raw-estimates`, `lem:slice`, and `lem:fast-line`; and the quantitative consequence derived in [positive-energy fast projection](positive-energy-projection.md), equation (7). The latter says, on a fixed normalized scalar fast chart at physical radius $R$,
+The inputs are the accepted [fast-slice and scalar-line identities](../input/openai/threshold-bound-state/README.md), particularly Lemmas `lem:raw-estimates`, `lem:slice`, and `lem:fast-line`; and the quantitative consequence derived in [positive-energy fast projection](positive-energy-projection.md), equation (7). The latter says, on a fixed normalized scalar fast chart at physical radius $R$,
 
 $$
 \|(1-P_v)w\|

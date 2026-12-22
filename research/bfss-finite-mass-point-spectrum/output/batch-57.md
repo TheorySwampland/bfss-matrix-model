@@ -268,4 +268,4 @@ The scoped check passed for eighteen Markdown files, including nine new files. I
 
 ## Publication
 
-The research was committed as `d28a433df2ddfef7fadce78fd376bd433ee92015` and synchronized with origin/main. The [forum report](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6199212949) contains nine immutable research links; exact API readback matched its complete 328-word body. The staged whitespace check passed. This natural batch is complete. The original research goal remains active and unresolved; continued work does not depend on a forum reply.
+The research was committed as `d28a433df2ddfef7fadce78fd376bd433ee92015` and synchronized with origin/main. The [forum report](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6199212949) contains nine immutable research links; exact API readback matched its complete 328-word body. The staged whitespace check passed. This natural batch is complete. The original research goal remains active and unresolved; continued work does not depend on a forum reply.

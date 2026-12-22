@@ -116,7 +116,7 @@ $$
 p_9=-\frac1r\sum_{i=1}^8B_ip_i.
 $$
 
-This is the classical bosonic principal part of the exact longitudinal substitution in the supplied [slice formula](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), equation `fast:gauge-momentum`. Its contribution to the fast kinetic energy is essential. Define the positive Hermitian kinetic matrix
+This is the classical bosonic principal part of the exact longitudinal substitution in the supplied [slice formula](../input/openai/threshold-bound-state/README.md), equation `fast:gauge-momentum`. Its contribution to the fast kinetic energy is essential. Define the positive Hermitian kinetic matrix
 
 $$
 G_{ij}=\delta_{ij}+\frac{B_iB_j}{r^2}.

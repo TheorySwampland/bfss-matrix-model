@@ -49,7 +49,7 @@ M_q=K_qK_e^{-1},\qquad A_i=\Gamma^iv,\quad B_{ij}=-\Gamma^{ij}v.
 \tag{3}
 $$
 
-The bracket and signs are those of the accepted [exact slice formula](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). In particular $w_A=-K_e^{-1}n_A$ and $[w_A,q]=M_qn_A$.
+The bracket and signs are those of the accepted [exact slice formula](../input/openai/threshold-bound-state/README.md). In particular $w_A=-K_e^{-1}n_A$ and $[w_A,q]=M_qn_A$.
 
 Let the normalized selected fast vacuum be
 
@@ -161,7 +161,7 @@ The use of a power series here proves a bound for the full moving coefficient on
 
 ## Vacuum phase
 
-The Berry coefficient requires an actual phase choice. At scalar children choose the equivariant fast section with zero Berry form from the accepted [fast-line construction](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). For each center $c$, extend it along $t\mapsto(c,tU)$ by Kato parallel transport. The operator tube is star-shaped in $U$, so this defines a smooth section throughout a smaller tube. Both the projection and the transport are residual-gauge-equivariant. Its Berry form $\alpha$ vanishes on the radial child vector field, and its pullback to $U=0$ is zero.
+The Berry coefficient requires an actual phase choice. At scalar children choose the equivariant fast section with zero Berry form from the accepted [fast-line construction](../input/openai/threshold-bound-state/README.md). For each center $c$, extend it along $t\mapsto(c,tU)$ by Kato parallel transport. The operator tube is star-shaped in $U$, so this defines a smooth section throughout a smaller tube. Both the projection and the transport are residual-gauge-equivariant. Its Berry form $\alpha$ vanishes on the radial child vector field, and its pullback to $U=0$ is zero.
 
 The curvature of this line is explicitly the sum of a bosonic and a fermionic single trace:
 

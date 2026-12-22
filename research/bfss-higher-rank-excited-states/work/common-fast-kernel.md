@@ -16,7 +16,7 @@ $$
 
 Here the fast Hilbert space includes the off-block fermions and is restricted to the central-torus-neutral space, exactly as in the supplied paper. The common kernel in the commuting case is the usual even one-dimensional oscillator vacuum. Necessity does **not** assume that the candidate vector is Gaussian.
 
-This distinguishes two statements in [the supplied fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), Lemma `lem:fast-line`. Each *individual* charge has an even rank-one fast kernel throughout a neighborhood of the scalar-block locus, including noncommuting blocks. Those sixteen lines have a common nonzero vector precisely on the commuting locus. Thus the one-charge kernel persistence cannot provide an exact common supersymmetric fast factor for an internal SU(2) excited state.
+This distinguishes two statements in [the supplied fast analysis](../input/openai/threshold-bound-state/README.md), Lemma `lem:fast-line`. Each *individual* charge has an even rank-one fast kernel throughout a neighborhood of the scalar-block locus, including noncommuting blocks. Those sixteen lines have a common nonzero vector precisely on the commuting locus. Thus the one-charge kernel persistence cannot provide an exact common supersymmetric fast factor for an internal SU(2) excited state.
 
 The source version is OpenAI/math commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`. Its exact slice and charge formulas are used as authorized by [input/README.md](../input/README.md), without a new audit of that paper.
 

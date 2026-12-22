@@ -8,7 +8,7 @@ The target remains a strictly increasing sequence of ranks and exact positive ei
 
 The full entry was reread on continuation. The stipulated manuscripts retain their specified authority. Partner research was accessed only through the authorized forum; no partner-unit research file was read.
 
-The [second partner report](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6112587950), read after the present derivations were written, independently obtains the common-fast-kernel criterion. It also reports an exact ordinary SU(3) exterior threshold and a bounded-positive-energy projection estimate. Those fixed-rank findings are recorded as communicated research; their possible general-rank extension is a next direction, not a premise of the estimates below.
+The [second partner report](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6112587950), read after the present derivations were written, independently obtains the common-fast-kernel criterion. It also reports an exact ordinary SU(3) exterior threshold and a bounded-positive-energy projection estimate. Those fixed-rank findings are recorded as communicated research; their possible general-rank extension is a next direction, not a premise of the estimates below.
 
 ## Quantitative scalar dressing
 

@@ -2,7 +2,7 @@
 
 Date: 2026-10-25. Batch: 104. The [entry](../ENTRY.md) was read fully, together with the second next step in [status](../STATUS.md). The actual first-order charge equation does not currently prove injectivity of the ground tail map. Its minimal exterior compression retains a compact collar source, while the neutral frozen oscillator admits common-charge evanescent modes with zero fast-vacuum projection. A precise fixed-onset charge estimate would exclude a rapidly decreasing actual ground vector, but that estimate is not established here.
 
-The accepted inputs are the [ground tail and zero response](su2-ground-force-valley-response.md), the [actual exterior construction](su2-zero-resolvent.md), the [retained charge and domain estimate](fixed-rank-retained-supercharge.md), and the supplied [neutral fast oscillator calculation](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), equation fast:neutral-square. No preceding amplitude, compression or resolvent calculation is repeated. The new deductions await independent review.
+The accepted inputs are the [ground tail and zero response](su2-ground-force-valley-response.md), the [actual exterior construction](su2-zero-resolvent.md), the [retained charge and domain estimate](fixed-rank-retained-supercharge.md), and the supplied [neutral fast oscillator calculation](../input/openai/threshold-bound-state/README.md), equation fast:neutral-square. No preceding amplitude, compression or resolvent calculation is repeated. The new deductions await independent review.
 
 ## Actual charge equation
 

@@ -125,7 +125,7 @@ R_A^{(b)}=
 S^{(b)}_{\alpha\beta}.
 \]
 
-For rank two, $R_{ij}^{(b)}=2J_{ij}^{(b)}$ in the rotation normalization of [threshold Section 2](../input/openai/threshold-bound-state/sections/02-algebra.tex). Completeness gives
+For rank two, $R_{ij}^{(b)}=2J_{ij}^{(b)}$ in the rotation normalization of [threshold Section 2](../input/openai/threshold-bound-state/README.md). Completeness gives
 
 \[
 \sum_A R_A^{(b)}R_A^{(c)}

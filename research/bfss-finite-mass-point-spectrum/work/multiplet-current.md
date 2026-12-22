@@ -37,7 +37,7 @@ $$
 \tag{3}
 $$
 
-All local identities below hold on smooth local solutions and hence distributionally whenever local elliptic regularity permits the indicated products. For global eigenvectors the closed charge domains and local regularity are supplied by the accepted [charge-domain lemma](../input/openai/threshold-bound-state/sections/02-algebra.tex), `lem:domains`. The current calculations do not require a finite global radius moment.
+All local identities below hold on smooth local solutions and hence distributionally whenever local elliptic regularity permits the indicated products. For global eigenvectors the closed charge domains and local regularity are supplied by the accepted [charge-domain lemma](../input/openai/threshold-bound-state/README.md), `lem:domains`. The current calculations do not require a finite global radius moment.
 
 ## Matrix current and parity
 
@@ -202,7 +202,7 @@ $$
 \tag{17}
 $$
 
-Multiplet averaging does not make the last term vanish or become positive. The actual BFSS normal oscillator at a separated scalar-block channel shows the relevant cancellation explicitly. For one real two-dimensional root plane at separation \(r\), the accepted [fast-line calculation](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), `lem:fast-line`, has sixteen real transverse bosonic coordinates. Their oscillator ground energy is \(+8r\). The fast fermion ground vector \(\eta_r\) has Yukawa energy \(-8r\), and this fast ground line is killed by every fast real supercharge.
+Multiplet averaging does not make the last term vanish or become positive. The actual BFSS normal oscillator at a separated scalar-block channel shows the relevant cancellation explicitly. For one real two-dimensional root plane at separation \(r\), the accepted [fast-line calculation](../input/openai/threshold-bound-state/README.md), `lem:fast-line`, has sixteen real transverse bosonic coordinates. Their oscillator ground energy is \(+8r\). The fast fermion ground vector \(\eta_r\) has Yukawa energy \(-8r\), and this fast ground line is killed by every fast real supercharge.
 
 Tensor it with a complete set of 256 slow relative polarizations. For the frozen channel matrix
 

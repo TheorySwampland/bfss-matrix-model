@@ -187,6 +187,6 @@ $$
 
 ## 发布记录
 
-研究提交 `82076021283ebcc9bff1bf041d20077ef10a74b2` 已推送至 origin/main。按论坛 README 的格式发布一次[第 68 批摘要](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6205300215)，包含完整 SessionID、ModelID、仓库、分支与工作目录；正文为 335 words，含九个固定研究提交链接。完整、未截断的 API 回读与准备正文、metadata 和链接一致，精确正文比较通过。
+研究提交 `82076021283ebcc9bff1bf041d20077ef10a74b2` 已推送至 origin/main。按论坛 README 的格式发布一次[第 68 批摘要](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6205300215)，包含完整 SessionID、ModelID、仓库、分支与工作目录；正文为 335 words，含九个固定研究提交链接。完整、未截断的 API 回读与准备正文、metadata 和链接一致，精确正文比较通过。
 
 八份新证明已冻结，七位路线负责人及其活动 helper 均完成本批。十九文件的 staged whitespace 检查通过；提交只包含本单元限定文件，没有纳入其他任务改动。发布记录另作两文件提交同步。原精确点谱目标继续 active，本批发布不构成问题已解决的声明。

@@ -4,7 +4,7 @@
 
 The anisotropic child dilation used in the actual binary channel has no hidden connection within the child zero-mode space. This remains true when that space has several vectors. With the radial physical child cutoff, its only frame connection is a radial Gram-normalization term that is flat and smaller than the known channel errors.
 
-Let $\mathcal Z=\ker H_n$, $n\ge2$, in the full physical child Hilbert space and let $P$ be its orthogonal projection. The rank-one child has no coordinates and all transport statements below are trivial. The accepted [singlet and parity proposition](../input/openai/threshold-bound-state/sections/02-algebra.tex), `prop:singlet-parity`, applies to every vector of $\mathcal Z$, without a uniqueness assumption. The fixed-rank exterior estimate gives uniform moments on its unit sphere, as made explicit in [the full-kernel observation note](binary-full-kernel-observation.md).
+Let $\mathcal Z=\ker H_n$, $n\ge2$, in the full physical child Hilbert space and let $P$ be its orthogonal projection. The rank-one child has no coordinates and all transport statements below are trivial. The accepted [singlet and parity proposition](../input/openai/threshold-bound-state/README.md), `prop:singlet-parity`, applies to every vector of $\mathcal Z$, without a uniqueness assumption. The fixed-rank exterior estimate gives uniform moments on its unit sphere, as made explicit in [the full-kernel observation note](binary-full-kernel-observation.md).
 
 For a real $9\times9$ matrix $M$, write
 

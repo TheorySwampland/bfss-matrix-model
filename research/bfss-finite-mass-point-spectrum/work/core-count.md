@@ -43,7 +43,7 @@ The continuation below gives a quantitative use of that datum. If the first fixe
 
 ## Actual charge and domain
 
-Use the canonical normalization and accepted algebra in [the supplied threshold manuscript, §2](../input/openai/threshold-bound-state/sections/02-algebra.tex), especially `prop:square`, `alg:symbol`, and `lem:domains`; the input authority is fixed in [the input register](../input/README.md). Set $d=N^2-1$, $D=9d$, and let $\mathcal F_N$ be the $2^{8d}$-dimensional Clifford module. For a real unit spinor $v$,
+Use the canonical normalization and accepted algebra in [the supplied threshold manuscript, §2](../input/openai/threshold-bound-state/README.md), especially `prop:square`, `alg:symbol`, and `lem:domains`; the input authority is fixed in [the input register](../input/README.md). Set $d=N^2-1$, $D=9d$, and let $\mathcal F_N$ be the $2^{8d}$-dimensional Clifford module. For a real unit spinor $v$,
 
 $$
 Q_v=-i\sum_{I,a}\theta^a(\Gamma^Iv)\partial_{x_I^a}+B_v(X),

@@ -86,7 +86,7 @@ Thus the sufficient information is a truncated anisotropy moment and a weighted 
 
 ## Physical and symmetry justification
 
-The accepted [threshold manuscript, theorem `thm:main`](../input/openai/threshold-bound-state/sections/01-introduction.tex), supplies the unique even Spin(9)-invariant zero state. Its [charge-domain and symbol lemma](../input/openai/threshold-bound-state/sections/02-algebra.tex), `lem:domains` and `alg:symbol`, gives, for every real smooth compactly supported gauge-invariant multiplier $f$,
+The accepted [threshold manuscript, theorem `thm:main`](../input/openai/threshold-bound-state/README.md), supplies the unique even Spin(9)-invariant zero state. Its [charge-domain and symbol lemma](../input/openai/threshold-bound-state/README.md), `lem:domains` and `alg:symbol`, gives, for every real smooth compactly supported gauge-invariant multiplier $f$,
 
 $$
 q_H[f\Omega_N]=\frac12\int|\nabla f|^2\,d\mu_N.

@@ -35,7 +35,7 @@ If $\mu^{(k)}/k$ has bounded limit with a positive fourth coordinate and $u_2>0$
 
 ## Coercivity before the Gauss restriction
 
-The proof of Proposition `prop:confinement` in the authorized [SU(2) manuscript](../input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex) uses the following ingredients:
+The proof of Proposition `prop:confinement` in the authorized [SU(2) manuscript](../input/openai/positive-eigenvalues/README.md) uses the following ingredients:
 
 * Spin(9)-to-Spin(8) branching on a slice with one fixed color vector.
 * The polynomial degree of transverse oscillator levels.
@@ -179,7 +179,7 @@ $$
 \tag{9}
 $$
 
-This identity holds before imposing the internal Gauss constraint. It provides the correct slow form for an exterior estimate obtained by averaging the sixteen full charge estimates. The full input is physical, so its corresponding average is $H_3$. The scalar-center fast oscillator square remains the common nonnegative supersymmetric oscillator on the exactly residual-U(1)-neutral fast space, as in equation `fast:neutral-square` of the authorized [fast-analysis section](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). A color-invariant occupation cutoff preserves this neutrality.
+This identity holds before imposing the internal Gauss constraint. It provides the correct slow form for an exterior estimate obtained by averaging the sixteen full charge estimates. The full input is physical, so its corresponding average is $H_3$. The scalar-center fast oscillator square remains the common nonnegative supersymmetric oscillator on the exactly residual-U(1)-neutral fast space, as in equation `fast:neutral-square` of the authorized [fast-analysis section](../input/openai/threshold-bound-state/README.md). A color-invariant occupation cutoff preserves this neutrality.
 
 ## Exterior scale
 

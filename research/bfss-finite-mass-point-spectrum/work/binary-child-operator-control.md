@@ -132,7 +132,7 @@ For polynomial or subexponential growth of $A_N$, the accompanying IMS norm rema
 
 ## Cartesian Ward identity
 
-The canonical charge convention is the one in the supplied [algebra section](../input/openai/threshold-bound-state/sections/02-algebra.tex):
+The canonical charge convention is the one in the supplied [algebra section](../input/openai/threshold-bound-state/README.md):
 
 $$
 Q_{v,\tau}

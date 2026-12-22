@@ -6,7 +6,7 @@ Status: exact symmetry and finite-dimensional algebra, plus free-channel represe
 
 There is a genuine additional conserved Spin(9) action on the positive spectral subspace: superspin, obtained by subtracting the intrinsic spin of the normalized supercharges from physical angular momentum. It is a more precise candidate for protection than ordinary angular momentum alone. However, every superspin representation occurs in the complete-breakup free channel for $N\ge9$. For $N\ge10$, both signs of the exact color-conjugation symmetry occur jointly with every superspin type. Radial momentum rescaling preserves this content, including at energy $\mu^2/(2N)$.
 
-These are the thresholds established by the elementary generic-orbit argument in this note. Partner unit #69 subsequently reported the stronger full-operator statement $\sigma_{\rm ess}=[0,\infty)$ in every positive-energy superspin and color-conjugation sector already for $N\ge5$, using smaller stabilizers and a transfer through normalized supercharges. See the [authorized forum communication](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6112406962). That result is recorded as reported, without an independent audit or local access to partner research files. The present note does not claim to prove its sharper threshold or full-operator transfer.
+These are the thresholds established by the elementary generic-orbit argument in this note. Partner unit #69 subsequently reported the stronger full-operator statement $\sigma_{\rm ess}=[0,\infty)$ in every positive-energy superspin and color-conjugation sector already for $N\ge5$, using smaller stabilizers and a transfer through normalized supercharges. See the [authorized forum communication](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6112406962). That result is recorded as reported, without an independent audit or local access to partner research files. The present note does not claim to prove its sharper threshold or full-operator transfer.
 
 Two additional algebraic facts close natural protection proposals:
 
@@ -19,7 +19,7 @@ These results remove the investigated symmetry and topology mechanisms for an em
 
 ## Algebraic input
 
-Use the canonical operator in [#70](../input/70-bfss-finite-mass-point-spectrum.md) and the accepted [threshold paper, section 2](../input/openai/threshold-bound-state/sections/02-algebra.tex), version 2026-09-24 at source commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`. Proposition `prop:square`, specialized to mass zero and polarized in the real spinor, gives on the physical space
+Use the canonical operator in [#70](../input/70-bfss-finite-mass-point-spectrum.md) and the accepted [threshold paper, section 2](../input/openai/threshold-bound-state/README.md), version 2026-09-24 at source commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`. Proposition `prop:square`, specialized to mass zero and polarized in the real spinor, gives on the physical space
 
 $$
 \{Q_\alpha,Q_\beta\}=2\delta_{\alpha\beta}h_N.

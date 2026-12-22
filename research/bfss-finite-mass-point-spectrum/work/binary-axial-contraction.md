@@ -6,7 +6,7 @@ The seventy-third-batch [complete cubic coefficient calculation](binary-cubic-ch
 
 The scalar axial nonmetric column has two useful contracted rank gains. Its moving-vacuum first derivative, combined with the odd Yukawa row, gives a spatially isotropic frozen coefficient bounded by $C\sqrt N d^{-3}\|p_*u\|$. Its static frozen contraction is bounded by $CNM\sqrt N/d^4$. Both are $O(N^{-5/6})$ at the natural singleton separation under the stated kinetic premise. The complete moving Schur contraction remains open.
 
-This is a focused thirty-ninth-batch derivation, pending independent review. [ENTRY.md](../ENTRY.md) was read in full. It uses the [exact physical column](binary-square-column.md), the [actual compression](binary-effective-charge.md), the [finite Schur algebra](binary-schur-algebra.md), and the accepted [exact slice formula](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). All statements below concern the scalar axial coefficient and its frozen fast inverse. They do not replace the moving joint inverse by a frozen inverse on a neighborhood.
+This is a focused thirty-ninth-batch derivation, pending independent review. [ENTRY.md](../ENTRY.md) was read in full. It uses the [exact physical column](binary-square-column.md), the [actual compression](binary-effective-charge.md), the [finite Schur algebra](binary-schur-algebra.md), and the accepted [exact slice formula](../input/openai/threshold-bound-state/README.md). All statements below concern the scalar axial coefficient and its frozen fast inverse. They do not replace the moving joint inverse by a frozen inverse on a neighborhood.
 
 Put $M=N-1$, $K_e=dJ_{\rm col}$, and $T_q=J_{\rm col}\Delta_q$, where $\Delta_q$ is real symmetric and commutes with $J_{\rm col}$. Set
 

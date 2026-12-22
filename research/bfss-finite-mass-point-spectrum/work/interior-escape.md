@@ -159,7 +159,7 @@ The bracket is positive precisely when $c<3/8$.
 
 ## Form domain and cutoff
 
-The accepted September 24, 2026 threshold manuscript, source commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`, supplies the [closed supercharge domain and symbol identity](../input/openai/threshold-bound-state/sections/02-algebra.tex), `lem:domains` and `alg:symbol`. Its domain statement gives local $H^1$ regularity for every form-domain vector. Multiplication by a bounded real Lipschitz function with bounded gradient preserves the form domain, because
+The accepted September 24, 2026 threshold manuscript, source commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`, supplies the [closed supercharge domain and symbol identity](../input/openai/threshold-bound-state/README.md), `lem:domains` and `alg:symbol`. Its domain statement gives local $H^1$ regularity for every form-domain vector. Multiplication by a bounded real Lipschitz function with bounded gradient preserves the form domain, because
 
 $$
 [D_u,\chi]=-i\sigma_u(\nabla\chi),

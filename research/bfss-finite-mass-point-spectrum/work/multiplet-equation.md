@@ -24,7 +24,7 @@ These statements hold at every positive energy, including \(E\asymp N^{-1}\). Th
 
 ## Convention
 
-Work on a gauge-invariant open subset of \(\mathfrak{su}(N)^9\), or globally on the physical Hilbert space. Write \(x^j\), \(j=1,\ldots,d\), for Cartesian coordinates, where \(d=9(N^2-1)\). The accepted [charge-algebra input](../input/openai/threshold-bound-state/sections/02-algebra.tex) proves on the invariant core
+Work on a gauge-invariant open subset of \(\mathfrak{su}(N)^9\), or globally on the physical Hilbert space. Write \(x^j\), \(j=1,\ldots,d\), for Cartesian coordinates, where \(d=9(N^2-1)\). The accepted [charge-algebra input](../input/openai/threshold-bound-state/README.md) proves on the invariant core
 
 \[
 \{Q_\alpha,Q_\beta\}=2\delta_{\alpha\beta}h_N,
@@ -320,7 +320,7 @@ Tracing the Hamiltonian equation yields the local Bochner identity
 
 Completeness of the right Clifford multiplet does not turn the last term into a fermion-space trace, and it does not make that term zero. The columns span a 256-dimensional solution multiplet, whereas \(F(x)\) acts in the much larger physical fermion fiber.
 
-The exact one-root frozen BFSS oscillator shows the relevant cancellation directly. The [neutral-fast-line lemma](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex) gives sixteen real transverse bosonic oscillators with zero-point energy \(+8r\), and the unique fast spin ground line satisfies
+The exact one-root frozen BFSS oscillator shows the relevant cancellation directly. The [neutral-fast-line lemma](../input/openai/threshold-bound-state/README.md) gives sixteen real transverse bosonic oscillators with zero-point energy \(+8r\), and the unique fast spin ground line satisfies
 
 \[
 F_{\mathrm{fast}}\eta_r=-8r\eta_r.

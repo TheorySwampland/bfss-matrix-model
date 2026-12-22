@@ -72,7 +72,7 @@ Thus a growing occupation bundle gives an actual local comparison throughout $E^
 
 ## Exact local physical domain
 
-Use the accepted [exact slice and charge formula](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), Lemma `lem:slice` and equations `fast:density`, `fast:R-coordinate`. Set the block partition to $1+1+1$, so the slow algebra is the Cartan algebra and its brackets vanish. Choose $e$ so that the three ordered eigenvalues of $b_e$ stay in disjoint windows. On a slightly larger chart than needed below,
+Use the accepted [exact slice and charge formula](../input/openai/threshold-bound-state/README.md), Lemma `lem:slice` and equations `fast:density`, `fast:R-coordinate`. Set the block partition to $1+1+1$, so the slow algebra is the Cartan algebra and its brackets vanish. Choose $e$ so that the three ordered eigenvalues of $b_e$ stay in disjoint windows. On a slightly larger chart than needed below,
 
 $$
 |\alpha(b_e)|\ge\delta>0

@@ -35,7 +35,7 @@ F_{ij}=[B_i,B_j]_{\mathbb R},\qquad
 \tag{3}
 $$
 
-On the frozen external fiber with \(Y_e=0\), let \(E_v(b)\) be the exact longitudinally reduced fast charge of the supplied [fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). There is a smooth even rank-one projection \(P_{\mathrm{app}}(b)\), exactly gauge and Spin(9) covariant and central-torus neutral, such that a local normalized section satisfies
+On the frozen external fiber with \(Y_e=0\), let \(E_v(b)\) be the exact longitudinally reduced fast charge of the supplied [fast analysis](../input/openai/threshold-bound-state/README.md). There is a smooth even rank-one projection \(P_{\mathrm{app}}(b)\), exactly gauge and Spin(9) covariant and central-torus neutral, such that a local normalized section satisfies
 
 $$
 \boxed{

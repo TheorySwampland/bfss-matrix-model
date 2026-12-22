@@ -48,7 +48,7 @@ The ordinary trace corresponds to antiperiodic Euclidean fermions with gauge pro
 
 ## Coefficient derivation
 
-A consistent set of intermediate formulas is present in the supplied [Dias–Santos source](../input/arxiv/2510.07379v1/source/LocalizedBFSS.tex), section 2, source lines 160–164 and 213–225, equation label `NHnonExtDpThermo`. The string/Yang–Mills dictionary is
+A consistent set of intermediate formulas is present in the supplied [Dias–Santos source](../input/arxiv/2510.07379v1/README.md), section 2, source lines 160–164 and 213–225, equation label `NHnonExtDpThermo`. The string/Yang–Mills dictionary is
 
 \[
 g_{\rm YM}^{2}=(2\pi)^{-2}g_s\ell_s^{-3},
@@ -91,7 +91,7 @@ a
 
 The first equality uses the cancellation of \(\pi^{-2}\) against \((\pi)^{14/5}d_0^{2/5}\); the second uses \(240=16\cdot15\). A direct numerical evaluation of the horizon expression and target expression with `uv run --no-project python` differed by \(9.8\times10^{-15}\), consistent with floating-point rounding.
 
-This calculation is independently consistent with [Kadoh–Kamata](../input/arxiv/1503.08499v1/source/1dsym16Q.tex), section 5, source lines 1244–1261, equation `energy_nlo` and its following exact coefficient. It is also consistent with Catterall–Wiseman's final coefficient at source lines 154–157. It is a supergravity calculation, not a derivation from the matrix Hamiltonian.
+This calculation is independently consistent with [Kadoh–Kamata](../input/arxiv/1503.08499v1/README.md), section 5, source lines 1244–1261, equation `energy_nlo` and its following exact coefficient. It is also consistent with Catterall–Wiseman's final coefficient at source lines 154–157. It is a supergravity calculation, not a derivation from the matrix Hamiltonian.
 
 With the zero-temperature integration constant fixed to zero, the same branch has
 

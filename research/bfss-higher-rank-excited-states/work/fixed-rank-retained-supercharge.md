@@ -70,7 +70,7 @@ $$
 
 Here $\mathcal A_0,\mathsf D_Y,\mathcal A_\ell$ are linear in $Y$ and $O(|Y|)$, while $C_t,C_\ell$ are linear in $Y$ and $O(|Y|/r)$. The ambient fast covector is $Mp_y+V\xi_\ell$. Formula (4) is the exact differential inversion, before any Gauss substitution. It retains the triangle term $\mathsf D_Y$ for three or more coarse blocks.
 
-The orbit column in this convention is $[b+Y,w]$, so its zero-fast part is $Lw=[b,w]$. The [source slice identity](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), `fast:gauge-momentum`, uses the opposite tangent $[w,b+Y]$ and gives its physical momentum as $-i\theta^t\operatorname{ad}(w)\theta/2$. Thus the actual physical coarse momentum for (4) is
+The orbit column in this convention is $[b+Y,w]$, so its zero-fast part is $Lw=[b,w]$. The [source slice identity](../input/openai/threshold-bound-state/README.md), `fast:gauge-momentum`, uses the opposite tangent $[w,b+Y]$ and gives its physical momentum as $-i\theta^t\operatorname{ad}(w)\theta/2$. Thus the actual physical coarse momentum for (4) is
 
 $$
 \boxed{

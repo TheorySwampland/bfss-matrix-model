@@ -224,7 +224,7 @@ $$
 \tag{14}
 $$
 
-At $\tau=c/(2N)$ and the natural radius, this squared-norm bound is $O(N^{-2/3})$. To separate the zero direction, use the accepted statement $\dim\ker H_N=1$ from the supplied threshold manuscript, [the main theorem in its introduction](../input/openai/threshold-bound-state/sections/01-introduction.tex), labelled `thm:main`, under the authority fixed by [the input register](../input/README.md). For $j\ge2$, the space
+At $\tau=c/(2N)$ and the natural radius, this squared-norm bound is $O(N^{-2/3})$. To separate the zero direction, use the accepted statement $\dim\ker H_N=1$ from the supplied threshold manuscript, [the main theorem in its introduction](../input/openai/threshold-bound-state/README.md), labelled `thm:main`, under the authority fixed by [the input register](../input/README.md). For $j\ge2$, the space
 
 $$
 U_j^0=U_j\cap\ker(H_N)^\perp

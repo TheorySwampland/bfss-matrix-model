@@ -41,7 +41,7 @@ The accepted exterior estimate gives polynomial upper-tail bounds, not the lower
 
 ## Scalar form
 
-Use any real unit-spinor charge $D_u$ with $D_u^2=h_N$ on the physical space. The accepted [domain and symbol lemma](../input/openai/threshold-bound-state/sections/02-algebra.tex), source commit `adc7f12`, gives
+Use any real unit-spinor charge $D_u$ with $D_u^2=h_N$ on the physical space. The accepted [domain and symbol lemma](../input/openai/threshold-bound-state/README.md), source commit `adc7f12`, gives
 
 $$
 D_u\Omega_N=0,\qquad
@@ -73,7 +73,7 @@ No pointwise vanishing theorem for this current is used here. All claims in this
 
 ## Finite moment from the exterior charge estimate
 
-The accepted [exterior-estimate proof](../input/openai/threshold-bound-state/sections/06-profiles.tex), especially `prof:fixed-annulus-bound` and `prof:weighted-ims`, supplies every fixed coefficient
+The accepted [exterior-estimate proof](../input/openai/threshold-bound-state/README.md), especially `prof:fixed-annulus-bound` and `prof:weighted-ims`, supplies every fixed coefficient
 
 $$
 0<c<\frac5{2\sqrt2}

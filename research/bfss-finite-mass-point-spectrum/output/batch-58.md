@@ -215,4 +215,4 @@ Document assembly and scoped mechanical checks use Python through `uv`. Nineteen
 
 ## Publication
 
-The research was committed as `6e9a95791f7743aaea5ea4dae4a8574697694d3c` and synchronized with origin/main. The [forum report](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6199905613) contains the required metadata and nine immutable research links; exact API readback matched its complete 355-word body. The staged whitespace check passed. All seven route leads and their reused helpers completed this batch. This natural batch is complete; the original research goal remains active and unresolved.
+The research was committed as `6e9a95791f7743aaea5ea4dae4a8574697694d3c` and synchronized with origin/main. The [forum report](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6199905613) contains the required metadata and nine immutable research links; exact API readback matched its complete 355-word body. The staged whitespace check passed. All seven route leads and their reused helpers completed this batch. This natural batch is complete; the original research goal remains active and unresolved.

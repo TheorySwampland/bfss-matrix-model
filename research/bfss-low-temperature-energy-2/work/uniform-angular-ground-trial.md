@@ -29,7 +29,7 @@ and, on each compact positive inverse-temperature interval \(I\),
 
 Here \(M_N=16^{-1}\sum_\alpha A_\alpha^2\) is the positive angular square, and the two expectations use their respective actual angular Gibbs states. These statements do not give a Cartan-sized exponent for the angular heat trace.
 
-The [entry](../ENTRY.md) was read in full, and the Markdown style skill was applied. The exact spectral slice is the one in the accepted [threshold manuscript, Section 4](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). The physical normalization is [unchanged](normalization.md). The algebraic trace transfer is [angular square counting transfer](angular-square-counting-transfer.md). The deduction below has not undergone independent review.
+The [entry](../ENTRY.md) was read in full, and the Markdown style skill was applied. The exact spectral slice is the one in the accepted [threshold manuscript, Section 4](../input/openai/threshold-bound-state/README.md). The physical normalization is [unchanged](normalization.md). The algebraic trace transfer is [angular square counting transfer](angular-square-counting-transfer.md). The deduction below has not undergone independent review.
 
 ## Exact one-color slice
 

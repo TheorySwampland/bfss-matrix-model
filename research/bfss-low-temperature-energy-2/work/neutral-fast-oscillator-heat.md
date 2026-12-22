@@ -4,7 +4,7 @@ The exact linear fast supercharge in a separated block chart admits an ordinary 
 
 The key step is to complete the square on the full fast space by subtracting a fixed central gauge generator. This subtraction is zero on the required neutral sector. The completed quadratic Hamiltonian has a unique even neutral ground state; the commuting odd supercharge forces its energy to remain exactly zero. Thus perturbation of the linear coefficients changes excitation frequencies without introducing an extensive zero-point correction.
 
-The [entry](../ENTRY.md) was read in full, and the style-markdown skill was applied. The actual fast operator, its exact spectral slice, and its scalar-center square are those of the accepted [threshold manuscript, Section 4](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), especially its equations labelled fast:E-coordinate, fast:one-plane-square, and fast:neutral-square. The estimate below extends that operator's ordinary heat control; it does not repeat the threshold-state argument. The new deduction has not undergone independent review.
+The [entry](../ENTRY.md) was read in full, and the style-markdown skill was applied. The actual fast operator, its exact spectral slice, and its scalar-center square are those of the accepted [threshold manuscript, Section 4](../input/openai/threshold-bound-state/README.md), especially its equations labelled fast:E-coordinate, fast:one-plane-square, and fast:neutral-square. The estimate below extends that operator's ordinary heat control; it does not repeat the threshold-state argument. The new deduction has not undergone independent review.
 
 ## Dimension and normalization
 

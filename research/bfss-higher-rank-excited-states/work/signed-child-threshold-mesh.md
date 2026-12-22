@@ -63,7 +63,7 @@ wg:b_\pm^\dagger(v)\longmapsto-b_\mp^\dagger(Rv).
 \tag{3}
 \]
 
-The fast vacuum contributes sign $+$. This follows from the supplied [fast-line compatible phase](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex): the vacuum over a last-six-axis center is characterized by positive overlap with the empty $T=\gamma^1\gamma^2\gamma^3$ exterior vector. Both the color action and the chosen last-six-axis spatial half-turn preserve that empty vector. Covariance therefore fixes the scalar phase, rather than leaving a choice of normalizer sign.
+The fast vacuum contributes sign $+$. This follows from the supplied [fast-line compatible phase](../input/openai/threshold-bound-state/README.md): the vacuum over a last-six-axis center is characterized by positive overlap with the empty $T=\gamma^1\gamma^2\gamma^3$ exterior vector. Both the color action and the chosen last-six-axis spatial half-turn preserve that empty vector. Covariance therefore fixes the scalar phase, rather than leaving a choice of normalizer sign.
 
 The slow module is the full $F=44\oplus84\oplus128$. Its $35_v=\operatorname{Sym}^2_0(\mathbb R^8)\subset44$ has even fermion parity. On it, $wg$ acts by the ordinary rank-two tensor reflection $R$, with positive disconnected extension relative to the canonical orthogonal tensor representation.
 

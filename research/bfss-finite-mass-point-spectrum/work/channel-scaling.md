@@ -24,8 +24,8 @@ Ordinary block separation gives a different outcome: a fixed positive internal e
 
 The primary problem is [Physics Atlas #70](../input/70-bfss-finite-mass-point-spectrum.md), with canonical trace normalization $\operatorname{Tr}(t^at^b)=\delta_{ab}$ and fixed coupling. The two supplied preprints are used at their stipulated secondary authority, both at source commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`:
 
-* [Positive eigenvalues of the relative SU(2) BFSS Hamiltonian](../input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex), 2026-10-05, Theorem 1.1 and the proposition labeled `prop:confinement`: exact positive SU(2) eigenvalues exist; sufficiently large second Spin(9) highest-weight coordinate gives a reducing sector with compact resolvent.
-* [The unique threshold bound state of the SU(N) BFSS model](../input/openai/threshold-bound-state/sections/01-introduction.tex), 2026-09-24, Theorem 1.1: every relative rank has a unique zero state, which is a Spin(9) singlet. Constants in that proof are allowed to depend on the fixed rank. Its cluster description is used to identify the free center Hamiltonian, without claiming a uniform large-rank error estimate.
+* [Positive eigenvalues of the relative SU(2) BFSS Hamiltonian](../input/openai/positive-eigenvalues/README.md), 2026-10-05, Theorem 1.1 and the proposition labeled `prop:confinement`: exact positive SU(2) eigenvalues exist; sufficiently large second Spin(9) highest-weight coordinate gives a reducing sector with compact resolvent.
+* [The unique threshold bound state of the SU(N) BFSS model](../input/openai/threshold-bound-state/README.md), 2026-09-24, Theorem 1.1: every relative rank has a unique zero state, which is a Spin(9) singlet. Constants in that proof are allowed to depend on the fixed rank. Its cluster description is used to identify the free center Hamiltonian, without claiming a uniform large-rank error estimate.
 
 ## Principal embedding
 

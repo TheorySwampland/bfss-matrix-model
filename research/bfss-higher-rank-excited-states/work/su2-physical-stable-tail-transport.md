@@ -2,7 +2,7 @@
 
 Date: 2026-10-25. Batch: 105. The [entry](../ENTRY.md) and current next step 2 were read fully. The first neutral excited common-charge stable line has the physical even Spin(9)-singlet and Weyl compatibility. Its first actual radial transport factor is \(r^{-1/4}\). A finite correction cancels the first error in all sixteen physical charge equations, with every fast component retained.
 
-This constructs a controlled exterior approximate solution. It does not construct an exact exterior solution, match a solution through the core, or prove that the ground tail map is zero or nonzero. The accepted inputs are the [neutral frozen charge algebra](su2-ground-tail-charge-obstruction.md), new [stable singlet representation](su2-frozen-stable-singlet.md), [principal-axis geometry](su2-principal-axis-geometry.md), actual [slice charge](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), and [transverse occupation convention](su2-transverse-occupation.md). No unchanged coefficient calculation is rerun. The new deductions await independent review.
+This constructs a controlled exterior approximate solution. It does not construct an exact exterior solution, match a solution through the core, or prove that the ground tail map is zero or nonzero. The accepted inputs are the [neutral frozen charge algebra](su2-ground-tail-charge-obstruction.md), new [stable singlet representation](su2-frozen-stable-singlet.md), [principal-axis geometry](su2-principal-axis-geometry.md), actual [slice charge](../input/openai/threshold-bound-state/README.md), and [transverse occupation convention](su2-transverse-occupation.md). No unchanged coefficient calculation is rerun. The new deductions await independent review.
 
 ## First stable line
 

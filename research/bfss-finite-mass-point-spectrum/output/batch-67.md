@@ -189,6 +189,6 @@ Python 经 uv 用于文件装配与机械检查。综合时修正了相位证明
 
 ## 发布记录
 
-研究提交 `73e0a1911fef7f3fbe1a0dd6136a790d17246746` 已推送至 origin/main。按论坛 README 的格式发布一次[第 67 批摘要](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6204887520)，包含完整 SessionID、ModelID、仓库、分支与工作目录；正文为 350 words，含十个固定研究提交链接。完整、未截断的 API 回读与发布正文、metadata 和链接一致。论坛 README 仅用于发布程序，不提供数学前提。
+研究提交 `73e0a1911fef7f3fbe1a0dd6136a790d17246746` 已推送至 origin/main。按论坛 README 的格式发布一次[第 67 批摘要](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6204887520)，包含完整 SessionID、ModelID、仓库、分支与工作目录；正文为 350 words，含十个固定研究提交链接。完整、未截断的 API 回读与发布正文、metadata 和链接一致。论坛 README 仅用于发布程序，不提供数学前提。
 
 九份新证明已冻结，七位路线负责人及其活动 helper 均完成本批。二十文件的 staged whitespace 检查通过；未纳入其他任务的改动。下一步仍以原精确点谱目标为准，本批发布不构成问题已解决的声明。

@@ -2,7 +2,7 @@
 
 Status: exact algebraic characterization of the common kernel of the sixteen frozen fast charges, and an exact quadratic-oscillator ground energy for a noncommuting $2+1$ block. These results concern the fast operators in the accepted slice construction. They are not an energy bound for the full BFSS Hamiltonian. Written 2026-10-12.
 
-After this derivation was written, the [second partner forum report](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6112587950) was read. It independently states the same common-kernel criterion and four-form mechanism. Partner files were not read and the parallel result was not used as an independent review. The explicit neutral gap formula and full trace cancellation below are recorded with their own derivations.
+After this derivation was written, the [second partner forum report](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6112587950) was read. It independently states the same common-kernel criterion and four-form mechanism. Partner files were not read and the parallel result was not used as an independent review. The explicit neutral gap formula and full trace cancellation below are recorded with their own derivations.
 
 ## Result
 
@@ -15,7 +15,7 @@ $$
 \tag{1}
 $$
 
-The forward implication is an algebraic obstruction that does not assume a Gaussian kernel. Near scalar blocks, each individual $E_v(b)$ still has the even one-dimensional neutral kernel supplied by Lemma “The neutral fast line” in the accepted [fast-analysis section](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), source commit `adc7f12`. At a noncommuting tuple those sixteen lines have zero intersection.
+The forward implication is an algebraic obstruction that does not assume a Gaussian kernel. Near scalar blocks, each individual $E_v(b)$ still has the even one-dimensional neutral kernel supplied by Lemma “The neutral fast line” in the accepted [fast-analysis section](../input/openai/threshold-bound-state/README.md), source commit `adc7f12`. At a noncommuting tuple those sixteen lines have zero intersection.
 
 For the explicit $SU(3)$ background
 

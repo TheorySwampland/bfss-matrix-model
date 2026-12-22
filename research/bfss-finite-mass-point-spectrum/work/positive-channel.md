@@ -20,7 +20,7 @@ $$
 D=D^*,\qquad D^2=H,\qquad \|D\Phi\|^2=q_N(\Phi).
 $$
 
-The source is Proposition “Square of a charge” and the massless domain argument in [the algebra section](../input/openai/threshold-bound-state/sections/02-algebra.tex). The projection $P_\lambda$ commutes with $H$ and its resolvent, but need not commute with $D$.
+The source is Proposition “Square of a charge” and the massless domain argument in [the algebra section](../input/openai/threshold-bound-state/README.md). The projection $P_\lambda$ commutes with $H$ and its resolvent, but need not commute with $D$.
 
 For the fully separated partition $1^N$, choose a normalized profile test
 
@@ -86,7 +86,7 @@ Fixing $v$ rather than rotating it causes no problem: the last assertion uses on
 
 ## Lift estimate
 
-The accepted corrected-lift proposition in [the lift section](../input/openai/threshold-bound-state/sections/05-lifts.tex) gives
+The accepted corrected-lift proposition in [the lift section](../input/openai/threshold-bound-state/README.md) gives
 
 $$
 \|I_{h,v,0}f_+\|\longrightarrow1,\qquad
@@ -119,7 +119,7 @@ $$
 \tag{9}
 $$
 
-The slice unitary commutes with the Clifford multiplier except for gauge transport, which is harmless because (2) is gauge equivariant. The leading fast factor $\chi(c,t)$ is even and has uniformly bounded $t$ moment on the compact center support by Lemma “The neutral fast line” in [the fast-analysis section](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). Its evenness means that the slow Clifford action is exactly the action on $f_+$. Equations (6) and (9) therefore give
+The slice unitary commutes with the Clifford multiplier except for gauge transport, which is harmless because (2) is gauge equivariant. The leading fast factor $\chi(c,t)$ is even and has uniformly bounded $t$ moment on the compact center support by Lemma “The neutral fast line” in [the fast-analysis section](../input/openai/threshold-bound-state/README.md). Its evenness means that the slow Clifford action is exactly the action on $f_+$. Equations (6) and (9) therefore give
 
 $$
 \left\|\left(A_v-\frac1{\sqrt2}\right)

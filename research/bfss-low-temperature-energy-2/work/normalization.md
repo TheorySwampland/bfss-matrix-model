@@ -2,7 +2,7 @@
 
 The normalization in the [specified proposition](../input/21-bfss-low-temperature-energy.md) is internally consistent with the supersymmetric Hamiltonian in the two accepted input papers. It gives no direct convention-based proof or refutation of the thermal claim. The exact change of variables below makes the limitation of fixed-rank spectral information explicit.
 
-The source versions are the [threshold-state manuscript](../input/openai/threshold-bound-state/sections/01-introduction.tex), dated 2026-09-24, and the [positive-eigenvalue manuscript](../input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex), dated 2026-10-05, both at source commit `1581d4c`. Their stated theorems are accepted under the input policy; no audit of their proofs is performed here. The coefficient and the sequential limits remain unresolved by this calculation.
+The source versions are the [threshold-state manuscript](../input/openai/threshold-bound-state/README.md), dated 2026-09-24, and the [positive-eigenvalue manuscript](../input/openai/positive-eigenvalues/README.md), dated 2026-10-05, both at source commit `1581d4c`. Their stated theorems are accepted under the input policy; no audit of their proofs is performed here. The coefficient and the sequential limits remain unresolved by this calculation.
 
 ## Component identity
 

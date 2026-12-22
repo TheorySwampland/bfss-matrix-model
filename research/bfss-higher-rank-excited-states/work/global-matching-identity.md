@@ -25,7 +25,7 @@ Q_v=K_v+B_v,
 \quad B_v=-\sum_{i<j}\theta(\gamma^{ij}v)\cdot[x_i,x_j].
 \]
 
-The supplied [charge algebra](../input/openai/threshold-bound-state/sections/02-algebra.tex), `prop:square`, at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`, gives on the physical core
+The supplied [charge algebra](../input/openai/threshold-bound-state/README.md), `prop:square`, at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`, gives on the physical core
 
 \[
 K_v^2=T,\qquad B_v^2=V_4,\qquad

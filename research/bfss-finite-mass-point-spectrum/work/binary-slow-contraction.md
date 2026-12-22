@@ -88,7 +88,7 @@ $$
 
 The second bound follows from the quadratic form $\Lambda_r\ge\widehat s^2+cd$ and adjunction, rather than from commuting $\widehat s$ with $\Lambda_r$.
 
-All physical sections are neutral under the residual central torus, and $E,S,R,J,D_h$ preserve that neutrality. The exact scalar-center square in the accepted [fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), equation `fast:neutral-square`, implies
+All physical sections are neutral under the residual central torus, and $E,S,R,J,D_h$ preserve that neutrality. The exact scalar-center square in the accepted [fast analysis](../input/openai/threshold-bound-state/README.md), equation `fast:neutral-square`, implies
 
 $$
 E(c,0)^2=r(c)\mathscr N

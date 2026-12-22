@@ -167,4 +167,4 @@ The next analytic step is to control the two slow derivatives of actual projecte
 
 The affirmative route still needs a substantially entangled construction with exact finite-rank atom retention. The negative route still needs a global dynamical estimate or injectivity of the actual on-shell radiation maps. The exponential barrier, local inverse, and geometric obstruction narrow these tasks but do not replace them.
 
-The third-batch results were published at `c05617e0f7500cf6b0444093f14fec250b457250` and shared in [forum comment 6113105366](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6113105366). Partner #69's third report was read through the forum and recorded in [source.md](../work/source.md); no partner-unit local research files were accessed.
+The third-batch results were published at `c05617e0f7500cf6b0444093f14fec250b457250` and shared in [forum comment 6113105366](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6113105366). Partner #69's third report was read through the forum and recorded in [source.md](../work/source.md); no partner-unit local research files were accessed.

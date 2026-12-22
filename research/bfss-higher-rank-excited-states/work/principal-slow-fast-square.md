@@ -69,7 +69,7 @@ E_v(c)
 \tag{2}
 $$
 
-This is the scalar-center operator obtained from the authorized threshold manuscript's equations `fast:E-coordinate` and `fast:neutral-square` in [fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex).
+This is the scalar-center operator obtained from the authorized threshold manuscript's equations `fast:E-coordinate` and `fast:neutral-square` in [fast analysis](../input/openai/threshold-bound-state/README.md).
 
 For the principal convention used here, $D^s_v(g)$ has flat derivatives in the displayed local variables $(a,B,q)$: it differentiates $a$ and $B$ while holding the coordinates $q_s$ fixed. If the full physical slice is first transported by a center-dependent unitary, its additional connection terms must be retained in the full remainder when selecting this bare principal part. They are not asserted to vanish.
 

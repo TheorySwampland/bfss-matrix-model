@@ -2,7 +2,7 @@
 
 Date: 2026-10-25. Batch: 107. The [entry](../ENTRY.md) was read fully, together with the second next step in [status](../STATUS.md). The sum of the two outward Schrödinger Dirichlet-to-Neumann maps has an exact factorization by all sixteen Poisson charge maps. The tangential charge boundary operators cancel between the two sides. On a trace of an actual exterior common-charge stable field, the matching defect is exactly the interior charge energy. It is nonnegative, but neither its vanishing nor strict positivity follows automatically.
 
-The accepted inputs are the [actual zero Poisson construction](su2-zero-core-inversion.md), its [full exterior inverse](su2-zero-resolvent.md), the physical square and domain convention in the supplied [charge algebra](../input/openai/threshold-bound-state/sections/02-algebra.tex), and the newly established [exact exterior stable singlet](su2-exact-exterior-stable-singlet.md). This note derives the boundary charge identity and its domain consequences; it does not repeat the core Fredholm construction or exterior continuation. The new deduction awaits independent review.
+The accepted inputs are the [actual zero Poisson construction](su2-zero-core-inversion.md), its [full exterior inverse](su2-zero-resolvent.md), the physical square and domain convention in the supplied [charge algebra](../input/openai/threshold-bound-state/README.md), and the newly established [exact exterior stable singlet](su2-exact-exterior-stable-singlet.md). This note derives the boundary charge identity and its domain consequences; it does not repeat the core Fredholm construction or exterior continuation. The new deduction awaits independent review.
 
 ## Interface and physical charge
 

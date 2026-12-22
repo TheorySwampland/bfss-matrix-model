@@ -51,7 +51,7 @@ $$
 
 Take the slow symbol $\xi=0$. The momentum-contracted Berry part of $H_1$ then vanishes. The bosonic cubic is zero at collinearity, so $H_1=Y$ there, including its off-energy entries. The projected first Moyal correction of the off-diagonal dressing is zero for the constant occupation-label $P$, as in the stated convention. Frame connection-square and Born–Huang terms are not silently discarded; the support argument below excludes them from the selected matrix element.
 
-The fixed-$e$ gauge momentum is the adopted source's `fast:gauge-momentum` in [fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), with source authority fixed in [input/README.md](../input/README.md). The following calculation extracts its previously unused spin-square coefficient.
+The fixed-$e$ gauge momentum is the adopted source's `fast:gauge-momentum` in [fast analysis](../input/openai/threshold-bound-state/README.md), with source authority fixed in [input/README.md](../input/README.md). The following calculation extracts its previously unused spin-square coefficient.
 
 ## Gauss-spin square
 

@@ -123,7 +123,7 @@ w_A=-K_e^{-1}n_A,
 \tag{9}
 $$
 
-The unitary pullback is $u=V_C^{1/2}j^{1/2}\psi|_{\rm slice}$, with the constant orbit volume $V_C$ fixed as in the accepted [exact slice formula](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). No rescaling of $t$ is used here: the physical coupling parameter is one. The density depends only on $b_e$, and $r^2=\|b\|^2+\|t\|^2$ exactly. Physical vectors correspond to ordinary $K_0$-equivariant slice vectors, including all fast and slow fermions.
+The unitary pullback is $u=V_C^{1/2}j^{1/2}\psi|_{\rm slice}$, with the constant orbit volume $V_C$ fixed as in the accepted [exact slice formula](../input/openai/threshold-bound-state/README.md). No rescaling of $t$ is used here: the physical coupling parameter is one. The density depends only on $b_e$, and $r^2=\|b\|^2+\|t\|^2$ exactly. Physical vectors correspond to ordinary $K_0$-equivariant slice vectors, including all fast and slow fermions.
 
 The first-root slice allows arbitrary $t$. Ordering of $b_e$ is the only spectral requirement. Compactly supported branch vectors can be extended by zero outside their ordered domains; the branch cutoff and charge-form closure supply the domain interpretation for the localized states in (3).
 

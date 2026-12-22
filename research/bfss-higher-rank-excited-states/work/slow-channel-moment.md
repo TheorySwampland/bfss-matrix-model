@@ -20,7 +20,7 @@ At thresholds, [zero-mode-moment.md](zero-mode-moment.md) supplies the separate 
 
 ## Fast-complement estimate
 
-Fix $N$, an eigenfunction $H_N\psi=E\psi$, and a unit-spinor charge $Q_v$. Use the source's compact separated-center charts on a dimensionless annulus. A finite cover suffices for the compact normalized commuting locus. On each chart, the accepted [exact slice and fast-line formula](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex) gives an exact kernel projection $P_v(b)$ and a uniform complementary gap.
+Fix $N$, an eigenfunction $H_N\psi=E\psi$, and a unit-spinor charge $Q_v$. Use the source's compact separated-center charts on a dimensionless annulus. A finite cover suffices for the compact normalized commuting locus. On each chart, the accepted [exact slice and fast-line formula](../input/openai/threshold-bound-state/README.md) gives an exact kernel projection $P_v(b)$ and a uniform complementary gap.
 
 Let $R=2^j$, and let $u_{a,j}$ be the unitary slice/dilation image of $\zeta_{a,j}\psi$, where the physical cutoffs form a squared partition with bounded overlap, are supported at $r\asymp R$, and satisfy $|\nabla\zeta_{a,j}|\leq C/R$. The quantitative projection calculation in [positive-energy-projection.md](positive-energy-projection.md), equation (7), gives
 

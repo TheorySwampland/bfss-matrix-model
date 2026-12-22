@@ -55,7 +55,7 @@ This construction does not give an exact exterior or global common zero mode, an
 
 ## Actual positive neutral level
 
-At the commuting rank-two background, there are sixteen real transverse bosonic coordinates, thirty-two fast Majorana generators and sixteen slow Majorana generators. All Clifford tensor products below are graded. The accepted scalar-center calculation in [the fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), `fast:neutral-square`, gives, on the residual-neutral fast space,
+At the commuting rank-two background, there are sixteen real transverse bosonic coordinates, thirty-two fast Majorana generators and sixteen slow Majorana generators. All Clifford tensor products below are graded. The accepted scalar-center calculation in [the fast analysis](../input/openai/threshold-bound-state/README.md), `fast:neutral-square`, gives, on the residual-neutral fast space,
 
 $$
 \{E_\alpha,E_\beta\}=2\delta_{\alpha\beta}H_{\rm f},

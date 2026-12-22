@@ -264,7 +264,7 @@ The denominator cancels. At fixed scalar block centers, the noncommuting part of
 
 ## Covariant vacuum and retained charge
 
-The accepted [neutral fast-line construction](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex) gives one-charge kernel projections $P_v$ with uniform prescribed finite oscillator and parameter derivatives on the small external relative cone. On every commuting SU(3) child they agree with the three-root vacuum from (14).
+The accepted [neutral fast-line construction](../input/openai/threshold-bound-state/README.md) gives one-charge kernel projections $P_v$ with uniform prescribed finite oscillator and parameter derivatives on the small external relative cone. On every commuting SU(3) child they agree with the three-root vacuum from (14).
 
 Apply (22), in oscillator smoothing norm, to $P_v-P_{v'}$, average over the unit spinor sphere, and take the rank-one spectral projection near one. Normalizing against the scalar reference gives an even, exactly covariant section $\Omega$. In physical units it obeys
 

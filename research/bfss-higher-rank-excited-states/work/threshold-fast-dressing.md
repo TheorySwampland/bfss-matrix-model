@@ -89,7 +89,7 @@ C_f(r,B,\omega)=r^{1/2}Q_fE_\alpha(B/r,\omega)Q_f
 \tag{8}
 $$
 
-The accepted [neutral fast-line lemma](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), `lem:fast-line`, gives a self-adjoint frozen charge, a uniform gap off $P_\alpha$, and its reduced inverse with finite oscillator and parameter bounds. The [covariant line comparison](covariant-fast-moment.md) gives
+The accepted [neutral fast-line lemma](../input/openai/threshold-bound-state/README.md), `lem:fast-line`, gives a self-adjoint frozen charge, a uniform gap off $P_\alpha$, and its reduced inverse with finite oscillator and parameter bounds. The [covariant line comparison](covariant-fast-moment.md) gives
 
 $$
 \|P-P_\alpha\|_{L^2_f\to\mathcal W_f^q}

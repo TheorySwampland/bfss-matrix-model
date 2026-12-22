@@ -118,7 +118,7 @@ This form also displays the distinction between an ordinary physical energy wind
 
 ## Exact charge Ward identity
 
-Use the real Hermitian bracket $[A,B]=-i(AB-BA)$ and the canonical charge convention from the supplied [algebra section](../input/openai/threshold-bound-state/sections/02-algebra.tex):
+Use the real Hermitian bracket $[A,B]=-i(AB-BA)$ and the canonical charge convention from the supplied [algebra section](../input/openai/threshold-bound-state/README.md):
 
 $$
 Q_{v,\tau}
@@ -531,7 +531,7 @@ The result does remove one previously independent gap: on any such actual child-
 
 ## Source and scope
 
-The accepted inputs are the canonical all-sixteen algebra in the supplied [charge section](../input/openai/threshold-bound-state/sections/02-algebra.tex) and the relative operator spectral-projector geometry and invariant scalar cutoff from [the fifty-first batch](binary-rank-onset.md). The actual packet Ward multiplier, its rank-$O(N)$ spectral derivative, the soft-maximum force estimate and the tail/IMS bound are new derivations in this batch. No fixed-rank convergence theorem is used in place of a rank-uniform bound. No external source, old-file edit, numerical test, point-spectrum claim, or ground-state radius conclusion is used.
+The accepted inputs are the canonical all-sixteen algebra in the supplied [charge section](../input/openai/threshold-bound-state/README.md) and the relative operator spectral-projector geometry and invariant scalar cutoff from [the fifty-first batch](binary-rank-onset.md). The actual packet Ward multiplier, its rank-$O(N)$ spectral derivative, the soft-maximum force estimate and the tail/IMS bound are new derivations in this batch. No fixed-rank convergence theorem is used in place of a rank-uniform bound. No external source, old-file edit, numerical test, point-spectrum claim, or ground-state radius conclusion is used.
 
 ## Fifty-third-batch continuation
 

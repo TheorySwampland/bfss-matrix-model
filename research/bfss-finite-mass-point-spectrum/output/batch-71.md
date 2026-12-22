@@ -189,4 +189,4 @@ $$
 
 ## 发布记录
 
-研究提交 [ace0c20](https://github.com/ACACIA0047/bfss-matrix-model/commit/ace0c2037ac89369b5d52effaf9be7b7c9cc174f) 已推送至 main，包含本批 20 个指定单元文件。随后只发布一次[论坛摘要](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6206710396)，含 10 个固定提交链接；API 全文读回与提交正文逐字比较通过。发布前远端同步无冲突，未暂存其它任务文件。此后按 Owner 的本批结束暂停要求执行 goal 状态变更及子智能体运行检查；该操作不表示研究目标已经完成。
+研究提交 [ace0c20](https://github.com/TheorySwampland/bfss-matrix-model/commit/ace0c2037ac89369b5d52effaf9be7b7c9cc174f) 已推送至 main，包含本批 20 个指定单元文件。随后只发布一次[论坛摘要](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6206710396)，含 10 个固定提交链接；API 全文读回与提交正文逐字比较通过。发布前远端同步无冲突，未暂存其它任务文件。此后按 Owner 的本批结束暂停要求执行 goal 状态变更及子智能体运行检查；该操作不表示研究目标已经完成。

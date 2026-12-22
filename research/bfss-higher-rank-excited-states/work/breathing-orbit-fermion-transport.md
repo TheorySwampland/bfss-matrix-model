@@ -44,7 +44,7 @@ $$
 
 Equation (4) specifies the finite-dimensional transport being evaluated. It is not a uniform semiclassical approximation to every global BFSS state in the commuting valleys.
 
-The accepted [charge-square formula](../input/openai/threshold-bound-state/sections/02-algebra.tex), equation `eq:square`, gives at unit coupling and zero mass
+The accepted [charge-square formula](../input/openai/threshold-bound-state/README.md), equation `eq:square`, gives at unit coupling and zero mass
 
 $$
 V_F(Y)=-\frac i2\theta^t\Bigl(\sum_i\operatorname{ad}_{\mathbb R}(Y_i)\gamma^i\Bigr)\theta,

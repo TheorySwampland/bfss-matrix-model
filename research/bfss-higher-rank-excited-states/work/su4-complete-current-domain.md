@@ -28,7 +28,7 @@ On an exact $31$ plateau this generator contains the complete balanced child gen
 
 ## Exact supercharge identity
 
-Use a combined bosonic index $I=(i,a)$, with $a$ a color index, and the normalization of the [physical Clifford algebra](../input/openai/threshold-bound-state/sections/02-algebra.tex):
+Use a combined bosonic index $I=(i,a)$, with $a$ a color index, and the normalization of the [physical Clifford algebra](../input/openai/threshold-bound-state/README.md):
 
 $$
 \{\theta^a_\beta,\theta^b_\gamma\}

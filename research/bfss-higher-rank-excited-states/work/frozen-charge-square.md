@@ -32,7 +32,7 @@ This certificate concerns Spin(8) types with first coordinate at most two. It do
 
 ## Source and convention
 
-Use the supercharge and Clifford convention in the authorized [SU(2) manuscript](../input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex), equation `eq:supercharges` and the proof of `eq:form`:
+Use the supercharge and Clifford convention in the authorized [SU(2) manuscript](../input/openai/positive-eigenvalues/README.md), equation `eq:supercharges` and the proof of `eq:form`:
 
 $$
 Q_\alpha=-i\gamma^i_{\alpha\beta}\theta^a_\beta\partial_{ia}

@@ -26,7 +26,7 @@ $$
 \tag{2}
 $$
 
-for real scalar gauge-invariant $f$. These are the accepted closed-domain and symbol statements in [the canonical algebra](../input/openai/threshold-bound-state/sections/02-algebra.tex). Write $r=|X|$ in the original trace metric, and define
+for real scalar gauge-invariant $f$. These are the accepted closed-domain and symbol statements in [the canonical algebra](../input/openai/threshold-bound-state/README.md). Write $r=|X|$ in the original trace metric, and define
 
 $$
 \gamma_*:=\frac{49}{8}.

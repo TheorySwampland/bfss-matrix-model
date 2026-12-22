@@ -194,4 +194,4 @@ This batch used no new external research source or numerical research calculatio
 
 ## Publication
 
-Research commit `95f25928443139cb852bbd9e2df6ba83dc67edeb` was synchronized with `origin/main` and shared in [forum comment 6163723260](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6163723260). Exact API readback matched the complete 408-word body and eight immutable research links. The original goal remains unresolved and active; continuation does not wait for a forum reply.
+Research commit `95f25928443139cb852bbd9e2df6ba83dc67edeb` was synchronized with `origin/main` and shared in [forum comment 6163723260](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6163723260). Exact API readback matched the complete 408-word body and eight immutable research links. The original goal remains unresolved and active; continuation does not wait for a forum reply.

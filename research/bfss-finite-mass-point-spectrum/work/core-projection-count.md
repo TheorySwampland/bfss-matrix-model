@@ -67,7 +67,7 @@ Indeed, otherwise $K+d\geq J+1$, contradicting (3) and (5). The same statements 
 
 ## Operator input
 
-The accepted threshold manuscript, [section 2, `prop:square`, `lem:domains`, and `alg:symbol`](../input/openai/threshold-bound-state/sections/02-algebra.tex), supplies self-adjoint global physical charges $Q_\alpha$, the common positive Hamiltonian $H=Q_\alpha^2$, and
+The accepted threshold manuscript, [section 2, `prop:square`, `lem:domains`, and `alg:symbol`](../input/openai/threshold-bound-state/README.md), supplies self-adjoint global physical charges $Q_\alpha$, the common positive Hamiltonian $H=Q_\alpha^2$, and
 
 $$
 \|[Q_\alpha,\chi](x)\|_{\mathrm{op}}

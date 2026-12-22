@@ -109,7 +109,7 @@ Both sequences have unit norm and unit global charge-output norm. Their local ch
 
 ## Positive-energy profile exclusion
 
-Apply Proposition `prop:profile-compactness` of the accepted [profile section](../input/openai/threshold-bound-state/sections/06-profiles.tex) simultaneously to the two sequences in (10). On every proper cluster stratum $C$, obtain globally square-integrable profiles $F_C,G_C$ with the exact norm-density restrictions and coherent test overlaps.
+Apply Proposition `prop:profile-compactness` of the accepted [profile section](../input/openai/threshold-bound-state/README.md) simultaneously to the two sequences in (10). On every proper cluster stratum $C$, obtain globally square-integrable profiles $F_C,G_C$ with the exact norm-density restrictions and coherent test overlaps.
 
 The charge-passing identity in the proof of Proposition `prop:profile-liminf` states, for every fixed compact profile test $a_C$,
 

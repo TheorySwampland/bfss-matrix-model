@@ -61,7 +61,7 @@ The internal derivative index runs over all 27 internal coordinates. The bounds 
 
 ## Source
 
-The normalization in (1), the physical core, the transverse oscillator exclusion, and form-core closure come from the supplied [Positive eigenvalues of the relative SU(2) BFSS Hamiltonian](../input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex), dated 2026-10-05, at source commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`. The precise source items are `eq:form`, `eq:potential`, `lem:slice`, `lem:oscillator`, `lem:rotations`, and the closure argument in `prop:confinement`. Its authority is the one assigned in [input/README.md](../input/README.md).
+The normalization in (1), the physical core, the transverse oscillator exclusion, and form-core closure come from the supplied [Positive eigenvalues of the relative SU(2) BFSS Hamiltonian](../input/openai/positive-eigenvalues/README.md), dated 2026-10-05, at source commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`. The precise source items are `eq:form`, `eq:potential`, `lem:slice`, `lem:oscillator`, `lem:rotations`, and the closure argument in `prop:confinement`. Its authority is the one assigned in [input/README.md](../input/README.md).
 
 The numerical refinements used here are the already derived [SU(2) fermion constant](su2-fermion-constant.md), sections “Fermion rotation constant” and “Sharp gauge average,” and [SU(2) explicit threshold bound](su2-explicit-threshold.md), equations (6)–(10). They give the exact transverse fermion weight bound six and the coefficient of the Yukawa norm relative to the sphere average. These are existing unit derivations, rather than constants asserted in the supplied source.
 

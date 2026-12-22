@@ -71,7 +71,7 @@ $$
 
 A free relative-center charge can also be included in $s_v$; its square adds the center kinetic energy. For (1) only the child charge is included, so the displayed inverse acts in the child variables with $d$ a fixed parameter.
 
-The denominator must remain $s_v^2$ in this statement. The accepted [charge algebra](../input/openai/threshold-bound-state/sections/02-algebra.tex), in its massless-square proof, gives before imposing the child Gauss law
+The denominator must remain $s_v^2$ in this statement. The accepted [charge algebra](../input/openai/threshold-bound-state/README.md), in its massless-square proof, gives before imposing the child Gauss law
 
 $$
 s_v^2=H_{\rm child}+\sum_j(v^{\mathsf T}\Gamma^jv)G(u_j),
@@ -91,7 +91,7 @@ R_{\partial,v}
 \tag{7}
 $$
 
-This is the slow-derivative term in the accepted [slice formula](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), equation `fast:R-coordinate`, at coupling one. The separate $z p_z$ remainder vanishes for a binary split because $[\mathfrak n,\mathfrak n]\subset\mathfrak k_0$. Its absence does not remove the orbit-spin or density terms.
+This is the slow-derivative term in the accepted [slice formula](../input/openai/threshold-bound-state/README.md), equation `fast:R-coordinate`, at coupling one. The separate $z p_z$ remainder vanishes for a binary split because $[\mathfrak n,\mathfrak n]\subset\mathfrak k_0$. Its absence does not remove the orbit-spin or density terms.
 
 For the following exact coefficient calculation evaluate $K_e=dJ_{\rm col}$ at the scalar reference and keep only the large-child momentum in (7). This retains the entire child wavefunction and Clifford state; it does not freeze its derivatives. Write
 

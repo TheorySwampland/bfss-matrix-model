@@ -46,7 +46,7 @@ The sector restriction in the last statement is essential to the argument. This 
 
 ## Accepted input
 
-The source is [Section 6 of the supplied threshold manuscript](../input/openai/threshold-bound-state/sections/06-profiles.tex), at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`: Proposition `prop:profile-compactness`, Proposition `prop:profile-liminf`, Lemma `lem:collision-removal`, and equation `prof:annulus-norm-exhaustion`. The domains and Clifford symbol are given in [Section 2](../input/openai/threshold-bound-state/sections/02-algebra.tex). These results have the accepted authority assigned in [input/README.md](../input/README.md).
+The source is [Section 6 of the supplied threshold manuscript](../input/openai/threshold-bound-state/README.md), at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`: Proposition `prop:profile-compactness`, Proposition `prop:profile-liminf`, Lemma `lem:collision-removal`, and equation `prof:annulus-norm-exhaustion`. The domains and Clifford symbol are given in [Section 2](../input/openai/threshold-bound-state/README.md). These results have the accepted authority assigned in [input/README.md](../input/README.md).
 
 The source derives a weighted-charge estimate by applying the profile Hardy inequality to $rF_j$ and then subtracting the commutator with $r$. The improvement used here is to apply the same derivative lower limit directly to $F_j$. It preserves the inverse-square norm and avoids that triangle-inequality loss. No new profile theorem is assumed.
 

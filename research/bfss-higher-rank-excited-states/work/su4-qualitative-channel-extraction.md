@@ -53,7 +53,7 @@ F_4(\lambda)=3\left(\frac{\lambda_3\lambda_4}{2}\right)^{2/3},
 \tag{4}
 $$
 
-The proof below establishes the actual exterior comparison needed in (3), rather than identifying the full operator with a formal channel model. It uses the arbitrary-rank exact charge and neutral fast-line calculations in the accepted [fast-analysis source](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). The positive-energy rescaling is that of [positive-energy projection](positive-energy-projection.md); the SU(4) geometry and covering argument are supplied here explicitly.
+The proof below establishes the actual exterior comparison needed in (3), rather than identifying the full operator with a formal channel model. It uses the arbitrary-rank exact charge and neutral fast-line calculations in the accepted [fast-analysis source](../input/openai/threshold-bound-state/README.md). The positive-energy rescaling is that of [positive-energy projection](positive-energy-projection.md); the SU(4) geometry and covering argument are supplied here explicitly.
 
 ## Covariant scalar stratum
 

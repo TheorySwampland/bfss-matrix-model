@@ -41,7 +41,7 @@ Thus a single level among the first 255 cannot remain in a fixed positive mass w
 
 ## Global operator
 
-The input authority is recorded in [the input register](../input/README.md). The accepted threshold manuscript, [section 2, `prop:square`, `lem:domains`, and `alg:symbol`](../input/openai/threshold-bound-state/sections/02-algebra.tex), supplies self-adjoint global physical charges $Q_v$ for every real unit spinor $v$, a common graph domain, and
+The input authority is recorded in [the input register](../input/README.md). The accepted threshold manuscript, [section 2, `prop:square`, `lem:domains`, and `alg:symbol`](../input/openai/threshold-bound-state/README.md), supplies self-adjoint global physical charges $Q_v$ for every real unit spinor $v$, a common graph domain, and
 
 $$
 \|Q_vu\|^2=q_H[u],

@@ -573,7 +573,7 @@ Equation (54) moves the unknown onset from quantum profile compactness to a fini
 
 ## Source
 
-The accepted local input is the exact slice, neutral fast line and projected slow graph estimate in the supplied manuscript's [fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), with the scalar-center chart compatibility in its [lift construction](../input/openai/threshold-bound-state/sections/05-lifts.tex). The arbitrary-internal weighted Hardy bound and the finite local rates are accepted from [the forty-ninth batch](binary-radius-selection.md). The radial cutoff consequence is used from [the forty-eighth batch](binary-global-selection.md). The overlap bound, atlas-current gluing, forced internal Hardy estimate, constructive commuting-distance bound, hierarchical loss absorption and onset recurrence are new derivations here. No external source search is used in this batch.
+The accepted local input is the exact slice, neutral fast line and projected slow graph estimate in the supplied manuscript's [fast analysis](../input/openai/threshold-bound-state/README.md), with the scalar-center chart compatibility in its [lift construction](../input/openai/threshold-bound-state/README.md). The arbitrary-internal weighted Hardy bound and the finite local rates are accepted from [the forty-ninth batch](binary-radius-selection.md). The radial cutoff consequence is used from [the forty-eighth batch](binary-global-selection.md). The overlap bound, atlas-current gluing, forced internal Hardy estimate, constructive commuting-distance bound, hierarchical loss absorption and onset recurrence are new derivations here. No external source search is used in this batch.
 
 ## Fifty-first-batch continuation
 

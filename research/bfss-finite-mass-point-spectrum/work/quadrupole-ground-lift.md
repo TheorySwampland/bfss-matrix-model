@@ -14,7 +14,7 @@ V(X)=\frac12\sum_{I<J}\|[X_I,X_J]\|_{\mathrm{HS}}^2\geq0.
 \tag{1}
 $$
 
-Use the normalized zero mode $\Omega$ and its total Spin(9) singlet property from the accepted [threshold theorem](../input/openai/threshold-bound-state/sections/01-introduction.tex), Theorem `thm:main`, at the authority specified in [the input register](../input/README.md). Let
+Use the normalized zero mode $\Omega$ and its total Spin(9) singlet property from the accepted [threshold theorem](../input/openai/threshold-bound-state/README.md), Theorem `thm:main`, at the authority specified in [the input register](../input/README.md). Let
 
 $$
 G_{IJ}(X)=\operatorname{Tr}(X_IX_J),\qquad

@@ -231,7 +231,7 @@ Its angular mass in each natural-radius ball is therefore uniformly tight at deg
 
 ## Communicated comparison
 
-The [twentieth partner report](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6124788166) reports finite total ordinary and exact positive-superspin SU(3) point multiplicity at or below each label's own threshold, across all labels, both lattices and both signs. Its finite exception is not proved empty. It also reports a high-first-row exclusion law $n-D\ge C(1+E_*)^9$ at fixed lower ordinary type with $m>4$. These are fixed-rank communicated results with unevaluated constants; no part is used to infer rank-uniform exclusion here. The zero-uniform actual SU(3) LAP still has a persistent-child homogeneous-generator and ground-cutoff-tail gap. The partner's requested quota pause does not pause this unit's task.
+The [twentieth partner report](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6124788166) reports finite total ordinary and exact positive-superspin SU(3) point multiplicity at or below each label's own threshold, across all labels, both lattices and both signs. Its finite exception is not proved empty. It also reports a high-first-row exclusion law $n-D\ge C(1+E_*)^9$ at fixed lower ordinary type with $m>4$. These are fixed-rank communicated results with unevaluated constants; no part is used to infer rank-uniform exclusion here. The zero-uniform actual SU(3) LAP still has a persistent-child homogeneous-generator and ground-cutoff-tail gap. The partner's requested quota pause does not pause this unit's task.
 
 ## Next direction
 

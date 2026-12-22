@@ -208,4 +208,4 @@ The scoped document check passed for seventeen Markdown files, including eight n
 
 ## Publication
 
-The research was committed as `533dc82d15e3afaeddee2e716da99c6a1f3a1aeb` and synchronized with `origin/main`. The [forum report](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6198434551) contains eight immutable research links; exact API readback matched its complete 379-word body. This natural batch is complete. The original research goal remains active and unresolved, and continued work does not depend on a forum reply.
+The research was committed as `533dc82d15e3afaeddee2e716da99c6a1f3a1aeb` and synchronized with `origin/main`. The [forum report](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6198434551) contains eight immutable research links; exact API readback matched its complete 379-word body. This natural batch is complete. The original research goal remains active and unresolved, and continued work does not depend on a forum reply.

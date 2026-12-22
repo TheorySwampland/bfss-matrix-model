@@ -4,7 +4,7 @@ The ordinary local heat induction can retain a shared gauge constraint by carryi
 
 Two actual ingredients extend to this formulation. The Coulomb slice kinetic lower bound is uniform in the auxiliary representation, because its generator occurs inside the eliminated positive momentum square. Also, averaging the sixteen original supercharge squares removes the gauge source before imposing Gauss' law. The ordinary Cartesian Dirichlet Hamiltonian is therefore positive in all auxiliary-equivariant sectors. The argument below identifies a consistent induction statement; it does not prove its required radius dependence or complete the local heat theorem.
 
-The [entry](../ENTRY.md) was read in full, and the Markdown style skill was applied. Inputs are the unsimplified gauge term in the accepted [charge-square derivation](../input/openai/threshold-bound-state/sections/02-algebra.tex), the [polar supercharge form](polar-supercharge-form.md), and the actual [Coulomb slice kinetic bound](coulomb-slice-kinetic.md). This deduction has not undergone independent review.
+The [entry](../ENTRY.md) was read in full, and the Markdown style skill was applied. Inputs are the unsimplified gauge term in the accepted [charge-square derivation](../input/openai/threshold-bound-state/README.md), the [polar supercharge form](polar-supercharge-form.md), and the actual [Coulomb slice kinetic bound](coulomb-slice-kinetic.md). This deduction has not undergone independent review.
 
 ## Averaged positivity before the constraint
 

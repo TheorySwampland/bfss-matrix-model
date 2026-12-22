@@ -98,7 +98,7 @@ $$
 
 This concerns a fixed color projector. The final section explains exactly what is needed to pass to a configuration-selected block. In particular, the [spectral tree construction](tree-localization.md) is not automatically a transfer of (3) to its moving leaves.
 
-The proof is an algebraic and local-form deduction from the canonical operator and the [charge-algebra input](../input/openai/threshold-bound-state/sections/02-algebra.tex). It requires no new external theorem, radius moment, or channel approximation. The result does not decide [Physics Atlas #70](../input/70-bfss-finite-mass-point-spectrum.md). It has not received a separate independent review.
+The proof is an algebraic and local-form deduction from the canonical operator and the [charge-algebra input](../input/openai/threshold-bound-state/README.md). It requires no new external theorem, radius moment, or channel approximation. The result does not decide [Physics Atlas #70](../input/70-bfss-finite-mass-point-spectrum.md). It has not received a separate independent review.
 
 ## Fixed color decomposition
 

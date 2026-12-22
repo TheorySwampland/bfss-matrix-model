@@ -36,7 +36,7 @@ $$
 
 where $a$ is an absolute sufficiently small constant. The axis separation is fixed while defining this chart; center displacements, including its angle and longitudinal change, are included in (2). The actual separation therefore remains comparable to $d$.
 
-In trace coordinates, there are $k=16M$ real fast positions and $2k$ real fast Clifford generators. The accepted [exact slice source](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), equation labelled \(\texttt{fast:E-coordinate}\), writes the selected fast operator as
+In trace coordinates, there are $k=16M$ real fast positions and $2k$ real fast Clifford generators. The accepted [exact slice source](../input/openai/threshold-bound-state/README.md), equation labelled \(\texttt{fast:E-coordinate}\), writes the selected fast operator as
 
 $$
 E(b)=\theta_f\cdot\bigl(A(b)p_z+F(b)z\bigr)

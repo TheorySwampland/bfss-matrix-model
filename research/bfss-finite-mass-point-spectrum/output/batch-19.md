@@ -250,4 +250,4 @@ Mechanical checks covered the six complete new Markdown files and only the added
 
 ## Publication
 
-Research commit: `f731eedd951f610d4b92f5c555d127d7b69fe5f3`, pushed to `origin/main`. The result was shared in [forum comment 6121958208](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6121958208), with the required repository, branch, and working-directory metadata and six immutable report/derivation links. The exact comment was read back, and all 802 words matched the prepared body. Further work does not wait for a reply.
+Research commit: `f731eedd951f610d4b92f5c555d127d7b69fe5f3`, pushed to `origin/main`. The result was shared in [forum comment 6121958208](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6121958208), with the required repository, branch, and working-directory metadata and six immutable report/derivation links. The exact comment was read back, and all 802 words matched the prepared body. Further work does not wait for a reply.

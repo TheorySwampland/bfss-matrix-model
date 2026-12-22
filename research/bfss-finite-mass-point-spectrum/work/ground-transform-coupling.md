@@ -102,7 +102,7 @@ $$
 
 is not identically zero.
 
-The proof has three steps. The analytic regularity used in the first step is standard for elliptic systems with analytic coefficients: the BFSS Hamiltonian has scalar constant elliptic principal part and finite-dimensional polynomial matrix potential. See [Morrey–Nirenberg, *On the analyticity of the solutions of linear elliptic systems of partial differential equations*](https://doi.org/10.1002/cpa.3160100204). The accepted [charge-domain lemma](../input/openai/threshold-bound-state/sections/02-algebra.tex), `lem:domains`, supplies the initial local regularity and the equivalence between a zero mode and the common charge kernel.
+The proof has three steps. The analytic regularity used in the first step is standard for elliptic systems with analytic coefficients: the BFSS Hamiltonian has scalar constant elliptic principal part and finite-dimensional polynomial matrix potential. See [Morrey–Nirenberg, *On the analyticity of the solutions of linear elliptic systems of partial differential equations*](https://doi.org/10.1002/cpa.3160100204). The accepted [charge-domain lemma](../input/openai/threshold-bound-state/README.md), `lem:domains`, supplies the initial local regularity and the equivalence between a zero mode and the common charge kernel.
 
 ### From radial constancy to inversion
 

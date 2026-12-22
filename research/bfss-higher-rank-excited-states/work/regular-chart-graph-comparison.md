@@ -34,7 +34,7 @@ This local assertion does not place the uncancelled, singly extracted $2+1$ coef
 
 ## Input and normalization
 
-The accepted threshold manuscript is version 2026-09-24 at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`, with the authority assigned by [input/README.md](../input/README.md). Its [fast-analysis section](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), `lem:slice` and `lem:fast-line`, gives the exact positive half-density, the scalar product root vacuum, its covariance and phase, and every prescribed finite set of oscillator and parameter bounds. Its linear change from an oblique spectral slice to the perpendicular slice includes the positive Jacobian factor.
+The accepted threshold manuscript is version 2026-09-24 at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`, with the authority assigned by [input/README.md](../input/README.md). Its [fast-analysis section](../input/openai/threshold-bound-state/README.md), `lem:slice` and `lem:fast-line`, gives the exact positive half-density, the scalar product root vacuum, its covariance and phase, and every prescribed finite set of oscillator and parameter bounds. Its linear change from an oblique spectral slice to the perpendicular slice includes the positive Jacobian factor.
 
 For the nonscalar cross-block section, use the covariant section of [covariant channel diagonal form](covariant-channel-diagonal-form.md). On a commuting internal tuple it is exactly the common product root section after the linear quotient-coordinate identification. This statement includes the phase, not only equality of the associated lines. The local geometry and graph-domain interpretation are those of [intrinsic tube kinetic comparison](intrinsic-tube-kinetic-comparison.md).
 

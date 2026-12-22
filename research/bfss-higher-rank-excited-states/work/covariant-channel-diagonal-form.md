@@ -54,7 +54,7 @@ On $\Pi_9$ this is at most $CR^{-3}q_s[f]+CR^{-2}\|f\|^2$. Equation (3) concerns
 
 ## Leading diagonal coefficient
 
-Use $X=Rx$, $h=R^3$, and $x=b+t/\sqrt h$. The accepted [fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex) gives
+Use $X=Rx$, $h=R^3$, and $x=b+t/\sqrt h$. The accepted [fast analysis](../input/openai/threshold-bound-state/README.md) gives
 
 $$
 Q_\alpha

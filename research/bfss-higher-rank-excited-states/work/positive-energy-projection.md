@@ -4,7 +4,7 @@ This note extends the supplied fast-analysis estimates to a localized state of a
 
 ## Source and scope
 
-The source is the authorized 2026-09-24 manuscript [The unique threshold bound state of the SU(N) BFSS model](../input/openai/threshold-bound-state/main.tex), specifically [Section 4](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex): `lem:raw-estimates`, `lem:slice`, `lem:fast-line`, and the proof of `lem:fast-projection`. Its zero-energy or fixed graph-norm statements are used through their displayed exact identities; the positive-energy estimate is derived below. No additional spectral assertion about excited states is assumed.
+The source is the authorized 2026-09-24 manuscript [The unique threshold bound state of the SU(N) BFSS model](../input/openai/threshold-bound-state/README.md), specifically [Section 4](../input/openai/threshold-bound-state/README.md): `lem:raw-estimates`, `lem:slice`, `lem:fast-line`, and the proof of `lem:fast-projection`. Its zero-energy or fixed graph-norm statements are used through their displayed exact identities; the positive-energy estimate is derived below. No additional spectral assertion about excited states is assumed.
 
 Fix a compact $2+1$ spectral chart with scalar block centers separated by a positive constant in the dimensionless coordinates. All constants are uniform on a smaller compact chart. Write
 

@@ -31,7 +31,7 @@ Thus this local construction weights the selected spectral measure by $H^8$. It 
 
 ## Source and convention
 
-Use the charges and superspin action in [superspin-route.md](superspin-route.md), and the quasifree seed in [yukawa-dressed-trial.md](yukawa-dressed-trial.md). The exact local charge, including its sign convention, is the massless specialization of equation `eq:deformed-charge` in [source Section 2](../input/openai/threshold-bound-state/sections/02-algebra.tex):
+Use the charges and superspin action in [superspin-route.md](superspin-route.md), and the quasifree seed in [yukawa-dressed-trial.md](yukawa-dressed-trial.md). The exact local charge, including its sign convention, is the massless specialization of equation `eq:deformed-charge` in [source Section 2](../input/openai/threshold-bound-state/README.md):
 
 $$
 D_v=-i\sum_{I,A,\alpha}(\gamma^Iv)_\alpha\theta_\alpha^A\partial_{IA}

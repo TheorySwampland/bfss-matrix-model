@@ -37,7 +37,7 @@ Equation (3) is an instantaneous covariant statement. Varying coupling jets can 
 
 ## Hamiltonian coefficient
 
-The source is the exact spectral slice in [fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), especially `fast:gauge-momentum` and `fast:density`, with the version and authority fixed in [input/README](../input/README.md). Choose its spatial axis to be the collinearity direction $e$, so that $t_e=0$. The same choice remains a valid smooth chart near the event, since all signed $e$ separations stay nonzero.
+The source is the exact spectral slice in [fast analysis](../input/openai/threshold-bound-state/README.md), especially `fast:gauge-momentum` and `fast:density`, with the version and authority fixed in [input/README](../input/README.md). Choose its spatial axis to be the collinearity direction $e$, so that $t_e=0$. The same choice remains a valid smooth chart near the event, since all signed $e$ separations stay nonzero.
 
 The eliminated off-diagonal momentum, divided by $\sqrt L$, has the semiclassical structure
 

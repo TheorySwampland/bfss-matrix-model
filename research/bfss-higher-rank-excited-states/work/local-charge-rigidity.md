@@ -38,7 +38,7 @@ An extension below permits the bracket and traceless-Jordan terms in an affine E
 
 ## Exact coefficient calculation
 
-Use the accepted real bracket $[X,Y]=(XY-YX)/i$, the CAR normalization $\theta(w)^2=|w|^2/2$, and real symmetric spatial gamma matrices. The [source charge algebra](../input/openai/threshold-bound-state/sections/02-algebra.tex) gives
+Use the accepted real bracket $[X,Y]=(XY-YX)/i$, the CAR normalization $\theta(w)^2=|w|^2/2$, and real symmetric spatial gamma matrices. The [source charge algebra](../input/openai/threshold-bound-state/README.md) gives
 
 $$
 Q_v=K_v+B_v,

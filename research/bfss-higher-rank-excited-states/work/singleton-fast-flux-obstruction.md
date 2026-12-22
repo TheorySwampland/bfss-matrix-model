@@ -44,7 +44,7 @@ $$
 \sum_a\xi_a=0.
 $$
 
-The accepted [fast-analysis source](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), under “The oscillator at scalar centers” and “A compatible phase,” gives one neutral ground factor per real color root plane. Put \(\rho=|d|\) and \(n=d/\rho\). On the intrinsic transverse fiber \(n^\perp\otimes\mathbb R^2\), of real dimension sixteen, its bosonic part is
+The accepted [fast-analysis source](../input/openai/threshold-bound-state/README.md), under “The oscillator at scalar centers” and “A compatible phase,” gives one neutral ground factor per real color root plane. Put \(\rho=|d|\) and \(n=d/\rho\). On the intrinsic transverse fiber \(n^\perp\otimes\mathbb R^2\), of real dimension sixteen, its bosonic part is
 
 $$
 \phi_\rho(Y)=\left(\frac{\rho}{\pi}\right)^4

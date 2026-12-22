@@ -16,7 +16,7 @@ H_N\psi=0
 
 This follows from the accepted exterior charge estimate and its stated fixed-annulus constant. It is not a new claim of ground-state existence or uniqueness. In particular, the internal zero modes used in ground-cluster channels have finite first and second spatial moments. No endpoint claim is made at $p=5$.
 
-The source is [Section 6 of the supplied threshold manuscript](../input/openai/threshold-bound-state/sections/06-profiles.tex), Proposition `prop:exterior-estimate`, equation `prof:fixed-annulus-bound`, and the following logarithmic IMS argument, at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`. The charge-domain and commutator statements are [Section 2, Lemma `lem:domains` and equation `alg:symbol`](../input/openai/threshold-bound-state/sections/02-algebra.tex). These inputs retain the authority assigned by [input/README.md](../input/README.md).
+The source is [Section 6 of the supplied threshold manuscript](../input/openai/threshold-bound-state/README.md), Proposition `prop:exterior-estimate`, equation `prof:fixed-annulus-bound`, and the following logarithmic IMS argument, at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`. The charge-domain and commutator statements are [Section 2, Lemma `lem:domains` and equation `alg:symbol`](../input/openai/threshold-bound-state/README.md). These inputs retain the authority assigned by [input/README.md](../input/README.md).
 
 ## Exterior constant
 
@@ -116,7 +116,7 @@ Consider a partition into $k\ge2$ clusters and use orthonormal trace-metric cent
 d=9(k-1),\qquad r^{d-1}\,dr\,d\omega.
 \]
 
-The source's [Section 6 profile space](../input/openai/threshold-bound-state/sections/06-profiles.tex) includes no extra orbit-volume factor in this measure. Suppose a justified reduction at an internal threshold $E$ gives the homogeneous exterior operator
+The source's [Section 6 profile space](../input/openai/threshold-bound-state/README.md) includes no extra orbit-volume factor in this measure. Suppose a justified reduction at an internal threshold $E$ gives the homogeneous exterior operator
 
 \[
 H_{\mathrm{eff}}-E
@@ -197,7 +197,7 @@ before a lower-order error is absorbed. The criterion $\gamma>9/8$ is precisely 
 
 ## BFSS boundary
 
-The accepted [fast-line lemma and diagonal-compression lemma](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), `lem:fast-line` and `lem:diagonal-compression`, establish zero Berry form at scalar centers, no extra scalar permutation character, and the leading free center charge. The corrected lifts and profile theorem apply to internal zero modes. These are concrete reasons that the free value $A\ge0$ is compatible with the BFSS ground-cluster limit.
+The accepted [fast-line lemma and diagonal-compression lemma](../input/openai/threshold-bound-state/README.md), `lem:fast-line` and `lem:diagonal-compression`, establish zero Berry form at scalar centers, no extra scalar permutation character, and the leading free center charge. The corrected lifts and profile theorem apply to internal zero modes. These are concrete reasons that the free value $A\ge0$ is compatible with the BFSS ground-cluster limit.
 
 They do not, by themselves, give a positive excited-cluster reduction through every term of order $r^{-2}$. In particular, zero Berry form on the scalar fast line does not identify all Born-Huang, complementary-resolvent, or internal-state-mixing contributions to an effective Hamiltonian. The existing [SU(3) threshold equality](su3-exterior-threshold.md) controls the exterior form up to errors tending to zero, rather than proving the stronger inverse-square remainder estimate (9).
 

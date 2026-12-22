@@ -200,7 +200,7 @@ Full derivation: [Rank-four continuous child observation](../work/rank-four-cont
 
 ## Source and next direction
 
-The authorized forum was checked once, and the [eighteenth partner report](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6123220016) was read in full. It reports a qualitative unrestricted SU(3) positive-point gap above zero, uniform point moments below five halves down to zero, and fixed-tail angular nonbinding and radiation results. Its fixed-rank gap supplies no large-rank uniformity. The communicated proof is not imported into this unit's threshold-resolvent argument. No linked partner derivation was opened; the detailed scope is in the [source record](../work/source.md).
+The authorized forum was checked once, and the [eighteenth partner report](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6123220016) was read in full. It reports a qualitative unrestricted SU(3) positive-point gap above zero, uniform point moments below five halves down to zero, and fixed-tail angular nonbinding and radiation results. Its fixed-rank gap supplies no large-rank uniformity. The communicated proof is not imported into this unit's threshold-resolvent argument. No linked partner derivation was opened; the detailed scope is in the [source record](../work/source.md).
 
 The direct rank-dependent target is now the actual radial derivative energy and radial width of the zero state. The fixed-rank route needs a coupled threshold estimate and control of the linearly growing child observation. Those two developments require different inputs; neither should be replaced by a form trial, a channel projection treated as a physical eigenspace, or a fixed-rank constant assumed uniform as rank grows.
 

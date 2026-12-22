@@ -36,7 +36,7 @@ Neither $\gamma_n$ nor $R_{n,c}$ has a uniform rank estimate here. The logarithm
 
 ## Accepted input
 
-The only profile input is the already accepted fixed-rank material in [the corrected lift construction](../input/openai/threshold-bound-state/sections/05-lifts.tex), `prop:test-lifts`, and [the profile construction](../input/openai/threshold-bound-state/sections/06-profiles.tex), `prop:profile-compactness`, `lem:collision-removal`, and `prof:annulus-norm-exhaustion`. The canonical physical domain and charge-square statements are those of [the algebra section](../input/openai/threshold-bound-state/sections/02-algebra.tex). No source file is changed.
+The only profile input is the already accepted fixed-rank material in [the corrected lift construction](../input/openai/threshold-bound-state/README.md), `prop:test-lifts`, and [the profile construction](../input/openai/threshold-bound-state/README.md), `prop:profile-compactness`, `lem:collision-removal`, and `prof:annulus-norm-exhaustion`. The canonical physical domain and charge-square statements are those of [the algebra section](../input/openai/threshold-bound-state/README.md). No source file is changed.
 
 Write $Q_h=D_u(h,0)$ for the source's fixed selected charge. On each proper partition $C=(n_1,\ldots,n_k)$, the center space has its orthonormal trace metric,
 

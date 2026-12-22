@@ -54,7 +54,7 @@ No uniform numerical value of $K_0$, $b_0$, or $n_0$ is claimed. Their qualitati
 
 ## Finite spectral count
 
-For every remaining label, the established [actual exterior threshold](su3-exterior-threshold.md) is strictly positive. The accepted zero-mode rotation theorem places every physical zero mode in the ordinary singlet; see Proposition `prop:singlet-parity` in the supplied [algebra section](../input/openai/threshold-bound-state/sections/02-algebra.tex). None lies in $m>4$.
+For every remaining label, the established [actual exterior threshold](su3-exterior-threshold.md) is strictly positive. The accepted zero-mode rotation theorem places every physical zero mode in the ordinary singlet; see Proposition `prop:singlet-parity` in the supplied [algebra section](../input/openai/threshold-bound-state/README.md). None lies in $m>4$.
 
 A nonnegative self-adjoint restriction with essential bottom $\tau>0$ and zero kernel has positive spectral bottom. Indeed, if its infimum were zero, closedness of its spectrum would put zero in the spectrum below its essential bottom, hence make it a discrete eigenvalue. Thus for each of the finitely many labels there is $e_{\lambda,\chi}>0$ such that
 

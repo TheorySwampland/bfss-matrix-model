@@ -404,7 +404,7 @@ The mixed Taylor remainder is absorbed by $|N_1|^2+|N_2|^2$. No derivative is re
 
 ## Covariant fast line and retained cancellation
 
-The accepted [neutral fast-line lemma](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex) is formulated for general scalar block configurations. Applied here, it gives the one-charge rank-one projections $P_v$ on the central-torus-neutral fast space and their prescribed finite parameter/oscillator derivatives. At a pair of commuting children their common kernel is the four-root vacuum of (20)--(21).
+The accepted [neutral fast-line lemma](../input/openai/threshold-bound-state/README.md) is formulated for general scalar block configurations. Applied here, it gives the one-charge rank-one projections $P_v$ on the central-torus-neutral fast space and their prescribed finite parameter/oscillator derivatives. At a pair of commuting children their common kernel is the four-root vacuum of (20)--(21).
 
 Average $P_v$ over the unit spinor sphere and take the rank-one spectral projection near one, then normalize its projection of the scalar-center section by positive overlap. This gives $P_{\rm cov}$ and its even section $\Omega$. The product-minors estimate (36), applied in the required oscillator smoothing norm to $P_v-P_{v'}$, gives the physical fast-charge defect
 

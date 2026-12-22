@@ -71,7 +71,7 @@ Thus the coefficient matrix always has negative determinant at a nontrivial angl
 
 ## Saturation in a separated singleton channel
 
-Choose a smooth normalized slow function supported in a compact regular region of distinct scalar centers. Multiply it by the common normalized fast Gaussian and its fermionic ground line, use a smooth fast cutoff, and lift through the exact gauge slice. Then dilate the scalar centers to radius $R$. This is the construction in [singleton-threshold.md](singleton-threshold.md), based on the accepted [fast slice and scalar-center oscillator](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), especially `fast:neutral-square` and the following ground-energy calculation.
+Choose a smooth normalized slow function supported in a compact regular region of distinct scalar centers. Multiply it by the common normalized fast Gaussian and its fermionic ground line, use a smooth fast cutoff, and lift through the exact gauge slice. Then dilate the scalar centers to radius $R$. This is the construction in [singleton-threshold.md](singleton-threshold.md), based on the accepted [fast slice and scalar-center oscillator](../input/openai/threshold-bound-state/README.md), especially `fast:neutral-square` and the following ground-energy calculation.
 
 The slow physical scale is $R$ and the transverse physical scale is $R^{-1/2}$. For each real root plane of center separation $r$, the sixteen real transverse oscillator coordinates have bosonic ground energy $8r$, divided equally between kinetic and quadratic potential energy. Its neutral fermionic ground line has energy $-8r$. Consequently the normalized physical core packets $u_R$ have
 
@@ -172,7 +172,7 @@ The algebraic identity (8) remains a conditional absence mechanism, but the miss
 
 ## Balanced deformation in a regular singleton cone
 
-A concrete alternative can be identified in the exact scalar-block spectral slice, after its density normalization. For the physical charge set $h=1$, $m=0$, and $t=z$ in `fast:E-coordinate` and `fast:R-coordinate` of the [accepted slice formula](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). In a regular all-singleton cone, consider
+A concrete alternative can be identified in the exact scalar-block spectral slice, after its density normalization. For the physical charge set $h=1$, $m=0$, and $t=z$ in `fast:E-coordinate` and `fast:R-coordinate` of the [accepted slice formula](../input/openai/threshold-bound-state/README.md). In a regular all-singleton cone, consider
 
 \[
 b\longmapsto\lambda b,\qquad z\longmapsto\lambda^{-1/2}z,

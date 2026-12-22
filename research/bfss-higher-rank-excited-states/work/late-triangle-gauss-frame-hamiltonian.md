@@ -1,6 +1,6 @@
 # Fixed-slice Gauss and frame Hamiltonian
 
-This Batch 066 note derives the geometric Hamiltonian terms needed for the missing degree-five coefficient in the [four-column radiation calculation](binary-four-column-radiation.md). The starting point is the exact fixed-\(e\) slice Gauss identity in [the supplied fast-analysis source](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), equation `fast:gauge-momentum`. The calculation uses the same slice and oscillator normalization as [the pair-transfer note](equilateral-pair-transfer.md) and the [full-Cartan static engine](late-triangle-bright-column.py).
+This Batch 066 note derives the geometric Hamiltonian terms needed for the missing degree-five coefficient in the [four-column radiation calculation](binary-four-column-radiation.md). The starting point is the exact fixed-\(e\) slice Gauss identity in [the supplied fast-analysis source](../input/openai/threshold-bound-state/README.md), equation `fast:gauge-momentum`. The calculation uses the same slice and oscillator normalization as [the pair-transfer note](equilateral-pair-transfer.md) and the [full-Cartan static engine](late-triangle-bright-column.py).
 
 The statements below are exact at the displayed maximal normal degree in the fast variables. The full lower-degree Hamiltonian is not being computed here. Slow Weyl corrections must still be retained in the canonical transformation; they are handled in the [canonical geometry calculation](late-triangle-canonical-geometry.md).
 

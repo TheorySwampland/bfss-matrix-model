@@ -28,7 +28,7 @@ Using the entire positive-energy supersymmetry multiplet does not remove the fas
 
 ## Source and normalization
 
-The supplied [charge algebra](../input/openai/threshold-bound-state/sections/02-algebra.tex), `prop:square` and `lem:domains`, fixes the normalization and the common physical charge domain. For a unit real spinor $v$,
+The supplied [charge algebra](../input/openai/threshold-bound-state/README.md), `prop:square` and `lem:domains`, fixes the normalization and the common physical charge domain. For a unit real spinor $v$,
 
 \[
 Q_v^2=H,\qquad
@@ -39,7 +39,7 @@ Q_v^2=H,\qquad
 
 for a real scalar multiplier $f$. The source is accepted with the authority specified in [input/README.md](../input/README.md), at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`.
 
-The [fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), `lem:fast-line` and `fast:neutral-square`, supplies the common scalar-center fast vacuum used below. No claim about a frozen model is substituted for an actual BFSS eigenfunction.
+The [fast analysis](../input/openai/threshold-bound-state/README.md), `lem:fast-line` and `fast:neutral-square`, supplies the common scalar-center fast vacuum used below. No claim about a frozen model is substituted for an actual BFSS eigenfunction.
 
 ## Weighted domain premise
 

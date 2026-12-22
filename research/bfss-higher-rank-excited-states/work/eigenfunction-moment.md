@@ -41,7 +41,7 @@ In particular, $m=0$ gives an unconditional inverse-radius weighted energy estim
 
 ## Bosonic converse
 
-The normalization in the supplied [charge algebra](../input/openai/threshold-bound-state/sections/02-algebra.tex) is $|X_I|^2=\operatorname{Tr}_N X_I^2$ and
+The normalization in the supplied [charge algebra](../input/openai/threshold-bound-state/README.md) is $|X_I|^2=\operatorname{Tr}_N X_I^2$ and
 
 \[
 H_B=\frac12\sum_{J=1}^9p_J^2+

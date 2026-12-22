@@ -154,4 +154,4 @@ Scoped structural checks passed for eighteen complete new Markdown files and add
 
 ## Publication
 
-Research commit [0ed7685](https://github.com/ACACIA0047/bfss-matrix-model/commit/0ed76850414e8d867e4c5196781ec02208216d39) contains exactly thirty-one designated unit files and was pushed to origin/main. The staged and committed manifests and scoped whitespace checks passed. All designated batch research and forward notices are finished. Other tasks' commits and parallel worktree changes were preserved. No forum publication occurred. The original existence question remains unresolved and the goal remains active.
+Research commit [0ed7685](https://github.com/TheorySwampland/bfss-matrix-model/commit/0ed76850414e8d867e4c5196781ec02208216d39) contains exactly thirty-one designated unit files and was pushed to origin/main. The staged and committed manifests and scoped whitespace checks passed. All designated batch research and forward notices are finished. Other tasks' commits and parallel worktree changes were preserved. No forum publication occurred. The original existence question remains unresolved and the goal remains active.

@@ -352,7 +352,7 @@ The contact term comes from \([p_r,r]=-i\). The angular and Yukawa parts of the 
 \tag{33}
 \]
 
-On the physical core, the accepted [charge-square identity](../input/openai/threshold-bound-state/sections/02-algebra.tex) gives \(Q_\alpha^2=H_0\) for each \(\alpha\); the additional terms before imposing Gauss are proportional to gauge generators. Thus the unaveraged version of (11) also proves
+On the physical core, the accepted [charge-square identity](../input/openai/threshold-bound-state/README.md) gives \(Q_\alpha^2=H_0\) for each \(\alpha\); the additional terms before imposing Gauss are proportional to gauge generators. Thus the unaveraged version of (11) also proves
 
 \[
 \boxed{

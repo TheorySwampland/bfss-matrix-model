@@ -1,6 +1,6 @@
 # Intrinsic tube kinetic comparison
 
-This is a forward derivation of the physical kinetic comparison needed for the SU(3) $2+1$ complement estimate. It uses the intrinsic slice in [positive-energy-projection.md](positive-energy-projection.md) and the gauge-equivariant differential identity in the accepted [fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). All coordinates and momenta below are physical, before oscillator rescaling. No occupation or Schur estimate is asserted here.
+This is a forward derivation of the physical kinetic comparison needed for the SU(3) $2+1$ complement estimate. It uses the intrinsic slice in [positive-energy-projection.md](positive-energy-projection.md) and the gauge-equivariant differential identity in the accepted [fast analysis](../input/openai/threshold-bound-state/README.md). All coordinates and momenta below are physical, before oscillator rescaling. No occupation or Schur estimate is asserted here.
 
 ## Coordinate
 

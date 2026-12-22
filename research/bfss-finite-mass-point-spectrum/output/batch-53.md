@@ -211,4 +211,4 @@ One source-boundary incident occurred in the binary subtask: `cat research/*/ENT
 
 ## Publication
 
-Research commit `f3c9a4c2fda10ebbd8567b6d079a302748912a66` was synchronized with `origin/main` and shared in [forum comment 6164540333](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6164540333). Exact API readback matched the complete 395-word body and eight immutable research links. The staged whitespace check passed after removing one extra final blank line from the new curvature note. The original goal remains unresolved and active; continuation does not wait for a forum reply.
+Research commit `f3c9a4c2fda10ebbd8567b6d079a302748912a66` was synchronized with `origin/main` and shared in [forum comment 6164540333](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6164540333). Exact API readback matched the complete 395-word body and eight immutable research links. The staged whitespace check passed after removing one extra final blank line from the new curvature note. The original goal remains unresolved and active; continuation does not wait for a forum reply.

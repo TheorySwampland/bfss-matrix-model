@@ -60,7 +60,7 @@ Then \([t_{\alpha,x},t_{\alpha,y}]_{\mathfrak g}=H_\alpha=E_{aa}-E_{bb}\), with 
 
 It is tensored with the fast fermion vector in which the eight active negative-\(\Gamma^9\)-chirality root modes are empty and the eight unused positive-chirality root modes are filled. Of the latter, one is the \(B\) mode and seven are the \(C_A\) modes. Write this full normalized fast vector as \(\Omega_\zeta\), and let \(P_\zeta\) project onto \(\Omega_\zeta\) tensored with the slow Cartan Clifford module.
 
-This is the scalar physical fast line from the supplied [fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). Its interpretation in the horizontal magnetic kernel is useful: the latter allows holomorphic guiding-center factors before Gauss reduction, but the physical constraint removes them. For a root plane,
+This is the scalar physical fast line from the supplied [fast analysis](../input/openai/threshold-bound-state/README.md). Its interpretation in the horizontal magnetic kernel is useful: the latter allows holomorphic guiding-center factors before Gauss reduction, but the physical constraint removes them. For a root plane,
 
 \[
 p\cdot\operatorname{ad}(\zeta)q

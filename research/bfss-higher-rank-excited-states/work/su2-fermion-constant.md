@@ -1,6 +1,6 @@
 # SU(2) fermion constant
 
-The calculation uses exactly the normalization of the supplied [SU(2) source](../input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex), equations `eq:form` and `eq:potential`: $\{\theta_I,\theta_J\}=\delta_{IJ}$, $f_{abc}=\sqrt2\,\varepsilon_{abc}$, and
+The calculation uses exactly the normalization of the supplied [SU(2) source](../input/openai/positive-eigenvalues/README.md), equations `eq:form` and `eq:potential`: $\{\theta_I,\theta_J\}=\delta_{IJ}$, $f_{abc}=\sqrt2\,\varepsilon_{abc}$, and
 
 $$
 H=\tfrac12p^2+\sum_{a<b}|x^a\wedge x^b|^2+B(x),\qquad

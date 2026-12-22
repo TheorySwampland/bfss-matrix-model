@@ -66,7 +66,7 @@ $$
 \tag{4}
 $$
 
-with a common radial multiplicity. Indeed the inner color Weyl action is $x\mapsto-x$ and relative Clifford parity. The supplied [fast-analysis section](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), the compatible-phase paragraph following Lemma `lem:fast-line`, fixes positive overlap with the empty exterior vacuum and proves that block permutations contribute no extra scalar factor. The slow $44$ and $84$ are even, and $128$ is odd. These facts give (4) with its actual physical parity, rather than just its connected Spin(8) character.
+with a common radial multiplicity. Indeed the inner color Weyl action is $x\mapsto-x$ and relative Clifford parity. The supplied [fast-analysis section](../input/openai/threshold-bound-state/README.md), the compatible-phase paragraph following Lemma `lem:fast-line`, fixes positive overlap with the empty exterior vacuum and proves that block permutations contribute no extra scalar factor. The slow $44$ and $84$ are even, and $128$ is odd. These facts give (4) with its actual physical parity, rather than just its connected Spin(8) character.
 
 ## Complete child support
 

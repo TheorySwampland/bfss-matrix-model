@@ -303,7 +303,7 @@ The positive expectation in the second line does not put mass into $\mathcal Y$:
 
 ## Rotation selection for the zero response
 
-The adopted threshold manuscript proves that every physical zero state is a Spin(9) singlet, without a moment or finite-dimensional-kernel premise: see the proposition “Singlet property and parity” in [its algebra section](../input/openai/threshold-bound-state/sections/02-algebra.tex), version 2026-09-24, commit `adc7f12`. Direct adoption is authorized by [the input authority table](../input/README.md). Only its singlet assertion is used here.
+The adopted threshold manuscript proves that every physical zero state is a Spin(9) singlet, without a moment or finite-dimensional-kernel premise: see the proposition “Singlet property and parity” in [its algebra section](../input/openai/threshold-bound-state/README.md), version 2026-09-24, commit `adc7f12`. Direct adoption is authorized by [the input authority table](../input/README.md). Only its singlet assertion is used here.
 
 On column space let diagonal rotations have generators
 

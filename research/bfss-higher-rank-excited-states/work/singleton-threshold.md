@@ -27,13 +27,13 @@ The subsequent [superspin calculation](superspin-route.md) supplies a radial osc
 
 The exact operator and the goal are those of [the authoritative problem](../input/69-bfss-higher-rank-excited-states.md). Use the supplied threshold paper at OpenAI/math commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`, dated 2026-09-24:
 
-* [Section 2](../input/openai/threshold-bound-state/sections/02-algebra.tex), equation `eq:deformed-charge`, for $D_v(h,0)$ and its relation to the undeformed charges.
-* [Section 4](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), Lemma `lem:slice`, equations `eq:slice-charge`, `fast:R-coordinate`, and `fast:density-term`, for the exact slice charge and its remainder.
+* [Section 2](../input/openai/threshold-bound-state/README.md), equation `eq:deformed-charge`, for $D_v(h,0)$ and its relation to the undeformed charges.
+* [Section 4](../input/openai/threshold-bound-state/README.md), Lemma `lem:slice`, equations `eq:slice-charge`, `fast:R-coordinate`, and `fast:density-term`, for the exact slice charge and its remainder.
 * The same section, Lemma `lem:fast-line`, for the common scalar-center fast vacuum, neutrality, smoothness, and bounded oscillator moments. Its proof under “A compatible phase” supplies the Spin(9)-equivariant pair ground line.
 
 Only those local facts are needed; the all-rank ground-state existence theorem is not used in this construction. In particular, there are no nontrivial internal bound-state factors in the singleton partition.
 
-The one-color Clifford representation is $F^{(1)}=44\oplus84\oplus128$, with the tensor representations even and the vector-spinor representation odd. This standard identification is recalled in [Taylor, hep-th/0101126v2](https://arxiv.org/abs/hep-th/0101126v2), around equation (130). The orthogonal branching rule used below is the usual interlacing rule, also used in Lemma `lem:branching` of the supplied [SU(2) paper](../input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex); see [Bisi–Zygouras, arXiv:1905.09756v5](https://arxiv.org/abs/1905.09756v5) for a primary representation-theory source.
+The one-color Clifford representation is $F^{(1)}=44\oplus84\oplus128$, with the tensor representations even and the vector-spinor representation odd. This standard identification is recalled in [Taylor, hep-th/0101126v2](https://arxiv.org/abs/hep-th/0101126v2), around equation (130). The orthogonal branching rule used below is the usual interlacing rule, also used in Lemma `lem:branching` of the supplied [SU(2) paper](../input/openai/positive-eigenvalues/README.md); see [Bisi–Zygouras, arXiv:1905.09756v5](https://arxiv.org/abs/1905.09756v5) for a primary representation-theory source.
 
 ## Slow configuration and stabilizer
 

@@ -152,13 +152,13 @@ Q_{M,\alpha}^{\,m}A(\omega)\Omega
 \tag{11b}
 $$
 
-The right side is a finite sum of $m$-letter words and is in $L^2$ by (8), since $s>2$. Apply the accepted manuscript's [minimal and maximal domain lemma](../input/openai/threshold-bound-state/sections/02-algebra.tex), label `lem:domains`, successively to these four distributional iterates. The dilation commutes with the child Gauss action, so the iterates remain in the physical realization where $Q_{M,\alpha}^2=H_M$. This proves (11a) in the closed domain, rather than only as a formal commutator statement. It uses the source version at commit `adc7f12` specified in [the input authority](../input/README.md).
+The right side is a finite sum of $m$-letter words and is in $L^2$ by (8), since $s>2$. Apply the accepted manuscript's [minimal and maximal domain lemma](../input/openai/threshold-bound-state/README.md), label `lem:domains`, successively to these four distributional iterates. The dilation commutes with the child Gauss action, so the iterates remain in the physical realization where $Q_{M,\alpha}^2=H_M$. This proves (11a) in the closed domain, rather than only as a formal commutator statement. It uses the source version at commit `adc7f12` specified in [the input authority](../input/README.md).
 
 In particular $H_MA(\omega)\Omega$ is an actual strong $L^2$ source. Its expression contains two-letter words, so $\langle U\rangle^aH_MA(\omega)\Omega\in L^2$ for every $a<3/2$, using the available moments arbitrarily close to five. This conclusion does not assert $A(\omega)^2\Omega\in L^2$.
 
 ## Moving fast coefficient class
 
-All operators in this section are the actual density-conjugated physical slice operators. The input is the accepted manuscript's [exact slice formula](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), together with the selected Gaussian construction in [the moving graph note](binary-joint-regularity.md). The slow tube has a fixed gap margin, $r\asymp R$ and $|U|\le2\delta_NR$.
+All operators in this section are the actual density-conjugated physical slice operators. The input is the accepted manuscript's [exact slice formula](../input/openai/threshold-bound-state/README.md), together with the selected Gaussian construction in [the moving graph note](binary-joint-regularity.md). The slow tube has a fixed gap margin, $r\asymp R$ and $|U|\le2\delta_NR$.
 
 Choose a smooth unitary fast representation that sends the actual selected Gaussian and sea to one fixed vacuum $\Omega_f$. This can be made using the positive Gaussian covariance and Kato transport of its fermion polarization; no oscillator-frequency eigenbasis is needed. The representation includes the fast dilation $z=r^{-1/2}x$. Its infinitesimal slow changes are quadratic fast operators. Let $P=|\Omega_f\rangle\langle\Omega_f|$ and $Q=1-P$ in this representation.
 

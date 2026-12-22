@@ -178,4 +178,4 @@ Every route lead and descendant had completed before the final batch check. The 
 
 ## Publication
 
-Research commit [7f7e59e](https://github.com/ACACIA0047/bfss-matrix-model/commit/7f7e59e0bdd7fe4954cd923fe2ca9cf78bcebf87) contains exactly twenty-three designated unit files and was pushed to origin/main. The staged and committed manifests and scoped whitespace checks passed. Other tasks' commits and parallel worktree changes were preserved. All route leads and descendants had completed. No forum publication occurred. The original existence question remains unresolved and the goal remains active.
+Research commit [7f7e59e](https://github.com/TheorySwampland/bfss-matrix-model/commit/7f7e59e0bdd7fe4954cd923fe2ca9cf78bcebf87) contains exactly twenty-three designated unit files and was pushed to origin/main. The staged and committed manifests and scoped whitespace checks passed. Other tasks' commits and parallel worktree changes were preserved. All route leads and descendants had completed. No forum publication occurred. The original existence question remains unresolved and the goal remains active.

@@ -13,7 +13,7 @@ In both cases the Hamiltonian restricted to the fast complement is at least $\rh
 
 The self-adjoint operator and exact Schur map below are proved on a bounded slow exterior region, with Dirichlet boundary only in the slow coordinates and the full fast fiber retained. This is an exact chart Hamiltonian, not the entire physical BFSS operator. Localization of a physical eigenvector produces an explicit source in its reduced equation. Those sources, norm exhaustion over charts, and the resulting reduced virial estimate remain to be controlled before point-spectrum exclusion follows.
 
-The input is the accepted manuscript's [massless square and domain formula](../input/openai/threshold-bound-state/sections/02-algebra.tex) and [exact scalar slice and neutral oscillator](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), at the authority fixed by [input/README.md](../input/README.md). The previously proved [fermion bound](interior-escape.md) and [vacuum-column estimates](channel-remainder.md) are used without re-audit. All additional estimates used here are derived below.
+The input is the accepted manuscript's [massless square and domain formula](../input/openai/threshold-bound-state/README.md) and [exact scalar slice and neutral oscillator](../input/openai/threshold-bound-state/README.md), at the authority fixed by [input/README.md](../input/README.md). The previously proved [fermion bound](interior-escape.md) and [vacuum-column estimates](channel-remainder.md) are used without re-audit. All additional estimates used here are derived below.
 
 ## Operator and domain
 

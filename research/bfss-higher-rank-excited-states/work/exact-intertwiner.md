@@ -19,7 +19,7 @@ The mechanism is a mismatch of kinetic principal symbols after exact gauge reduc
 
 ## Exact kinetic symbol
 
-Use the slice and notation of [the supplied fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), Lemma `lem:slice` and formula `fast:gauge-momentum`, at OpenAI/math commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`. Work at the original scale, before any fast dilation. Thus
+Use the slice and notation of [the supplied fast analysis](../input/openai/threshold-bound-state/README.md), Lemma `lem:slice` and formula `fast:gauge-momentum`, at OpenAI/math commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`. Work at the original scale, before any fast dilation. Thus
 
 $$
 X=b+z,\qquad b\in\mathfrak k_0^9,

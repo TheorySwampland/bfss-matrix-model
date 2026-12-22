@@ -16,7 +16,7 @@ Equivalently, each ground vector has \(\int\rho^p|\psi|^2<\infty\) for \(0\le p<
 
 ## Accepted physical input
 
-The [supplied threshold manuscript, Proposition prop:singlet-parity](../input/openai/threshold-bound-state/sections/02-algebra.tex) proves that every physical undeformed kernel vector is Spin(9)-invariant and even. Its cutoff proof assumes neither a spatial moment nor finite kernel dimension. This input has the authority fixed by [the input description](../input/README.md).
+The [supplied threshold manuscript, Proposition prop:singlet-parity](../input/openai/threshold-bound-state/README.md) proves that every physical undeformed kernel vector is Spin(9)-invariant and even. Its cutoff proof assumes neither a spatial moment nor finite kernel dimension. This input has the authority fixed by [the input description](../input/README.md).
 
 The actual exterior construction is [SU(2) zero resolvent](su2-zero-resolvent.md). Choose its single invariant proper radius \(r_{\rm ext}\asymp\rho\), equal to the slow radius \(r=|y|\) on the whole compact fast-section support, and one sufficiently large fixed exterior
 

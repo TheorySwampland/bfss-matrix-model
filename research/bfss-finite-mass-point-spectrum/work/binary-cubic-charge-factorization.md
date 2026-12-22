@@ -67,7 +67,7 @@ The actual full-child Hamiltonian Schur operator of [the preceding transport not
 
 The unit's [entry](../ENTRY.md) was reread in full. The forum is closed, no partner is used, and no other research unit or `AGENTS2.md` was read. The Markdown style skill remains in use.
 
-The primary local formula is the accepted threshold-bound-state manuscript, commit `adc7f12`, [exact slice and charge](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), labels `fast:E-coordinate`, `fast:R-coordinate`, `fast:gauge-momentum` and `fast:neutral-square`. The bracket is
+The primary local formula is the accepted threshold-bound-state manuscript, commit `adc7f12`, [exact slice and charge](../input/openai/threshold-bound-state/README.md), labels `fast:E-coordinate`, `fast:R-coordinate`, `fast:gauge-momentum` and `fast:neutral-square`. The bracket is
 
 $$
 [A,B]=(AB-BA)/i,\qquad
@@ -388,7 +388,7 @@ Q_{M,\alpha}A_*\Omega
 \tag{33}
 $$
 
-The accepted maximal-domain lemma `lem:domains` in [the charge algebra source](../input/openai/threshold-bound-state/sections/02-algebra.tex) proves $A_*\Omega\in D(Q_{M,\alpha})$. This uses no unproved second-derivative domain for $\Omega$.
+The accepted maximal-domain lemma `lem:domains` in [the charge algebra source](../input/openai/threshold-bound-state/README.md) proves $A_*\Omega\in D(Q_{M,\alpha})$. This uses no unproved second-derivative domain for $\Omega$.
 
 The unnormalized child source in (20), after the terms proportional to the child charge are removed, can therefore be written exactly as
 

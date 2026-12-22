@@ -2,7 +2,7 @@
 
 Date: 2026-10-25. Batch: 105. The [entry](../ENTRY.md) was read fully, together with the second next step in [status](../STATUS.md). At the first positive neutral fast level, the common sixteen-charge stable space is exactly one Spin(8)-singlet line, and its total fermion parity is even. Thus the frozen stable mode from the preceding batch survives the stabilizer and parity restrictions. Its physical Weyl descent and actual varying-charge transport remain separate questions.
 
-The accepted inputs are the [frozen charge construction](su2-ground-tail-charge-obstruction.md), the oscillator convention in [transverse occupation](su2-transverse-occupation.md), and the supplied [neutral fast oscillator](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). No preceding CAR construction is rerun. The new representation calculation also gives the stabilizer-singlet multiplicity at every positive neutral oscillator level. These deductions await independent review.
+The accepted inputs are the [frozen charge construction](su2-ground-tail-charge-obstruction.md), the oscillator convention in [transverse occupation](su2-transverse-occupation.md), and the supplied [neutral fast oscillator](../input/openai/threshold-bound-state/README.md). No preceding CAR construction is rerun. The new representation calculation also gives the stabilizer-singlet multiplicity at every positive neutral oscillator level. These deductions await independent review.
 
 ## Neutral level
 

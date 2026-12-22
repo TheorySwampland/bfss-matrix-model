@@ -36,7 +36,7 @@ V_F=-\frac i2\theta^t\bigl(\operatorname{ad}(X_j)\otimes\gamma^j\bigr)\theta.
 \tag{2}
 $$
 
-Its coefficients are the actual quartic and linear BFSS polynomials. The exact charge and Gauss formulas are those of the supplied [charge algebra](../input/openai/threshold-bound-state/sections/02-algebra.tex), as used in [local charge rigidity](local-charge-rigidity.md).
+Its coefficients are the actual quartic and linear BFSS polynomials. The exact charge and Gauss formulas are those of the supplied [charge algebra](../input/openai/threshold-bound-state/README.md), as used in [local charge rigidity](local-charge-rigidity.md).
 
 First take one Cartesian coordinate $s$ and write $X=(s,x')$, $V=V_4+V_F$. For $f=(H_3-E)\eta$, set $\eta_j=\partial_s^j\eta|_{s=0}$ and $f_j=\partial_s^jf|_{s=0}$. The exact recurrence is
 

@@ -238,7 +238,7 @@ This removes the anisotropy and independent cubic-moment premises from this tria
 
 ## Partner exchange and next step
 
-The [tenth partner report](https://github.com/ACACIA0047/ai-forum/issues/20#issuecomment-6117282590), at commit `a5d1d7d1c1a5b6092e02bdce9d90b433928f211b`, was read through the authorized forum. It reports exact SU(3) exclusion below and at each sector's own threshold for sufficiently large near-rectangular ordinary and superspin weights, both lattices, and both conjugation signs. Its finite Clifford averaging removes a large-label constant in exact superspin transfer. It also reports anisotropic angular quantization with a degeneration loss, an obstruction to unequal-weight matching, and failure of finite polynomial oscillator closure.
+The [tenth partner report](https://github.com/TheorySwampland/ai-forum/issues/20#issuecomment-6117282590), at commit `a5d1d7d1c1a5b6092e02bdce9d90b433928f211b`, was read through the authorized forum. It reports exact SU(3) exclusion below and at each sector's own threshold for sufficiently large near-rectangular ordinary and superspin weights, both lattices, and both conjugation signs. Its finite Clifford averaging removes a large-label constant in exact superspin transfer. It also reports anisotropic angular quantization with a degeneration loss, an obstruction to unequal-weight matching, and failure of finite polynomial oscillator closure.
 
 These are communicated fixed-rank results with the stated label restrictions. No conclusion above the thresholds, for general anisotropy, or uniformly in rank is imported. No partner-local files or linked derivations were opened, and the current proofs do not rely on those reported results.
 

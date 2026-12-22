@@ -42,7 +42,7 @@ One direct highest-vector construction uses the $\mathfrak{gl}_3\oplus\mathfrak{
 
 ## Candidate conjugation
 
-The canonical lift must be fixed before assigning a sign. In [source Section 2](../input/openai/threshold-bound-state/sections/02-algebra.tex), subsection “The invariant charge and its coercive inequality,” the Clifford module is the exterior algebra in the $T=\gamma^1\gamma^2\gamma^3$ polarization. The empty vector is fixed, and the central minus one of the embedded Spin(3) acts as exterior fermion parity. This is the same lift used in [the exterior threshold convention](superspin-exterior-threshold.md).
+The canonical lift must be fixed before assigning a sign. In [source Section 2](../input/openai/threshold-bound-state/README.md), subsection “The invariant charge and its coercive inequality,” the Clifford module is the exterior algebra in the $T=\gamma^1\gamma^2\gamma^3$ polarization. The empty vector is fixed, and the central minus one of the embedded Spin(3) acts as exterior fermion parity. This is the same lift used in [the exterior threshold convention](superspin-exterior-threshold.md).
 
 For one color, the $J$-polarized seed has integer Spin(9) highest weight $(1,1,1,0)$, by [the extremal-seed construction](extremal-fermion-seed.md). The central minus one of Spin(3), also central minus one in Spin(9), acts as $+1$ on this tensor representation. Therefore this one-color seed is **even in the source's actual $T$ exterior polarization**. No arbitrary phase choice for the seed changes this parity.
 

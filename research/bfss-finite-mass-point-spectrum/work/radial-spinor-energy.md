@@ -74,7 +74,7 @@ Consequently, the radial Clifford trial premise $(s^2+b^2)/m\leq C_1/N$ requires
 
 ## Coefficient convention
 
-Use the normalization of [the accepted threshold manuscript, section 2](../input/openai/threshold-bound-state/sections/02-algebra.tex), with input authority as fixed in [the input register](../input/README.md). Color space is the real Euclidean space $\mathfrak k$ of traceless Hermitian matrices, with $\langle X,Y\rangle=\operatorname{Tr}(XY)$ and real bracket $[X,Y]=(XY-YX)/i$. A color index $A$ refers to an orthonormal basis. The real symmetric $16$-by-$16$ gamma matrices obey the Euclidean Clifford relations, and
+Use the normalization of [the accepted threshold manuscript, section 2](../input/openai/threshold-bound-state/README.md), with input authority as fixed in [the input register](../input/README.md). Color space is the real Euclidean space $\mathfrak k$ of traceless Hermitian matrices, with $\langle X,Y\rangle=\operatorname{Tr}(XY)$ and real bracket $[X,Y]=(XY-YX)/i$. A color index $A$ refers to an orthonormal basis. The real symmetric $16$-by-$16$ gamma matrices obey the Euclidean Clifford relations, and
 
 $$
 \{\theta_\alpha^A,\theta_\beta^B\}

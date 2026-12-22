@@ -41,7 +41,7 @@ The kernel is even and neutral for the central torus of the block group. Its pro
 
 No bound on $K_1,\ldots,K_7$ appears in (4). Spatial rotation gives the same statement for any slice axis $e$ and any unit axis $u\perp e$, with $\gamma^u v=v$ and $\beta=\|K_u\|/s$. This selected-spinor statement is sufficient when the available energy controls all sixteen charges. It does not assert a uniform full-space gap for every spinor.
 
-The argument below derives the charge from the accepted exact slice formula in [the fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), rather than replacing it by an orthogonal-slice model. It establishes the frozen oscillator step needed after the [moving internal-energy comparison](moving-block.md). It does not yet estimate the moving projection error or transfer actual low-energy states onto this line.
+The argument below derives the charge from the accepted exact slice formula in [the fast analysis](../input/openai/threshold-bound-state/README.md), rather than replacing it by an orthogonal-slice model. It establishes the frozen oscillator step needed after the [moving internal-energy comparison](moving-block.md). It does not yet estimate the moving projection error or transfer actual low-energy states onto this line.
 
 ## Exact symbol
 

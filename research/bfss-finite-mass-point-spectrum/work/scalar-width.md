@@ -36,7 +36,7 @@ $$
 
 Removing the linear gauge direction leaves eight spatial directions orthogonal to $c_i-c_j$, each with two real color coordinates. Thus there are sixteen real transverse coordinates $z_{ij}$ per pair. Their Euclidean squared norm is their contribution to $\sum_I\operatorname{Tr}Z_I^2$.
 
-The accepted proof of Lemma “The neutral fast line,” under “The oscillator at scalar centers,” in [the fast-analysis source](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex) gives
+The accepted proof of Lemma “The neutral fast line,” under “The oscillator at scalar centers,” in [the fast-analysis source](../input/openai/threshold-bound-state/README.md) gives
 
 $$
 H_{\mathrm{osc},ij}

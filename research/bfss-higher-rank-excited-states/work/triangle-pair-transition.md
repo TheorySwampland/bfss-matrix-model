@@ -2,7 +2,7 @@
 
 Date: 2026-10-13. Status: explicit finite-fiber selection and normalized matrix coefficients at a regular collinear SU(3) configuration. The calculation resolves the order-$h$ Hamiltonian coefficient itself; it is not inferred from an $O(h)$ comparison bound. No propagation theorem, radiation positivity, parent-sector occurrence, or positive-eigenvalue conclusion follows. The analytic deduction awaits independent review.
 
-The unit [ENTRY.md](../ENTRY.md) was reread in full. The source convention is the accepted threshold manuscript at the version recorded in [input/README.md](../input/README.md), specifically `eq:square` in [the charge algebra](../input/openai/threshold-bound-state/sections/02-algebra.tex) and `fast:gauge-momentum`, `fast:neutral-square` in [the exact slice calculation](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). This is a targeted continuation of [the occupation comparison](high-energy-occupation-comparison.md) and [the linear-graph orbit](linear-graph-choreography.md).
+The unit [ENTRY.md](../ENTRY.md) was reread in full. The source convention is the accepted threshold manuscript at the version recorded in [input/README.md](../input/README.md), specifically `eq:square` in [the charge algebra](../input/openai/threshold-bound-state/README.md) and `fast:gauge-momentum`, `fast:neutral-square` in [the exact slice calculation](../input/openai/threshold-bound-state/README.md). This is a targeted continuation of [the occupation comparison](high-energy-occupation-comparison.md) and [the linear-graph orbit](linear-graph-choreography.md).
 
 ## Result
 

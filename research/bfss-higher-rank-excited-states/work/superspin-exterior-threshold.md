@@ -40,8 +40,8 @@ The proof first transfers exact normalized charges on fixed positive spectral wi
 * [SU(3) exterior threshold](su3-exterior-threshold.md): invariant annular partition and the actual ordinary-sector exterior inequality.
 * [Normalized-charge transfer](normalized-charge-transfer.md): the new functional-calculus lemma, including its proof.
 * [Zero superspin edge](zero-superspin-edge.md): the energy-dependent rescaling and the uniform normalized-charge comparison needed to exclude zero.
-* The supplied threshold manuscript, [Section 4](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex): the exact slice formula, scalar fast line, and its phase convention.
-* The same manuscript, [Section 5](../input/openai/threshold-bound-state/sections/05-lifts.tex), Proposition prop:test-lifts, and [Section 6](../input/openai/threshold-bound-state/sections/06-profiles.tex), Proposition prop:profile-compactness and Lemmas lem:collision-removal and lem:intermediate-scales: corrected charge tests, exact local norm exhaustion, and removal of collision boundaries used at zero.
+* The supplied threshold manuscript, [Section 4](../input/openai/threshold-bound-state/README.md): the exact slice formula, scalar fast line, and its phase convention.
+* The same manuscript, [Section 5](../input/openai/threshold-bound-state/README.md), Proposition prop:test-lifts, and [Section 6](../input/openai/threshold-bound-state/README.md), Proposition prop:profile-compactness and Lemmas lem:collision-removal and lem:intermediate-scales: corrected charge tests, exact local norm exhaustion, and removal of collision boundaries used at zero.
 
 All new conclusions share the unit's research-derivation status and have not received independent review.
 

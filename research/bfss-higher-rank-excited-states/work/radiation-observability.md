@@ -37,7 +37,7 @@ H_{\rm quad}=-\frac1{2\mu}\partial_r^2+
 \tag{1}
 \]
 
-This retains the actual transverse frequencies and their supersymmetric zero-point cancellation. Its fast oscillator is the scalar-center common vacuum in the supplied [fast-analysis section](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), `lem:fast-line`, at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`. Equation (1) defines the model exactly: shape and direction derivatives, nonquadratic potentials, linear-in-fast-coordinate Yukawa terms, and the remaining slice terms have not been included. It is not an exact restriction to a ray of a multidimensional differential operator.
+This retains the actual transverse frequencies and their supersymmetric zero-point cancellation. Its fast oscillator is the scalar-center common vacuum in the supplied [fast-analysis section](../input/openai/threshold-bound-state/README.md), `lem:fast-line`, at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`. Equation (1) defines the model exactly: shape and direction derivatives, nonquadratic potentials, linear-in-fast-coordinate Yukawa terms, and the remaining slice terms have not been included. It is not an exact restriction to a ray of a multidimensional differential operator.
 
 The choice of flat radial measure is convenient. Including a fixed radial inverse-square term, such as the scalar term from flattening a radial measure, does not change the two-level construction below.
 

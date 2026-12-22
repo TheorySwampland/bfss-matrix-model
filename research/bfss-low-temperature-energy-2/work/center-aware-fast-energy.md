@@ -240,7 +240,7 @@ For the frozen linearized supercharges, only the spinor average is required:
 \tag{18}
 \]
 
-The scalar-center square formula is explicitly supplied by the accepted threshold-state manuscript, [fast analysis, equation labelled fast:one-plane-square](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), in the version identified by [input authority](../input/README.md). Before imposing neutrality, its extra orbital and scalar-spin terms are proportional to \(v^{\mathsf T}\Gamma^iv\). Averaging over an orthonormal spinor basis replaces these coefficients by \(\operatorname{Tr}\Gamma^i/16=0\), proving (18) even on a charged fast space. This uses the paper's frozen scalar-center formula only; its nearby-block projection estimates are not assumed uniform in rank here.
+The scalar-center square formula is explicitly supplied by the accepted threshold-state manuscript, [fast analysis, equation labelled fast:one-plane-square](../input/openai/threshold-bound-state/README.md), in the version identified by [input authority](../input/README.md). Before imposing neutrality, its extra orbital and scalar-spin terms are proportional to \(v^{\mathsf T}\Gamma^iv\). Averaging over an orthonormal spinor basis replaces these coefficients by \(\operatorname{Tr}\Gamma^i/16=0\), proving (18) even on a charged fast space. This uses the paper's frozen scalar-center formula only; its nearby-block projection estimates are not assumed uniform in rank here.
 
 For any state, Cauchy–Schwarz followed by concavity of square root gives
 

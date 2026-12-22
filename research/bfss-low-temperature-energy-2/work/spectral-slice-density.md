@@ -2,7 +2,7 @@
 
 In an exact separated block spectral slice, the square root of the orbit density is harmonic in the block-diagonal matrix selected for gauge fixing. Its half-density conjugation therefore contributes no scalar kinetic potential. This cancellation is exact at arbitrary internal block eigenvalues, including collisions inside a block.
 
-The [entry](../ENTRY.md) was read in full. The orbit density is the exact one in the accepted [threshold manuscript, Section 4](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). The result complements the [neutral fast oscillator heat estimate](neutral-fast-oscillator-heat.md); it does not eliminate the off-block momentum determined by Gauss' law.
+The [entry](../ENTRY.md) was read in full. The orbit density is the exact one in the accepted [threshold manuscript, Section 4](../input/openai/threshold-bound-state/README.md). The result complements the [neutral fast oscillator heat estimate](neutral-fast-oscillator-heat.md); it does not eliminate the off-block momentum determined by Gauss' law.
 
 ## Harmonic half-density
 
