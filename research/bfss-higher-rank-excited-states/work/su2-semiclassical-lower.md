@@ -87,7 +87,7 @@ The function is continuous where $u_2>0$, coordinatewise nondecreasing, and homo
 
 ## Scaling and tightness
 
-Write $h_2=-\tfrac12\Delta+V_4+V_F$, with $\|V_F(X)\|\leq C_F|X|$. This is the finite Clifford matrix bound of the supplied [SU(2) manuscript](../input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex), equation `eq:fermion-bound`.
+Write $h_2=-\tfrac12\Delta+V_4+V_F$, with $\|V_F(X)\|\leq C_F|X|$. This is the finite Clifford matrix bound of the supplied [SU(2) manuscript](../input/openai/positive-eigenvalues/README.md), equation `eq:fermion-bound`.
 
 If the left side of (2) is infinite there is nothing to prove. Otherwise choose a subsequence realizing its finite lower limit. For sufficiently large $k$, the accepted confinement proposition makes the relevant sector compact with a positive ground energy. Choose a normalized vector $\Psi_k$ in its lowest eigenspace and then in a highest-weight line of its Spin(9) representation. The Hamiltonian commutes with rotations, so this choice does not change the energy.
 

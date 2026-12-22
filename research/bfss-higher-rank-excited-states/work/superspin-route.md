@@ -21,8 +21,8 @@ At $N=3,4$, the singleton channel does have missing superspin types. This does n
 
 Use the operator and authority convention in [the problem](../input/69-bfss-higher-rank-excited-states.md) and [the input guide](../input/README.md). The supplied threshold manuscript is the 2026-09-24 version at OpenAI/math commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`:
 
-* [Section 2](../input/openai/threshold-bound-state/sections/02-algebra.tex), Proposition `prop:square` and Lemma `lem:domains`, supply the closed massless charges, their common form domain, and their square identity.
-* [Section 4](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), Lemma `lem:slice`, formulas `eq:slice-charge`, `fast:R-coordinate`, and `fast:density-term`, and Lemma `lem:fast-line`, supply the exact slice expression and the common scalar-center fast vacuum.
+* [Section 2](../input/openai/threshold-bound-state/README.md), Proposition `prop:square` and Lemma `lem:domains`, supply the closed massless charges, their common form domain, and their square identity.
+* [Section 4](../input/openai/threshold-bound-state/README.md), Lemma `lem:slice`, formulas `eq:slice-charge`, `fast:R-coordinate`, and `fast:density-term`, and Lemma `lem:fast-line`, supply the exact slice expression and the common scalar-center fast vacuum.
 * [The singleton calculation](singleton-threshold.md) records the coordinate dilation, generic stabilizer, physical Weyl averaging, and orthogonal branching chain used here.
 
 The finite-dimensional Clifford module is $F^{(1)}=44\oplus84\oplus128$, with $44$ and $84$ even and $128$ odd. A primary source deriving this decomposition is Hoppe–Lundholm–Trzetrzelewski, [*Construction of the Zero-Energy State of SU(2)-Matrix Theory: Near the Origin*, Appendix A](https://arxiv.org/abs/0809.5270). The remaining representation and spectral arguments below are the present derivation, not an assertion attributed to that paper.

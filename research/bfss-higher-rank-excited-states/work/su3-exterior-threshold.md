@@ -31,7 +31,7 @@ This is a research derivation using the authorized source, not an independently 
 
 ## Positive-energy projection
 
-The source is [Section 4 of the threshold manuscript](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), particularly its exact slice identity and remainder formula. On the dimensionless annulus \(1\leq |x|\leq2\), put
+The source is [Section 4 of the threshold manuscript](../input/openai/threshold-bound-state/README.md), particularly its exact slice identity and remainder formula. On the dimensionless annulus \(1\leq |x|\leq2\), put
 
 \[
 X=Rx,\qquad h=R^3,\qquad

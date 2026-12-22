@@ -10,10 +10,10 @@ At \(N=3\), a different observation remains useful: a large third highest-weight
 
 ## Source
 
-* [Threshold introduction](../input/openai/threshold-bound-state/sections/01-introduction.tex), Theorem thm:main: every internal threshold kernel is a one-dimensional Spin(9) singlet.
-* [Threshold fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), Lemma lem:slice and equations fast:unitary-normalization, eq:slice-charge, fast:E-coordinate, fast:R-coordinate, fast:density-term: exact gauge slice, density, and charge remainder.
+* [Threshold introduction](../input/openai/threshold-bound-state/README.md), Theorem thm:main: every internal threshold kernel is a one-dimensional Spin(9) singlet.
+* [Threshold fast analysis](../input/openai/threshold-bound-state/README.md), Lemma lem:slice and equations fast:unitary-normalization, eq:slice-charge, fast:E-coordinate, fast:R-coordinate, fast:density-term: exact gauge slice, density, and charge remainder.
 * Same file, Lemma lem:fast-line: neutral even fast ground line, common to all charges at scalar centers; rotation and block-permutation covariance; uniform oscillator moments and derivatives on compact separated-center charts.
-* [SU(2) paper](../input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex), Proposition prop:confinement, equation eq:confinement: when \(\mu_2>m+M\), \(q_2\geq\frac14\|\nabla\Psi\|^2+c_m\int r|\Psi|^2\), where \(c_m=(m+9)/3-C>0\).
+* [SU(2) paper](../input/openai/positive-eigenvalues/README.md), Proposition prop:confinement, equation eq:confinement: when \(\mu_2>m+M\), \(q_2\geq\frac14\|\nabla\Psi\|^2+c_m\int r|\Psi|^2\), where \(c_m=(m+9)/3-C>0\).
 * \(F_{16}=44\oplus84\oplus128\) is also described by Taylor, [M(atrix) Theory: Matrix Quantum Mechanics as a Fundamental Theory, hep-th/0101126](https://arxiv.org/abs/hep-th/0101126), around equation (130). Only this finite-dimensional Clifford representation statement is used from that external source.
 
 ## A bounded form sequence suffices

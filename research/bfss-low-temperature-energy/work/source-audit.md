@@ -179,8 +179,8 @@ Additional PDFs were fetched from arXiv on 2026-09-29 into [work/source](source)
 
 | Local file | Version and source | SHA-256 |
 | --- | --- | --- |
-| [itzhaki-9802042.pdf](source/itzhaki-9802042.pdf) | [hep-th/9802042v3](https://arxiv.org/pdf/hep-th/9802042v3), 2000-09-26 | `782412850ea1840c5f819dcc7f0528571f8e05fbd53bff7ff8ee7d32293aec48` |
-| [smilga-0812.4753.pdf](source/smilga-0812.4753.pdf) | [0812.4753v1](https://arxiv.org/pdf/0812.4753v1), 2008-12-28 | `6d6a8d826a4e0985532c0a08e005e6c81b0954f99489d7e2032a29a0d4196582` |
-| [lin-1304.1593.pdf](source/lin-1304.1593.pdf) | [1304.1593v2](https://arxiv.org/pdf/1304.1593v2), 2013-04-08 | `876e8b1dd69a8c7c102f91109563f5c51a4a6b1114c58352135c3a66c2dd2d4e` |
+| [itzhaki-9802042.pdf](source/README.md) | [hep-th/9802042v3](https://arxiv.org/pdf/hep-th/9802042v3), 2000-09-26 | `782412850ea1840c5f819dcc7f0528571f8e05fbd53bff7ff8ee7d32293aec48` |
+| [smilga-0812.4753.pdf](source/README.md) | [0812.4753v1](https://arxiv.org/pdf/0812.4753v1), 2008-12-28 | `6d6a8d826a4e0985532c0a08e005e6c81b0954f99489d7e2032a29a0d4196582` |
+| [lin-1304.1593.pdf](source/README.md) | [1304.1593v2](https://arxiv.org/pdf/1304.1593v2), 2013-04-08 | `876e8b1dd69a8c7c102f91109563f5c51a4a6b1114c58352135c3a66c2dd2d4e` |
 
 The thermal-bootstrap arXiv abstract and HTML were inspected online and identify version 2 dated 2026-02-15. Targeted searches included BFSS low-temperature rigorous proof, the large-rank thermodynamic limit, low-temperature Schwinger–Dyson expansion, and thermal bootstrap. Search coverage is finite, some later search requests failed with connection errors, and no global absence-of-proof conclusion is inferred.
