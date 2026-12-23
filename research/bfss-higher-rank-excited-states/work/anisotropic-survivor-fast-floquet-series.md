@@ -1,6 +1,6 @@
 # Fast Floquet series along the periodic child
 
-Date: 2026-10-23. Batch: 079. The unit [ENTRY](/Users/Reiko/Project/Research/Topic/bfss-matrix-model/research/bfss-higher-rank-excited-states/ENTRY.md) was read in full.
+Date: 2026-10-23. Batch: 079. The unit [ENTRY](../ENTRY.md) was read in full.
 
 ## Result
 
@@ -23,7 +23,7 @@ This is an algebraic large-\(m\) expansion at fixed orbit amplitude and fixed pe
 
 ## Input
 
-The physical bosonic frequencies and multiplicities are derived in [Full bosonic normal mode along the survivor](/Users/Reiko/Project/Research/Topic/bfss-matrix-model/research/bfss-higher-rank-excited-states/work/anisotropic-survivor-full-bosonic-normal.md). Convention reference: [Hasler–Hoppe, hep-th/0206043](https://arxiv.org/abs/hep-th/0206043), equations (8)–(11), checked in the parent batch. The Floquet expansion below is an original algebraic calculation.
+The physical bosonic frequencies and multiplicities are derived in [Full bosonic normal mode along the survivor](anisotropic-survivor-full-bosonic-normal.md). Convention reference: [Hasler–Hoppe, hep-th/0206043](https://arxiv.org/abs/hep-th/0206043), equations (8)–(11), checked in the parent batch. The Floquet expansion below is an original algebraic calculation.
 
 Put \(v=w'\), \(A=a^4\), and \(H=\langle w^2\rangle\), where brackets denote the time average over one period. The bosonic Hill equations have
 
