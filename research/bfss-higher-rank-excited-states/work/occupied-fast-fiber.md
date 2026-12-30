@@ -1,6 +1,6 @@
 # Occupied fast fiber
 
-Date: 2026-10-12. The unit [ENTRY.md](../ENTRY.md) and current [STATUS.md](../STATUS.md) were read in full. This is an exact representation calculation for the scalar-center SU(3) $2+1$ oscillator. It uses the neutral scalar-center square from the authorized [fast-analysis section](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). No numerical scan is used. The calculation is not an assertion that the actual full superspin projector commutes with fast occupation.
+Date: 2026-10-12. The unit [ENTRY.md](../ENTRY.md) and current [STATUS.md](../STATUS.md) were read in full. This is an exact representation calculation for the scalar-center SU(3) $2+1$ oscillator. It uses the neutral scalar-center square from the authorized [fast-analysis section](../input/openai/threshold-bound-state/README.md). No numerical scan is used. The calculation is not an assertion that the actual full superspin projector commutes with fast occupation.
 
 ## One-particle module
 

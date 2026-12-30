@@ -97,7 +97,7 @@ It is off diagonal for the constant $P$ and block-diagonal $H_0$, so its $PP$ co
 
 ## Direct coefficient
 
-The source is `fast:gauge-momentum` and `fast:density` in [the adopted exact slice](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), with authority as recorded in [input/README](../input/README.md). At collinearity the leading eliminated longitudinal momentum is zero. Its remaining terms have the form
+The source is `fast:gauge-momentum` and `fast:density` in [the adopted exact slice](../input/openai/threshold-bound-state/README.md), with authority as recorded in [input/README](../input/README.md). At collinearity the leading eliminated longitudinal momentum is zero. Its remaining terms have the form
 
 $$
 h\bigl(G_{\mathrm{orb}}+G_{\mathrm{slow}}+G_{\mathrm{spin}}\bigr),

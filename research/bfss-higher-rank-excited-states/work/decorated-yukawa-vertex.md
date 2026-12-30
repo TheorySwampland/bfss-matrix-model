@@ -2,7 +2,7 @@
 
 Date: 2026-10-14. Status: exact finite-dimensional derivation and integer coefficient certificate, not independently reviewed. This note computes the first transverse derivative of the order-$h$ three-root splitting vertex, including the Gauss-spin kinetic contribution. It retains the full Cartan Clifford spectator. No propagation or radiation conclusion is asserted.
 
-The unit [ENTRY.md](../ENTRY.md) was reread in full. The source convention is `eq:square` in [the charge algebra](../input/openai/threshold-bound-state/sections/02-algebra.tex), together with `fast:gauge-momentum` and `fast:neutral-square` in [the exact slice calculation](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). The normalization and previously computed bosonic-input blocks are in [the triangle transition note](triangle-pair-transition.md).
+The unit [ENTRY.md](../ENTRY.md) was reread in full. The source convention is `eq:square` in [the charge algebra](../input/openai/threshold-bound-state/README.md), together with `fast:gauge-momentum` and `fast:neutral-square` in [the exact slice calculation](../input/openai/threshold-bound-state/README.md). The normalization and previously computed bosonic-input blocks are in [the triangle transition note](triangle-pair-transition.md).
 
 ## Convention
 

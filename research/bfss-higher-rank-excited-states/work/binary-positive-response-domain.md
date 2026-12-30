@@ -86,7 +86,7 @@ $$
 \tag{7}
 $$
 
-Choose one actual unit-spinor charge $D$. The authorized [charge-domain theorem](../input/openai/threshold-bound-state/sections/02-algebra.tex), `lem:domains` and `alg:symbol`, at the adopted 2026-09-24 version and commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`, gives its self-adjoint maximal realization on the physical space and
+Choose one actual unit-spinor charge $D$. The authorized [charge-domain theorem](../input/openai/threshold-bound-state/README.md), `lem:domains` and `alg:symbol`, at the adopted 2026-09-24 version and commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`, gives its self-adjoint maximal realization on the physical space and
 
 $$
 D^2=H,

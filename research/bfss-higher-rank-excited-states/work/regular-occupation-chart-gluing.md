@@ -86,7 +86,7 @@ $$
 
 Nearest-point projection is unique in a sufficiently small tube. Consequently the base point, its normal fiber, and their positive tubular density are exactly gauge and Spin(9) covariant. Weyl relabeling gives the usual unitary change of this description.
 
-Let $\mathcal F_b=L^2(N_b\mathcal C_{\rm reg},dt)\otimes F_3$. Its physical fiber at a diagonal representative is the fixed space of the residual $T^2$, acting simultaneously on the normal coordinates and the full Clifford module. The source [fast-analysis section](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), equation `fast:neutral-square`, identifies the transverse Hamiltonian as
+Let $\mathcal F_b=L^2(N_b\mathcal C_{\rm reg},dt)\otimes F_3$. Its physical fiber at a diagonal representative is the fixed space of the residual $T^2$, acting simultaneously on the normal coordinates and the full Clifford module. The source [fast-analysis section](../input/openai/threshold-bound-state/README.md), equation `fast:neutral-square`, identifies the transverse Hamiltonian as
 
 $$
 H_f(b)=\sum_{a<b}\omega_{ab}(b)\mathcal N_{ab}(b),

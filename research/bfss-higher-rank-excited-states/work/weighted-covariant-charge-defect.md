@@ -72,7 +72,7 @@ Both conclusions hold also with the full slow radius $\rho=(1+|B_{\mathrm{int}}|
 
 ## Source and extraction
 
-The accepted [fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), its exact slice lemma, neutral fast-line lemma, and displayed remainder formula supply the fixed-slice charge identity. The intrinsic moving-slice identity and its coefficient classes are derived in [positive-energy-projection.md](positive-energy-projection.md), equations (14)–(16). The [covariant-line construction](covariant-fast-moment.md) supplies the section, its oscillator regularity, its commutator-sized fast-charge defect, and the quartic comparison on the tube. All references retain the authority and limitations assigned in [input/README.md](../input/README.md).
+The accepted [fast analysis](../input/openai/threshold-bound-state/README.md), its exact slice lemma, neutral fast-line lemma, and displayed remainder formula supply the fixed-slice charge identity. The intrinsic moving-slice identity and its coefficient classes are derived in [positive-energy-projection.md](positive-energy-projection.md), equations (14)–(16). The [covariant-line construction](covariant-fast-moment.md) supplies the section, its oscillator regularity, its commutator-sized fast-charge defect, and the quartic comparison on the tube. All references retain the authority and limitations assigned in [input/README.md](../input/README.md).
 
 Write
 

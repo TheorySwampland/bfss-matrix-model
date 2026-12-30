@@ -10,7 +10,7 @@ $$
 A=B_{\rm even}\oplus S_{\rm odd}.
 $$
 
-For each oriented root, $A$ is the one-quantum module. Every quantum on the root joining centers $a,b$ has the actual scalar-oscillator energy $r_{ab}=|c_a-c_b|$. The bosonic zero point $8r_{ab}$ and fermionic ground energy $-8r_{ab}$ cancel. The ground line is even, neutral, and spatially scalar. These are the conventions of the authorized [fast analysis](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), with the particle/hole interpretation in [occupied fast fiber](occupied-fast-fiber.md).
+For each oriented root, $A$ is the one-quantum module. Every quantum on the root joining centers $a,b$ has the actual scalar-oscillator energy $r_{ab}=|c_a-c_b|$. The bosonic zero point $8r_{ab}$ and fermionic ground energy $-8r_{ab}$ cancel. The ground line is even, neutral, and spatially scalar. These are the conventions of the authorized [fast analysis](../input/openai/threshold-bound-state/README.md), with the particle/hole interpretation in [occupied fast fiber](occupied-fast-fiber.md).
 
 Choose cyclic roots $\alpha_1+\alpha_2+\alpha_3=0$, and set
 

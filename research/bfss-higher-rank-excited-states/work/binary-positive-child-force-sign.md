@@ -52,7 +52,7 @@ K_\alpha&=\sum_{i,a,\beta}(\Gamma_i)_{\alpha\beta}\eta_\beta^ap_{ia},\\
 \tag{4}
 $$
 
-The input convention is $s=-1$ and the globally equivalent fast-calculation convention is $s=+1$, as in the [force Ward note](binary-force-supercharge-ward.md). The proof of `lem:form`, equations `eq:supercharges` and `eq:form`, in the authorized [SU(2) manuscript](../input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex), version 2026-10-05 at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`, gives on the physical Schwartz core
+The input convention is $s=-1$ and the globally equivalent fast-calculation convention is $s=+1$, as in the [force Ward note](binary-force-supercharge-ward.md). The proof of `lem:form`, equations `eq:supercharges` and `eq:form`, in the authorized [SU(2) manuscript](../input/openai/positive-eigenvalues/README.md), version 2026-10-05 at commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`, gives on the physical Schwartz core
 
 $$
 \boxed{

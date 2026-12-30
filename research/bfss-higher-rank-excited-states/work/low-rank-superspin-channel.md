@@ -21,8 +21,8 @@ There is no finite fermion shift in this bound. For sufficiently large $\lambda_
 
 The problem and authority convention are [the specified question](../input/69-bfss-higher-rank-excited-states.md) and [the input guide](../input/README.md). The accepted source is OpenAI/math commit `adc7f1241b42e322a6451854ab7e4b4c146bf78a`.
 
-* [The SU(2) manuscript](../input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex), `prop:confinement`, supplies compact resolvent, zero kernel, and the coercive estimate in sufficiently large second ordinary highest-weight coordinate.
-* [Threshold Section 4](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex), `eq:slice-charge`, `fast:R-coordinate`, `fast:density-term`, and `lem:fast-line`, supplies the exact charge expression and the common fast vacuum.
+* [The SU(2) manuscript](../input/openai/positive-eigenvalues/README.md), `prop:confinement`, supplies compact resolvent, zero kernel, and the coercive estimate in sufficiently large second ordinary highest-weight coordinate.
+* [Threshold Section 4](../input/openai/threshold-bound-state/README.md), `eq:slice-charge`, `fast:R-coordinate`, `fast:density-term`, and `lem:fast-line`, supplies the exact charge expression and the common fast vacuum.
 * [Channel analysis](channel-analysis.md) contains the fixed-size SU(2) block lift and its charge estimate, as well as the derived $\mu_2^{4/3}$ internal lower bound.
 * [Sector extension](sector-extension.md) constructs the integral physical SU(2) types $(a,b,b,0)$ and records the coordinate-independent Spin(9)$\times$SU(2) fermionic singlet used below.
 * [Superspin route](superspin-route.md) defines the global bounded normalized charges, the exact superspin action, and its reducing projectors. Those definitions are used without repeating the rank-five argument.

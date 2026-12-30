@@ -81,7 +81,7 @@ B=a n^t+Z,
 \qquad(a,n)\sim(-a,-n).
 $$
 
-The normalized tube is invariant under physical gauge transformations and Spin(9), and its exact orbit-slice density is used. The unique neutral scalar fast line is even and has the actual Weyl transformation law in (1), by the supplied [fast-line lemma](../input/openai/threshold-bound-state/sections/04-fast-analysis.tex). Contraction against its normalized section, after the exact half-density identification and extension by zero outside the tube, defines a bounded map
+The normalized tube is invariant under physical gauge transformations and Spin(9), and its exact orbit-slice density is used. The unique neutral scalar fast line is even and has the actual Weyl transformation law in (1), by the supplied [fast-line lemma](../input/openai/threshold-bound-state/README.md). Contraction against its normalized section, after the exact half-density identification and extension by zero outside the tube, defines a bounded map
 
 $$
 T_R:\mathcal H_{2,\mathrm{tube},R}\longrightarrow\mathscr C_2.

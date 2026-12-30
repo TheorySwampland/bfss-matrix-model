@@ -2,7 +2,7 @@
 
 Date: 2026-10-14. Batch: 037. Status: the actual BFSS charge fails to preserve the Dirichlet core, with an exact boundary defect and order-one core/background mixing. A positive filtered background-resolvent Gram gives a concrete diagnostic for radiation at conservative roots, with explicit local-regularity, remote-measure, and computation errors. Neither the Gram nor its required regularity constants are evaluated here. No positive overlap angle, positive eigenvalue exclusion, or resonance is established. The deduction awaits independent review.
 
-The unit [ENTRY](../ENTRY.md) was read in full. Inputs are the accepted [core Fano reduction](core-fano-reduction.md), [quantitative pole conormal](quantitative-pole-conormal.md), and [squeezed quantum core](squeezed-quantum-core.md). The exact massless charge algebra is used from the supplied [threshold-bound-state source](../input/openai/threshold-bound-state/sections/02-algebra.tex). Existing constructions and certificates are not rerun.
+The unit [ENTRY](../ENTRY.md) was read in full. Inputs are the accepted [core Fano reduction](core-fano-reduction.md), [quantitative pole conormal](quantitative-pole-conormal.md), and [squeezed quantum core](squeezed-quantum-core.md). The exact massless charge algebra is used from the supplied [threshold-bound-state source](../input/openai/threshold-bound-state/README.md). Existing constructions and certificates are not rerun.
 
 ## Fixed core and target
 
