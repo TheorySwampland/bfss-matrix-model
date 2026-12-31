@@ -106,6 +106,6 @@ The [final bridge draft](scalar-bmn-pressure-bridge.md) passes the additional ch
 
 ## Provenance
 
-Promoted on 2026-10-07 from the preserved [working review](../msg/coefficient-bridge19-review.md), SHA-256 `d9ce3f1cf6e36a4f5632f9323036d0fb03254d41d7d29f5c8698047645edbee6`. Its checked [working proof](../msg/coefficient-bridge19.md) has SHA-256 `e29dde320b0ade1c605a30ecc7b77c8f661d36ad3f6fbd23ef6b1ef17e73934b`. Local links and the title were adjusted; all review arguments and mathematical displays were preserved.
+Promoted on 2026-10-07 from the preserved [working review](../msg/coefficient-bridge19-review.md), SHA-256 `d9ce3f1cf6e36a4f5632f9323036d0fb03254d41d7d29f5c8698047645edbee6`. Its checked [working proof](../msg/coefficient-bridge19.md) has SHA-256 `527d0475edfb1a979a068950c52fbda0322bb24344348a05d4837103c6192359`. Local links and the title were adjusted; all review arguments and mathematical displays were preserved.
 
 The independent review covers equations (1)–(16) of the [canonical proof](scalar-bmn-pressure-bridge.md), including the final relative entropy and matched-mass pressure-gap checks. The research lead subsequently read the complete nineteen-equation proof and complete review, passed the mathematics and ordered-limit scope, and separately verified the three primary-source scope statements in the full-trace upper-bound test. The proof's provenance records the retrieved spectral-paper PDF hash. These checks preserve the distinction between unconditional comparisons, conditional thermal transfer, and the unproved target limits.

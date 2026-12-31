@@ -235,7 +235,7 @@ Promoted on 2026-10-07 from the preserved [working proof](../msg/coefficient-bri
 
 | Source snapshot | SHA-256 |
 | --- | --- |
-| Working proof | `e29dde320b0ade1c605a30ecc7b77c8f661d36ad3f6fbd23ef6b1ef17e73934b` |
+| Working proof | `527d0475edfb1a979a068950c52fbda0322bb24344348a05d4837103c6192359` |
 | Working review | `d9ce3f1cf6e36a4f5632f9323036d0fb03254d41d7d29f5c8698047645edbee6` |
 | [Boulton–García del Moral–Restuccia, 1011.4791v2 PDF](https://arxiv.org/pdf/1011.4791v2), retrieved 2026-10-07 | `9d6ecfc3212a8aec32a20c3ddd56141fb1a01bae2813fe8fef1711a56124a9dd` |
 
